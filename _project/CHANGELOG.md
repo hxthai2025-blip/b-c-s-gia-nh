@@ -1,0 +1,21 @@
+# Nhật ký thay đổi – bacsi115.com
+
+Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
+
+## 28/11/2026 – Phase Zero (audit, chưa đưa lên web)
+- Thêm thư mục `_project/` gồm các tài liệu audit V2.0: `AUDIT_REPORT.md`, `CURRENT_ARCHITECTURE.md`, `URL_INVENTORY.csv`, `CONTENT_INVENTORY.csv`, `MIGRATION_RISK_REPORT.md`, `PROJECT_STATUS.md`, `CHANGELOG.md`, `NEXT_STEPS.md`.
+- Không thay đổi mã nguồn hay nội dung website.
+
+## Lịch sử trước V2.0 (tóm tắt từ Git)
+| Ngày | PR | Nội dung |
+|---|---|---|
+| 28/11/2026 | #10 | Gộp chuyên đề trĩ vào “Bệnh lý hậu môn – trực tràng” (8 bài, URL giữ nguyên); trang chủ đơn giản, dễ đọc hơn |
+| 28/11/2026 | #9 | Bài “Rò hậu môn (mạch lươn)” kèm infographic và 5 hình minh họa |
+| 28/11/2026 | #8 | Khu vực ủng hộ tác giả (chân trang, trang `/ung-ho/` noindex) |
+| 23/11/2026 | #7 | Thiết kế lại “Premium Medical × Natural Healthcare”; thông tin bác sĩ; trang chính sách; SEO (canonical, JSON-LD, sitemap) |
+| 23/11/2026 | #6 | Thiết kế lại giao diện |
+| 23/11/2026 | #5 | Chuyên đề bệnh trĩ (7 bài); trang tổng quan Kiến thức tiêu hóa |
+| 22/11/2026 | #4 | Hình y khoa thật (Wikimedia) và hình vẽ chi tiết cho GERD |
+| 17/11/2026 | #3 | 12 hình minh họa cho chuyên đề GERD |
+| 17/11/2026 | #2 | Chuyên đề GERD (6 bài) và trang tổng quan |
+| 16/11/2026 | #1 | Website Family Doctor ban đầu (`index.html`); tên miền `bacsi115.com` (CNAME) |
