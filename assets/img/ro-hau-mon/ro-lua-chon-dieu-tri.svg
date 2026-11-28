@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" font-family="Be Vietnam Pro, Arial, Helvetica, sans-serif">
+<defs>
+ <linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#f6c9bf"/><stop offset=".5" stop-color="#fbe3dd"/><stop offset="1" stop-color="#f6c9bf"/></linearGradient>
+ <linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#b8683f"/><stop offset=".5" stop-color="#dc9367"/><stop offset="1" stop-color="#b8683f"/></linearGradient>
+</defs>
+<rect width="640" height="500" rx="16" fill="#fff"/>
+<text x="320" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#16262b">Các hướng điều trị rò hậu môn</text>
+<!-- bước đánh giá -->
+<rect x="24" y="56" width="592" height="78" rx="14" fill="#EAF5F2" stroke="#BFE3DC"/>
+<text x="320" y="84" text-anchor="middle" font-size="16" font-weight="700" fill="#087E83">Bác sĩ đánh giá trước khi chọn phương pháp</text>
+<text x="320" y="108" text-anchor="middle" font-size="14" fill="#183C48">Đường rò đi qua cơ thắt bao nhiêu? Có nhánh phụ không?</text>
+<text x="320" y="126" text-anchor="middle" font-size="14" fill="#183C48">Tình trạng viêm và sức khỏe chung của người bệnh</text>
+<g stroke="#20A89B" stroke-width="2.5" fill="none"><path d="M320 134 V150 M118 150 H522 M118 150 V164 M320 150 V164 M522 150 V164"/></g>
+<g fill="#20A89B"><path d="M112 162 h12 l-6 8z"/><path d="M314 162 h12 l-6 8z"/><path d="M516 162 h12 l-6 8z"/></g>
+<!-- 3 thẻ -->
+<g>
+ <rect x="24" y="174" width="188" height="248" rx="14" fill="#fff" stroke="#E2E8F0" stroke-width="1.5"/>
+ <rect x="226" y="174" width="188" height="248" rx="14" fill="#fff" stroke="#E2E8F0" stroke-width="1.5"/>
+ <rect x="428" y="174" width="188" height="248" rx="14" fill="#fff" stroke="#E2E8F0" stroke-width="1.5"/>
+</g>
+<!-- sơ đồ 1: đường rò được mở thành rãnh -->
+<g transform="translate(118 236)">
+ <rect x="-70" y="-44" width="140" height="80" rx="10" fill="url(#t)"/>
+ <rect x="-62" y="-30" width="22" height="58" rx="10" fill="url(#m)"/>
+ <path d="M-22 -44 L2 22 L30 -44 Z" fill="#fff4f2"/>
+ <path d="M-22 -44 L2 22 L30 -44" fill="none" stroke="#c0574b" stroke-width="3" stroke-linejoin="round"/>
+ <path d="M-14 -44 L2 8 L22 -44 Z" fill="#f3b6ab" opacity=".55"/>
+ <g stroke="#20A89B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M44 18 V-20"/><path d="M38 -14 l6 -6 l6 6"/></g>
+</g>
+<text x="118" y="306" text-anchor="middle" font-size="16" font-weight="700" fill="#183C48">Mở đường rò</text>
+<text x="118" y="324" text-anchor="middle" font-size="13" fill="#64748B">(fistulotomy)</text>
+<g font-size="13.5" fill="#475569" text-anchor="middle"><text x="118" y="352">Mở thành rãnh để vết</text><text x="118" y="370">thương lành dần từ đáy.</text><text x="118" y="394">Thường cân nhắc với rò</text><text x="118" y="412">đơn giản, ít qua cơ thắt</text></g>
+<!-- sơ đồ 2: seton -->
+<g transform="translate(320 236)">
+ <rect x="-70" y="-44" width="140" height="80" rx="10" fill="url(#t)"/>
+ <rect x="-62" y="-30" width="22" height="58" rx="10" fill="url(#m)"/>
+ <path d="M-70 -6 C-30 -6 0 2 60 24" stroke="#f2c14e" stroke-width="8" fill="none" stroke-linecap="round"/>
+ <path d="M-66 -6 C-30 -6 0 2 58 24 C70 30 60 44 40 42 C-10 36 -60 30 -66 -6" stroke="#1d6fd1" stroke-width="3" fill="none"/>
+</g>
+<text x="320" y="306" text-anchor="middle" font-size="16" font-weight="700" fill="#183C48">Đặt dây seton</text>
+<text x="320" y="324" text-anchor="middle" font-size="13" fill="#64748B">(seton)</text>
+<g font-size="13.5" fill="#475569" text-anchor="middle"><text x="320" y="352">Dây luồn qua đường rò để</text><text x="320" y="370">duy trì dẫn lưu, điều trị</text><text x="320" y="388">theo kế hoạch. Cân nhắc</text><text x="320" y="406">khi rò phức tạp</text></g>
+<!-- sơ đồ 3: bảo tồn cơ thắt -->
+<g transform="translate(522 236)">
+ <rect x="-70" y="-44" width="140" height="80" rx="10" fill="url(#t)"/>
+ <rect x="-62" y="-30" width="22" height="58" rx="10" fill="url(#m)"/>
+ <path d="M-70 -6 C-30 -6 0 2 60 24" stroke="#f2c14e" stroke-width="8" fill="none" stroke-linecap="round"/>
+ <g stroke="#0e5a4c" stroke-width="3.5" stroke-linecap="round"><path d="M-14 -12 L-10 10"/><path d="M4 -8 L10 14"/></g>
+ <path d="M-12 -1 L7 3" stroke="#fff" stroke-width="6"/>
+</g>
+<text x="522" y="306" text-anchor="middle" font-size="16" font-weight="700" fill="#183C48">Bảo tồn cơ thắt</text>
+<text x="522" y="324" text-anchor="middle" font-size="13" fill="#64748B">(LIFT, vạt niêm mạc – cơ)</text>
+<g font-size="13.5" fill="#475569" text-anchor="middle"><text x="522" y="352">Xử lý đường rò nhưng</text><text x="522" y="370">hạn chế tối đa tổn</text><text x="522" y="388">thương cơ thắt, dùng</text><text x="522" y="406">cho rò phức tạp</text></g>
+<!-- lưu ý -->
+<rect x="24" y="436" width="592" height="48" rx="12" fill="#FFF7E6" stroke="#F2C14E"/>
+<text x="320" y="457" text-anchor="middle" font-size="14" fill="#4a3305" font-weight="700">Kháng sinh, thuốc bôi hay thuốc uống đơn thuần không làm biến mất đường rò.</text>
+<text x="320" y="476" text-anchor="middle" font-size="13" fill="#4a3305">Sơ đồ đơn giản hóa · Phương pháp cụ thể do bác sĩ phẫu thuật quyết định.</text>
+</svg>

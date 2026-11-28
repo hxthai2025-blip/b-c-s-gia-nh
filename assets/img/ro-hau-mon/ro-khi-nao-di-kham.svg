@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Be Vietnam Pro, Arial, Helvetica, sans-serif">
+<rect width="640" height="420" rx="16" fill="#fff"/>
+<text x="320" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#16262b">Khi nào cần đi khám?</text>
+<!-- khám sớm -->
+<rect x="24" y="58" width="288" height="340" rx="14" fill="#FFF7E6" stroke="#F2C14E"/>
+<circle cx="62" cy="96" r="20" fill="#F2C14E"/><g stroke="#4a3305" stroke-width="3" fill="none" stroke-linecap="round"><circle cx="62" cy="96" r="10"/><path d="M62 90 v6 l4 3"/></g>
+<text x="92" y="92" font-size="18" font-weight="700" fill="#4a3305">Nên khám chuyên khoa</text>
+<text x="92" y="112" font-size="13" fill="#7a5a12">Ngoại hậu môn – trực tràng</text>
+<g font-size="14.5" fill="#183C48">
+ <circle cx="46" cy="150" r="4" fill="#C98A0B"/><text x="58" y="155">Lỗ nhỏ cạnh hậu môn chảy</text><text x="58" y="174">mủ hoặc dịch kéo dài</text>
+ <circle cx="46" cy="210" r="4" fill="#C98A0B"/><text x="58" y="215">Sưng đau quanh hậu môn</text><text x="58" y="234">tái đi tái lại</text>
+ <circle cx="46" cy="270" r="4" fill="#C98A0B"/><text x="58" y="275">Từng bị áp xe hậu môn,</text><text x="58" y="294">hiện vẫn còn chảy dịch</text>
+ <circle cx="46" cy="330" r="4" fill="#C98A0B"/><text x="58" y="335">Đau hậu môn kéo dài hoặc</text><text x="58" y="354">có khối sưng bất thường</text>
+</g>
+<!-- khẩn cấp -->
+<rect x="328" y="58" width="288" height="340" rx="14" fill="#FDECEA" stroke="#E57368"/>
+<circle cx="366" cy="96" r="20" fill="#C0392B"/><g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"><path d="M366 86 v12"/><path d="M366 105 v1"/></g>
+<text x="396" y="92" font-size="18" font-weight="700" fill="#9f2a1f">Đi khám khẩn cấp</text>
+<text x="396" y="112" font-size="13" fill="#9f2a1f">Có thể do áp xe, nhiễm trùng</text>
+<g font-size="14.5" fill="#183C48">
+ <circle cx="350" cy="150" r="4" fill="#C0392B"/><text x="362" y="155">Sốt, rét run</text>
+ <circle cx="350" cy="194" r="4" fill="#C0392B"/><text x="362" y="199">Đau tăng nhanh</text>
+ <circle cx="350" cy="238" r="4" fill="#C0392B"/><text x="362" y="243">Sưng đỏ lan rộng</text>
+ <circle cx="350" cy="282" r="4" fill="#C0392B"/><text x="362" y="287">Mệt lả</text>
+ <circle cx="350" cy="326" r="4" fill="#C0392B"/><text x="362" y="331">Biểu hiện nhiễm trùng</text><text x="362" y="350">toàn thân</text>
+</g>
+<text x="320" y="414" text-anchor="middle" font-size="12" fill="#8a9a96">Không tự chích, nặn hoặc dùng thuốc theo truyền miệng.</text>
+</svg>
