@@ -109,7 +109,7 @@ def header(a="", current=None):
     chuyen_de = "".join([
         _sub(a, "stomach", "Kiến thức tiêu hóa", "Tổng quan các chuyên đề", f"{a}kien-thuc-tieu-hoa/"),
         _sub(a, "droplet", "Trào ngược dạ dày (GERD)", "6 bài: từ nhận biết đến điều trị", f"{a}kien-thuc-tieu-hoa/#gerd"),
-        _sub(a, "heart-pulse", "Bệnh trĩ", "7 bài: dấu hiệu, phân độ, điều trị", f"{a}kien-thuc-tieu-hoa/#tri"),
+        _sub(a, "heart-pulse", "Hậu môn – trực tràng", "8 bài: bệnh trĩ, rò hậu môn", f"{a}kien-thuc-tieu-hoa/#hau-mon"),
     ])
     song_khoe = "".join([
         _sub(a, "shield-check", "Phòng bệnh", "Lịch khám, tầm soát, tiêm chủng", f"{a}#phong-benh"),
@@ -191,7 +191,7 @@ def footer(a="", progress=False, script=True):
       <div><h2>Chuyên đề</h2><ul>
         <li><a href="{a}kien-thuc-tieu-hoa/">Kiến thức tiêu hóa</a></li>
         <li><a href="{a}kien-thuc-tieu-hoa/#gerd">Trào ngược dạ dày (GERD)</a></li>
-        <li><a href="{a}kien-thuc-tieu-hoa/#tri">Bệnh trĩ</a></li>
+        <li><a href="{a}kien-thuc-tieu-hoa/#hau-mon">Hậu môn – trực tràng</a></li>
         <li><a href="{a}#hoi-bac-si">Hỏi bác sĩ</a></li></ul></div>
       <div><h2>Thông tin</h2><ul>
         <li><a href="{a}chinh-sach-bien-tap/">Chính sách biên tập</a></li>

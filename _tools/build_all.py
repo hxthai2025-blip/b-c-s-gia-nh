@@ -24,12 +24,10 @@ SERIES = [
     dict(key="gerd", name="Trào ngược dạ dày – thực quản (GERD)", tag="GERD", arts=g.ARTICLES, updated=g.MODIFIED,
          desc="Sáu bài từ nhận biết bệnh, chế độ ăn, dùng thuốc đúng cách đến GERD kháng trị, Barrett thực quản và phẫu thuật.",
          featured=g.featured_of, read=lambda a: g.READ_TIME[a["n"]]),
-    dict(key="tri", name="Bệnh trĩ", tag="Bệnh trĩ", arts=tc.ARTICLES, updated=tc.MODIFIED,
-         desc="Bảy bài về dấu hiệu, phân loại, phân độ Goligher, chăm sóc tại nhà, các phương pháp điều trị, trĩ khi mang thai và trĩ ngoại tắc mạch.",
-         featured=lambda a: t.featured_of(a)[0], read=lambda a: t.read_time(a).replace(" đọc", "")),
-    dict(key="hau-mon", name="Bệnh lý hậu môn – trực tràng", tag="Hậu môn – trực tràng", arts=r.ARTICLES, updated=r.MODIFIED,
-         desc="Rò hậu môn (mạch lươn): dấu hiệu nhận biết, nguyên nhân, chẩn đoán, các phương pháp điều trị và chăm sóc sau mổ.",
-         featured=r.featured_of, read=lambda a: a["read"]),
+    dict(key="hau-mon", name=r.SERIES_NAME, tag=r.TAG, arts=r.HM, updated=max(tc.MODIFIED, r.MODIFIED),
+         desc="Tám bài: bệnh trĩ từ dấu hiệu, phân độ Goligher, chăm sóc tại nhà, các phương pháp điều trị, trĩ khi mang thai, trĩ ngoại tắc mạch đến rò hậu môn (mạch lươn).",
+         featured=lambda a: r.featured_of(a) if a is r.ART else t.featured_of(a)[0],
+         read=lambda a: a["read"] if a is r.ART else t.read_time(a).replace(" đọc", "")),
 ]
 BY_KEY = {s["key"]: s for s in SERIES}
 
@@ -66,7 +64,7 @@ SYMPTOMS = [
     ("Đau đầu", "brain", "dau-dau", False), ("Khó thở", "wind", "kho-tho", True), ("Tiêu chảy", "droplet", "tieu-chay", False),
 ]
 FEATURE = ("gerd", 1)
-FEATURED_LIST = [("hau-mon", 1), ("tri", 1), ("tri", 2), ("gerd", 3)]
+FEATURED_LIST = [("hau-mon", 8), ("hau-mon", 1), ("hau-mon", 2), ("gerd", 3)]
 
 
 def build_home():
@@ -190,17 +188,19 @@ def build_index():
 # ───────── Trang tổng quan chuyên đề ─────────
 def build_hub():
     url = SITE + "/kien-thuc-tieu-hoa/"
-    desc = "Kiến thức tiêu hóa dễ hiểu: trào ngược dạ dày – thực quản (GERD), bệnh trĩ và rò hậu môn (mạch lươn), từ cơ bản đến chuyên sâu."
+    desc = "Kiến thức tiêu hóa dễ hiểu: chuyên đề trào ngược dạ dày – thực quản (GERD) và chuyên đề bệnh lý hậu môn – trực tràng (bệnh trĩ, rò hậu môn), từ cơ bản đến chuyên sâu."
     sections = ""
     for ser in SERIES:
+        # giữ liên kết cũ kien-thuc-tieu-hoa/#tri hoạt động
+        anchor = '<span id="tri" aria-hidden="true"></span>' if ser["key"] == "hau-mon" else ""
         cards = "".join(
             f'<a class="art-card" href="{x["slug"]}/">{thumb("../", ser, x, "16/9")}<span class="txt"><span class="tag-cat">{E(ser["tag"])} · Bài {x["n"]}</span>'
             f'<h3>{E(x["h1"])}</h3><p>{E(x["desc"])}</p><span class="byline-mini"><span>{ic("../", "clock")} {E(ser["read"](x))}</span>'
             f'<span>{ic("../", "refresh")} {L.fmt_date(ser["updated"])}</span></span></span></a>' for x in ser["arts"])
-        sections += (f'<section class="sec" id="{ser["key"]}" style="padding-top:8px"><div class="section-head"><div><span class="kicker">Chuyên đề · {len(ser["arts"])} bài</span>'
+        sections += (f'{anchor}<section class="sec" id="{ser["key"]}" style="padding-top:8px"><div class="section-head"><div><span class="kicker">Chuyên đề · {len(ser["arts"])} bài</span>'
                      f'<h2>{E(ser["name"])}</h2><p>{E(ser["desc"])}</p></div></div><div class="art-grid">{cards}</div></section>')
     crumbs = [("Trang chủ", "../"), ("Kiến thức tiêu hóa", None)]
-    page = L.head("../", url, "Kiến thức tiêu hóa: GERD, bệnh trĩ, rò hậu môn | Family Doctor", desc, None, "website",
+    page = L.head("../", url, "Kiến thức tiêu hóa: GERD, trĩ, rò hậu môn | Family Doctor", desc, None, "website",
                   [L.ld_breadcrumb([("Trang chủ", SITE + "/"), ("Kiến thức tiêu hóa", url)])])
     page += L.header("../", current="chuyen-de")
     page += f'''<main id="main">
@@ -208,7 +208,7 @@ def build_hub():
   {L._crumb_nav(crumbs)}
   <span class="tag-cat">{ic("../", "stomach")} Chuyên khoa Tiêu hóa</span>
   <h1>Kiến thức tiêu hóa</h1>
-  <p class="sapo">Các chuyên đề giúp bạn hiểu đúng bệnh, chăm sóc đúng cách và biết khi nào cần đi khám. Mỗi chuyên đề nên đọc theo thứ tự, bắt đầu từ Bài 1.</p>
+  <p class="sapo">Hai chuyên đề giúp bạn hiểu đúng bệnh, chăm sóc đúng cách và biết khi nào cần đi khám. Mỗi chuyên đề nên đọc theo thứ tự, bắt đầu từ Bài 1.</p>
 </div></div></div>
 <div class="wrap" style="padding-top:32px;padding-bottom:24px">{sections}</div>
 </main>
@@ -329,4 +329,4 @@ if __name__ == "__main__":
     build_404()
     build_index()
     build_sitemap()
-    print("Đã tạo", len(g.ARTICLES), "bài GERD,", len(tc.ARTICLES), "bài trĩ,", len(r.ARTICLES), "bài rò hậu môn, trang tổng quan, 3 trang chính sách, 404, index.html và sitemap")
+    print("Đã tạo", len(g.ARTICLES), "bài GERD,", len(r.HM), "bài hậu môn – trực tràng, trang tổng quan, 3 trang chính sách, 404, index.html và sitemap")

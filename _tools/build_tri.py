@@ -7,6 +7,7 @@ import html
 import re
 
 import build_gerd as g
+import build_ro as r
 import layout as L
 import tri_content as c
 
@@ -16,7 +17,7 @@ OUT = g.OUT
 SITE = g.SITE
 IMG_DIR = ROOT / "assets" / "img" / "tri"
 BY_N = {a["n"]: a for a in c.ARTICLES}
-SERIES_NAME = "Bệnh trĩ"
+SERIES_NAME = r.SERIES_NAME
 
 
 def _size(f):
@@ -61,17 +62,17 @@ def build_article(a):
         body.append(f'<section><h2 id="{sid}">{E(title)}</h2>{sec}</section>')
     body.append(f'<div class="alert warn"><div><b>Thông điệp an toàn</b>{E(c.SAFETY)}</div></div>')
     toc += [("hoi-dap", "Câu hỏi thường gặp"), ("tai-lieu-tham-khao", "Tài liệu tham khảo")]
-    crumbs = [("Trang chủ", "../../"), ("Kiến thức tiêu hóa", "../"), ("Bệnh trĩ", "../#tri"), (a["short"], None)]
+    crumbs = [("Trang chủ", "../../"), ("Kiến thức tiêu hóa", "../"), ("Hậu môn – trực tràng", "../#hau-mon"), (a["short"], None)]
     crumbs_abs = [("Trang chủ", SITE + "/"), ("Kiến thức tiêu hóa", SITE + "/kien-thuc-tieu-hoa/"), (a["h1"], url)]
-    ld, og = g.schema_of(a, url, featured, c.PUBLISHED, c.MODIFIED, "Chuyên đề bệnh trĩ", crumbs_abs, a["faq"])
+    ld, og = g.schema_of(a, url, featured, c.PUBLISHED, c.MODIFIED, r.SERIES_TITLE, crumbs_abs, a["faq"])
     ld[0]["about"] = {"@type": "MedicalCondition", "name": "Bệnh trĩ", "alternateName": "Hemorrhoids"}
     page = L.article_page("../../", url=url, seo_title=a["seo"] + " | Family Doctor", desc=a["desc"], crumbs=crumbs,
-                          category=("Tiêu hóa · Bệnh trĩ", "../#tri"), h1=a["h1"], sapo=a["subtitle"],
+                          category=("Tiêu hóa · Hậu môn – trực tràng", "../#hau-mon"), h1=a["h1"], sapo=a["subtitle"],
                           published=c.PUBLISHED, modified=c.MODIFIED, read_time=read_time(a),
                           featured=featured, summary=[E(x) for x in a["summary"]], toc=toc, sections_html="".join(body),
-                          faq=a["faq"], refs=[E(r) for r in c.REFS], related=g.related_of(a, c.ARTICLES, "Bệnh trĩ"),
-                          series_title="Chuyên đề bệnh trĩ", series_items=g.series_items(a, c.ARTICLES),
-                          pager=g.pager_of(a, BY_N), ld=ld, og_image=og)
+                          faq=a["faq"], refs=[E(r) for r in c.REFS], related=g.related_of(a, r.HM, r.TAG),
+                          series_title=r.SERIES_TITLE, series_items=g.series_items(a, r.HM),
+                          pager=g.pager_of(a, r.HM_BY_N), ld=ld, og_image=og)
     d = OUT / a["slug"]
     d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text(page, encoding="utf-8")
