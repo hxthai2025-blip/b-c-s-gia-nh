@@ -17,6 +17,8 @@ OUT = g.OUT
 IMG = "assets/img/ro-hau-mon"
 IMG_DIR = g.ROOT / IMG
 SERIES_NAME = "Bệnh lý hậu môn – trực tràng"
+SERIES_TITLE = "Chuyên đề hậu môn – trực tràng"
+TAG = "Hậu môn – trực tràng"
 
 PUBLISHED = "2026-11-28"
 MODIFIED = "2026-11-28"
@@ -41,7 +43,7 @@ INFOGRAPHIC = dict(
     cap="Sơ đồ minh họa kiến thức cơ bản về rò hậu môn. Phương pháp điều trị phụ thuộc đường rò và mức độ liên quan cơ thắt.")
 
 ART = dict(
-    n=1, slug="ro-hau-mon-mach-luon",
+    n=8, slug="ro-hau-mon-mach-luon",
     h1="Rò hậu môn (mạch lươn): Dấu hiệu nhận biết, nguyên nhân và cách điều trị",
     short="Rò hậu môn (mạch lươn)",
     seo="Rò hậu môn (mạch lươn): Dấu hiệu, nguyên nhân và điều trị",
@@ -168,6 +170,9 @@ ART = dict(
     },
 )
 ARTICLES = [ART]
+# Chuyên đề hậu môn – trực tràng = 7 bài trĩ (Bài 1–7) + rò hậu môn (Bài 8); URL các bài giữ nguyên
+HM = tc.ARTICLES + [ART]
+HM_BY_N = {a["n"]: a for a in HM}
 
 
 def _svg_size(f):
@@ -202,7 +207,7 @@ def _insert(sec, fig, pos):
 
 
 def related():
-    return [dict(url=f'../{TRI[n]["slug"]}/', title=TRI[n]["h1"], desc=TRI[n]["desc"], tag=f"Bệnh trĩ · Bài {n}") for n in (1, 4, 7)]
+    return [dict(url=f'../{TRI[n]["slug"]}/', title=TRI[n]["h1"], desc=TRI[n]["desc"], tag=f"{TAG} · Bài {n}") for n in (1, 4, 7)]
 
 
 def build_article(a=ART):
@@ -229,8 +234,8 @@ def build_article(a=ART):
                           published=PUBLISHED, modified=MODIFIED, read_time=a["read"] + " đọc",
                           featured=featured, summary=[E(x) for x in a["summary"]], toc=toc, sections_html="".join(body),
                           faq=a["faq"], refs=REFS, related=related(),
-                          series_title=SERIES_NAME, series_items=g.series_items(a, ARTICLES),
-                          pager="", ld=ld, og_image=og)
+                          series_title=SERIES_TITLE, series_items=g.series_items(a, HM),
+                          pager=g.pager_of(a, HM_BY_N), ld=ld, og_image=og)
     d = OUT / a["slug"]
     d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text(page, encoding="utf-8")

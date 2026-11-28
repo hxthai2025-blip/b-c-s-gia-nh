@@ -24,12 +24,10 @@ SERIES = [
     dict(key="gerd", name="Trào ngược dạ dày – thực quản (GERD)", tag="GERD", arts=g.ARTICLES, updated=g.MODIFIED,
          desc="Sáu bài từ nhận biết bệnh, chế độ ăn, dùng thuốc đúng cách đến GERD kháng trị, Barrett thực quản và phẫu thuật.",
          featured=g.featured_of, read=lambda a: g.READ_TIME[a["n"]]),
-    dict(key="tri", name="Bệnh trĩ", tag="Bệnh trĩ", arts=tc.ARTICLES, updated=tc.MODIFIED,
-         desc="Bảy bài về dấu hiệu, phân loại, phân độ Goligher, chăm sóc tại nhà, các phương pháp điều trị, trĩ khi mang thai và trĩ ngoại tắc mạch.",
-         featured=lambda a: t.featured_of(a)[0], read=lambda a: t.read_time(a).replace(" đọc", "")),
-    dict(key="hau-mon", name="Bệnh lý hậu môn – trực tràng", tag="Hậu môn – trực tràng", arts=r.ARTICLES, updated=r.MODIFIED,
-         desc="Rò hậu môn (mạch lươn): dấu hiệu nhận biết, nguyên nhân, chẩn đoán, các phương pháp điều trị và chăm sóc sau mổ.",
-         featured=r.featured_of, read=lambda a: a["read"]),
+    dict(key="hau-mon", name=r.SERIES_NAME, tag=r.TAG, arts=r.HM, updated=max(tc.MODIFIED, r.MODIFIED),
+         desc="Tám bài: bệnh trĩ từ dấu hiệu, phân độ Goligher, chăm sóc tại nhà, các phương pháp điều trị, trĩ khi mang thai, trĩ ngoại tắc mạch đến rò hậu môn (mạch lươn).",
+         featured=lambda a: r.featured_of(a) if a is r.ART else t.featured_of(a)[0],
+         read=lambda a: a["read"] if a is r.ART else t.read_time(a).replace(" đọc", "")),
 ]
 BY_KEY = {s["key"]: s for s in SERIES}
 
@@ -65,15 +63,14 @@ SYMPTOMS = [
     ("Đau bụng", "stomach", "dau-bung", False), ("Sốt", "thermometer", "sot", False), ("Đau ngực", "heart-pulse", "dau-nguc", True),
     ("Đau đầu", "brain", "dau-dau", False), ("Khó thở", "wind", "kho-tho", True), ("Tiêu chảy", "droplet", "tieu-chay", False),
 ]
-FEATURE = ("gerd", 1)
-FEATURED_LIST = [("hau-mon", 1), ("tri", 1), ("tri", 2), ("gerd", 3)]
+FEATURED_LIST = [("hau-mon", 8), ("gerd", 1), ("hau-mon", 1), ("hau-mon", 2), ("gerd", 2), ("gerd", 3)]
 
 
 def build_home():
     a = ""
     chips = "".join(f'<a class="chip" href="?q={E(q)}" data-q="{E(q)}">{E(q)}</a>' for q in L.POPULAR)
-    hero = f'''<section class="hero" aria-labelledby="hero-title"><div class="wrap hero-grid">
-  <div>
+    hero = f'''<section class="hero simple" aria-labelledby="hero-title"><div class="wrap">
+  <div class="hero-main">
     <span class="eyebrow">{ic(a, "badge-check")} Kiến thức sức khỏe cho gia đình Việt</span>
     <h1 id="hero-title">Chăm sóc sức khỏe <span>bắt đầu từ gia đình</span></h1>
     <p class="sub">Tra cứu bệnh lý, triệu chứng và cách chăm sóc bằng ngôn ngữ dễ hiểu. Mỗi bài có nguồn tham khảo và nói rõ khi nào cần đi khám.</p>
@@ -89,16 +86,11 @@ def build_home():
       <li>{ic(a, "shield-check")} Không quảng cáo thuốc</li>
     </ul>
   </div>
-  <div class="hero-media">
-    {L.media(a, None, "Bác sĩ tư vấn cho bệnh nhân và người nhà", ratio="4/3.4", priority=True, icon="stethoscope", ph="Ảnh bác sĩ tư vấn bệnh nhân – đang chờ ảnh thật có bản quyền")}
-    <a class="hero-note" href="{L.ZALO}" target="_blank" rel="noopener"><span class="ib solid">{ic(a, "message")}</span><span><b>Hỏi bác sĩ qua Zalo</b><small>{E(L.AUTHOR["name"])} · {E(L.AUTHOR["dept"])}, {E(L.AUTHOR["org"])}</small></span></a>
-  </div>
 </div></section>'''
 
     specs = "".join(
         f'<a class="spec-card" href="{href}"{f" data-spec=\"{E(sp)}\"" if sp else ""}>'
-        f'{L.media(a, None, "Ảnh minh họa chuyên khoa " + name, ratio="16/10", icon=icon, ph="Ảnh chuyên khoa sẽ được cập nhật")}'
-        f'<span class="body"><h3>{E(name)}</h3><p>{E(desc)}</p><span class="count">{E(cta)} →</span></span></a>'
+        f'<span class="ib">{ic(a, icon)}</span><span class="body"><h3>{E(name)}</h3><p>{E(desc)}</p><span class="count">{E(cta)} →</span></span></a>'
         for name, icon, desc, href, sp, cta in SPECIALTIES)
     spec_sec = f'''<section class="sec" aria-labelledby="ck"><div class="wrap">
   <div class="section-head"><div><span class="kicker">Chuyên khoa</span><h2 id="ck">Tra cứu theo chuyên khoa</h2><p>Chọn lĩnh vực bạn quan tâm để xem các bệnh và bài viết liên quan.</p></div></div>
@@ -115,26 +107,21 @@ def build_home():
   <p class="sym-note">{ic(a, "alert-triangle")}<span>Đau ngực, khó thở dữ dội, yếu liệt hoặc lơ mơ: <b>gọi 115 ngay</b>. Công cụ chỉ gợi ý bài đọc, không phải chẩn đoán.</span></p>
 </div></section>'''
 
-    fs, fa = art(*FEATURE)
-    ff = fs["featured"](fa)
-    feature = (f'<a class="ed-feature" href="kien-thuc-tieu-hoa/{fa["slug"]}/">{thumb(a, fs, fa, "16/10")}'
-               f'<span class="tag-cat">Tiêu hóa · {E(fs["tag"])}</span><h3>{E(fa["h1"])}</h3><p>{E(fa["desc"])}</p>{byline_mini(a, fs)}</a>'
-               + (f'<p class="media-cap">{ff["credit"]}</p>' if ff and ff.get("credit") else ""))
     cards = ""
     for k, n in FEATURED_LIST:
-        s, x = art(k, n)
-        cards += (f'<a class="ed-card" href="kien-thuc-tieu-hoa/{x["slug"]}/">{thumb(a, s, x, "4/3")}'
-                  f'<span><span class="tag-cat">{E(s["tag"])}</span><h3>{E(x["h1"])}</h3>{byline_mini(a, s)}</span></a>')
+        sr, x = art(k, n)
+        cards += (f'<a class="art-card" href="kien-thuc-tieu-hoa/{x["slug"]}/">{thumb(a, sr, x, "16/9")}<span class="txt">'
+                  f'<span class="tag-cat">{E(sr["tag"])}</span><h3>{E(x["h1"])}</h3>{byline_mini(a, sr)}</span></a>')
     ed_sec = f'''<section class="sec" aria-labelledby="bv"><div class="wrap">
-  <div class="section-head"><div><span class="kicker">Bài viết nổi bật</span><h2 id="bv">Kiến thức được quan tâm</h2><p>Bài viết chuyên sâu, có tóm tắt nhanh, hình minh họa và tài liệu tham khảo.</p></div><a class="link-more" href="kien-thuc-tieu-hoa/">Tất cả bài viết {ic(a, "arrow-right")}</a></div>
-  <div class="ed-grid"><div>{feature}</div><div class="ed-list">{cards}</div></div>
+  <div class="section-head"><div><span class="kicker">Bài viết nổi bật</span><h2 id="bv">Kiến thức được quan tâm</h2><p>Có tóm tắt nhanh, hình minh họa và tài liệu tham khảo.</p></div><a class="link-more" href="kien-thuc-tieu-hoa/">Tất cả bài viết {ic(a, "arrow-right")}</a></div>
+  <div class="art-grid">{cards}</div>
 </div></section>'''
 
     n_art = sum(len(s["arts"]) for s in SERIES)
     doc_sec = f'''<section class="sec mint" aria-labelledby="bs"><div class="wrap">
   <div class="section-head"><div><span class="kicker">Đội ngũ chuyên môn</span><h2 id="bs">Bác sĩ phụ trách nội dung</h2></div></div>
   <div class="doctor">
-    {L.media(a, None, "Ảnh chân dung " + L.AUTHOR["name"], ratio="4/5", icon="user", ph="Ảnh chân dung bác sĩ – đang chờ ảnh thật")}
+    <span class="avatar">{ic(a, "user", "lg")}</span>
     <div>
       <h3>{E(L.AUTHOR["name"])}</h3>
       <p class="muted" style="margin-top:4px">{E(L.AUTHOR["dept"])} · {E(L.AUTHOR["org"])}</p>
@@ -190,17 +177,19 @@ def build_index():
 # ───────── Trang tổng quan chuyên đề ─────────
 def build_hub():
     url = SITE + "/kien-thuc-tieu-hoa/"
-    desc = "Kiến thức tiêu hóa dễ hiểu: trào ngược dạ dày – thực quản (GERD), bệnh trĩ và rò hậu môn (mạch lươn), từ cơ bản đến chuyên sâu."
+    desc = "Kiến thức tiêu hóa dễ hiểu: chuyên đề trào ngược dạ dày – thực quản (GERD) và chuyên đề bệnh lý hậu môn – trực tràng (bệnh trĩ, rò hậu môn), từ cơ bản đến chuyên sâu."
     sections = ""
     for ser in SERIES:
+        # giữ liên kết cũ kien-thuc-tieu-hoa/#tri hoạt động
+        anchor = '<span id="tri" aria-hidden="true"></span>' if ser["key"] == "hau-mon" else ""
         cards = "".join(
             f'<a class="art-card" href="{x["slug"]}/">{thumb("../", ser, x, "16/9")}<span class="txt"><span class="tag-cat">{E(ser["tag"])} · Bài {x["n"]}</span>'
             f'<h3>{E(x["h1"])}</h3><p>{E(x["desc"])}</p><span class="byline-mini"><span>{ic("../", "clock")} {E(ser["read"](x))}</span>'
             f'<span>{ic("../", "refresh")} {L.fmt_date(ser["updated"])}</span></span></span></a>' for x in ser["arts"])
-        sections += (f'<section class="sec" id="{ser["key"]}" style="padding-top:8px"><div class="section-head"><div><span class="kicker">Chuyên đề · {len(ser["arts"])} bài</span>'
+        sections += (f'{anchor}<section class="sec" id="{ser["key"]}" style="padding-top:8px"><div class="section-head"><div><span class="kicker">Chuyên đề · {len(ser["arts"])} bài</span>'
                      f'<h2>{E(ser["name"])}</h2><p>{E(ser["desc"])}</p></div></div><div class="art-grid">{cards}</div></section>')
     crumbs = [("Trang chủ", "../"), ("Kiến thức tiêu hóa", None)]
-    page = L.head("../", url, "Kiến thức tiêu hóa: GERD, bệnh trĩ, rò hậu môn | Family Doctor", desc, None, "website",
+    page = L.head("../", url, "Kiến thức tiêu hóa: GERD, trĩ, rò hậu môn | Family Doctor", desc, None, "website",
                   [L.ld_breadcrumb([("Trang chủ", SITE + "/"), ("Kiến thức tiêu hóa", url)])])
     page += L.header("../", current="chuyen-de")
     page += f'''<main id="main">
@@ -208,7 +197,7 @@ def build_hub():
   {L._crumb_nav(crumbs)}
   <span class="tag-cat">{ic("../", "stomach")} Chuyên khoa Tiêu hóa</span>
   <h1>Kiến thức tiêu hóa</h1>
-  <p class="sapo">Các chuyên đề giúp bạn hiểu đúng bệnh, chăm sóc đúng cách và biết khi nào cần đi khám. Mỗi chuyên đề nên đọc theo thứ tự, bắt đầu từ Bài 1.</p>
+  <p class="sapo">Hai chuyên đề giúp bạn hiểu đúng bệnh, chăm sóc đúng cách và biết khi nào cần đi khám. Mỗi chuyên đề nên đọc theo thứ tự, bắt đầu từ Bài 1.</p>
 </div></div></div>
 <div class="wrap" style="padding-top:32px;padding-bottom:24px">{sections}</div>
 </main>
@@ -329,4 +318,4 @@ if __name__ == "__main__":
     build_404()
     build_index()
     build_sitemap()
-    print("Đã tạo", len(g.ARTICLES), "bài GERD,", len(tc.ARTICLES), "bài trĩ,", len(r.ARTICLES), "bài rò hậu môn, trang tổng quan, 3 trang chính sách, 404, index.html và sitemap")
+    print("Đã tạo", len(g.ARTICLES), "bài GERD,", len(r.HM), "bài hậu môn – trực tràng, trang tổng quan, 3 trang chính sách, 404, index.html và sitemap")
