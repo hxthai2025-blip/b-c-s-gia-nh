@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Tạo toàn bộ site tĩnh Bacsi115.com:
-  • 13 bài chuyên đề (GERD từ file Word, trĩ từ tri_content.py) bằng ArticleLayout chung
+  • 14 bài chuyên đề (GERD từ file Word, trĩ từ tri_content.py, rò hậu môn từ build_ro.py) bằng ArticleLayout chung
   • trang tổng quan /kien-thuc-tieu-hoa/, các trang chính sách, 404.html
   • các vùng sinh tự động trong index.html: <head>, đầu trang, trang chủ, chân trang
   • sitemap.xml
@@ -11,6 +11,7 @@ import html
 import re
 
 import build_gerd as g
+import build_ro as r
 import build_tri as t
 import layout as L
 import tri_content as tc
@@ -26,6 +27,9 @@ SERIES = [
     dict(key="tri", name="Bệnh trĩ", tag="Bệnh trĩ", arts=tc.ARTICLES, updated=tc.MODIFIED,
          desc="Bảy bài về dấu hiệu, phân loại, phân độ Goligher, chăm sóc tại nhà, các phương pháp điều trị, trĩ khi mang thai và trĩ ngoại tắc mạch.",
          featured=lambda a: t.featured_of(a)[0], read=lambda a: t.read_time(a).replace(" đọc", "")),
+    dict(key="hau-mon", name="Bệnh lý hậu môn – trực tràng", tag="Hậu môn – trực tràng", arts=r.ARTICLES, updated=r.MODIFIED,
+         desc="Rò hậu môn (mạch lươn): dấu hiệu nhận biết, nguyên nhân, chẩn đoán, các phương pháp điều trị và chăm sóc sau mổ.",
+         featured=r.featured_of, read=lambda a: a["read"]),
 ]
 BY_KEY = {s["key"]: s for s in SERIES}
 
@@ -50,7 +54,7 @@ def byline_mini(a_prefix, ser):
 
 # ───────── Trang chủ ─────────
 SPECIALTIES = [
-    ("Tiêu hóa", "stomach", "Trào ngược dạ dày, bệnh trĩ, viêm dạ dày, tiêu chảy cấp.", "kien-thuc-tieu-hoa/", None, "Xem 13 bài chuyên đề"),
+    ("Tiêu hóa", "stomach", "Trào ngược dạ dày, bệnh trĩ, rò hậu môn, viêm dạ dày, tiêu chảy cấp.", "kien-thuc-tieu-hoa/", None, "Xem 14 bài chuyên đề"),
     ("Tim mạch", "heart-pulse", "Tăng huyết áp, rối loạn mỡ máu và cách đọc chỉ số huyết áp.", "#benh-man-tinh", None, "Xem bệnh tim mạch"),
     ("Hô hấp", "wind", "Cúm mùa, viêm họng, viêm mũi dị ứng.", "#benh-thuong-gap", "Hô hấp", "Xem bệnh hô hấp"),
     ("Nội tiết", "flask", "Đái tháo đường type 2, gút và các chỉ số cần biết.", "#benh-man-tinh", None, "Xem bệnh nội tiết"),
@@ -62,7 +66,7 @@ SYMPTOMS = [
     ("Đau đầu", "brain", "dau-dau", False), ("Khó thở", "wind", "kho-tho", True), ("Tiêu chảy", "droplet", "tieu-chay", False),
 ]
 FEATURE = ("gerd", 1)
-FEATURED_LIST = [("tri", 1), ("tri", 2), ("gerd", 3), ("tri", 5)]
+FEATURED_LIST = [("hau-mon", 1), ("tri", 1), ("tri", 2), ("gerd", 3)]
 
 
 def build_home():
@@ -186,7 +190,7 @@ def build_index():
 # ───────── Trang tổng quan chuyên đề ─────────
 def build_hub():
     url = SITE + "/kien-thuc-tieu-hoa/"
-    desc = "Kiến thức tiêu hóa dễ hiểu: chuyên đề trào ngược dạ dày – thực quản (GERD) và chuyên đề bệnh trĩ, mỗi chuyên đề gồm nhiều bài từ cơ bản đến chuyên sâu."
+    desc = "Kiến thức tiêu hóa dễ hiểu: trào ngược dạ dày – thực quản (GERD), bệnh trĩ và rò hậu môn (mạch lươn), từ cơ bản đến chuyên sâu."
     sections = ""
     for ser in SERIES:
         cards = "".join(
@@ -196,7 +200,7 @@ def build_hub():
         sections += (f'<section class="sec" id="{ser["key"]}" style="padding-top:8px"><div class="section-head"><div><span class="kicker">Chuyên đề · {len(ser["arts"])} bài</span>'
                      f'<h2>{E(ser["name"])}</h2><p>{E(ser["desc"])}</p></div></div><div class="art-grid">{cards}</div></section>')
     crumbs = [("Trang chủ", "../"), ("Kiến thức tiêu hóa", None)]
-    page = L.head("../", url, "Kiến thức tiêu hóa: trào ngược dạ dày (GERD) và bệnh trĩ | Family Doctor", desc, None, "website",
+    page = L.head("../", url, "Kiến thức tiêu hóa: GERD, bệnh trĩ, rò hậu môn | Family Doctor", desc, None, "website",
                   [L.ld_breadcrumb([("Trang chủ", SITE + "/"), ("Kiến thức tiêu hóa", url)])])
     page += L.header("../", current="chuyen-de")
     page += f'''<main id="main">
@@ -204,7 +208,7 @@ def build_hub():
   {L._crumb_nav(crumbs)}
   <span class="tag-cat">{ic("../", "stomach")} Chuyên khoa Tiêu hóa</span>
   <h1>Kiến thức tiêu hóa</h1>
-  <p class="sapo">Hai chuyên đề giúp bạn hiểu đúng bệnh, chăm sóc đúng cách và biết khi nào cần đi khám. Mỗi chuyên đề nên đọc theo thứ tự, bắt đầu từ Bài 1.</p>
+  <p class="sapo">Các chuyên đề giúp bạn hiểu đúng bệnh, chăm sóc đúng cách và biết khi nào cần đi khám. Mỗi chuyên đề nên đọc theo thứ tự, bắt đầu từ Bài 1.</p>
 </div></div></div>
 <div class="wrap" style="padding-top:32px;padding-bottom:24px">{sections}</div>
 </main>
@@ -304,9 +308,11 @@ def build_404():
 
 def build_sitemap():
     urls = ["", "kien-thuc-tieu-hoa/"]
-    urls += [f"kien-thuc-tieu-hoa/{x['slug']}/" for s in SERIES for x in s["arts"]]
-    urls += [f"{p['slug']}/" for p in POLICIES]
-    body = "".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{tc.MODIFIED}</lastmod></url>\n" for u in urls)
+    latest = max(s["updated"] for s in SERIES)
+    urls = [(u, latest) for u in urls]
+    urls += [(f"kien-thuc-tieu-hoa/{x['slug']}/", s["updated"]) for s in SERIES for x in s["arts"]]
+    urls += [(f"{p['slug']}/", tc.MODIFIED) for p in POLICIES]
+    body = "".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls)
     (g.ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n",
         encoding="utf-8")
@@ -316,10 +322,11 @@ if __name__ == "__main__":
     for a in g.ARTICLES:
         g.build_article(a)
     t.build_all_articles()
+    r.build_all_articles()
     build_hub()
     build_policies()
     build_donate()
     build_404()
     build_index()
     build_sitemap()
-    print("Đã tạo", len(g.ARTICLES), "bài GERD,", len(tc.ARTICLES), "bài trĩ, trang tổng quan, 3 trang chính sách, 404, index.html và sitemap")
+    print("Đã tạo", len(g.ARTICLES), "bài GERD,", len(tc.ARTICLES), "bài trĩ,", len(r.ARTICLES), "bài rò hậu môn, trang tổng quan, 3 trang chính sách, 404, index.html và sitemap")

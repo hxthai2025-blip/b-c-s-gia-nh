@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Be Vietnam Pro, Arial, Helvetica, sans-serif">
+<defs>
+ <linearGradient id="wall" x1="0" x2="1"><stop offset="0" stop-color="#d9776c"/><stop offset=".5" stop-color="#f2a79c"/><stop offset="1" stop-color="#d9776c"/></linearGradient>
+ <linearGradient id="lum" x1="0" x2="1"><stop offset="0" stop-color="#fbe0dc"/><stop offset=".5" stop-color="#fff4f2"/><stop offset="1" stop-color="#fbe0dc"/></linearGradient>
+ <linearGradient id="ext" x1="0" x2="1"><stop offset="0" stop-color="#9c4a35"/><stop offset=".5" stop-color="#c46a4c"/><stop offset="1" stop-color="#9c4a35"/></linearGradient>
+ <linearGradient id="int" x1="0" x2="1"><stop offset="0" stop-color="#d99573"/><stop offset=".5" stop-color="#f0bb98"/><stop offset="1" stop-color="#d99573"/></linearGradient>
+ <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6cfb0"/><stop offset="1" stop-color="#e8b48f"/></linearGradient>
+ <radialGradient id="pus" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#fff3b0"/><stop offset="1" stop-color="#e2b23a"/></radialGradient>
+ <filter id="sh"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#5a2a24" flood-opacity=".25"/></filter>
+</defs>
+<rect width="640" height="480" rx="16" fill="#fff"/>
+<text x="320" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#16262b">Đường rò hậu môn đi như thế nào?</text>
+<!-- mô xung quanh -->
+<path d="M86 120 C86 100 120 92 160 100 L160 420 L86 420Z" fill="#fbeee8"/><path d="M394 120 C394 100 360 92 320 100 L320 420 L394 420Z" fill="#fbeee8"/>
+<!-- cơ thắt ngoài / trong -->
+<g filter="url(#sh)">
+ <rect x="132" y="244" width="38" height="140" rx="18" fill="url(#ext)"/>
+ <rect x="310" y="244" width="38" height="140" rx="18" fill="url(#ext)"/>
+ <rect x="174" y="226" width="26" height="128" rx="13" fill="url(#int)"/>
+ <rect x="280" y="226" width="26" height="128" rx="13" fill="url(#int)"/>
+</g>
+<!-- lòng ống -->
+<path d="M180 76 C180 170 206 240 214 274 L214 392 L266 392 L266 274 C274 240 300 170 300 76 Z" fill="url(#lum)"/>
+<g fill="none" stroke="url(#wall)" stroke-width="20" stroke-linecap="round" filter="url(#sh)">
+ <path d="M176 76 C176 170 204 244 212 276 L212 384"/><path d="M304 76 C304 170 276 244 268 276 L268 384"/>
+</g>
+<!-- da rìa hậu môn -->
+<path d="M86 392 C140 380 190 388 212 392 L212 412 L86 412Z" fill="url(#skin)"/><path d="M394 392 C350 382 290 388 268 392 L268 412 L394 412Z" fill="url(#skin)"/>
+<!-- đường lược -->
+<line x1="86" y1="304" x2="394" y2="304" stroke="#0e5a4c" stroke-width="2.5" stroke-dasharray="9 6" opacity=".8"/>
+<!-- đường rò -->
+<path d="M270 302 C300 302 318 318 330 342 C342 364 358 380 370 396" fill="none" stroke="#8a5a12" stroke-width="13" stroke-linecap="round"/>
+<path d="M270 302 C300 302 318 318 330 342 C342 364 358 380 370 396" fill="none" stroke="#f2c14e" stroke-width="8" stroke-linecap="round"/>
+<!-- lỗ trong -->
+<circle cx="268" cy="302" r="8" fill="#fff" stroke="#b92f2a" stroke-width="3.5"/>
+<!-- lỗ ngoài + dịch mủ -->
+<ellipse cx="371" cy="398" rx="9" ry="5" fill="#5a2a24" stroke="#c0392b" stroke-width="3"/>
+<g fill="url(#pus)" stroke="#c9961f" stroke-width="1"><path d="M376 410 q6 10 0 15 q-6 -5 0 -15z"/><path d="M390 404 q5 8 0 12 q-5 -4 0 -12z"/></g>
+<!-- chú thích phải -->
+<g font-size="15" fill="#56686d">
+ <line x1="304" y1="92" x2="414" y2="92" stroke="#8a9a96" stroke-width="1.4"/>
+ <text x="422" y="97" font-size="18" font-weight="700" fill="#16262b">Trực tràng</text>
+ <line x1="276" y1="298" x2="414" y2="196" stroke="#b92f2a" stroke-width="1.6"/>
+ <text x="422" y="180" font-size="18" font-weight="700" fill="#b92f2a">Lỗ trong</text><text x="422" y="201">Trong ống hậu môn,</text><text x="422" y="220">thường ở ngang đường lược</text>
+ <line x1="336" y1="350" x2="414" y2="286" stroke="#a16d0d" stroke-width="1.6"/>
+ <text x="422" y="270" font-size="18" font-weight="700" fill="#a16d0d">Đường rò</text><text x="422" y="291">“Đường hầm” nhỏ, có thể</text><text x="422" y="310">đi xuyên qua cơ thắt</text>
+ <line x1="380" y1="398" x2="414" y2="376" stroke="#c0392b" stroke-width="1.6"/>
+ <text x="422" y="370" font-size="18" font-weight="700" fill="#c0392b">Lỗ ngoài</text><text x="422" y="391">Trên da cạnh hậu môn,</text><text x="422" y="410">chảy mủ hoặc dịch</text>
+</g>
+<!-- chú thích trái -->
+<g font-size="14" fill="#56686d">
+ <text x="18" y="214" font-weight="700" fill="#b96c48">Cơ thắt trong</text><text x="18" y="232">(không tự ý)</text>
+ <line x1="104" y1="228" x2="184" y2="252" stroke="#8a9a96" stroke-width="1.4"/>
+ <text x="18" y="296" font-weight="700" fill="#9c4a35">Cơ thắt ngoài</text><text x="18" y="314">(tự chủ)</text>
+ <line x1="104" y1="300" x2="140" y2="306" stroke="#8a9a96" stroke-width="1.4"/>
+ <text x="18" y="364" font-weight="700" fill="#0e5a4c">Đường lược</text>
+ <line x1="96" y1="352" x2="150" y2="306" stroke="#0e5a4c" stroke-width="1.2" opacity=".7"/>
+ <text x="18" y="440">Ống hậu môn</text><line x1="100" y1="434" x2="232" y2="380" stroke="#8a9a96" stroke-width="1.4"/>
+</g>
+<text x="320" y="468" text-anchor="middle" font-size="12" fill="#8a9a96">Hình minh họa giáo dục sức khỏe, không theo tỉ lệ. Hướng đi đường rò mỗi người một khác.</text>
+</svg>
