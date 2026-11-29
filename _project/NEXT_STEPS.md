@@ -4,8 +4,9 @@
 
 ## A. Chủ dự án cần làm (đang chặn tiến độ)
 
+0. [ ] **Cài theme và plugin lên staging** theo `wordpress/HUONG_DAN_CAI_DAT.md` (7 bước, các tệp .zip nằm trong `wordpress/dist/`), rồi báo kết quả và gửi ảnh chụp nếu có chỗ khác bản phác thảo.
 1. [ ] **Xem và duyệt bản phác thảo:** `mockups/trang-chu-*.jpg`, `mockups/bai-viet-*.jpg`. Góp ý bố cục, màu, menu 7 mục.
-2. [ ] **Mua hosting WordPress** theo yêu cầu ở mục 2 của `WORDPRESS_ARCHITECTURE.md`:
+2. [x] ~~Mua hosting WordPress~~ (đã mua ở iNET ngày 29/11). Còn cần hỏi iNET: backup giữ bao nhiêu ngày, tự khôi phục được không, máy chủ đặt ở đâu. Yêu cầu ban đầu:
    - PHP 8.2+, MySQL 8 hoặc MariaDB 10.6+.
    - SSL miễn phí, sao lưu tự động hằng ngày.
    - Máy chủ ở Việt Nam hoặc Singapore, LiteSpeed.

@@ -1,0 +1,112 @@
+<?php
+/**
+ * Thiết lập ban đầu khi kích hoạt plugin. An toàn khi chạy lại nhiều lần (không ghi đè nội dung đã có).
+ *
+ * Việc làm: đường dẫn tĩnh, tên và múi giờ, chuyên mục, chuyên đề, trang cần có (bản nháp), xóa bài mẫu.
+ * Không làm: không tạo nội dung y khoa, không điền thông tin bác sĩ, không đăng trang nào.
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+function fdc_activate() {
+	fdc_register_content_model();
+	$was_default_name = in_array( get_option( 'blogname' ), array( '', 'My websites', 'WordPress' ), true );
+
+	// Đường dẫn tĩnh giữ URL cũ: /kien-thuc-tieu-hoa/<bài>/
+	update_option( 'permalink_structure', '/%category%/%postname%/' );
+	update_option( 'category_base', '' );
+
+	if ( $was_default_name ) {
+		update_option( 'blogname', 'Family Doctor' );
+	}
+	if ( '' === get_option( 'blogdescription' ) || 'Just another WordPress site' === get_option( 'blogdescription' ) ) {
+		update_option( 'blogdescription', 'Hiểu đúng bệnh. Chăm sóc đúng cách.' );
+	}
+	update_option( 'timezone_string', 'Asia/Ho_Chi_Minh' );
+	update_option( 'date_format', 'd/m/Y' );
+	update_option( 'time_format', 'H:i' );
+	update_option( 'default_comment_status', 'closed' );
+	update_option( 'default_ping_status', 'closed' );
+	update_option( 'comment_registration', 1 );
+	update_option( 'use_smilies', 0 );
+
+	// Chuyên mục = chuyên khoa. Slug của Tiêu hóa giữ như website cũ.
+	$cats = array(
+		'kien-thuc-tieu-hoa' => 'Tiêu hóa',
+		'gan-mat-tuy'        => 'Gan mật tụy',
+		'tim-mach'           => 'Tim mạch',
+		'noi-tiet'           => 'Nội tiết',
+		'ho-hap'             => 'Hô hấp',
+		'than-kinh'          => 'Thần kinh',
+		'co-xuong-khop'      => 'Cơ xương khớp',
+		'suc-khoe-gia-dinh'  => 'Sức khỏe gia đình',
+	);
+	foreach ( $cats as $slug => $name ) {
+		if ( ! term_exists( $slug, 'category' ) ) {
+			wp_insert_term( $name, 'category', array( 'slug' => $slug ) );
+		}
+	}
+	// Đổi "Chưa phân loại" thành Tiêu hóa để bài mới không rơi vào chuyên mục vô nghĩa.
+	$default = get_term( (int) get_option( 'default_category' ), 'category' );
+	$tieu    = get_term_by( 'slug', 'kien-thuc-tieu-hoa', 'category' );
+	if ( $default && ! is_wp_error( $default ) && 'uncategorized' === $default->slug && $tieu ) {
+		update_option( 'default_category', $tieu->term_id );
+		wp_delete_term( $default->term_id, 'category' );
+	}
+
+	foreach ( array( 'gerd' => 'Trào ngược dạ dày – thực quản (GERD)', 'hau-mon-truc-trang' => 'Hậu môn – trực tràng' ) as $slug => $name ) {
+		if ( ! term_exists( $slug, 'chuyen_de' ) ) {
+			wp_insert_term( $name, 'chuyen_de', array( 'slug' => $slug ) );
+		}
+	}
+
+	// Xóa nội dung mẫu mặc định của WordPress (chỉ khi còn nguyên bản gốc).
+	$hello = get_page_by_path( 'hello-world', OBJECT, 'post' );
+	if ( $hello && 'Hello world!' === $hello->post_title ) {
+		wp_delete_post( $hello->ID, true );
+	}
+	$sample = get_page_by_path( 'sample-page', OBJECT, 'page' );
+	if ( $sample && 'Sample Page' === $sample->post_title ) {
+		wp_delete_post( $sample->ID, true );
+	}
+	$privacy = (int) get_option( 'wp_page_for_privacy_policy' );
+	if ( $privacy ) {
+		$pp = get_post( $privacy );
+		if ( $pp && 'draft' === $pp->post_status ) {
+			wp_delete_post( $privacy, true );
+			delete_option( 'wp_page_for_privacy_policy' );
+		}
+	}
+
+	// Trang cần có. Tạo ở trạng thái NHÁP, nội dung chỉ là khung; chủ website viết và đăng.
+	$pages = array(
+		'trieu-chung'                  => 'Triệu chứng',
+		'kien-thuc-y-khoa'             => 'Kiến thức y khoa',
+		'cong-cu-suc-khoe'             => 'Công cụ sức khỏe',
+		'gioi-thieu'                   => 'Giới thiệu',
+		'doi-ngu-chuyen-mon'           => 'Đội ngũ chuyên môn',
+		'quy-trinh-bien-tap'           => 'Quy trình biên tập',
+		'chinh-sach-kiem-duyet-y-khoa' => 'Chính sách kiểm duyệt y khoa',
+		'tai-lieu-tham-khao'           => 'Tài liệu tham khảo',
+		'lien-he'                      => 'Liên hệ',
+		'chinh-sach-su-dung-noi-dung'  => 'Chính sách sử dụng nội dung',
+		'chinh-sach-bien-tap'          => 'Chính sách biên tập',
+		'chinh-sach-bao-mat'           => 'Chính sách bảo mật',
+		'mien-tru-trach-nhiem'         => 'Miễn trừ trách nhiệm',
+		'ung-ho'                       => 'Ủng hộ tác giả',
+	);
+	// Các trang liệt kê tự động bằng mẫu giao diện: đăng luôn vì không có nội dung y khoa.
+	$auto_publish = array( 'trieu-chung', 'kien-thuc-y-khoa', 'cong-cu-suc-khoe' );
+	foreach ( $pages as $slug => $title ) {
+		if ( get_page_by_path( $slug, OBJECT, 'page' ) ) {
+			continue;
+		}
+		$status = in_array( $slug, $auto_publish, true ) ? 'publish' : 'draft';
+		$body   = in_array( $slug, $auto_publish, true ) ? '' : '<!-- wp:paragraph --><p>[Bản nháp: chủ website hoàn thiện nội dung trang này trước khi đăng.]</p><!-- /wp:paragraph -->';
+		wp_insert_post( array( 'post_type' => 'page', 'post_status' => $status, 'post_title' => $title, 'post_name' => $slug, 'post_content' => $body ) );
+	}
+
+	flush_rewrite_rules( false );
+}

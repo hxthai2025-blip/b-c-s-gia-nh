@@ -16,7 +16,7 @@
 | `--bg` | `#FFFFFF` | Nền trang |
 | `--bg-soft` | `#F5F9FC` | Nền xen kẽ giữa các khối (dùng tiết chế) |
 | `--text` | `#1F2937` | Chữ nội dung |
-| `--muted` | `#64748B` | Chữ phụ, chỉ dùng **trên nền trắng** |
+| `--muted` | `#5B6B80` (spec: `#64748B`) | Chữ phụ. Đã tối hơn một chút so với spec để đạt tương phản ≥ 4,5 cả trên nền nhạt |
 | `--border` | `#E2E8F0` | Viền, đường kẻ |
 | `--danger` / `--danger-50` | `#B42318` / `#FEF3F2` | Cấp cứu, dấu hiệu nguy hiểm (giữ nguyên từ hệ cũ) |
 | `--warn` / `--warn-50` | `#B54708` / `#FFFAEB` | Lưu ý |
