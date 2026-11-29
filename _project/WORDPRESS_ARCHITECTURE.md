@@ -180,7 +180,7 @@ Bản nháp, xem trước, hẹn giờ đăng và gỡ bài đều có sẵn tro
 ## 11. Sản phẩm giao (lưu trong Git)
 
 ```
-wordpress/
+_wordpress/
   themes/familydoctor/              theme (PHP, CSS, JS, phông)
   plugins/family-doctor-core/       loại nội dung, trường y khoa, pattern, JSON-LD, chuyển hướng #...
   import/bacsi115-noi-dung.xml      14 bài + trang (WXR) để nhập

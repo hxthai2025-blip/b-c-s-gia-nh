@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Đóng gói theme, plugin và hình ảnh thành các tệp .zip để tải lên WordPress.
 
-Chạy từ thư mục gốc:  python3 wordpress/build_zips.py
-Kết quả trong wordpress/dist/:
+Chạy từ thư mục gốc:  python3 _wordpress/build_zips.py
+Kết quả trong _wordpress/dist/:
   familydoctor-theme.zip       (Giao diện → Thêm mới → Tải lên)
   family-doctor-core.zip       (Plugin → Cài mới → Tải lên)
   assets-img.zip               (giải nén vào thư mục gốc của website: tạo /assets/img/...)
@@ -11,7 +11,7 @@ import pathlib
 import zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-WP = ROOT / "wordpress"
+WP = ROOT / "_wordpress"
 DIST = WP / "dist"
 DIST.mkdir(exist_ok=True)
 SKIP = {".DS_Store", "Thumbs.db"}

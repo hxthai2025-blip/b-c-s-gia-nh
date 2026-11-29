@@ -3,9 +3,9 @@
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
 ## 29/11/2026 – Tuần 2: theme và plugin WordPress (chưa đưa lên web)
-- Thêm `wordpress/plugins/family-doctor-core` (plugin) và `wordpress/themes/familydoctor` (theme).
+- Thêm `_wordpress/plugins/family-doctor-core` (plugin) và `_wordpress/themes/familydoctor` (theme).
 - Thêm `_tools/export_wp_content.py` xuất 14 bài và 4 trang sang JSON để nhập (nội dung, ngày, SEO, tóm tắt, FAQ, tài liệu giữ nguyên).
-- Thêm `wordpress/build_zips.py`, `wordpress/dist/*.zip`, `wordpress/HUONG_DAN_CAI_DAT.md`.
+- Thêm `_wordpress/build_zips.py`, `_wordpress/dist/*.zip`, `_wordpress/HUONG_DAN_CAI_DAT.md`.
 - Chỉnh `--muted` của theme từ `#64748B` thành `#5B6B80` để chữ phụ trên nền nhạt đạt tỉ lệ tương phản ≥ 4,5 (đã tính).
 - Không thay đổi mã nguồn hay nội dung website GitHub Pages.
 

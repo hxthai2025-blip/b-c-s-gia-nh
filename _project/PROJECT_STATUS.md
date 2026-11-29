@@ -28,7 +28,7 @@
 | 29/11 | Hosting + bản thử | Chủ dự án mua gói WordPress ở iNET; `staging.bacsi115.com` chạy WordPress 7.1.5, HTTPS, đã ngăn công cụ tìm kiếm (noindex xác nhận từ bên ngoài). Cần đặt lại đường dẫn tĩnh. | `curl` kiểm tra tiêu đề, robots, HSTS |
 | 29/11 | **Plugin `family-doctor-core`** | Loại nội dung Bệnh lý, chuyên đề, triệu chứng; trường tóm tắt/FAQ/tài liệu/người duyệt/ngày duyệt; JSON-LD MedicalWebPage + FAQPage; GA4 an toàn (bỏ chuỗi truy vấn); URL không có `/category/`; thiết lập khi kích hoạt; **công cụ nhập 14 bài + 4 trang (mặc định bản nháp)**; chuyển hướng liên kết `#` cũ; làm cứng bảo mật nhẹ | Chạy thật trên WordPress 7.1.5 + SQLite |
 | 29/11 | **Theme `familydoctor`** | Header 7 mục, trang chủ 11 khối, chuyên mục, chuyên đề, bài viết (thứ tự theo đặc tả), bệnh lý, triệu chứng, tìm kiếm có trạng thái rỗng, tác giả, công cụ BMI/huyết áp, trang ủng hộ, 404; navy; phông tự host; không jQuery | Playwright 15 mẫu trang × máy tính/điện thoại: 0 lỗi JS, 0 tràn ngang |
-| 29/11 | Đóng gói | `wordpress/dist/`: `family-doctor-core.zip` (51 KB), `familydoctor-theme.zip` (222 KB), `assets-img.zip` (2,9 MB) + `wordpress/HUONG_DAN_CAI_DAT.md` | Cài sạch từ zip trên WordPress mới: kích hoạt, nhập, chạy lại không trùng |
+| 29/11 | Đóng gói | `_wordpress/dist/`: `family-doctor-core.zip` (51 KB), `familydoctor-theme.zip` (222 KB), `assets-img.zip` (2,9 MB) + `_wordpress/HUONG_DAN_CAI_DAT.md` | Cài sạch từ zip trên WordPress mới: kích hoạt, nhập, chạy lại không trùng |
 | 29/11 | Đối chiếu 19 URL cũ | **19/19 trả 200** trên bản cài sạch; canonical đúng; số mục H2, FAQ, tài liệu tham khảo khớp bài cũ; 1 đoạn khác biệt có chủ đích (dòng vai trò “Bác sĩ phụ trách nội dung…”, không hiển thị nữa vì chưa có dữ liệu xác minh) | Script so sánh với HTML của site cũ |
 | 29/11 | Lighthouse cục bộ (WordPress, không nén, không cache) | Trang chủ: Perf 94, A11y 100, BP 100; Bài: Perf 93, A11y 96 (sau đó đã chỉnh độ tương phản chữ phụ, **chưa đo lại**), BP 100; **SEO 63–66 là do bản thử đang noindex** (kỳ vọng). LCP 2,6–2,8 s: **chưa đạt ≤ 2,5 s** trong lab, cần cache và nén trên host thật | Lighthouse 12 |
 
@@ -39,7 +39,7 @@
 
 ## Đang bị chặn bởi
 
-1. **Cài theme và plugin lên bản thử** theo `wordpress/HUONG_DAN_CAI_DAT.md`, rồi báo kết quả.
+1. **Cài theme và plugin lên bản thử** theo `_wordpress/HUONG_DAN_CAI_DAT.md`, rồi báo kết quả.
 2. **Hỏi iNET:** backup giữ bao nhiêu ngày và tự khôi phục được không; máy chủ đặt ở đâu.
 3. **GA4 Measurement ID.**
 4. **Phiếu duyệt y khoa** đã điền (có thể gửi từng phần).

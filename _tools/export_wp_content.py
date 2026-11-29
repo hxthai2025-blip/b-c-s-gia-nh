@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Xuất 14 bài chuyên đề hiện có (đã build thành HTML) sang JSON để nhập vào WordPress.
 
-Kết quả: wordpress/plugins/family-doctor-core/import/articles.json
+Kết quả: _wordpress/plugins/family-doctor-core/import/articles.json
 Giữ nguyên: nội dung, tiêu đề, slug, ngày đăng và cập nhật, tóm tắt, câu hỏi thường gặp, tài liệu tham khảo,
 tiêu đề và mô tả SEO, thứ tự trong chuyên đề. Không thêm bất kỳ thông tin mới nào.
 
@@ -20,7 +20,7 @@ import build_gerd as g  # noqa: E402
 import build_ro as r  # noqa: E402
 import tri_content as tc  # noqa: E402
 
-OUT = ROOT / "wordpress/plugins/family-doctor-core/import/articles.json"
+OUT = ROOT / "_wordpress/plugins/family-doctor-core/import/articles.json"
 BASE = "kien-thuc-tieu-hoa"
 SITE = "https://bacsi115.com"
 

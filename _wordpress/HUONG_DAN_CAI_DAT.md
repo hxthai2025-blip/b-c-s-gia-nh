@@ -2,7 +2,7 @@
 
 Làm theo đúng thứ tự. Mỗi bước mất vài phút. Bạn **không cần gửi mật khẩu** cho ai.
 
-**Các tệp cần có** (trong thư mục `wordpress/dist/`, hoặc tải từ cuộc trò chuyện):
+**Các tệp cần có** (trong thư mục `_wordpress/dist/`, hoặc tải từ cuộc trò chuyện):
 
 | Tệp | Dùng để |
 |---|---|
