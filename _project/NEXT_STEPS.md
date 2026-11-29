@@ -1,34 +1,53 @@
 # Bước tiếp theo – bacsi115.com V2.0
 
-## A. Chủ dự án cần làm hoặc quyết định (đang chặn tiến độ)
+**Cập nhật:** 29/11/2026
 
-1. [ ] Đọc `AUDIT_REPORT.md`. **Duyệt hoặc chọn phương án kiến trúc** (mục 7): giữ site tĩnh + Decap CMS (đề xuất), hay WordPress.
-2. [ ] Chọn **màu thương hiệu**: giữ xanh ngọc hiện tại, hay đổi sang navy `#123D68` / medical blue `#2385B8` theo spec.
-3. [ ] Chỉ định **người duyệt y khoa**. Gửi họ tên, chức danh, chuyên khoa, nơi công tác (đã xác minh).
-4. [ ] Gửi **hồ sơ tác giả** BS. Thái Hoàng: chức danh, học vị, tiểu sử ngắn, ảnh chân dung (không bắt buộc).
-5. [ ] Quyết định với **19 tóm tắt bệnh trong JavaScript**: duyệt lại, viết lại, hay tạm ẩn.
-6. [ ] **Bật Enforce HTTPS:** GitHub → repo `b-c-s-gia-nh` → Settings → Pages → tích “Enforce HTTPS”.
-7. [ ] Search Console: xác nhận cách đã xác minh. Xuất báo cáo Hiệu suất (3–16 tháng) gửi lại làm mốc.
-8. [ ] Đồng ý hoặc không đồng ý dùng **GA4** (và Clarity nếu muốn).
-9. [ ] Bật **xác thực 2 lớp (2FA)** cho tài khoản GitHub quản trị.
+## A. Chủ dự án cần làm (đang chặn tiến độ)
 
-## B. Claude Code làm sau khi được duyệt (theo thứ tự)
+1. [ ] **Xem và duyệt bản phác thảo:** `mockups/trang-chu-*.jpg`, `mockups/bai-viet-*.jpg`. Góp ý bố cục, màu, menu 7 mục.
+2. [ ] **Mua hosting WordPress** theo yêu cầu ở mục 2 của `WORDPRESS_ARCHITECTURE.md`:
+   - PHP 8.2+, MySQL 8 hoặc MariaDB 10.6+.
+   - SSL miễn phí, sao lưu tự động hằng ngày.
+   - Máy chủ ở Việt Nam hoặc Singapore, LiteSpeed.
+   - Có SSH và WP-CLI, tạo được tên miền phụ.
 
-**Đợt 0 – sửa nhanh, không đổi URL:**
-- [ ] Sửa độ tương phản (`.kicker`, liên kết trong khung chuyên đề ở thanh bên).
-- [ ] Rút gọn 12 tiêu đề SEO quá 60 ký tự; viết lại 7 mô tả trĩ quá ngắn (gửi danh sách để chủ site duyệt trước).
-- [ ] Ảnh OG 1200×630 cho các bài đang dùng ảnh SVG.
+   Báo cho Claude Code biết tên nhà cung cấp. **Không gửi mật khẩu trong chat.**
+3. [ ] **Tạo GA4:** analytics.google.com → Quản trị → Tạo thuộc tính “bacsi115.com” → Luồng dữ liệu Web `https://bacsi115.com`. Gửi lại mã **Measurement ID** (dạng `G-XXXXXXXXXX`; mã này không phải bí mật).
+4. [ ] **Điền phiếu duyệt** `PHIEU_DUYET_NOI_DUNG_Y_KHOA.xlsx`. Có thể làm từng nhóm, nên bắt đầu với nhóm F (14 bài) và nhóm E (ngưỡng công cụ).
+5. [ ] **Bật Enforce HTTPS** trên GitHub Pages: repo `b-c-s-gia-nh` → Settings → Pages.
+6. [ ] **Search Console:** nếu chưa có, tạo thuộc tính loại **Tên miền** `bacsi115.com` và xác minh bằng bản ghi TXT tại iNET.
+7. [ ] **Bật 2FA** cho tài khoản GitHub, và sau này cho tài khoản WordPress.
 
-**Tuần 1:**
-- [ ] Tag `pre-v2-2026-11-28` và bản sao lưu zip.
-- [ ] Thử nghiệm Decap CMS trên nhánh riêng (đăng nhập GitHub, luồng duyệt, soạn bài trên điện thoại).
-- [ ] Thiết kế mô hình nội dung (front matter theo mục 7.4 của spec).
-- [ ] `SITEMAP.md`, `DESIGN_SYSTEM.md`, wireframe.
+## B. Claude Code làm khi có đủ điều kiện
 
-**Tuần 2–4:** theo bảng kế hoạch ở mục 9 của `AUDIT_REPORT.md`.
+**Ngay khi có GA4 ID (trên site hiện tại, cần chủ site nói “đăng”):**
+- [ ] Gắn GA4. Không gửi ô tìm kiếm, triệu chứng đã chọn hay số đo.
+- [ ] Cập nhật Chính sách bảo mật.
+
+**Tuần 2 – theme và plugin (sau khi duyệt bản phác thảo):**
+- [ ] Xin mở mạng tới wordpress.org, dựng WordPress thử trong phiên làm việc.
+- [ ] Theme `familydoctor`: header 7 mục, trang chủ 11 khối, trang chuyên mục, trang bài, trang tìm kiếm, trang tác giả, trang 404.
+- [ ] Plugin `family-doctor-core`:
+  - Loại nội dung Bệnh lý; taxonomy Chuyên đề và Triệu chứng.
+  - Trường Người duyệt, Ngày duyệt, Tóm tắt.
+  - Mẫu khối y khoa; JSON-LD MedicalWebPage.
+  - Chuyển hướng liên kết `#...` cũ.
+- [ ] Logo, favicon, ảnh OG phiên bản navy (gửi duyệt trước khi dùng).
+
+**Tuần 3 – nội dung và SEO:**
+- [ ] Tệp nhập WXR cho 14 bài và các trang (giữ slug, ngày đăng, tác giả).
+- [ ] Bảng kiểm tra 19 URL trên staging.
+- [ ] Rank Math: sitemap, chuyển hướng `/tieu-hoa/`, `/index.html`.
+- [ ] Trang bệnh lý cho các mục đã duyệt ở phiếu.
+
+**Tuần 4 – QA và ra mắt (cần chủ site duyệt):**
+- [ ] Lighthouse, kiểm tra liên kết, JSON-LD.
+- [ ] Viết `QA_REPORT.md`, `DEPLOYMENT_GUIDE.md`, `BACKUP_AND_ROLLBACK.md`, `HUONG_DAN_SOAN_BAI.md`.
+- [ ] Đổi DNS. Theo dõi 2–4 tuần.
 
 ## C. Rủi ro cần theo dõi
-Xem `MIGRATION_RISK_REPORT.md`, đặc biệt:
-- **R1:** không đổi URL vì GitHub Pages không có 301.
-- **R4:** sai lệch nội dung khi chuyển đổi.
-- **R6:** không đăng trang bệnh chưa được duyệt y khoa.
+
+Xem `MIGRATION_RISK_REPORT.md`, nhất là:
+- **R4:** sai lệch nội dung khi chuyển.
+- **R6:** không đăng mục chưa duyệt.
+- **R16–R21:** rủi ro riêng của WordPress.

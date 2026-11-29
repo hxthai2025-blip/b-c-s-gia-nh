@@ -36,6 +36,19 @@
 | R14 | CMS (Decap) không đủ dễ dùng với bác sĩ trên điện thoại | Trung bình | Trung bình | Thử nghiệm ở tuần 1 với chính người dùng thật. Phương án dự phòng: WordPress (chấp nhận chi phí và công bảo trì). |
 | R15 | Không có số liệu trước thay đổi nên không đo được tác động | Cao | Trung bình | Xuất báo cáo Hiệu suất của Search Console (truy vấn, trang, lượt hiển thị) **trước** khi bắt đầu. Bật GA4 sớm. |
 
+## 2b. Rủi ro riêng của WordPress (bổ sung 29/11/2026, sau quyết định chọn WordPress)
+
+Với WordPress trên hosting riêng, **R1 giảm** (có chuyển hướng 301 thật qua Rank Math), **R2 và R14 không còn áp dụng**. Phát sinh thêm:
+
+| # | Rủi ro | K | A | Biện pháp giảm thiểu |
+|---|---|---|---|---|
+| R16 | Đường dẫn tĩnh WordPress sinh URL khác URL cũ (thêm `/category/`, thêm cấp chuyên đề, slug tự đổi dấu) | Trung bình | **Cao** | Cấu hình `/%category%/%postname%/`, slug chuyên mục `kien-thuc-tieu-hoa`, mỗi bài một chuyên mục. Kiểm tra tự động 19 URL trên staging trước khi đổi DNS. |
+| R17 | Staging bị Google lập chỉ mục (trùng nội dung) | Trung bình | Trung bình | Bật mật khẩu cho staging và “Ngăn công cụ tìm kiếm lập chỉ mục”. **Tắt tùy chọn này trên production ngay khi ra mắt** (đưa vào danh sách kiểm tra). |
+| R18 | Lỗ hổng bảo mật từ plugin hoặc tài khoản quản trị | Trung bình | Cao | Ít plugin, tự cập nhật bản vá, 2FA, giới hạn đăng nhập, tắt sửa tệp trong trang quản trị, sao lưu hằng ngày. |
+| R19 | Hiệu năng kém hơn site tĩnh (LCP tăng) | Trung bình | Trung bình | Page cache, theme không jQuery, đo Lighthouse trên staging. Không ra mắt nếu kém hơn số đo hiện tại. |
+| R20 | Mất ảnh cũ hoặc ảnh OG do đổi đường dẫn | Trung bình | Trung bình | Giữ nguyên thư mục `/assets/img/` trên host mới. |
+| R21 | Chi phí và gia hạn hosting bị quên, site ngừng hoạt động | Thấp | Cao | Bật tự gia hạn, lưu thông tin nhà cung cấp trong `DEPLOYMENT_GUIDE.md`. Giữ GitHub Pages làm phương án dự phòng. |
+
 ## 3. Việc bắt buộc trước khi chuyển đổi
 
 1. Lưu bản chụp hiện trạng:

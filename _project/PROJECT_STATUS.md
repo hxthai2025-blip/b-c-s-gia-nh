@@ -1,37 +1,45 @@
 # Trạng thái dự án – bacsi115.com V2.0
 
-**Cập nhật:** 28/11/2026
-**Giai đoạn hiện tại:** Phase Zero – Technical Discovery (đã xong). **Đang chờ chủ dự án duyệt.**
+**Cập nhật:** 29/11/2026
+**Giai đoạn hiện tại:** Tuần 1 – Thiết kế và kiến trúc. **Chờ chủ dự án duyệt bản phác thảo và mua hosting.**
 
-## Đã hoàn thành trong phiên này
+## Nhật ký quyết định
 
-| Việc | Kết quả | Cách kiểm chứng |
-|---|---|---|
-| Kiểm tra cấu trúc repo, công nghệ, cách build | Site tĩnh, Python build, GitHub Pages | Đọc mã nguồn; clone sạch rồi build lại: 0 tệp khác biệt |
-| Kiểm tra trang thật (HTTP, chuyển hướng, header, DNS) | HTTPS có nhưng chưa bắt buộc; `www` 301 đúng; 404 đúng | `curl` 16 URL; tra DNS |
-| Kiểm kê URL | 49 dòng (21 trang HTML, 23 view `#`, 5 biến thể) | `URL_INVENTORY.csv` |
-| Kiểm kê nội dung | 44 dòng (14 bài, 6 trang, 19 tóm tắt bệnh JS, 5 mục JS) | `CONTENT_INVENTORY.csv` |
-| Kiểm tra liên kết nội bộ | 2.017 liên kết, 0 hỏng | Script Python đọc mọi tệp HTML |
-| Kiểm tra JSON-LD | 0 lỗi cú pháp | Phân tích JSON từng khối |
-| Lighthouse (lab, máy chủ cục bộ, di động mô phỏng) | Perf 91–95, A11y 96–100, BP 100, SEO 100; LCP 2,6–2,9 s (**chưa đạt ≤ 2,5 s**); CLS ≤ 0,017 | Lighthouse 12 trên 4 trang |
-| Quét bí mật trong repo | Không có khóa hay mật khẩu | `git grep` |
-| Tài liệu | `AUDIT_REPORT.md`, `CURRENT_ARCHITECTURE.md`, `URL_INVENTORY.csv`, `CONTENT_INVENTORY.csv`, `MIGRATION_RISK_REPORT.md` | Thư mục `_project/` |
+| Ngày | # | Quyết định của chủ dự án | Hệ quả |
+|---|---|---|---|
+| 29/11/2026 | 1 | **Dùng WordPress** (không theo đề xuất giữ site tĩnh + Decap CMS) | Cần hosting trả phí. Có chuyển hướng 301 thật. Kế hoạch chi tiết trong `WORDPRESS_ARCHITECTURE.md`. |
+| 29/11/2026 | 2 | **Màu xanh navy** theo spec (`#123D68`, `#2385B8`) | Hệ màu trong `DESIGN_SYSTEM.md`. Logo, favicon, ảnh OG phải làm lại. |
+| 29/11/2026 | 3 | **Người duyệt chuyên môn: BS. Thái Hoàng**, Khoa Ngoại tổng hợp, Bệnh viện Nhân dân 115 | Cùng người với tác giả. Trang ghi “Tác giả và duyệt chuyên môn”. Ngày duyệt chỉ hiện khi bác sĩ xác nhận từng bài. |
+| 29/11/2026 | 4 | **Bỏ qua** bổ sung hồ sơ tác giả (học vị, tiểu sử, ảnh) | Trang tác giả chỉ ghi thông tin đã có: họ tên, khoa, bệnh viện, danh sách bài. Không tự thêm thông tin. |
+| 29/11/2026 | 5 | **Duyệt lại** 19 tóm tắt bệnh | Đã soạn `PHIEU_DUYET_NOI_DUNG_Y_KHOA.xlsx`. Trang bệnh lý riêng chỉ tạo cho mục đã duyệt. |
+| 29/11/2026 | 6 | Search Console **chưa có dữ liệu đánh giá** | Không có số liệu nền để so sánh. Dùng thuộc tính Tên miền (DNS) để giữ nguyên khi đổi hosting. |
+| 29/11/2026 | 7 | **Dùng GA4** | Cần Measurement ID (G-…). Đề xuất gắn sớm lên site hiện tại để có số liệu nền trước khi chuyển. |
 
-## Không làm (đúng theo yêu cầu audit)
+## Đã hoàn thành
 
-- Không sửa mã nguồn website.
-- Không đổi cài đặt GitHub Pages.
-- Không đưa gì lên trang thật.
-- Không xóa nội dung.
+| Ngày | Việc | Kết quả | Kiểm chứng |
+|---|---|---|---|
+| 28/11 | Phase Zero (audit) | 5 tài liệu audit | Xem `CHANGELOG.md` |
+| 29/11 | Kiến trúc WordPress | `WORDPRESS_ARCHITECTURE.md`: hosting, theme, plugin, mô hình nội dung, **bảng giữ nguyên 19 URL**, phân quyền, bảo mật, ra mắt và quay lui | Đối chiếu với `URL_INVENTORY.csv` |
+| 29/11 | Sơ đồ website | `SITEMAP.md`: 7 mục menu theo spec, cây trang, thứ tự khối trang chủ và trang bài | |
+| 29/11 | Hệ thiết kế navy | `DESIGN_SYSTEM.md`: token màu, **bảng tương phản WCAG đã tính**, cỡ chữ, thành phần | Tính tỉ lệ tương phản bằng công thức WCAG 2.1 |
+| 29/11 | Bản phác thảo giao diện | `mockups/trang-chu.html`, `mockups/bai-viet.html` + ảnh chụp máy tính và điện thoại | Playwright: 0 lỗi JS, 0 tài nguyên lỗi, không tràn ngang ở 1280 px và 390 px |
+| 29/11 | Phiếu duyệt y khoa | `PHIEU_DUYET_NOI_DUNG_Y_KHOA.xlsx` (và `.csv`): 165 dòng gồm 19 tóm tắt bệnh, lịch tầm soát, phòng bệnh, sức khỏe theo tuổi, lối sống, ngưỡng công cụ, 14 bài. 37 dòng có gợi ý cần đối chiếu. | Sinh tự động từ dữ liệu đang có trên site |
 
-## Đang bị chặn bởi (cần chủ dự án)
+## Không làm (đúng quy tắc)
 
-1. Duyệt phương án kiến trúc và hướng thiết kế (màu, menu).
-2. Thông tin đã xác minh của người duyệt y khoa và hồ sơ tác giả.
-3. Bật Enforce HTTPS trong cài đặt GitHub Pages (Claude Code không có quyền).
-4. Xác nhận Search Console và xuất số liệu hiện có.
+- Chưa sửa website thật. Chưa cài WordPress. Chưa mua dịch vụ nào.
+- Không tự thêm học vị, chức danh hay tài liệu tham khảo.
 
-## Ghi chú
+## Đang bị chặn bởi
 
-- Tài liệu dự án nằm trong `_project/`. Thư mục bắt đầu bằng `_` nên Jekyll của GitHub Pages **không đưa lên web**: báo cáo nội bộ không bị công khai. Đã kiểm chứng: `/_tools/...` trả 404 trên trang thật.
-- Số liệu Lighthouse là số liệu lab, chưa phải dữ liệu người dùng thật.
+1. **Hosting WordPress:** chủ dự án chọn và mua theo yêu cầu ở mục 2 của `WORDPRESS_ARCHITECTURE.md`.
+2. **Duyệt bản phác thảo** (bố cục, màu navy, 7 mục menu).
+3. **GA4 Measurement ID.**
+4. **Phiếu duyệt y khoa** đã điền (có thể gửi từng phần).
+5. **Enforce HTTPS** trên GitHub Pages (vẫn cần cho đến ngày chuyển sang WordPress).
+
+## Ghi chú kỹ thuật
+
+- Môi trường Claude Code có PHP 8.3 và Composer, nhưng **chưa truy cập được wordpress.org**. Khi bắt đầu làm theme sẽ xin mở mạng tới `wordpress.org` và `downloads.wordpress.org`.
+- Tài liệu nằm trong `_project/`, không xuất bản lên web.

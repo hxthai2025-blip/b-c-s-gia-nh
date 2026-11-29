@@ -2,6 +2,14 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 29/11/2026 – Tuần 1: kiến trúc và thiết kế (chưa đưa lên web)
+- Ghi nhận 7 quyết định của chủ dự án (WordPress, navy, người duyệt, GA4…) vào `PROJECT_STATUS.md`.
+- Thêm `WORDPRESS_ARCHITECTURE.md`, `SITEMAP.md`, `DESIGN_SYSTEM.md`.
+- Thêm bản phác thảo `mockups/` (trang chủ, trang bài; HTML và ảnh chụp máy tính, điện thoại).
+- Thêm `PHIEU_DUYET_NOI_DUNG_Y_KHOA.xlsx` (và `.csv`), 165 dòng.
+- Bổ sung rủi ro WordPress R16–R21 vào `MIGRATION_RISK_REPORT.md`.
+- Không thay đổi mã nguồn hay nội dung website.
+
 ## 28/11/2026 – Phase Zero (audit, chưa đưa lên web)
 - Thêm thư mục `_project/` gồm các tài liệu audit V2.0: `AUDIT_REPORT.md`, `CURRENT_ARCHITECTURE.md`, `URL_INVENTORY.csv`, `CONTENT_INVENTORY.csv`, `MIGRATION_RISK_REPORT.md`, `PROJECT_STATUS.md`, `CHANGELOG.md`, `NEXT_STEPS.md`.
 - Không thay đổi mã nguồn hay nội dung website.

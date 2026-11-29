@@ -238,6 +238,8 @@ Không cần mua plugin hay dịch vụ trả phí. Các con số trong spec ch�
 
 ## 10. Quyết định cần chủ dự án đưa ra
 
+> **Đã có quyết định ngày 29/11/2026:** chọn WordPress, màu xanh navy, người duyệt là BS. Thái Hoàng, dùng GA4… Xem nhật ký quyết định trong `PROJECT_STATUS.md` và kế hoạch mới trong `WORDPRESS_ARCHITECTURE.md`.
+
 1. **Duyệt phương án kiến trúc** ở mục 7 (giữ site tĩnh + Decap CMS), hay muốn WordPress?
 2. **Màu thương hiệu:** giữ xanh ngọc hiện tại hay đổi sang navy/medical blue như spec (đổi cả logo)?
 3. **Người duyệt y khoa:** ai sẽ là người duyệt? Cần họ tên, chức danh, chuyên khoa, nơi công tác đã xác minh.

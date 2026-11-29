@@ -1,0 +1,328 @@
+﻿Mã,Nhóm,ID,Mục,Phần,Nội dung hiện tại,Gợi ý cần đối chiếu (không phải ý kiến y khoa),Quyết định (Giữ / Sửa / Bỏ),Nội dung sửa (nếu Sửa),Nguồn tham khảo (người duyệt ghi),Người duyệt,Ngày duyệt
+A01.0,A. Tóm tắt bệnh,cum,Cúm mùa,Đối tượng,Mọi lứa tuổi,,,,,,
+A01.1,A. Tóm tắt bệnh,cum,Cúm mùa,Tóm tắt,"Bệnh do virus cúm, lây qua giọt bắn khi ho, hắt hơi. Thường tự khỏi sau 5–7 ngày.",,,,,,
+A01.2,A. Tóm tắt bệnh,cum,Cúm mùa,Dấu hiệu thường gặp,"• Sốt cao đột ngột 38,5–40°C
+• Đau mỏi người, đau đầu
+• Ho khan, đau họng, sổ mũi
+• Mệt nhiều",,,,,,
+A01.3,A. Tóm tắt bệnh,cum,Cúm mùa,Chăm sóc tại nhà,"• Nghỉ ngơi, uống đủ nước, ăn đồ mềm
+• Hạ sốt bằng paracetamol theo liều trên nhãn (theo cân nặng với trẻ em)
+• Đeo khẩu trang, rửa tay để tránh lây cho người nhà",Có thể bổ sung: thuốc kháng virus cúm cho nhóm nguy cơ cao do bác sĩ chỉ định (hiệu quả tốt nhất khi dùng sớm).,,,,,
+A01.4,A. Tóm tắt bệnh,cum,Cúm mùa,Khi nào cần đi khám / cấp cứu,"• Khó thở, thở nhanh, đau ngực
+• Sốt trên 3 ngày không giảm
+• Người trên 65 tuổi, phụ nữ mang thai, người có bệnh nền bị cúm
+• Trẻ bỏ bú, li bì",,,,,,
+A01.5,A. Tóm tắt bệnh,cum,Cúm mùa,Phòng bệnh,"• Tiêm vắc xin cúm mỗi năm
+• Rửa tay bằng xà phòng",,,,,,
+A02.0,A. Tóm tắt bệnh,sxh,Sốt xuất huyết,Đối tượng,Mọi lứa tuổi,,,,,,
+A02.1,A. Tóm tắt bệnh,sxh,Sốt xuất huyết,Tóm tắt,"Bệnh do virus Dengue, lây qua muỗi vằn. Giai đoạn nguy hiểm thường rơi vào ngày 3–7, khi bắt đầu hạ sốt.","Đối chiếu Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue hiện hành của Bộ Y tế (giai đoạn nguy hiểm, dấu hiệu cảnh báo).",,,,,
+A02.2,A. Tóm tắt bệnh,sxh,Sốt xuất huyết,Dấu hiệu thường gặp,"• Sốt cao liên tục 2–7 ngày
+• Đau đầu, đau sau hốc mắt, đau cơ khớp
+• Chấm xuất huyết dưới da, chảy máu cam, chảy máu chân răng",,,,,,
+A02.3,A. Tóm tắt bệnh,sxh,Sốt xuất huyết,Chăm sóc tại nhà,"• Hạ sốt chỉ bằng paracetamol. Không dùng aspirin, ibuprofen
+• Uống nhiều nước: oresol, nước trái cây, nước cháo
+• Theo dõi sát, nhất là khi sốt vừa giảm","Cân nhắc nêu rõ: người nghi sốt xuất huyết nên đi khám để xét nghiệm và được hẹn theo dõi, không chỉ tự theo dõi tại nhà.",,,,,
+A02.4,A. Tóm tắt bệnh,sxh,Sốt xuất huyết,Khi nào cần đi khám / cấp cứu,"• Đau bụng nhiều, nôn liên tục
+• Chảy máu cam, chân răng, nôn ra máu
+• Li bì, vật vã, tay chân lạnh
+• Tiểu ít",,,,,,
+A02.5,A. Tóm tắt bệnh,sxh,Sốt xuất huyết,Phòng bệnh,"• Diệt lăng quăng, đậy kín dụng cụ chứa nước
+• Ngủ màn, mặc áo dài tay",,,,,,
+A03.0,A. Tóm tắt bệnh,tcm,Tay chân miệng,Đối tượng,Trẻ dưới 5 tuổi,,,,,,
+A03.1,A. Tóm tắt bệnh,tcm,Tay chân miệng,Tóm tắt,"Bệnh do virus đường ruột, lây qua tiếp xúc. Phần lớn nhẹ, nhưng có thể biến chứng thần kinh, tim mạch.",,,,,,
+A03.2,A. Tóm tắt bệnh,tcm,Tay chân miệng,Dấu hiệu thường gặp,"• Sốt nhẹ
+• Loét miệng, chảy nước bọt, biếng ăn
+• Bóng nước ở lòng bàn tay, bàn chân, mông, gối",,,,,,
+A03.3,A. Tóm tắt bệnh,tcm,Tay chân miệng,Chăm sóc tại nhà,"• Cho trẻ ăn đồ nguội, mềm, uống đủ nước
+• Vệ sinh răng miệng, rửa tay cho trẻ và người chăm sóc
+• Cho trẻ nghỉ học đến khi khỏi",“Nghỉ học đến khi khỏi”: đối chiếu thời gian cách ly theo hướng dẫn Bộ Y tế (thường tính theo số ngày kể từ khi khởi phát).,,,,,
+A03.4,A. Tóm tắt bệnh,tcm,Tay chân miệng,Khi nào cần đi khám / cấp cứu,"• Giật mình chới với, nhất là khi ngủ
+• Sốt cao khó hạ hoặc sốt trên 2 ngày
+• Nôn nhiều, quấy khóc liên tục, đi loạng choạng
+• Thở nhanh, da nổi vân tím",Đối chiếu dấu hiệu chuyển độ theo hướng dẫn Bộ Y tế về tay chân miệng.,,,,,
+A03.5,A. Tóm tắt bệnh,tcm,Tay chân miệng,Phòng bệnh,"• Rửa tay bằng xà phòng
+• Lau rửa đồ chơi, sàn nhà",,,,,,
+A04.0,A. Tóm tắt bệnh,vh,Viêm họng,Đối tượng,Mọi lứa tuổi,,,,,,
+A04.1,A. Tóm tắt bệnh,vh,Viêm họng,Tóm tắt,Đa số do virus và tự khỏi. Một số trường hợp do liên cầu khuẩn cần kháng sinh theo đơn bác sĩ.,,,,,,
+A04.2,A. Tóm tắt bệnh,vh,Viêm họng,Dấu hiệu thường gặp,"• Đau rát họng, nuốt đau
+• Có thể sốt, nổi hạch cổ",,,,,,
+A04.3,A. Tóm tắt bệnh,vh,Viêm họng,Chăm sóc tại nhà,"• Súc miệng nước muối ấm
+• Uống nước ấm, mật ong (trẻ trên 1 tuổi)
+• Không tự ý dùng kháng sinh",,,,,,
+A04.4,A. Tóm tắt bệnh,vh,Viêm họng,Khi nào cần đi khám / cấp cứu,"• Khó nuốt đến mức không uống được nước
+• Khó thở, chảy nước dãi, há miệng khó
+• Sốt cao kèm mủ trắng ở họng","Có thể thêm: trẻ nhỏ sốt cao, bỏ ăn uống, khó thở cần đi khám sớm.",,,,,
+A04.5,A. Tóm tắt bệnh,vh,Viêm họng,Phòng bệnh,"• Rửa tay, tránh khói thuốc",,,,,,
+A05.0,A. Tóm tắt bệnh,tc,Tiêu chảy cấp,Đối tượng,Mọi lứa tuổi,,,,,,
+A05.1,A. Tóm tắt bệnh,tc,Tiêu chảy cấp,Tóm tắt,"Đi ngoài phân lỏng từ 3 lần/ngày trở lên. Nguy hiểm nhất là mất nước, đặc biệt ở trẻ nhỏ và người già.",,,,,,
+A05.2,A. Tóm tắt bệnh,tc,Tiêu chảy cấp,Dấu hiệu thường gặp,"• Phân lỏng nhiều lần
+• Có thể nôn, đau bụng, sốt",,,,,,
+A05.3,A. Tóm tắt bệnh,tc,Tiêu chảy cấp,Chăm sóc tại nhà,"• Bù nước bằng oresol pha đúng hướng dẫn
+• Tiếp tục ăn uống, trẻ bú mẹ vẫn bú
+• Trẻ em: bổ sung kẽm theo hướng dẫn của nhân viên y tế",,,,,,
+A05.4,A. Tóm tắt bệnh,tc,Tiêu chảy cấp,Khi nào cần đi khám / cấp cứu,"• Phân có máu
+• Khát nhiều, mắt trũng, tiểu ít
+• Nôn liên tục, không uống được
+• Li bì, khó đánh thức",,,,,,
+A05.5,A. Tóm tắt bệnh,tc,Tiêu chảy cấp,Phòng bệnh,"• Ăn chín uống sôi
+• Rửa tay trước khi ăn và sau đi vệ sinh",,,,,,
+A06.0,A. Tóm tắt bệnh,dd,Viêm dạ dày,Đối tượng,Người trưởng thành,,,,,,
+A06.1,A. Tóm tắt bệnh,dd,Viêm dạ dày,Tóm tắt,"Niêm mạc dạ dày bị viêm do vi khuẩn H. pylori, thuốc giảm đau, rượu bia hoặc ăn uống thất thường.",,,,,,
+A06.2,A. Tóm tắt bệnh,dd,Viêm dạ dày,Dấu hiệu thường gặp,"• Đau, nóng rát vùng thượng vị
+• Đầy bụng, ợ hơi, buồn nôn",,,,,,
+A06.3,A. Tóm tắt bệnh,dd,Viêm dạ dày,Chăm sóc tại nhà,"• Ăn đúng bữa, chia nhỏ bữa
+• Hạn chế rượu bia, cà phê, đồ cay
+• Tránh tự dùng thuốc giảm đau nhóm NSAID",,,,,,
+A06.4,A. Tóm tắt bệnh,dd,Viêm dạ dày,Khi nào cần đi khám / cấp cứu,"• Nôn ra máu hoặc dịch như bã cà phê
+• Đi ngoài phân đen
+• Sụt cân không rõ lý do, nuốt nghẹn
+• Trên 50 tuổi mới bắt đầu đau",Mốc “trên 50 tuổi” khác nhau giữa các hướng dẫn về khó tiêu (ví dụ hướng dẫn ACG/CAG 2017 dùng mốc 60 tuổi; nhiều hướng dẫn châu Á dùng mốc thấp hơn). Người duyệt chọn mốc phù hợp.,,,,,
+A06.5,A. Tóm tắt bệnh,dd,Viêm dạ dày,Phòng bệnh,"• Ăn uống điều độ
+• Điều trị H. pylori nếu được chỉ định",,,,,,
+A07.0,A. Tóm tắt bệnh,vmda,Viêm mũi dị ứng,Đối tượng,Mọi lứa tuổi,,,,,,
+A07.1,A. Tóm tắt bệnh,vmda,Viêm mũi dị ứng,Tóm tắt,"Phản ứng của niêm mạc mũi với bụi nhà, phấn hoa, lông thú. Không lây, hay tái đi tái lại.",,,,,,
+A07.2,A. Tóm tắt bệnh,vmda,Viêm mũi dị ứng,Dấu hiệu thường gặp,"• Hắt hơi từng tràng, chảy nước mũi trong
+• Ngứa mũi, ngứa mắt, nghẹt mũi",,,,,,
+A07.3,A. Tóm tắt bệnh,vmda,Viêm mũi dị ứng,Chăm sóc tại nhà,"• Rửa mũi bằng nước muối sinh lý
+• Giặt chăn ga nước nóng, giữ nhà khô thoáng
+• Tránh tác nhân đã biết",,,,,,
+A07.4,A. Tóm tắt bệnh,vmda,Viêm mũi dị ứng,Khi nào cần đi khám / cấp cứu,"• Kèm khò khè, khó thở (có thể là hen)
+• Chảy mũi đặc xanh, đau mặt trên 10 ngày",,,,,,
+A07.5,A. Tóm tắt bệnh,vmda,Viêm mũi dị ứng,Phòng bệnh,"• Giảm bụi, nấm mốc trong nhà",,,,,,
+A08.0,A. Tóm tắt bệnh,ddct,Đau đầu do căng thẳng,Đối tượng,Người trưởng thành,,,,,,
+A08.1,A. Tóm tắt bệnh,ddct,Đau đầu do căng thẳng,Tóm tắt,"Loại đau đầu phổ biến nhất, liên quan căng thẳng, thiếu ngủ, ngồi sai tư thế.",,,,,,
+A08.2,A. Tóm tắt bệnh,ddct,Đau đầu do căng thẳng,Dấu hiệu thường gặp,"• Đau âm ỉ như bó chặt quanh đầu
+• Mỏi cổ vai gáy",,,,,,
+A08.3,A. Tóm tắt bệnh,ddct,Đau đầu do căng thẳng,Chăm sóc tại nhà,"• Nghỉ ngơi, ngủ đủ giấc
+• Thư giãn cổ vai, giảm thời gian nhìn màn hình
+• Paracetamol khi cần, không dùng quá 10–15 ngày/tháng",Ngưỡng lạm dụng thuốc giảm đau gây đau đầu (ICHD-3): thuốc giảm đau đơn chất ≥ 15 ngày/tháng; triptan hoặc thuốc phối hợp ≥ 10 ngày/tháng. Cân nhắc ghi rõ thay vì “10–15 ngày”.,,,,,
+A08.4,A. Tóm tắt bệnh,ddct,Đau đầu do căng thẳng,Khi nào cần đi khám / cấp cứu,"• Đau đầu dữ dội đột ngột, “đau nhất từ trước tới nay”
+• Kèm sốt, cứng cổ, nôn
+• Kèm yếu liệt, nói khó, nhìn mờ
+• Sau chấn thương đầu",,,,,,
+A08.5,A. Tóm tắt bệnh,ddct,Đau đầu do căng thẳng,Phòng bệnh,"• Ngủ đủ, vận động đều",,,,,,
+A09.0,A. Tóm tắt bệnh,thuy-dau,Thủy đậu,Đối tượng,"Trẻ em, người chưa có miễn dịch",,,,,,
+A09.1,A. Tóm tắt bệnh,thuy-dau,Thủy đậu,Tóm tắt,"Bệnh do virus Varicella zoster, lây rất mạnh qua đường hô hấp và tiếp xúc với dịch bóng nước.",,,,,,
+A09.2,A. Tóm tắt bệnh,thuy-dau,Thủy đậu,Dấu hiệu thường gặp,"• Sốt nhẹ, mệt, chán ăn
+• Ban đỏ rồi thành bóng nước ngứa, mọc nhiều đợt từ thân mình lan ra mặt, tay chân
+• Các nốt ở nhiều giai đoạn khác nhau cùng lúc",,,,,,
+A09.3,A. Tóm tắt bệnh,thuy-dau,Thủy đậu,Chăm sóc tại nhà,"• Cách ly tại nhà đến khi tất cả nốt đóng vảy
+• Cắt ngắn móng tay, tắm nhẹ bằng nước sạch, mặc đồ thoáng
+• Hạ sốt bằng paracetamol. Không dùng aspirin cho trẻ",,,,,,
+A09.4,A. Tóm tắt bệnh,thuy-dau,Thủy đậu,Khi nào cần đi khám / cấp cứu,"• Sốt cao kéo dài, bóng nước có mủ, sưng đỏ lan rộng
+• Khó thở, ho nhiều
+• Đau đầu nhiều, lơ mơ, đi loạng choạng
+• Phụ nữ mang thai, trẻ sơ sinh, người suy giảm miễn dịch mắc bệnh",,,,,,
+A09.5,A. Tóm tắt bệnh,thuy-dau,Thủy đậu,Phòng bệnh,"• Tiêm vắc xin thủy đậu
+• Tránh tiếp xúc với người đang mắc",,,,,,
+A10.0,A. Tóm tắt bệnh,mat-do,Đau mắt đỏ,Đối tượng,Mọi lứa tuổi,,,,,,
+A10.1,A. Tóm tắt bệnh,mat-do,Đau mắt đỏ,Tóm tắt,"Viêm kết mạc, thường do virus, dễ lây thành dịch trong gia đình và trường học. Đa số khỏi sau 1–2 tuần.",,,,,,
+A10.2,A. Tóm tắt bệnh,mat-do,Đau mắt đỏ,Dấu hiệu thường gặp,"• Mắt đỏ, cộm như có cát
+• Chảy nước mắt, nhiều ghèn, mi dính khi ngủ dậy
+• Thường bắt đầu một mắt rồi lan sang mắt kia",,,,,,
+A10.3,A. Tóm tắt bệnh,mat-do,Đau mắt đỏ,Chăm sóc tại nhà,"• Rửa tay thường xuyên, không dụi mắt
+• Dùng khăn mặt riêng, giặt và phơi nắng
+• Lau ghèn bằng bông sạch và nước muối sinh lý
+• Không tự ý nhỏ thuốc có corticoid",,,,,,
+A10.4,A. Tóm tắt bệnh,mat-do,Đau mắt đỏ,Khi nào cần đi khám / cấp cứu,"• Đau nhức mắt nhiều, nhìn mờ, sợ ánh sáng
+• Mi mắt sưng to, có màng trắng
+• Không đỡ sau 7 ngày
+• Trẻ sơ sinh bị đỏ mắt, chảy mủ",,,,,,
+A10.5,A. Tóm tắt bệnh,mat-do,Đau mắt đỏ,Phòng bệnh,"• Rửa tay bằng xà phòng
+• Không dùng chung khăn, gối, thuốc nhỏ mắt",,,,,,
+A11.0,A. Tóm tắt bệnh,gerd,Trào ngược dạ dày – thực quản (GERD) (đã có bài đầy đủ trên site),Đối tượng,Người trưởng thành,,,,,,
+A11.1,A. Tóm tắt bệnh,gerd,Trào ngược dạ dày – thực quản (GERD) (đã có bài đầy đủ trên site),Tóm tắt,"Dịch dạ dày trào lên thực quản gây ợ nóng, ợ trớ, khó chịu sau ăn. Cách nhận biết và phân biệt với viêm loét dạ dày.",,,,,,
+A11.2,A. Tóm tắt bệnh,gerd,Trào ngược dạ dày – thực quản (GERD) (đã có bài đầy đủ trên site),Dấu hiệu thường gặp,"• Nóng rát sau xương ức, nặng hơn sau ăn hoặc khi nằm
+• Ợ chua, đắng miệng
+• Ho khan, khàn tiếng kéo dài",,,,,,
+A11.3,A. Tóm tắt bệnh,gerd,Trào ngược dạ dày – thực quản (GERD) (đã có bài đầy đủ trên site),Chăm sóc tại nhà,"• Ăn bữa nhỏ, không nằm trong 3 giờ sau ăn
+• Kê cao đầu giường 15–20 cm
+• Giảm cân nếu thừa cân, bỏ thuốc lá
+• Hạn chế rượu bia, cà phê, đồ chiên rán nếu thấy làm nặng triệu chứng",,,,,,
+A11.4,A. Tóm tắt bệnh,gerd,Trào ngược dạ dày – thực quản (GERD) (đã có bài đầy đủ trên site),Khi nào cần đi khám / cấp cứu,"• Nuốt nghẹn, nuốt đau
+• Sụt cân không rõ lý do
+• Nôn ra máu, đi ngoài phân đen
+• Đau ngực lan ra tay, hàm, kèm khó thở hoặc vã mồ hôi (gọi 115)",,,,,,
+A11.5,A. Tóm tắt bệnh,gerd,Trào ngược dạ dày – thực quản (GERD) (đã có bài đầy đủ trên site),Phòng bệnh,"• Giữ cân nặng hợp lý
+• Ăn tối sớm",,,,,,
+A12.0,A. Tóm tắt bệnh,tri,Bệnh trĩ (đã có bài đầy đủ trên site),Đối tượng,Người trưởng thành,,,,,,
+A12.1,A. Tóm tắt bệnh,tri,Bệnh trĩ (đã có bài đầy đủ trên site),Tóm tắt,"Các đệm mạch máu ở hậu môn phì đại hoặc sa xuống, gây chảy máu đỏ tươi, sa búi trĩ, ngứa. Không phải mọi trường hợp ra máu đều là trĩ.",,,,,,
+A12.2,A. Tóm tắt bệnh,tri,Bệnh trĩ (đã có bài đầy đủ trên site),Dấu hiệu thường gặp,"• Chảy máu đỏ tươi khi đại tiện
+• Sa búi trĩ, vướng ở hậu môn
+• Ngứa, ẩm ướt quanh hậu môn",,,,,,
+A12.3,A. Tóm tắt bệnh,tri,Bệnh trĩ (đã có bài đầy đủ trên site),Chăm sóc tại nhà,"• Tăng chất xơ, uống đủ nước, không rặn
+• Không ngồi lâu trong nhà vệ sinh
+• Vệ sinh nhẹ nhàng, không tự chích hoặc cắt búi trĩ",,,,,,
+A12.4,A. Tóm tắt bệnh,tri,Bệnh trĩ (đã có bài đầy đủ trên site),Khi nào cần đi khám / cấp cứu,"• Chảy máu nhiều kèm choáng, ngất (gọi 115)
+• Chảy máu mới xuất hiện hoặc tái diễn
+• Sụt cân, thiếu máu, thay đổi thói quen đại tiện
+• Đau dữ dội, khối sưng tím hoặc sốt",,,,,,
+A12.5,A. Tóm tắt bệnh,tri,Bệnh trĩ (đã có bài đầy đủ trên site),Phòng bệnh,"• Ăn nhiều chất xơ, tránh táo bón
+• Không nhịn đại tiện, không ngồi lâu khi đi ngoài",,,,,,
+A13.0,A. Tóm tắt bệnh,ro-hau-mon,Rò hậu môn (mạch lươn) (đã có bài đầy đủ trên site),Đối tượng,Người trưởng thành,,,,,,
+A13.1,A. Tóm tắt bệnh,ro-hau-mon,Rò hậu môn (mạch lươn) (đã có bài đầy đủ trên site),Tóm tắt,"Đường thông bất thường nối ống hậu môn với da quanh hậu môn, thường hình thành sau áp xe hậu môn. Đường rò đã hình thành thường không tự lành.",,,,,,
+A13.2,A. Tóm tắt bệnh,ro-hau-mon,Rò hậu môn (mạch lươn) (đã có bài đầy đủ trên site),Dấu hiệu thường gặp,"• Lỗ nhỏ cạnh hậu môn chảy mủ hoặc dịch kéo dài
+• Sưng đau quanh hậu môn tái đi tái lại
+• Ngứa, kích ứng da quanh hậu môn",,,,,,
+A13.3,A. Tóm tắt bệnh,ro-hau-mon,Rò hậu môn (mạch lươn) (đã có bài đầy đủ trên site),Chăm sóc tại nhà,"• Giữ vùng hậu môn sạch và khô
+• Uống đủ nước, ăn đủ chất xơ, tránh táo bón
+• Không tự chích, nặn hoặc dùng thuốc theo truyền miệng",,,,,,
+A13.4,A. Tóm tắt bệnh,ro-hau-mon,Rò hậu môn (mạch lươn) (đã có bài đầy đủ trên site),Khi nào cần đi khám / cấp cứu,"• Sốt, rét run, đau tăng nhanh
+• Sưng đỏ lan rộng, mệt lả
+• Từng bị áp xe hậu môn và vẫn còn chảy dịch",,,,,,
+A13.5,A. Tóm tắt bệnh,ro-hau-mon,Rò hậu môn (mạch lươn) (đã có bài đầy đủ trên site),Phòng bệnh,"• Từng bị áp xe hậu môn: theo dõi và đi khám nếu còn chảy dịch hoặc sưng đau tái phát
+• Tái khám đúng lịch sau điều trị",,,,,,
+A14.0,A. Tóm tắt bệnh,dau-lung,Đau thắt lưng cấp,Đối tượng,Người trưởng thành,,,,,,
+A14.1,A. Tóm tắt bệnh,dau-lung,Đau thắt lưng cấp,Tóm tắt,"Đau vùng lưng dưới, thường do căng cơ hoặc sai tư thế. Phần lớn cải thiện trong vài tuần mà không cần chụp chiếu.",,,,,,
+A14.2,A. Tóm tắt bệnh,dau-lung,Đau thắt lưng cấp,Dấu hiệu thường gặp,"• Đau, cứng vùng thắt lưng, tăng khi cúi hoặc xoay người
+• Có thể lan xuống mông",,,,,,
+A14.3,A. Tóm tắt bệnh,dau-lung,Đau thắt lưng cấp,Chăm sóc tại nhà,"• Tiếp tục vận động nhẹ nhàng, tránh nằm bất động nhiều ngày
+• Chườm ấm, đổi tư thế thường xuyên
+• Thuốc giảm đau theo hướng dẫn của dược sĩ hoặc bác sĩ nếu cần","Đối chiếu NICE NG59 (đau thắt lưng): khuyến khích vận động, hạn chế chụp phim khi không có dấu hiệu báo động.",,,,,
+A14.4,A. Tóm tắt bệnh,dau-lung,Đau thắt lưng cấp,Khi nào cần đi khám / cấp cứu,"• Tê vùng quanh hậu môn, bí tiểu hoặc không kiểm soát được đại tiểu tiện
+• Yếu chân, tê lan xuống chân tăng dần
+• Đau sau ngã hoặc chấn thương
+• Kèm sốt, sụt cân, hoặc có tiền sử ung thư",,,,,,
+A14.5,A. Tóm tắt bệnh,dau-lung,Đau thắt lưng cấp,Phòng bệnh,"• Tập cơ lưng bụng, ngồi đúng tư thế
+• Nâng vật nặng bằng cách gập gối, giữ lưng thẳng",,,,,,
+A15.0,A. Tóm tắt bệnh,tha,Tăng huyết áp,Đối tượng,Người từ 18 tuổi,,,,,,
+A15.1,A. Tóm tắt bệnh,tha,Tăng huyết áp,Tóm tắt,"“Kẻ giết người thầm lặng”: thường không có triệu chứng nhưng làm tăng nguy cơ đột quỵ, nhồi máu cơ tim, suy thận.",,,,,,
+A15.2,A. Tóm tắt bệnh,tha,Tăng huyết áp,Dấu hiệu thường gặp,"• Thường không có triệu chứng
+• Có thể đau đầu, chóng mặt khi huyết áp rất cao",,,,,,
+A15.3,A. Tóm tắt bệnh,tha,Tăng huyết áp,Chăm sóc tại nhà,"• Đo huyết áp tại nhà, ghi lại kết quả mang theo khi tái khám
+• Ăn nhạt: dưới 5 g muối/ngày
+• Uống thuốc đều, không tự ngưng khi thấy huyết áp ổn",Có thể bổ sung ngưỡng tăng huyết áp khi đo tại nhà (thấp hơn ngưỡng tại phòng khám).,,,,,
+A15.4,A. Tóm tắt bệnh,tha,Tăng huyết áp,Khi nào cần đi khám / cấp cứu,"• Huyết áp ≥ 180/120 kèm đau ngực, khó thở, yếu liệt, nhìn mờ",,,,,,
+A15.5,A. Tóm tắt bệnh,tha,Tăng huyết áp,Phòng bệnh,"• Giữ cân nặng hợp lý, vận động 150 phút/tuần
+• Hạn chế rượu bia, bỏ thuốc lá",,,,,,
+A16.0,A. Tóm tắt bệnh,dtd,Đái tháo đường type 2,Đối tượng,Người trưởng thành,,,,,,
+A16.1,A. Tóm tắt bệnh,dtd,Đái tháo đường type 2,Tóm tắt,Đường huyết tăng cao kéo dài do cơ thể dùng insulin kém hiệu quả. Liên quan chặt với thừa cân và ít vận động.,,,,,,
+A16.2,A. Tóm tắt bệnh,dtd,Đái tháo đường type 2,Dấu hiệu thường gặp,"• Khát nhiều, tiểu nhiều, sụt cân
+• Vết thương lâu lành
+• Nhiều người không có triệu chứng",,,,,,
+A16.3,A. Tóm tắt bệnh,dtd,Đái tháo đường type 2,Chăm sóc tại nhà,"• Theo dõi đường huyết theo chỉ định
+• Giảm đồ ngọt, nước ngọt, tinh bột tinh chế
+• Kiểm tra bàn chân mỗi ngày",,,,,,
+A16.4,A. Tóm tắt bệnh,dtd,Đái tháo đường type 2,Khi nào cần đi khám / cấp cứu,"• Lơ mơ, thở nhanh sâu, nôn nhiều
+• Run, vã mồ hôi, đói cồn cào (hạ đường huyết)
+• Vết loét bàn chân sưng đỏ, có mủ",,,,,,
+A16.5,A. Tóm tắt bệnh,dtd,Đái tháo đường type 2,Phòng bệnh,"• Xét nghiệm đường huyết định kỳ nếu thừa cân
+• Giảm 5–7% cân nặng nếu thừa cân",Đối chiếu khuyến cáo tầm soát: USPSTF 2021 (35–70 tuổi thừa cân/béo phì) và ADA (mọi người từ 35 tuổi); người châu Á thừa cân theo ngưỡng BMI ≥ 23.,,,,,
+A17.0,A. Tóm tắt bệnh,mm,Rối loạn mỡ máu,Đối tượng,Người trưởng thành,,,,,,
+A17.1,A. Tóm tắt bệnh,mm,Rối loạn mỡ máu,Tóm tắt,"Cholesterol hoặc triglycerid trong máu bất thường, góp phần gây xơ vữa động mạch.",,,,,,
+A17.2,A. Tóm tắt bệnh,mm,Rối loạn mỡ máu,Dấu hiệu thường gặp,"• Hầu như không có triệu chứng, phát hiện qua xét nghiệm máu",,,,,,
+A17.3,A. Tóm tắt bệnh,mm,Rối loạn mỡ máu,Chăm sóc tại nhà,"• Giảm mỡ động vật, đồ chiên rán
+• Tăng rau, cá, các loại đậu
+• Dùng thuốc theo đơn nếu được chỉ định",,,,,,
+A17.4,A. Tóm tắt bệnh,mm,Rối loạn mỡ máu,Khi nào cần đi khám / cấp cứu,"• Đau ngực, khó thở khi gắng sức",,,,,,
+A17.5,A. Tóm tắt bệnh,mm,Rối loạn mỡ máu,Phòng bệnh,• Xét nghiệm mỡ máu định kỳ,,,,,,
+A18.0,A. Tóm tắt bệnh,hen,Hen phế quản,Đối tượng,Mọi lứa tuổi,,,,,,
+A18.1,A. Tóm tắt bệnh,hen,Hen phế quản,Tóm tắt,"Đường thở viêm mạn tính, co thắt khi gặp tác nhân như bụi, khói, thay đổi thời tiết.",,,,,,
+A18.2,A. Tóm tắt bệnh,hen,Hen phế quản,Dấu hiệu thường gặp,"• Khò khè, nặng ngực, khó thở từng cơn
+• Ho về đêm hoặc gần sáng",,,,,,
+A18.3,A. Tóm tắt bệnh,hen,Hen phế quản,Chăm sóc tại nhà,"• Dùng thuốc dự phòng (dạng hít) đều đặn theo đơn
+• Học cách dùng bình hít đúng kỹ thuật
+• Có kế hoạch xử trí cơn hen bằng văn bản",Đối chiếu GINA bản mới nhất (thay đổi về thuốc cắt cơn: ưu tiên ICS-formoterol thay vì chỉ dùng SABA).,,,,,
+A18.4,A. Tóm tắt bệnh,hen,Hen phế quản,Khi nào cần đi khám / cấp cứu,"• Khó thở nặng, nói không thành câu
+• Dùng thuốc cắt cơn không đỡ
+• Môi, đầu ngón tím",,,,,,
+A18.5,A. Tóm tắt bệnh,hen,Hen phế quản,Phòng bệnh,"• Tránh khói thuốc, bụi
+• Tiêm vắc xin cúm hằng năm",,,,,,
+A19.0,A. Tóm tắt bệnh,gout,Gút (Gout),Đối tượng,Nam giới trung niên,"Đối tượng ghi “Nam giới trung niên”: phụ nữ sau mãn kinh cũng hay gặp, cân nhắc ghi rộng hơn.",,,,,
+A19.1,A. Tóm tắt bệnh,gout,Gút (Gout),Tóm tắt,"Tinh thể acid uric lắng đọng ở khớp gây viêm, thường ở ngón chân cái.",,,,,,
+A19.2,A. Tóm tắt bệnh,gout,Gút (Gout),Dấu hiệu thường gặp,"• Sưng nóng đỏ đau dữ dội một khớp, hay khởi phát ban đêm",,,,,,
+A19.3,A. Tóm tắt bệnh,gout,Gút (Gout),Chăm sóc tại nhà,"• Hạn chế bia rượu, nội tạng, hải sản, nước ngọt có đường
+• Uống đủ nước
+• Dùng thuốc hạ acid uric lâu dài nếu bác sĩ chỉ định","Cân nhắc thêm: không tự ngưng thuốc hạ acid uric khi lên cơn cấp nếu đang dùng đều, trừ khi bác sĩ chỉ định khác.",,,,,
+A19.4,A. Tóm tắt bệnh,gout,Gút (Gout),Khi nào cần đi khám / cấp cứu,• Sưng đau khớp kèm sốt cao (cần loại trừ nhiễm trùng khớp),,,,,,
+A19.5,A. Tóm tắt bệnh,gout,Gút (Gout),Phòng bệnh,• Giữ cân nặng hợp lý,,,,,,
+B1.1,B. Phòng bệnh – lịch tầm soát,screen,Đo huyết áp,Người từ 18 tuổi,Ít nhất mỗi năm từ 40 tuổi hoặc có nguy cơ; 3–5 năm/lần nếu 18–39 tuổi và bình thường,Khuyến cáo theo USPSTF (Mỹ). Cân nhắc đối chiếu khuyến cáo của Bộ Y tế / hội chuyên ngành Việt Nam và ghi nguồn.,,,,,
+B1.2,B. Phòng bệnh – lịch tầm soát,screen,Đường huyết hoặc HbA1c,"Người 35–70 tuổi thừa cân, béo phì",Mỗi 3 năm nếu bình thường,Khuyến cáo theo USPSTF (Mỹ). Cân nhắc đối chiếu khuyến cáo của Bộ Y tế / hội chuyên ngành Việt Nam và ghi nguồn.,,,,,
+B1.3,B. Phòng bệnh – lịch tầm soát,screen,Mỡ máu,"Người trưởng thành, nhất là từ 40 tuổi","Theo chỉ định, thường 1–5 năm/lần",Khuyến cáo theo USPSTF (Mỹ). Cân nhắc đối chiếu khuyến cáo của Bộ Y tế / hội chuyên ngành Việt Nam và ghi nguồn.,,,,,
+B1.4,B. Phòng bệnh – lịch tầm soát,screen,Tầm soát ung thư cổ tử cung,Phụ nữ 21–65 tuổi,"Pap mỗi 3 năm, hoặc xét nghiệm HPV mỗi 5 năm từ 30 tuổi",Khuyến cáo theo USPSTF (Mỹ). Cân nhắc đối chiếu khuyến cáo của Bộ Y tế / hội chuyên ngành Việt Nam và ghi nguồn.,,,,,
+B1.5,B. Phòng bệnh – lịch tầm soát,screen,Chụp nhũ ảnh,Phụ nữ từ 40 tuổi,"1–2 năm/lần, trao đổi với bác sĩ",Khuyến cáo theo USPSTF (Mỹ). Cân nhắc đối chiếu khuyến cáo của Bộ Y tế / hội chuyên ngành Việt Nam và ghi nguồn.,,,,,
+B1.6,B. Phòng bệnh – lịch tầm soát,screen,Tầm soát ung thư đại trực tràng,Người 45–75 tuổi,Xét nghiệm máu ẩn trong phân mỗi năm hoặc nội soi 10 năm/lần,Khuyến cáo theo USPSTF (Mỹ). Cân nhắc đối chiếu khuyến cáo của Bộ Y tế / hội chuyên ngành Việt Nam và ghi nguồn.,,,,,
+B1.7,B. Phòng bệnh – lịch tầm soát,screen,"Khám mắt, răng",Mọi người,"Khám răng 6 tháng/lần; khám mắt định kỳ, nhất là người đái tháo đường",Khuyến cáo theo USPSTF (Mỹ). Cân nhắc đối chiếu khuyến cáo của Bộ Y tế / hội chuyên ngành Việt Nam và ghi nguồn.,,,,,
+B2.1,B. Phòng bệnh – nguyên tắc,prev,Tiêm chủng đầy đủ,,"Theo lịch tiêm chủng mở rộng cho trẻ. Người lớn: cúm hằng năm, viêm gan B, uốn ván; người cao tuổi thêm phế cầu.",,,,,,
+B2.2,B. Phòng bệnh – nguyên tắc,prev,Rửa tay đúng cách,,"Xà phòng và nước sạch ít nhất 20 giây, trước khi ăn, sau vệ sinh, sau khi chăm người ốm.",,,,,,
+B2.3,B. Phòng bệnh – nguyên tắc,prev,"Diệt muỗi, lăng quăng",,"Mỗi tuần thay nước, đậy kín dụng cụ chứa nước, bỏ vật đọng nước quanh nhà để phòng sốt xuất huyết.",,,,,,
+B2.4,B. Phòng bệnh – nguyên tắc,prev,"Ăn chín, uống sôi",,"Bảo quản thực phẩm riêng sống chín, dùng nước sạch để phòng bệnh đường tiêu hóa.",,,,,,
+B2.5,B. Phòng bệnh – nguyên tắc,prev,Không khói thuốc,,"Bỏ thuốc lá và giữ nhà không khói thuốc, nhất là khi có trẻ nhỏ, người hen.",,,,,,
+B2.6,B. Phòng bệnh – nguyên tắc,prev,Khám sức khỏe định kỳ,,"Phát hiện sớm tăng huyết áp, đái tháo đường, mỡ máu khi chưa có triệu chứng.",,,,,,
+C1.1,C. Sức khỏe theo tuổi,tre-nho,Trẻ nhỏ (0–5 tuổi),Trọng tâm chăm sóc,"• Tiêm chủng đúng lịch
+• Theo dõi cân nặng, chiều cao trên biểu đồ tăng trưởng
+• Bú mẹ hoàn toàn 6 tháng đầu, ăn dặm đúng cách
+• Phòng tai nạn: đuối nước, ngã, bỏng, hóc dị vật",,,,,,
+C1.2,C. Sức khỏe theo tuổi,tre-nho,Trẻ nhỏ (0–5 tuổi),Vấn đề cần lưu ý,"• Tiêu chảy, viêm phổi, tay chân miệng, sốt xuất huyết
+• Sốt cao co giật
+• Trẻ dưới 3 tháng sốt cần đi khám ngay",,,,,,
+C2.1,C. Sức khỏe theo tuổi,hoc-duong,Tuổi học đường (6–17 tuổi),Trọng tâm chăm sóc,"• Khám mắt phát hiện cận thị
+• Ăn sáng đầy đủ, hạn chế nước ngọt, đồ ăn nhanh
+• Vận động ít nhất 60 phút mỗi ngày
+• Giới hạn thời gian dùng màn hình giải trí",,,,,,
+C2.2,C. Sức khỏe theo tuổi,hoc-duong,Tuổi học đường (6–17 tuổi),Vấn đề cần lưu ý,"• Thừa cân, béo phì
+• Cong vẹo cột sống
+• Căng thẳng học tập, thay đổi tâm lý tuổi dậy thì",,,,,,
+C3.1,C. Sức khỏe theo tuổi,truong-thanh,Người trưởng thành (18–39 tuổi),Trọng tâm chăm sóc,"• Đo huyết áp định kỳ
+• Khám sức khỏe trước khi mang thai
+• Ngủ 7–9 giờ, quản lý căng thẳng
+• Tầm soát ung thư cổ tử cung cho phụ nữ từ 21 tuổi",,,,,,
+C3.2,C. Sức khỏe theo tuổi,truong-thanh,Người trưởng thành (18–39 tuổi),Vấn đề cần lưu ý,"• Thừa cân, ít vận động khi ngồi văn phòng
+• Rượu bia, thuốc lá
+• Đau dạ dày, đau đầu do căng thẳng",,,,,,
+C4.1,C. Sức khỏe theo tuổi,trung-nien,Trung niên (40–64 tuổi),Trọng tâm chăm sóc,"• Đo huyết áp mỗi năm
+• Xét nghiệm đường huyết, mỡ máu
+• Tầm soát ung thư vú, đại trực tràng theo tuổi
+• Giữ vòng eo trong giới hạn",,,,,,
+C4.2,C. Sức khỏe theo tuổi,trung-nien,Trung niên (40–64 tuổi),Vấn đề cần lưu ý,"• Tăng huyết áp, đái tháo đường, mỡ máu
+• Gút, thoái hóa khớp
+• Mãn kinh ở phụ nữ",,,,,,
+C5.1,C. Sức khỏe theo tuổi,cao-tuoi,Người cao tuổi (từ 65 tuổi),Trọng tâm chăm sóc,"• Tiêm vắc xin cúm, phế cầu
+• Phòng té ngã: nhà đủ sáng, có tay vịn, sàn khô
+• Rà soát toàn bộ thuốc đang dùng cùng bác sĩ
+• Giữ kết nối xã hội, vận động nhẹ hằng ngày",,,,,,
+C5.2,C. Sức khỏe theo tuổi,cao-tuoi,Người cao tuổi (từ 65 tuổi),Vấn đề cần lưu ý,"• Loãng xương, té ngã
+• Suy giảm trí nhớ
+• Dùng nhiều thuốc cùng lúc gây tương tác",,,,,,
+D1,D. Dinh dưỡng và lối sống,life,Vận động 150 phút/tuần,,"Đi bộ nhanh, đạp xe, bơi ở mức hơi thở nhanh nhưng vẫn nói được. Chia 30 phút × 5 ngày.",,,,,,
+D2,D. Dinh dưỡng và lối sống,life,Ăn nhạt,,"Dưới 5 g muối/ngày, khoảng một thìa cà phê, tính cả nước mắm, bột canh.",,,,,,
+D3,D. Dinh dưỡng và lối sống,life,Giảm đường,,"Hạn chế nước ngọt, trà sữa, bánh kẹo. Ưu tiên nước lọc.",,,,,,
+D4,D. Dinh dưỡng và lối sống,life,Ngủ đủ giấc,,Người lớn 7–9 giờ mỗi đêm. Tắt màn hình 30 phút trước khi ngủ.,,,,,,
+D5,D. Dinh dưỡng và lối sống,life,Hạn chế rượu bia,,"Càng ít càng tốt. Không uống khi lái xe, mang thai, dùng thuốc.",,,,,,
+D6,D. Dinh dưỡng và lối sống,life,Chăm sóc tinh thần,,"Dành thời gian cho gia đình, nói chuyện khi thấy căng thẳng kéo dài và tìm hỗ trợ chuyên môn khi cần.",,,,,,
+E1.1,E. Ngưỡng trong công cụ,bp,Đọc chỉ số huyết áp (mmHg),Tối ưu,< 120 và < 80,Phân loại theo ESC/ESH 2018 (Hội Tim mạch Việt Nam cũng dùng). Lưu ý: (1) công cụ được giới thiệu là đọc số đo TẠI NHÀ nhưng dùng ngưỡng phòng khám; ngưỡng tại nhà thấp hơn (thường ≥ 135/85). (2) ESC 2024 đã đổi cách phân loại. Người duyệt chọn chuẩn và cách diễn đạt.,,,,,
+E1.2,E. Ngưỡng trong công cụ,bp,Đọc chỉ số huyết áp (mmHg),Bình thường,120–129 và/hoặc 80–84,,,,,,
+E1.3,E. Ngưỡng trong công cụ,bp,Đọc chỉ số huyết áp (mmHg),Bình thường cao,130–139 và/hoặc 85–89,,,,,,
+E1.4,E. Ngưỡng trong công cụ,bp,Đọc chỉ số huyết áp (mmHg),Tăng huyết áp độ 1,140–159 và/hoặc 90–99,,,,,,
+E1.5,E. Ngưỡng trong công cụ,bp,Đọc chỉ số huyết áp (mmHg),Tăng huyết áp độ 2,160–179 và/hoặc 100–109,,,,,,
+E1.6,E. Ngưỡng trong công cụ,bp,Đọc chỉ số huyết áp (mmHg),Tăng huyết áp độ 3,≥ 180 và/hoặc ≥ 110,,,,,,
+E1.7,E. Ngưỡng trong công cụ,bp,Đọc chỉ số huyết áp (mmHg),Huyết áp thấp,"< 90 hoặc < 60: đi khám nếu kèm chóng mặt, ngất, mệt lả",,,,,,
+E2.1,E. Ngưỡng trong công cụ,bmi,BMI người châu Á (kg/m²),Phân loại,"< 18,5 thiếu cân; 18,5–22,9 bình thường; 23–24,9 thừa cân; ≥ 25 béo phì","Ngưỡng WHO khu vực Tây Thái Bình Dương (2000), thường dùng tại Việt Nam.",,,,,
+F01,F. Bài chuyên đề (duyệt toàn bài),barrett-thuc-quan-la-gi-nguy-co-ung-thu-theo-doi,Barrett thực quản: Khi nào trào ngược dạ dày trở nên đáng lo?,Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/barrett-thuc-quan-la-gi-nguy-co-ung-thu-theo-doi/
+3 tài liệu tham khảo · 3 câu hỏi · 2 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
+F02,F. Bài chuyên đề (duyệt toàn bài),benh-tri-khi-mang-thai-tri-ngoai-tac-mach,Bệnh trĩ khi mang thai và trĩ ngoại tắc mạch,Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/benh-tri-khi-mang-thai-tri-ngoai-tac-mach/
+3 tài liệu tham khảo · 3 câu hỏi · 1 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
+F03,F. Bài chuyên đề (duyệt toàn bài),benh-tri-la-gi-nguyen-nhan-trieu-chung-dieu-tri,"Bệnh trĩ là gì? Nguyên nhân, triệu chứng và cách điều trị",Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/benh-tri-la-gi-nguyen-nhan-trieu-chung-dieu-tri/
+3 tài liệu tham khảo · 3 câu hỏi · 2 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
+F04,F. Bài chuyên đề (duyệt toàn bài),dau-hieu-benh-tri-di-ngoai-ra-mau,Dấu hiệu bệnh trĩ – khi nào đi ngoài ra máu cần đi khám?,Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/dau-hieu-benh-tri-di-ngoai-ra-mau/
+3 tài liệu tham khảo · 3 câu hỏi · 1 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
+F05,F. Bài chuyên đề (duyệt toàn bài),dieu-tri-benh-tri-tai-nha-an-uong-sinh-hoat-thuoc,"Điều trị bệnh trĩ tại nhà: ăn uống, sinh hoạt và thuốc",Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/dieu-tri-benh-tri-tai-nha-an-uong-sinh-hoat-thuoc/
+3 tài liệu tham khảo · 3 câu hỏi · 2 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
+F06,F. Bài chuyên đề (duyệt toàn bài),gerd-khang-tri-uong-thuoc-trao-nguoc-khong-khoi,GERD kháng trị: Vì sao uống thuốc mãi không khỏi?,Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/gerd-khang-tri-uong-thuoc-trao-nguoc-khong-khoi/
+4 tài liệu tham khảo · 3 câu hỏi · 3 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
+F07,F. Bài chuyên đề (duyệt toàn bài),gerd-la-gi-trieu-chung-phan-biet-viem-loet-da-day,GERD là gì? Cách nhận biết và phân biệt với viêm loét dạ dày,Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/gerd-la-gi-trieu-chung-phan-biet-viem-loet-da-day/
+3 tài liệu tham khảo · 3 câu hỏi · 2 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
+F08,F. Bài chuyên đề (duyệt toàn bài),phan-biet-tri-noi-tri-ngoai-tri-hon-hop,"Phân biệt trĩ nội, trĩ ngoại và trĩ hỗn hợp",Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/phan-biet-tri-noi-tri-ngoai-tri-hon-hop/
+3 tài liệu tham khảo · 3 câu hỏi · 2 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
+F09,F. Bài chuyên đề (duyệt toàn bài),phan-do-tri-goligher-chan-doan-benh-tri,Phân độ trĩ Goligher và cách bác sĩ chẩn đoán,Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/phan-do-tri-goligher-chan-doan-benh-tri/
+3 tài liệu tham khảo · 3 câu hỏi · 1 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
+F10,F. Bài chuyên đề (duyệt toàn bài),phau-thuat-trao-nguoc-da-day-khi-nao-can,Phẫu thuật chống trào ngược trong GERD kháng trị,Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/phau-thuat-trao-nguoc-da-day-khi-nao-can/
+4 tài liệu tham khảo · 3 câu hỏi · 4 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
+F11,F. Bài chuyên đề (duyệt toàn bài),phuong-phap-dieu-tri-benh-tri-longo-laser-phau-thuat,"Điều trị bệnh trĩ: thủ thuật, Longo, laser và phẫu thuật",Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/phuong-phap-dieu-tri-benh-tri-longo-laser-phau-thuat/
+3 tài liệu tham khảo · 3 câu hỏi · 1 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
+F12,F. Bài chuyên đề (duyệt toàn bài),ro-hau-mon-mach-luon,"Rò hậu môn (mạch lươn): Dấu hiệu nhận biết, nguyên nhân và cách điều trị",Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/ro-hau-mon-mach-luon/
+3 tài liệu tham khảo · 5 câu hỏi · 6 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
+F13,F. Bài chuyên đề (duyệt toàn bài),thuoc-dieu-tri-trao-nguoc-da-day-cach-dung-ppi,Các nhóm thuốc điều trị GERD và cách sử dụng an toàn,Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/thuoc-dieu-tri-trao-nguoc-da-day-cach-dung-ppi/
+3 tài liệu tham khảo · 3 câu hỏi · 2 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
+F14,F. Bài chuyên đề (duyệt toàn bài),trao-nguoc-da-day-nen-an-gi-kieng-gi,Chế độ ăn cho người bị trào ngược dạ dày – thực quản,Toàn bài,"https://bacsi115.com/kien-thuc-tieu-hoa/trao-nguoc-da-day-nen-an-gi-kieng-gi/
+3 tài liệu tham khảo · 3 câu hỏi · 2 hình","Duyệt nội dung, hình minh họa và tài liệu tham khảo. Khi đồng ý, ghi Ngày duyệt: trang sẽ hiển thị “Đã duyệt chuyên môn” kèm ngày này.",,,,,
