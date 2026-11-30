@@ -30,14 +30,17 @@ def zip_dir(src, name, arc_root):
     print(f"{name}: {out.stat().st_size // 1024} KB")
 
 
-zip_dir(WP / "themes/familydoctor", "familydoctor-theme.zip", "familydoctor")
-zip_dir(WP / "plugins/family-doctor-core", "family-doctor-core.zip", "family-doctor-core")
-
-out = DIST / "assets-img.zip"
-with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+# 1) gói hình: ghi vào dist và nhúng vào plugin (để plugin tự giải nén được bằng một nút)
+img_zip = DIST / "assets-img.zip"
+with zipfile.ZipFile(img_zip, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
     for f in sorted((ROOT / "assets/img").rglob("*")):
         if f.is_file() and f.name not in SKIP:
             z.write(f, f"assets/img/{f.relative_to(ROOT / 'assets/img').as_posix()}")
-    for extra in ("assets/ung-ho-qr.png",):
-        z.write(ROOT / extra, extra)
-print(f"assets-img.zip: {out.stat().st_size // 1024} KB")
+    z.write(ROOT / "assets/ung-ho-qr.png", "assets/ung-ho-qr.png")
+print(f"assets-img.zip: {img_zip.stat().st_size // 1024} KB")
+embedded = WP / "plugins/family-doctor-core/import/assets-img.zip"
+embedded.write_bytes(img_zip.read_bytes())
+
+# 2) theme và plugin
+zip_dir(WP / "themes/familydoctor", "familydoctor-theme.zip", "familydoctor")
+zip_dir(WP / "plugins/family-doctor-core", "family-doctor-core.zip", "family-doctor-core")

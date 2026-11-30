@@ -26,6 +26,30 @@ function fdc_importer_data() {
 	return is_array( $data ) ? $data : array();
 }
 
+/** Hình minh họa đã nằm trên máy chủ chưa? */
+function fdc_images_installed() {
+	return file_exists( ABSPATH . 'assets/img/ro-hau-mon/ro-giai-phau-duong-ro.svg' ) && file_exists( ABSPATH . 'assets/ung-ho-qr.png' );
+}
+
+/**
+ * Giải nén hình minh họa (đi kèm plugin) vào thư mục gốc của website: tạo /assets/img/... như website cũ.
+ *
+ * @param string $dest Thư mục đích (mặc định: thư mục gốc WordPress).
+ * @return true|WP_Error
+ */
+function fdc_install_images( $dest = '' ) {
+	require_once ABSPATH . 'wp-admin/includes/file.php';
+	$zip  = FDC_DIR . 'import/assets-img.zip';
+	$dest = $dest ? trailingslashit( $dest ) : trailingslashit( ABSPATH );
+	if ( ! is_readable( $zip ) ) {
+		return new WP_Error( 'fdc_nozip', 'Không tìm thấy tệp hình trong plugin.' );
+	}
+	if ( ! WP_Filesystem() ) {
+		return new WP_Error( 'fdc_fs', 'WordPress chưa có quyền ghi tệp trên máy chủ.' );
+	}
+	return unzip_file( $zip, $dest );
+}
+
 function fdc_importer_pages() {
 	$file = FDC_DIR . 'import/pages.json';
 	$data = is_readable( $file ) ? json_decode( (string) file_get_contents( $file ), true ) : array(); // phpcs:ignore WordPress.WP.AlternativeFunctions
@@ -73,6 +97,11 @@ function fdc_importer_page() {
 	$data    = fdc_importer_data();
 	$hidden  = ! get_option( 'blog_public' );
 	$results = null;
+	$img_msg = '';
+	if ( isset( $_POST['fdc_images_nonce'] ) && wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['fdc_images_nonce'] ) ), 'fdc_images' ) ) {
+		$r       = fdc_install_images();
+		$img_msg = is_wp_error( $r ) ? '<div class="notice notice-error"><p><b>Chưa cài được hình:</b> ' . esc_html( $r->get_error_message() ) . '</p></div>' : '<div class="notice notice-success"><p><b>Đã cài hình minh họa.</b></p></div>';
+	}
 	if ( isset( $_POST['fdc_import_nonce'] ) && wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['fdc_import_nonce'] ) ), 'fdc_import' ) ) {
 		$publish = $hidden && ! empty( $_POST['fdc_publish'] );
 		$results = fdc_run_import( $data, $publish );
@@ -85,8 +114,18 @@ function fdc_importer_page() {
 			<li>Bài được nhập thành <b>bản nháp</b>. Bạn đọc, duyệt rồi mới bấm Đăng.</li>
 			<li>Bài đã tồn tại (cùng slug) sẽ được bỏ qua, không bị ghi đè.</li>
 			<li>Bài sẽ thuộc tên tài khoản <b>đang đăng nhập</b> (<?php echo esc_html( wp_get_current_user()->display_name ); ?>). Hãy chắc rằng “Tên hiển thị” của bạn là tên tác giả mong muốn (Người dùng → Hồ sơ).</li>
-			<li>Hình minh họa nằm ở <code>/assets/img/</code>. Cần tải thư mục này lên cùng thư mục gốc của website (xem hướng dẫn).</li>
+			<li>Hình minh họa nằm ở <code>/assets/img/</code>. Dùng nút “Cài hình minh họa” ở Bước 1 bên dưới.</li>
 		</ul>
+		<?php echo wp_kses_post( $img_msg ); ?>
+		<h2>Bước 1. Hình minh họa</h2>
+		<?php if ( fdc_images_installed() ) : ?>
+			<p>✅ Hình minh họa đã có trên máy chủ.</p>
+		<?php else : ?>
+			<p>Hình minh họa chưa có trên máy chủ. Bấm nút bên dưới, plugin sẽ tự giải nén vào thư mục <code>/assets/</code> của website.</p>
+		<?php endif; ?>
+		<form method="post"><?php wp_nonce_field( 'fdc_images', 'fdc_images_nonce' ); ?>
+			<?php submit_button( fdc_images_installed() ? 'Cài lại hình minh họa' : 'Cài hình minh họa', 'secondary', 'submit_img', false ); ?></form>
+		<h2 style="margin-top:28px">Bước 2. Nhập bài</h2>
 		<?php if ( $results ) : ?>
 			<div class="notice notice-success"><p><b>Đã xử lý.</b> Tạo mới: <?php echo esc_html( $results['created'] ); ?> · Bỏ qua (đã có): <?php echo esc_html( $results['skipped'] ); ?></p></div>
 			<table class="widefat striped" style="max-width:900px"><thead><tr><th>Bài</th><th>Kết quả</th></tr></thead><tbody>

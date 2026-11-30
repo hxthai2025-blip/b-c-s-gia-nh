@@ -8,7 +8,7 @@ Làm theo đúng thứ tự. Mỗi bước mất vài phút. Bạn **không cầ
 |---|---|
 | `family-doctor-core.zip` | Plugin: mô hình nội dung, thông tin duyệt chuyên môn, dữ liệu có cấu trúc, công cụ nhập bài |
 | `familydoctor-theme.zip` | Giao diện màu xanh navy |
-| `assets-img.zip` | Hình minh họa của các bài (thư mục `/assets/img/`) và mã QR ủng hộ |
+| `assets-img.zip` | Hình minh họa của các bài (thư mục `/assets/img/`) và mã QR ủng hộ. **Đã nằm sẵn trong plugin**, chỉ cần dùng khi cài thủ công |
 
 ## Bước 1. Cài plugin
 
@@ -28,14 +28,16 @@ Khi kích hoạt, plugin tự làm các việc sau (an toàn, không xóa nội 
 1. **Giao diện → Thêm mới → Tải giao diện lên** → chọn `familydoctor-theme.zip` → **Cài đặt**.
 2. Bấm **Kích hoạt**.
 
-## Bước 3. Tải hình minh họa
+## Bước 3. Cài hình minh họa
 
-Các bài dùng hình ở địa chỉ `/assets/img/...` (giống website cũ), nên cần đặt thư mục này vào thư mục gốc của bản thử.
+Các bài dùng hình ở địa chỉ `/assets/img/...` (giống website cũ). **Cách dễ nhất, không cần OnePanel:**
 
-1. Vào **OnePanel → Quản lý tệp** (File Manager).
-2. Mở thư mục gốc của `staging.bacsi115.com` (thư mục có `wp-config.php` và `wp-content`).
-3. Bấm **Tải lên**, chọn `assets-img.zip`. Sau đó chọn tệp vừa tải và bấm **Giải nén** (Extract) ngay tại thư mục đó.
+1. **Công cụ → Nhập bài Family Doctor**.
+2. Ở **Bước 1. Hình minh họa**, bấm **Cài hình minh họa**. Plugin tự giải nén hình vào thư mục gốc của website.
+3. Thấy dòng “✅ Hình minh họa đã có trên máy chủ” là xong.
 4. Kiểm tra: mở `https://staging.bacsi115.com/assets/img/ro-hau-mon/ro-giai-phau-duong-ro.svg`. Thấy hình là đúng.
+
+*Cách dự phòng:* nếu nút báo lỗi quyền ghi, dùng OnePanel → Quản lý tệp, tải `assets-img.zip` vào thư mục gốc của staging rồi bấm Giải nén.
 
 ## Bước 4. Điền hồ sơ của bạn
 
