@@ -2,6 +2,12 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 02/12/2026 – Bản thử WordPress đã chạy, tài liệu ra mắt (chưa đưa lên web)
+- Chủ dự án cài theme và plugin lên `staging.bacsi115.com`; nhập 14 bài và 4 trang; 19/19 địa chỉ cũ trả 200 trên bản thử (kiểm tra từ bên ngoài, có giãn cách yêu cầu).
+- Plugin: thêm nút “Cài hình minh họa” (tự giải nén, không cần OnePanel).
+- Thêm `_project/HUONG_DAN_RA_MAT.md`: điều kiện trước ra mắt, cấu hình Rank Math, đổi DNS, SSL, Search Console, quay lui.
+- Ghi nhận: lỗi 403/404/504 tạm thời trên bản thử (không có lỗi PHP trong nhật ký lỗi); chưa xác định nguyên nhân chắc chắn.
+
 ## 29/11/2026 – Tuần 2: theme và plugin WordPress (chưa đưa lên web)
 - Thêm `_wordpress/plugins/family-doctor-core` (plugin) và `_wordpress/themes/familydoctor` (theme).
 - Thêm `_tools/export_wp_content.py` xuất 14 bài và 4 trang sang JSON để nhập (nội dung, ngày, SEO, tóm tắt, FAQ, tài liệu giữ nguyên).

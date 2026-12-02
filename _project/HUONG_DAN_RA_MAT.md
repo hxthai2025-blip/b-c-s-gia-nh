@@ -1,0 +1,115 @@
+# Hướng dẫn ra mắt WordPress – bacsi115.com
+
+**Trạng thái:** bản nháp để chủ dự án duyệt. **Chưa thực hiện bước nào trong tài liệu này.** Website thật vẫn chạy trên GitHub Pages.
+
+Nguyên tắc: không đổi DNS cho đến khi tất cả mục ở **Phần 1** được đánh dấu xong. Một số bước phụ thuộc cách OnePanel của iNET hoạt động (mình chưa thấy giao diện đầy đủ), nên được ghi rõ là **cần xác nhận với iNET**.
+
+## Phần 1. Điều kiện trước ngày ra mắt
+
+| # | Việc | Ai làm | Xong |
+|---|---|---|---|
+| 1 | Bản thử `staging.bacsi115.com` được chủ dự án duyệt (giao diện, 14 bài, trang ủng hộ) | Chủ dự án | ☑ (30/11 báo “ổn”) |
+| 2 | Sao lưu tự động: bật **Công việc Sao lưu** trong OnePanel, chạy hằng ngày, giữ tối thiểu 7 bản | Chủ dự án | ☐ |
+| 3 | **Thử khôi phục** một bản sao lưu trên staging (OnePanel → Backup & Restore). Ghi lại thời gian khôi phục | Chủ dự án | ☐ |
+| 4 | Xác nhận vị trí máy chủ với iNET (câu trả lời trong chat bị cắt ở mục này) | Chủ dự án | ☐ |
+| 5 | Bật 2FA: tài khoản WordPress, OnePanel, GitHub | Chủ dự án | ☐ |
+| 6 | Cài Rank Math, giữ tiêu đề/mô tả SEO của 14 bài, kiểm tra sơ đồ trang | Chủ dự án + Claude | ☐ |
+| 7 | Mã GA4 (`G-…`) nhập vào Cài đặt → Family Doctor | Chủ dự án | ☐ |
+| 8 | Duyệt nội dung 14 bài (ghi ngày duyệt cho bài đã đồng ý) và phiếu duyệt y khoa | Chủ dự án | ☐ |
+| 9 | Cập nhật **Chính sách bảo mật** nêu việc dùng Google Analytics 4 (trước khi bật GA4 trên site công khai) | Chủ dự án + Claude | ☐ |
+| 10 | Duyệt nội dung các trang Giới thiệu, Đội ngũ chuyên môn, Quy trình biên tập, Chính sách kiểm duyệt y khoa, Liên hệ, Sử dụng nội dung (hiện là bản nháp khung). Chưa duyệt thì **để nháp**; footer vẫn có liên kết tới các trang này nên cần xử lý trước ra mắt (đăng hoặc gỡ liên kết) | Chủ dự án | ☐ |
+| 11 | Logo, favicon, ảnh chia sẻ màu navy được duyệt | Chủ dự án | ☐ |
+| 12 | Dọn dẹp: xóa `readme.html`, `assets-img.zip` ở thư mục gốc | Chủ dự án | ☐ |
+| 13 | Ghi lại bản sao lưu cuối của **website GitHub Pages** (tag `pre-v2-2026-11-28` đã có hướng dẫn; tạo tag trước ngày ra mắt) | Claude | ☐ |
+
+## Phần 2. Cài và cấu hình Rank Math
+
+1. **Plugins → Add Plugin**, tìm **Rank Math SEO**, bấm **Install Now** rồi **Activate**.
+2. Trình hướng dẫn (Setup Wizard): chọn chế độ **Easy** hoặc **Advanced** đều được.
+   - Nếu hỏi **kết nối tài khoản Rank Math**, bấm **Skip now** (không bắt buộc).
+   - **Loại website:** Blog hoặc Personal Blog.
+   - **Import dữ liệu từ plugin khác:** bỏ qua (chưa có).
+3. Mục **Modules** (Rank Math SEO → Dashboard): để **bật** `Sitemap`, `Redirections`, `404 Monitor`, `Schema`. **Tắt** `Analytics`, `Local SEO`, `WooCommerce`, `bbPress`, `AMP` và các module không dùng.
+4. **Rank Math SEO → Sitemap Settings:** bật sitemap cho **Bài viết** và **Trang**; **tắt** sitemap cho Thẻ (Tags) và Media.
+5. **Rank Math SEO → General Settings → Links:** **KHÔNG bật** “Strip Category Base”. Plugin Family Doctor Core đã xử lý việc này.
+6. **Rank Math SEO → Titles & Meta → Posts:** loại Schema mặc định để **None** (website tự xuất MedicalWebPage và FAQPage; xuất thêm Article sẽ bị trùng).
+7. Báo Claude Code “đã cài Rank Math”. Mình sẽ kiểm tra từ bên ngoài:
+   - tiêu đề và mô tả của 14 bài còn nguyên,
+   - chỉ có một khai báo bài viết cho mỗi trang,
+   - bản thử vẫn `noindex`.
+
+## Phần 3. Ngày ra mắt (ước tính 1–2 giờ; chọn khung giờ ít người đọc)
+
+> **Cần xác nhận với iNET trước:** cách gắn tên miền `bacsi115.com` vào gói hosting hiện có và cách cấp SSL cho tên miền này. Câu hỏi gợi ý ở cuối tài liệu.
+
+### 3.1. Một ngày trước
+1. Ở iNET, vào quản lý DNS của `bacsi115.com`. **Hạ TTL** của các bản ghi `@` và `www` xuống **300 giây** (5 phút). Việc này giúp đổi và quay lui nhanh.
+2. Chụp màn hình toàn bộ bản ghi DNS hiện tại (lưu để khôi phục).
+3. Gắn tag Git `pre-wordpress-launch` trên nhánh `main` của repo.
+4. Sao lưu thủ công bản WordPress (OnePanel → Backup & Restore).
+
+### 3.2. Gắn tên miền chính vào hosting
+Cách làm tùy OnePanel; ba hướng thường gặp (hỏi iNET hướng nào phù hợp):
+- **A (đơn giản nhất):** đổi tên miền của site WordPress từ `staging.bacsi115.com` sang `bacsi115.com` bằng chức năng của OnePanel.
+- **B:** thêm `bacsi115.com` làm tên miền mới trỏ cùng thư mục gốc với staging, rồi đặt `WP_HOME` và `WP_SITEURL` thành `https://bacsi115.com` trong `wp-config.php`.
+- **C:** dùng chức năng nhân bản (clone) site nếu OnePanel có.
+
+Sau khi gắn, đặt **Cài đặt → Tổng quan** (WordPress Address và Site Address) thành `https://bacsi115.com`. Nội dung bài dùng đường dẫn tương đối (`/assets/…`, `/kien-thuc-tieu-hoa/…`) nên không cần thay thế hàng loạt.
+
+### 3.3. Đổi DNS
+1. Tại iNET, sửa các bản ghi của `bacsi115.com`:
+   - Bốn bản ghi **A** của `@` đang trỏ `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (GitHub Pages) → **xóa hoặc thay** bằng **một bản ghi A** trỏ tới **IP hosting** của iNET (cùng IP bản ghi `staging` đang dùng).
+   - Bản ghi `www` (CNAME tới `hxthai2025-blip.github.io`) → đổi thành **CNAME tới `bacsi115.com`** hoặc bản ghi A tới IP hosting.
+2. Giữ nguyên bản ghi `staging` (hoặc xóa sau khi ổn định).
+3. Chờ 5–15 phút. Kiểm tra bằng `https://bacsi115.com` trên điện thoại (mạng 4G để tránh bộ nhớ đệm DNS của Wi-Fi).
+
+### 3.4. SSL cho tên miền chính
+Chứng chỉ SSL thường chỉ cấp được **sau khi DNS đã trỏ về hosting**. Có thể có vài phút `https://bacsi115.com` báo “không an toàn”. Trong OnePanel, mục SSL của `bacsi115.com`, bấm cấp chứng chỉ miễn phí. Sau đó bật chuyển hướng **HTTP → HTTPS** và kiểm tra `http://bacsi115.com` tự chuyển sang `https`.
+
+### 3.5. Mở cho Google lập chỉ mục (làm sau cùng, khi mọi thứ đã ổn)
+1. WordPress → **Cài đặt → Đọc**: **bỏ tích** “Ngăn công cụ tìm kiếm lập chỉ mục trang web này”.
+2. Rank Math: kiểm tra bài và trang không còn `noindex` (mở một bài, xem mã nguồn, tìm `robots`).
+3. Kiểm tra `https://bacsi115.com/robots.txt` có dòng `Sitemap:` và không chặn `/`.
+
+### 3.6. Kiểm tra sau ra mắt (bắt buộc)
+Mở và kiểm tra:
+- [ ] `https://bacsi115.com/`
+- [ ] 14 bài ở `/kien-thuc-tieu-hoa/<tên-bài>/` (đúng địa chỉ cũ, không 404)
+- [ ] `/kien-thuc-tieu-hoa/`, `/chinh-sach-bien-tap/`, `/chinh-sach-bao-mat/`, `/mien-tru-trach-nhiem/`
+- [ ] `/ung-ho/` còn `noindex`
+- [ ] `https://www.bacsi115.com/` chuyển về `https://bacsi115.com/`
+- [ ] `http://…` chuyển sang `https://…`
+- [ ] Hình ảnh hiện đủ, mã QR đúng
+- [ ] Ô tìm kiếm, công cụ BMI và huyết áp chạy
+- [ ] GA4: mở Realtime, thấy một lượt truy cập của bạn
+- [ ] Gửi Claude Code “đã ra mắt” để mình kiểm tra tự động 19 địa chỉ, canonical, `robots`, sơ đồ trang
+
+### 3.7. Search Console (sau khi ra mắt)
+1. Thuộc tính **Tên miền** `bacsi115.com` (xác minh bằng bản ghi TXT tại iNET, giữ nguyên khi đổi hosting).
+2. **Sitemaps:** gửi `https://bacsi115.com/sitemap_index.xml` (Rank Math). Xóa sitemap cũ `sitemap.xml` nếu Search Console báo lỗi (Rank Math có thể chuyển hướng `/sitemap.xml`; kiểm tra, nếu không thì thêm chuyển hướng 301 `sitemap.xml` → `sitemap_index.xml` trong Rank Math → Redirections).
+3. **Kiểm tra URL** trang chủ và 3 bài quan trọng, bấm **Yêu cầu lập chỉ mục**.
+4. Theo dõi báo cáo **Trang (Pages)** trong 2–4 tuần. Số trang bị loại phải là 0 với 19 địa chỉ cũ.
+
+### 3.8. Dọn GitHub Pages (sau khi ổn định ít nhất 7 ngày)
+1. **Không xóa** repo hay nhánh `main`. Chỉ gỡ tên miền riêng khỏi GitHub Pages (Settings → Pages → Custom domain) để tránh GitHub tranh chấp tên miền.
+2. Xóa tệp `CNAME` khỏi nhánh chính **chỉ khi** đã gỡ tên miền ở bước trên.
+3. Giữ repo làm bản lưu mã và lịch sử.
+
+## Phần 4. Quay lui (nếu có sự cố nghiêm trọng)
+
+**Dấu hiệu cần quay lui:** trang chủ hoặc các bài chính lỗi 5xx/404 kéo dài hơn 15 phút mà chưa sửa được, hoặc mất nội dung.
+
+1. Tại iNET, **khôi phục bản ghi DNS** theo ảnh chụp ở bước 3.1: bốn bản ghi A về `185.199.108.153` … `185.199.111.153`; `www` CNAME về `hxthai2025-blip.github.io`.
+2. Chờ 5–15 phút (TTL đã hạ). Website cũ trên GitHub Pages vẫn nguyên vẹn.
+3. Nếu `https` báo lỗi: trong GitHub → Settings → Pages, kiểm tra tên miền riêng là `bacsi115.com` và bật **Enforce HTTPS**. Chứng chỉ có thể cần vài phút để cấp lại.
+4. Báo Claude Code để cùng tìm nguyên nhân trước khi thử lại.
+
+Không đổi DNS cho tên miền khi chưa có bản sao lưu DNS và bản sao lưu hosting.
+
+## Phần 5. Câu hỏi nên hỏi iNET (gửi nguyên văn)
+
+> 1. Máy chủ hosting của tôi đặt ở đâu (Việt Nam hay nước ngoài)?
+> 2. Tôi đang chạy WordPress ở tên miền phụ `staging.bacsi115.com`. Cách nào đưa site này sang tên miền chính `bacsi115.com` (đổi tên miền của site, thêm tên miền mới trỏ cùng thư mục, hay nhân bản site)?
+> 3. SSL miễn phí cho `bacsi115.com` có cấp được ngay sau khi tôi đổi DNS không, mất khoảng bao lâu?
+> 4. Gói của tôi có giới hạn số yêu cầu mỗi phút hoặc tường lửa nào tự chặn khi có nhiều yêu cầu liên tiếp (tôi từng gặp lỗi 403, 404, 504 tạm thời) không? Có thể thêm danh sách cho phép không?
+> 5. Sao lưu: tôi đã đặt Công việc Sao lưu hằng ngày, giữ 7–14 bản. Bản sao lưu nằm ngay trên hosting hay ở nơi khác? Nếu máy chủ hỏng thì bản sao lưu còn không?

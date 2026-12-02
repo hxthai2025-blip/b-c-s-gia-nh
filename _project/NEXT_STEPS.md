@@ -2,6 +2,12 @@
 
 **Cập nhật:** 29/11/2026
 
+## 0. Cập nhật 02/12/2026
+- Bản thử đã duyệt giao diện (“ổn”). Hồ sơ tác giả đúng: BS. Thái Hoàng, Khoa Ngoại tổng hợp, Bệnh viện Nhân dân 115.
+- iNET trả lời qua chat: **không có số ngày backup mặc định**, bạn tự đặt ở **Công việc Sao lưu** (bật Trạng thái, Biểu thức cron, Số lần lưu trữ tối đa); khôi phục được trong **Backup & Restore** (ghi đè dữ liệu hiện tại). **Vị trí máy chủ: câu trả lời bị cắt, cần hỏi lại.**
+- Việc kế tiếp và danh sách kiểm tra ra mắt: xem `HUONG_DAN_RA_MAT.md`.
+- GA4: chưa làm được; không chặn việc bản thử, nhưng cần trước ngày ra mắt (và nên có sớm để lấy số liệu nền).
+
 ## A. Chủ dự án cần làm (đang chặn tiến độ)
 
 0. [ ] **Cài theme và plugin lên staging** theo `_wordpress/HUONG_DAN_CAI_DAT.md` (7 bước, các tệp .zip nằm trong `_wordpress/dist/`), rồi báo kết quả và gửi ảnh chụp nếu có chỗ khác bản phác thảo.
