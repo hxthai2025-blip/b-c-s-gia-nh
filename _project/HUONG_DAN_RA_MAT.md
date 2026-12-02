@@ -18,7 +18,7 @@ Nguyên tắc: không đổi DNS cho đến khi tất cả mục ở **Phần 1*
 | 8 | Duyệt nội dung 14 bài (ghi ngày duyệt cho bài đã đồng ý) và phiếu duyệt y khoa | Chủ dự án | ☐ |
 | 9 | Cập nhật **Chính sách bảo mật** nêu việc dùng Google Analytics 4 (trước khi bật GA4 trên site công khai) | Chủ dự án + Claude | ☐ |
 | 10 | Duyệt nội dung các trang Giới thiệu, Đội ngũ chuyên môn, Quy trình biên tập, Chính sách kiểm duyệt y khoa, Liên hệ, Sử dụng nội dung (hiện là bản nháp khung). Chưa duyệt thì **để nháp**; footer vẫn có liên kết tới các trang này nên cần xử lý trước ra mắt (đăng hoặc gỡ liên kết) | Chủ dự án | ☐ |
-| 11 | Logo, favicon, ảnh chia sẻ màu navy được duyệt | Chủ dự án | ☐ |
+| 11 | Logo, favicon, ảnh chia sẻ màu navy: **đã chọn phương án B (02/12)**; còn phải đưa lên bản thử, đặt logo và ảnh chia sẻ mặc định trong Rank Math, và kiểm tra bằng công cụ xem trước chia sẻ | Chủ dự án + Claude | ☐ |
 | 11b | **Kiểm tra thẻ canonical** khi site công khai (trên bản thử noindex chưa thấy canonical; địa chỉ chuẩn là điều kiện bắt buộc của nghiệm thu) | Claude | ☐ |
 | 12 | Dọn dẹp: xóa `readme.html`, `assets-img.zip` ở thư mục gốc | Chủ dự án | ☐ |
 | 13 | Ghi lại bản sao lưu cuối của **website GitHub Pages** (tag `pre-v2-2026-11-28` đã có hướng dẫn; tạo tag trước ngày ra mắt) | Claude | ☐ |

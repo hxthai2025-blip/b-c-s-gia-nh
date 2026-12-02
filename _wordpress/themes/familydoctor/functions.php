@@ -55,6 +55,8 @@ function fd_head_extras() {
 	$uri = get_template_directory_uri();
 	echo '<meta name="theme-color" content="#123D68">' . "\n";
 	echo '<link rel="icon" type="image/svg+xml" href="' . esc_url( $uri . '/assets/favicon.svg' ) . '">' . "\n";
+	echo '<link rel="icon" type="image/png" sizes="32x32" href="' . esc_url( $uri . '/assets/favicon-32.png' ) . '">' . "\n";
+	echo '<link rel="apple-touch-icon" href="' . esc_url( $uri . '/assets/apple-touch-icon.png' ) . '">' . "\n";
 	foreach ( array( 'be-vietnam-pro-400-vietnamese.woff2', 'be-vietnam-pro-400-latin.woff2' ) as $f ) {
 		echo '<link rel="preload" href="' . esc_url( $uri . '/assets/fonts/' . $f ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
 	}
@@ -209,3 +211,13 @@ add_filter( 'excerpt_more', '__return_empty_string' );
 add_filter( 'excerpt_length', static function () {
 	return 30;
 } );
+
+/* ───────────── Ảnh chia sẻ mặc định (Zalo, Facebook) khi bài không có ảnh đại diện dùng được ─────────────
+ * Rank Math: hai bộ lọc dưới đây đặt ảnh mặc định nếu chưa có ảnh. Nếu ảnh chia sẻ không hiện, đặt ảnh mặc định
+ * thủ công trong Rank Math → Titles & Meta → Global Meta → OpenGraph Thumbnail.
+ */
+function fd_default_og_image( $image = '' ) {
+	return $image ? $image : get_template_directory_uri() . '/assets/og-default.png';
+}
+add_filter( 'rank_math/opengraph/facebook/image', 'fd_default_og_image', 20 );
+add_filter( 'rank_math/opengraph/twitter/image', 'fd_default_og_image', 20 );

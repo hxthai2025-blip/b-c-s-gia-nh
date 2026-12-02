@@ -2,7 +2,7 @@
 <footer class="site-footer"><div class="wrap">
 	<div class="foot-cols">
 		<div>
-			<h2>Family Doctor</h2>
+			<a class="foot-logo" href="<?php echo esc_url( home_url( '/' ) ); ?>"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/logo-reversed.svg' ); ?>" width="40" height="40" alt=""><span>Family Doctor</span></a>
 			<p>Hiểu đúng bệnh. Chăm sóc đúng cách.</p>
 			<p style="margin-top:8px">Kiến thức sức khỏe tiếng Việt cho gia đình. Thông tin giáo dục sức khỏe, không thay thế khám bệnh.</p>
 			<p style="margin-top:8px">Zalo: <a href="<?php echo esc_url( fd_zalo_url() ); ?>" rel="noopener"><?php echo esc_html( fd_zalo_display() ); ?></a></p>

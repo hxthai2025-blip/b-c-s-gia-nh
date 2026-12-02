@@ -2,6 +2,11 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 02/12/2026 (đêm) – Nhận diện thương hiệu phương án B (nhà + chữ thập)
+- Chủ dự án chọn phương án B, kèm tên “Family Doctor”.
+- Thêm `_wordpress/brand/`: logo, logo bản chữ trắng, favicon (nét dày cho cỡ 16 px), biểu tượng iOS 180 px, `logo-512.png` (cho Rank Math), `og-default.png` 1200×630.
+- Theme: logo ở đầu trang và chân trang, favicon SVG + PNG 32, apple-touch-icon, ảnh chia sẻ mặc định (bộ lọc Rank Math; cần kiểm chứng trên bản thử).
+
 ## 02/12/2026 (tối) – Soạn nháp 6 trang giới thiệu/chính sách và cập nhật Chính sách bảo mật
 - Thêm `_tools/wp_new_pages.py` (nội dung), nối vào `export_wp_content.py` và công cụ nhập của plugin (trang mới luôn là bản nháp; Chính sách bảo mật được cập nhật có mục Google Analytics 4).
 - Thêm `_project/NOI_DUNG_TRANG_DE_DUYET.md` để chủ website đọc và quyết định 6 điểm.

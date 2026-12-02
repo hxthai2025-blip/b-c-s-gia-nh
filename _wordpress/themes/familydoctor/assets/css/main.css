@@ -289,3 +289,7 @@ aside.side{display:grid;gap:16px}
 .acct .v{font-weight:700;color:var(--navy)}
 .copy{margin-left:auto;border:1px solid var(--border);background:#fff;color:var(--navy);border-radius:var(--r-sm);padding:6px 12px;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer}
 .copy:hover{background:var(--bg-soft)}
+
+.foot-logo{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:1.15rem;margin-bottom:8px}
+.foot-logo:hover{color:#fff}
+.foot-logo img{display:block;width:40px;height:40px}
