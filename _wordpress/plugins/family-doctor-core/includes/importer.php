@@ -60,14 +60,20 @@ function fdc_importer_pages() {
 function fdc_run_import_pages( $pages, $publish ) {
 	$rows = array();
 	foreach ( $pages as $pg ) {
-		$existing = get_page_by_path( $pg['slug'], OBJECT, 'page' );
-		if ( $existing && false === strpos( $existing->post_content, '[Bản nháp: chủ website' ) && '' !== trim( $existing->post_content ) ) {
+		$existing   = get_page_by_path( $pg['slug'], OBJECT, 'page' );
+		$is_skel    = $existing && false !== strpos( $existing->post_content, '[Bản nháp: chủ website' );
+		$is_empty   = $existing && '' === trim( $existing->post_content );
+		$replace_if = $pg['replace_if_missing'] ?? '';
+		$needs_upd  = $existing && $replace_if && false === strpos( $existing->post_content, $replace_if );
+		if ( $existing && ! $is_skel && ! $is_empty && ! $needs_upd ) {
 			$rows[] = array( 'Trang: ' . $pg['title'], 'Đã có nội dung, bỏ qua' );
 			continue;
 		}
+		// Trang soạn sẵn để chủ website duyệt luôn là bản nháp; trang cập nhật giữ trạng thái hiện có.
+		$status = ! empty( $pg['draft_only'] ) ? 'draft' : ( $existing && 'publish' === $existing->post_status ? 'publish' : ( $publish ? 'publish' : 'draft' ) );
 		$args = array(
 			'post_type'    => 'page',
-			'post_status'  => $publish ? 'publish' : 'draft',
+			'post_status'  => $status,
 			'post_title'   => $pg['title'],
 			'post_name'    => $pg['slug'],
 			'post_content' => $pg['content'],
@@ -88,7 +94,7 @@ function fdc_run_import_pages( $pages, $publish ) {
 		if ( 'ung-ho' === $pg['slug'] ) {
 			update_post_meta( $id, 'rank_math_robots', array( 'noindex' ) );
 		}
-		$rows[] = array( 'Trang: ' . $pg['title'], ( $publish ? 'Đã nhập và đăng' : 'Đã nhập (bản nháp)' ) . ' · <a href="' . esc_url( get_edit_post_link( $id, 'raw' ) ) . '">Sửa</a>' );
+		$rows[] = array( 'Trang: ' . $pg['title'], ( 'publish' === $status ? ( $needs_upd ? 'Đã cập nhật nội dung (đang đăng)' : 'Đã nhập và đăng' ) : 'Đã nhập (bản nháp)' ) . ' · <a href="' . esc_url( get_edit_post_link( $id, 'raw' ) ) . '">Sửa</a>' );
 	}
 	return $rows;
 }
@@ -112,7 +118,7 @@ function fdc_importer_page() {
 	}
 	?>
 	<div class="wrap"><h1>Nhập bài Family Doctor</h1>
-		<p>Nhập <b><?php echo esc_html( count( $data ) ); ?> bài chuyên đề</b> đang có trên website hiện tại (GERD và Hậu môn – trực tràng): nội dung, tóm tắt, câu hỏi thường gặp, tài liệu tham khảo, ngày đăng gốc, thứ tự trong chuyên đề. Đồng thời nhập 4 trang: Chính sách biên tập, Chính sách bảo mật, Miễn trừ trách nhiệm, Ủng hộ tác giả.</p>
+		<p>Nhập <b><?php echo esc_html( count( $data ) ); ?> bài chuyên đề</b> đang có trên website hiện tại (GERD và Hậu môn – trực tràng): nội dung, tóm tắt, câu hỏi thường gặp, tài liệu tham khảo, ngày đăng gốc, thứ tự trong chuyên đề. Đồng thời nhập các trang chính sách và giới thiệu. Các trang soạn mới (Giới thiệu, Đội ngũ chuyên môn, Quy trình biên tập, Chính sách kiểm duyệt y khoa, Liên hệ, Sử dụng nội dung) luôn ở dạng <b>bản nháp</b> để bạn đọc và sửa trước khi đăng; Chính sách bảo mật được cập nhật nội dung (có mục Google Analytics 4).</p>
 		<ul style="list-style:disc;margin-left:20px">
 			<li>Bài được nhập thành <b>bản nháp</b>. Bạn đọc, duyệt rồi mới bấm Đăng.</li>
 			<li>Bài đã tồn tại (cùng slug) sẽ được bỏ qua, không bị ghi đè.</li>

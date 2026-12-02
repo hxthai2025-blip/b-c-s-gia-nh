@@ -2,6 +2,11 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 02/12/2026 (tối) – Soạn nháp 6 trang giới thiệu/chính sách và cập nhật Chính sách bảo mật
+- Thêm `_tools/wp_new_pages.py` (nội dung), nối vào `export_wp_content.py` và công cụ nhập của plugin (trang mới luôn là bản nháp; Chính sách bảo mật được cập nhật có mục Google Analytics 4).
+- Thêm `_project/NOI_DUNG_TRANG_DE_DUYET.md` để chủ website đọc và quyết định 6 điểm.
+- Chỉ dùng thông tin chủ website đã cung cấp; không thêm học vị, chức danh, email, địa chỉ.
+
 ## 02/12/2026 (chiều) – Rà soát sau khi cài Rank Math trên bản thử
 - Rank Math hoạt động: tiêu đề và mô tả SEO của 14 bài đúng; sitemap_index.xml, post/page/category-sitemap có; bản thử vẫn noindex.
 - Phát hiện: (1) trang `/ung-ho/` nằm trong sơ đồ trang dù noindex; (2) bài thiếu BreadcrumbList; (3) trang chủ khai báo chủ sở hữu là Person, spec yêu cầu Organization; (4) chưa thấy thẻ canonical (có thể do noindex, cần kiểm tra lại khi công khai).

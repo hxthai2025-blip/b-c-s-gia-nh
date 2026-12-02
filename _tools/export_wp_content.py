@@ -17,6 +17,7 @@ from bs4 import BeautifulSoup
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "_tools"))
 import build_gerd as g  # noqa: E402
+import wp_new_pages as npg  # noqa: E402
 import build_ro as r  # noqa: E402
 import tri_content as tc  # noqa: E402
 
@@ -127,6 +128,13 @@ def export_page(slug: str) -> dict:
 
 def main():
     pages = [export_page(sl) for sl in PAGES]
+    # Trang mới / trang cập nhật do Claude soạn (bản nháp cho chủ website duyệt)
+    by_slug = {x["slug"]: x for x in pages}
+    for np_ in npg.PAGES:
+        if np_["slug"] in by_slug:
+            by_slug[np_["slug"]].update(np_)
+        else:
+            pages.append(dict(np_))
     (OUT.parent / "pages.json").write_text(json.dumps(pages, ensure_ascii=False, indent=1), encoding="utf-8")
     for pg in pages:
         print("page", pg["slug"], len(pg["content"]), "bytes")
