@@ -110,3 +110,19 @@ function fdc_activate() {
 
 	flush_rewrite_rules( false );
 }
+
+/**
+ * Trang /ung-ho/ phải noindex VÀ không nằm trong sơ đồ trang của Rank Math.
+ * Rank Math đọc meta "rank_math_robots"; chạy một lần cho mỗi phiên bản plugin.
+ */
+add_action( 'init', 'fdc_mark_noindex_pages', 30 );
+function fdc_mark_noindex_pages() {
+	if ( get_option( 'fdc_noindex_marked' ) === FDC_VERSION . '-1' ) {
+		return;
+	}
+	$page = get_page_by_path( 'ung-ho', OBJECT, 'page' );
+	if ( $page ) {
+		update_post_meta( $page->ID, 'rank_math_robots', array( 'noindex' ) );
+		update_option( 'fdc_noindex_marked', FDC_VERSION . '-1', false );
+	}
+}

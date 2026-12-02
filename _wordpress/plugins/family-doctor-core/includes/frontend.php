@@ -8,6 +8,18 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+/** Plugin SEO đã tự xuất BreadcrumbList chưa? (Rank Math chỉ xuất khi bật mục Breadcrumbs; Yoast luôn xuất.) */
+function fdc_seo_plugin_outputs_breadcrumb() {
+	if ( defined( 'WPSEO_VERSION' ) ) {
+		return true;
+	}
+	if ( defined( 'RANK_MATH_VERSION' ) ) {
+		$o = get_option( 'rank-math-options-general', array() );
+		return is_array( $o ) && isset( $o['breadcrumbs'] ) && 'on' === $o['breadcrumbs'];
+	}
+	return false;
+}
+
 function fdc_has_seo_plugin() {
 	return defined( 'RANK_MATH_VERSION' ) || defined( 'WPSEO_VERSION' );
 }
@@ -114,7 +126,7 @@ function fdc_output_schema() {
 			),
 		);
 	}
-	if ( ! fdc_has_seo_plugin() ) {
+	if ( ! fdc_seo_plugin_outputs_breadcrumb() ) {
 		$crumbs = array( array( 'Trang chủ', home_url( '/' ) ) );
 		$cat    = fdc_primary_category( $id );
 		if ( $cat ) {

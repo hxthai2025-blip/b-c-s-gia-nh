@@ -85,6 +85,9 @@ function fdc_run_import_pages( $pages, $publish ) {
 		update_post_meta( $id, 'fdc_seo_desc', wp_slash( $pg['seo_description'] ) );
 		update_post_meta( $id, 'rank_math_title', wp_slash( $pg['seo_title'] ) );
 		update_post_meta( $id, 'rank_math_description', wp_slash( $pg['seo_description'] ) );
+		if ( 'ung-ho' === $pg['slug'] ) {
+			update_post_meta( $id, 'rank_math_robots', array( 'noindex' ) );
+		}
 		$rows[] = array( 'Trang: ' . $pg['title'], ( $publish ? 'Đã nhập và đăng' : 'Đã nhập (bản nháp)' ) . ' · <a href="' . esc_url( get_edit_post_link( $id, 'raw' ) ) . '">Sửa</a>' );
 	}
 	return $rows;

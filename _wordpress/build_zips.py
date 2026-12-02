@@ -44,3 +44,11 @@ embedded.write_bytes(img_zip.read_bytes())
 # 2) theme và plugin
 zip_dir(WP / "themes/familydoctor", "familydoctor-theme.zip", "familydoctor")
 zip_dir(WP / "plugins/family-doctor-core", "family-doctor-core.zip", "family-doctor-core")
+
+# Bản cập nhật nhẹ: không kèm gói hình (dùng khi hình đã được cài)
+out = DIST / "family-doctor-core-nhe.zip"
+with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+    for f in sorted((WP / "plugins/family-doctor-core").rglob("*")):
+        if f.is_file() and f.name not in SKIP and f.name != "assets-img.zip":
+            z.write(f, f"family-doctor-core/{f.relative_to(WP / 'plugins/family-doctor-core').as_posix()}")
+print(f"family-doctor-core-nhe.zip: {out.stat().st_size // 1024} KB")

@@ -2,6 +2,11 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 02/12/2026 (chiều) – Rà soát sau khi cài Rank Math trên bản thử
+- Rank Math hoạt động: tiêu đề và mô tả SEO của 14 bài đúng; sitemap_index.xml, post/page/category-sitemap có; bản thử vẫn noindex.
+- Phát hiện: (1) trang `/ung-ho/` nằm trong sơ đồ trang dù noindex; (2) bài thiếu BreadcrumbList; (3) trang chủ khai báo chủ sở hữu là Person, spec yêu cầu Organization; (4) chưa thấy thẻ canonical (có thể do noindex, cần kiểm tra lại khi công khai).
+- Plugin: đặt `rank_math_robots = noindex` cho trang ủng hộ; xuất BreadcrumbList khi plugin SEO không xuất. Thêm `family-doctor-core-nhe.zip` (52 KB, không kèm gói hình).
+
 ## 02/12/2026 – Bản thử WordPress đã chạy, tài liệu ra mắt (chưa đưa lên web)
 - Chủ dự án cài theme và plugin lên `staging.bacsi115.com`; nhập 14 bài và 4 trang; 19/19 địa chỉ cũ trả 200 trên bản thử (kiểm tra từ bên ngoài, có giãn cách yêu cầu).
 - Plugin: thêm nút “Cài hình minh họa” (tự giải nén, không cần OnePanel).

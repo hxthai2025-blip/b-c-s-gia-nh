@@ -19,6 +19,7 @@ Nguyên tắc: không đổi DNS cho đến khi tất cả mục ở **Phần 1*
 | 9 | Cập nhật **Chính sách bảo mật** nêu việc dùng Google Analytics 4 (trước khi bật GA4 trên site công khai) | Chủ dự án + Claude | ☐ |
 | 10 | Duyệt nội dung các trang Giới thiệu, Đội ngũ chuyên môn, Quy trình biên tập, Chính sách kiểm duyệt y khoa, Liên hệ, Sử dụng nội dung (hiện là bản nháp khung). Chưa duyệt thì **để nháp**; footer vẫn có liên kết tới các trang này nên cần xử lý trước ra mắt (đăng hoặc gỡ liên kết) | Chủ dự án | ☐ |
 | 11 | Logo, favicon, ảnh chia sẻ màu navy được duyệt | Chủ dự án | ☐ |
+| 11b | **Kiểm tra thẻ canonical** khi site công khai (trên bản thử noindex chưa thấy canonical; địa chỉ chuẩn là điều kiện bắt buộc của nghiệm thu) | Claude | ☐ |
 | 12 | Dọn dẹp: xóa `readme.html`, `assets-img.zip` ở thư mục gốc | Chủ dự án | ☐ |
 | 13 | Ghi lại bản sao lưu cuối của **website GitHub Pages** (tag `pre-v2-2026-11-28` đã có hướng dẫn; tạo tag trước ngày ra mắt) | Claude | ☐ |
 
@@ -33,7 +34,8 @@ Nguyên tắc: không đổi DNS cho đến khi tất cả mục ở **Phần 1*
 4. **Rank Math SEO → Sitemap Settings:** bật sitemap cho **Bài viết** và **Trang**; **tắt** sitemap cho Thẻ (Tags) và Media.
 5. **Rank Math SEO → General Settings → Links:** **KHÔNG bật** “Strip Category Base”. Plugin Family Doctor Core đã xử lý việc này.
 6. **Rank Math SEO → Titles & Meta → Posts:** loại Schema mặc định để **None** (website tự xuất MedicalWebPage và FAQPage; xuất thêm Article sẽ bị trùng).
-7. Báo Claude Code “đã cài Rank Math”. Mình sẽ kiểm tra từ bên ngoài:
+7. **Rank Math SEO → Titles & Meta → Local SEO:** chọn **Person or Company = Company (Organization)**, tên `Family Doctor`. Logo để trống cho đến khi có logo navy được duyệt.
+8. Báo Claude Code “đã cài Rank Math”. Mình sẽ kiểm tra từ bên ngoài:
    - tiêu đề và mô tả của 14 bài còn nguyên,
    - chỉ có một khai báo bài viết cho mỗi trang,
    - bản thử vẫn `noindex`.
