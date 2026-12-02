@@ -58,6 +58,12 @@ Cách làm tùy OnePanel; ba hướng thường gặp (hỏi iNET hướng nào 
 
 Sau khi gắn, đặt **Cài đặt → Tổng quan** (WordPress Address và Site Address) thành `https://bacsi115.com`. Nội dung bài dùng đường dẫn tương đối (`/assets/…`, `/kien-thuc-tieu-hoa/…`) nên không cần thay thế hàng loạt.
 
+### 3.2b. Địa chỉ tuyệt đối còn gắn tên miền staging
+Một số thiết lập lưu **địa chỉ đầy đủ** có tên miền cũ: logo và ảnh chia sẻ mặc định trong Rank Math (`…/wp-content/uploads/2026/12/logo-512.png`, `og-default.png`), các ảnh đã tải lên Thư viện Media. Sau khi đổi tên miền:
+1. Rank Math → Titles & Meta → Local SEO: chọn lại logo và lưu. Global Meta: chọn lại ảnh OpenGraph mặc định và lưu.
+2. Kiểm tra mã nguồn trang chủ và một bài: không còn chuỗi `staging.bacsi115.com`.
+3. Nếu còn nhiều chỗ, dùng công cụ tìm và thay trong cơ sở dữ liệu (cần sao lưu trước và hỏi Claude Code cách làm an toàn).
+
 ### 3.3. Đổi DNS
 1. Tại iNET, sửa các bản ghi của `bacsi115.com`:
    - Bốn bản ghi **A** của `@` đang trỏ `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (GitHub Pages) → **xóa hoặc thay** bằng **một bản ghi A** trỏ tới **IP hosting** của iNET (cùng IP bản ghi `staging` đang dùng).
