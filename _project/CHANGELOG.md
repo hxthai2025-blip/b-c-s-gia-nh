@@ -2,6 +2,13 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 04/12/2026 (tối muộn) – Đăng 6 trang, hồ sơ tên miền xong
+- Chủ dự án đăng 6 trang giới thiệu/chính sách trên bản thử; đã kiểm tra: 200, nội dung đúng, sơ đồ trang đủ, liên kết nội bộ không lỗi.
+- Phát hiện trang khung `/tai-lieu-tham-khao/` bị đăng nhầm (còn dòng “[Bản nháp…]”); đã gỡ về Draft, sơ đồ trang sạch.
+- Chủ dự án báo **hồ sơ tên miền bacsi115.com đã xong** (chưa kiểm tra được từ bên ngoài).
+- Sao lưu hằng ngày đã chạy (JetBackup 5 bản); TTL DNS đọc được 300 giây; Google signals đã tắt; 2FA iNET xong.
+- Còn: thử khôi phục sao lưu (05/12 sau 01:10), 2FA GitHub/WordPress, trả lời của iNET về SiteVox Pro và tập lệnh `_osh`/`_rum`, canonical khi công khai.
+
 ## 04/12/2026 (khuya) – iNET trả lời tiếp
 - Máy chủ ở **Việt Nam**. Hosting chặn theo **hành vi**, không theo số yêu cầu (khớp các lần bị chặn tạm khi kiểm tra dồn dập).
 - Đổi tên miền chính **không xóa dữ liệu**. Có **Addon tên miền** và **Alias Domain**; mỗi tên miền cần SSL riêng.
