@@ -126,3 +126,47 @@ function fdc_mark_noindex_pages() {
 		update_option( 'fdc_noindex_marked', FDC_VERSION . '-1', false );
 	}
 }
+
+/* ───────────── Hồ sơ tác giả: địa chỉ /bac-si/<tên>/ và không lộ tên đăng nhập ─────────────
+ * - Đặt lại tiền tố tác giả sau khi các plugin khác (như Rank Math) đã đặt.
+ * - Đổi "tên trong đường dẫn" (nicename) của người dùng đang trùng tên đăng nhập sang tên hiển thị.
+ * - Không cho khách dò danh sách người dùng bằng ?author=1.
+ * Chạy một lần cho mỗi phiên bản; làm mới đường dẫn khi có thay đổi.
+ */
+add_action( 'init', 'fdc_author_setup', 99 );
+function fdc_author_setup() {
+	global $wp_rewrite;
+	if ( 'bac-si' !== $wp_rewrite->author_base ) {
+		$wp_rewrite->author_base      = 'bac-si';
+		$wp_rewrite->author_structure = null; // buộc tính lại cấu trúc đường dẫn
+	}
+	if ( get_option( 'fdc_author_setup_done' ) === FDC_VERSION . '-2' ) {
+		return;
+	}
+	foreach ( get_users( array( 'fields' => array( 'ID', 'user_login', 'user_nicename', 'display_name' ) ) ) as $u ) {
+		if ( $u->user_nicename === $u->user_login && '' !== trim( $u->display_name ) ) {
+			$slug = sanitize_title( $u->display_name );
+			if ( '' !== $slug && ! username_exists( $slug ) ) {
+				wp_update_user( array( 'ID' => $u->ID, 'user_nicename' => $slug ) );
+			}
+		}
+	}
+	$cat = get_term_by( 'slug', 'kien-thuc-tieu-hoa', 'category' );
+	if ( $cat && '' === trim( $cat->description ) ) {
+		wp_update_term( $cat->term_id, 'category', array( 'description' => 'Kiến thức về các bệnh tiêu hóa và hậu môn – trực tràng: dấu hiệu, nguyên nhân, cách điều trị và khi nào cần đi khám.' ) );
+	}
+	flush_rewrite_rules( false );
+	update_option( 'fdc_author_setup_done', FDC_VERSION . '-2', false );
+}
+
+// Khách xem không được dò danh sách người dùng bằng /?author=1.
+add_action(
+	'template_redirect',
+	static function () {
+		if ( ! is_user_logged_in() && isset( $_GET['author'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification
+			wp_safe_redirect( home_url( '/' ), 301 );
+			exit;
+		}
+	},
+	0
+);

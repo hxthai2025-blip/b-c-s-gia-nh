@@ -2,6 +2,12 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 04/12/2026 – Rà soát toàn bộ website thật và bản thử
+- Website thật (GitHub Pages): 19/19 địa chỉ trả 200, không đổi.
+- Bản thử: 19/19 địa chỉ 200; 6 trang nháp đúng là 404 với khách; không còn `http://` lẫn trong trang chủ.
+- Phát hiện: (1) ngôn ngữ site đang là en-US (html lang, og:locale, inLanguage, tiêu đề 404/tìm kiếm tiếng Anh); (2) chưa thấy thẻ canonical ở mọi trang bản thử (cần kiểm tra khi công khai); (3) trang thường nhận schema Article/Person của Rank Math; (4) hồ sơ tác giả vẫn ở /author/ và lộ tên đăng nhập, ?author=1 chuyển tới trang tác giả; (5) trường Website của hồ sơ người dùng còn http://staging.
+- Plugin: đặt lại tiền tố tác giả /bac-si/ sau Rank Math, đổi nicename theo tên hiển thị, chặn ?author=N với khách, thêm mô tả cho chuyên mục Tiêu hóa.
+
 ## 02/12/2026 (đêm) – Nhận diện thương hiệu phương án B (nhà + chữ thập)
 - Chủ dự án chọn phương án B, kèm tên “Family Doctor”.
 - Thêm `_wordpress/brand/`: logo, logo bản chữ trắng, favicon (nét dày cho cỡ 16 px), biểu tượng iOS 180 px, `logo-512.png` (cho Rank Math), `og-default.png` 1200×630.
