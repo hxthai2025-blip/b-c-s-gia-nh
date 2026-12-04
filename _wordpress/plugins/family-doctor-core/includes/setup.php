@@ -140,7 +140,7 @@ function fdc_author_setup() {
 		$wp_rewrite->author_base      = 'bac-si';
 		$wp_rewrite->author_structure = null; // buộc tính lại cấu trúc đường dẫn
 	}
-	if ( get_option( 'fdc_author_setup_done' ) === FDC_VERSION . '-2' ) {
+	if ( get_option( 'fdc_author_setup_done' ) === FDC_VERSION . '-3' ) {
 		return;
 	}
 	foreach ( get_users( array( 'fields' => array( 'ID', 'user_login', 'user_nicename', 'display_name' ) ) ) as $u ) {
@@ -156,7 +156,7 @@ function fdc_author_setup() {
 		wp_update_term( $cat->term_id, 'category', array( 'description' => 'Kiến thức về các bệnh tiêu hóa và hậu môn – trực tràng: dấu hiệu, nguyên nhân, cách điều trị và khi nào cần đi khám.' ) );
 	}
 	flush_rewrite_rules( false );
-	update_option( 'fdc_author_setup_done', FDC_VERSION . '-2', false );
+	update_option( 'fdc_author_setup_done', FDC_VERSION . '-3', false );
 }
 
 // Khách xem không được dò danh sách người dùng bằng /?author=1.
@@ -169,4 +169,36 @@ add_action(
 		}
 	},
 	0
+);
+
+/* Đường dẫn tác giả /bac-si/<tên>/ độc lập với plugin SEO: tự thêm luật đường dẫn và ép địa chỉ liên kết,
+ * và chuyển hướng 301 từ /author/<tên>/ cũ. */
+add_action(
+	'init',
+	static function () {
+		add_rewrite_rule( '^bac-si/([^/]+)/page/([0-9]+)/?$', 'index.php?author_name=$matches[1]&paged=$matches[2]', 'top' );
+		add_rewrite_rule( '^bac-si/([^/]+)/?$', 'index.php?author_name=$matches[1]', 'top' );
+	},
+	20
+);
+
+add_filter(
+	'author_link',
+	static function ( $link, $author_id, $nicename ) {
+		unset( $link, $author_id );
+		return home_url( '/bac-si/' . rawurlencode( $nicename ) . '/' );
+	},
+	20,
+	3
+);
+
+add_action(
+	'template_redirect',
+	static function () {
+		if ( is_author() && isset( $_SERVER['REQUEST_URI'] ) && 0 === strpos( wp_parse_url( esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ), PHP_URL_PATH ), '/author/' ) ) {
+			wp_safe_redirect( get_author_posts_url( get_queried_object_id() ), 301 );
+			exit;
+		}
+	},
+	1
 );

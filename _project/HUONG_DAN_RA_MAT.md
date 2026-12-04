@@ -79,6 +79,9 @@ Chứng chỉ SSL thường chỉ cấp được **sau khi DNS đã trỏ về h
 2. Rank Math: kiểm tra bài và trang không còn `noindex` (mở một bài, xem mã nguồn, tìm `robots`).
 3. Kiểm tra `https://bacsi115.com/robots.txt` có dòng `Sitemap:` và không chặn `/`.
 
+### 3.5b. Xóa bộ nhớ đệm trước khi kiểm tra
+Máy chủ iNET dùng bộ nhớ đệm LiteSpeed: trang vừa sửa có thể còn hiện bản cũ. Sau mỗi thay đổi lớn (đổi ngôn ngữ, bỏ chặn Google, đổi tên miền), xóa bộ nhớ đệm trong OnePanel (mục LiteSpeed/Cache → Purge). Khi kiểm tra từ bên ngoài, thêm `?v=số` sau địa chỉ để bỏ qua bộ nhớ đệm.
+
 ### 3.6. Kiểm tra sau ra mắt (bắt buộc)
 Mở và kiểm tra:
 - [ ] `https://bacsi115.com/`

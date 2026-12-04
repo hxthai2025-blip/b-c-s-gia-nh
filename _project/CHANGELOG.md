@@ -2,6 +2,12 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 04/12/2026 (chiều) – Sau khi chủ dự án sửa cài đặt
+- Đã đúng (xác nhận bằng yêu cầu bỏ qua bộ nhớ đệm): ngôn ngữ vi, og:locale vi_VN, trang thường không còn Article/Person, không còn `http://staging`.
+- Lưu ý: bộ nhớ đệm LiteSpeed khiến kết quả kiểm tra cũ hiện lại; thêm `?v=` khi kiểm tra.
+- Lỗi: địa chỉ tác giả `/bac-si/…` 404 trên staging vì luật đường dẫn vẫn là `/author/`. Sửa trong plugin bằng luật riêng và bộ lọc liên kết, chuyển hướng 301 từ `/author/`.
+- Còn lại: tiêu đề 404 “Page Not Found” (đặt trong Rank Math); thẻ canonical (kiểm tra khi công khai).
+
 ## 04/12/2026 – Rà soát toàn bộ website thật và bản thử
 - Website thật (GitHub Pages): 19/19 địa chỉ trả 200, không đổi.
 - Bản thử: 19/19 địa chỉ 200; 6 trang nháp đúng là 404 với khách; không còn `http://` lẫn trong trang chủ.
