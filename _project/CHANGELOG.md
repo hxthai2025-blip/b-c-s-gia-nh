@@ -2,6 +2,12 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 04/12/2026 (khuya) – iNET trả lời tiếp
+- Máy chủ ở **Việt Nam**. Hosting chặn theo **hành vi**, không theo số yêu cầu (khớp các lần bị chặn tạm khi kiểm tra dồn dập).
+- Đổi tên miền chính **không xóa dữ liệu**. Có **Addon tên miền** và **Alias Domain**; mỗi tên miền cần SSL riêng.
+- **Cảnh báo:** tên miền `bacsi115.com` trong tài khoản iNET đang “Chờ bổ sung hồ sơ”. Thêm vào điều kiện ra mắt (mục 0, Phần 1).
+- Chủ dự án quyết định chưa đổi tên miền chính cho đến khi sẵn sàng.
+
 ## 04/12/2026 (tối) – iNET trả lời 5 câu hỏi
 - Có chức năng **Đổi tên miền chính** (tên miền cũ không còn trỏ về hosting; không có hướng dẫn thêm tên miền hay nhân bản site → sẽ không còn bản thử sau ra mắt). SSL Let's Encrypt qua portal, chỉ cấp khi DNS đã trỏ về hosting.
 - Chưa xác nhận: vị trí máy chủ, tường lửa/giới hạn yêu cầu, vị trí lưu bản sao lưu → tạo ticket.

@@ -8,6 +8,7 @@ Nguyên tắc: không đổi DNS cho đến khi tất cả mục ở **Phần 1*
 
 | # | Việc | Ai làm | Xong |
 |---|---|---|---|
+| 0 | **Hoàn tất hồ sơ tên miền `bacsi115.com`** (iNET báo trạng thái “Chờ bổ sung hồ sơ” ngày 04/12). Hỏi iNET: cần hồ sơ gì, hạn chót, và nếu không bổ sung thì tên miền có bị tạm ngưng không. **Ưu tiên cao nhất**: tên miền đang chạy website thật | Chủ dự án + iNET | ☐ |
 | 1 | Bản thử `staging.bacsi115.com` được chủ dự án duyệt (giao diện, 14 bài, trang ủng hộ) | Chủ dự án | ☑ (30/11 báo “ổn”) |
 | 2 | Sao lưu tự động: bật **Công việc Sao lưu** trong OnePanel, chạy hằng ngày, giữ tối thiểu 7 bản | Chủ dự án | ☐ |
 | 3 | **Thử khôi phục** một bản sao lưu trên staging (OnePanel → Backup & Restore). Ghi lại thời gian khôi phục | Chủ dự án | ☐ |
@@ -72,6 +73,15 @@ iNET xác nhận: hosting có chức năng **Đổi tên miền chính** trên p
 > **Khoảng gián đoạn không tránh khỏi:** từ lúc DNS đổi (bước 4) đến lúc SSL cài xong (bước 5), người truy cập `https://bacsi115.com` có thể thấy cảnh báo chứng chỉ. iNET không nêu thời gian cấp SSL; hãy dự phòng 15 đến 60 phút và chọn khung giờ ít người đọc.
 
 **Quay lui nếu lỗi:** (a) DNS trả `@` về bốn IP GitHub (ảnh chụp DNS ở mục 3.1); website cũ trên GitHub Pages vẫn nguyên. (b) Nếu cần khôi phục hosting: Đổi tên miền chính lại thành `staging.bacsi115.com`, đặt lại `wp-config.php` đã tải về ở bước 1.
+
+### 3.2a. Ba cách đưa site sang tên miền chính (iNET xác nhận 04/12)
+| Cách | Mô tả | Giữ bản thử? | Công sức |
+|---|---|---|---|
+| **A. Đổi tên miền chính** | Đổi tên miền chính của hosting sang `bacsi115.com`; tệp và cơ sở dữ liệu giữ nguyên | Không | Ít nhất (mục 3.2) |
+| B. Alias Domain | `bacsi115.com` là bí danh trỏ về cùng nội dung | Không thật sự (WordPress chuyển hướng về một địa chỉ) | Ít |
+| **C. Addon tên miền** | `bacsi115.com` là tên miền riêng, thư mục riêng; cài WordPress mới ở đó rồi nhập lại theme, plugin, bài (công cụ nhập đã có) | **Có** | Nhiều hơn (khoảng 1 đến 2 giờ cấu hình lại Rank Math, hồ sơ, cài đặt) |
+
+Gói hiện tại cho tối đa 3 website. Sau khi chọn cách A, vẫn có thể tạo lại bản thử bất cứ lúc nào bằng Addon tên miền cộng WordPress mới cộng công cụ nhập. Mỗi tên miền cần SSL riêng.
 
 ### 3.2b. Địa chỉ tuyệt đối còn gắn tên miền staging
 Một số thiết lập lưu **địa chỉ đầy đủ** có tên miền cũ: logo và ảnh chia sẻ mặc định trong Rank Math (`…/wp-content/uploads/2026/12/logo-512.png`, `og-default.png`), các ảnh đã tải lên Thư viện Media. Sau khi đổi tên miền:
