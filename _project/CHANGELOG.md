@@ -2,6 +2,11 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 04/12/2026 (tối) – iNET trả lời 5 câu hỏi
+- Có chức năng **Đổi tên miền chính** (tên miền cũ không còn trỏ về hosting; không có hướng dẫn thêm tên miền hay nhân bản site → sẽ không còn bản thử sau ra mắt). SSL Let's Encrypt qua portal, chỉ cấp khi DNS đã trỏ về hosting.
+- Chưa xác nhận: vị trí máy chủ, tường lửa/giới hạn yêu cầu, vị trí lưu bản sao lưu → tạo ticket.
+- Viết lại `HUONG_DAN_RA_MAT.md` mục 3.2 thành trình tự từng bước (đặt `WP_HOME`/`WP_SITEURL` trước, đổi tên miền chính, DNS, SSL) kèm quay lui.
+
 ## 04/12/2026 (chiều) – Sau khi chủ dự án sửa cài đặt
 - Đã đúng (xác nhận bằng yêu cầu bỏ qua bộ nhớ đệm): ngôn ngữ vi, og:locale vi_VN, trang thường không còn Article/Person, không còn `http://staging`.
 - Lưu ý: bộ nhớ đệm LiteSpeed khiến kết quả kiểm tra cũ hiện lại; thêm `?v=` khi kiểm tra.
