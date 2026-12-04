@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+  <linearGradient id="lt" x1="0" x2="1">
+    <stop offset="0" stop-color="#0B2230" stop-opacity=".92"/>
+    <stop offset="1" stop-color="#183C48" stop-opacity=".80"/>
+  </linearGradient>
+</defs>
+<g transform="translate(192 846)" font-family="Be Vietnam Pro, Arial, sans-serif">
+  <rect width="760" height="112" rx="14" fill="url(#lt)"/>
+  <rect width="10" height="112" rx="5" fill="#20A89B"/>
+  <text x="38" y="50" font-size="38" font-weight="700" fill="#ffffff">BacSi · Kiến thức tiêu hóa</text>
+  <text x="38" y="90" font-size="25" fill="#7FD6CC">Người dẫn chương trình AI – không phải bác sĩ thật</text>
+</g>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B2230"/>
+    <stop offset=".55" stop-color="#183C48"/>
+    <stop offset="1" stop-color="#087E83"/>
+  </linearGradient>
+  <radialGradient id="key" cx=".42" cy=".38" r=".55">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".16"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="rim" cx=".9" cy=".2" r=".5">
+    <stop offset="0" stop-color="#20A89B" stop-opacity=".35"/>
+    <stop offset="1" stop-color="#20A89B" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="vig" cx=".5" cy=".5" r=".75">
+    <stop offset=".6" stop-color="#000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity=".45"/>
+  </radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="2.2"/></filter>
+  <filter id="bokeh"><feGaussianBlur stdDeviation="14"/></filter>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+    <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".035" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<rect width="1920" height="1080" fill="url(#grid)"/>
+<rect width="1920" height="1080" fill="url(#rim)"/>
+<rect width="1920" height="1080" fill="url(#key)"/>
+<circle cx="1834" cy="290" r="30" fill="#ffffff" opacity="0.10" filter="url(#bokeh)"/>
+<circle cx="229" cy="342" r="53" fill="#ffffff" opacity="0.12" filter="url(#bokeh)"/>
+<circle cx="1878" cy="655" r="36" fill="#20A89B" opacity="0.09" filter="url(#bokeh)"/>
+<circle cx="126" cy="560" r="53" fill="#7FD6CC" opacity="0.05" filter="url(#bokeh)"/>
+<circle cx="582" cy="176" r="49" fill="#ffffff" opacity="0.10" filter="url(#bokeh)"/>
+<circle cx="499" cy="169" r="29" fill="#ffffff" opacity="0.11" filter="url(#bokeh)"/>
+<circle cx="445" cy="145" r="58" fill="#ffffff" opacity="0.11" filter="url(#bokeh)"/>
+<circle cx="877" cy="15" r="30" fill="#ffffff" opacity="0.08" filter="url(#bokeh)"/>
+<circle cx="506" cy="656" r="35" fill="#7FD6CC" opacity="0.09" filter="url(#bokeh)"/>
+<circle cx="518" cy="420" r="41" fill="#7FD6CC" opacity="0.08" filter="url(#bokeh)"/>
+<circle cx="977" cy="688" r="39" fill="#ffffff" opacity="0.05" filter="url(#bokeh)"/>
+<circle cx="1256" cy="412" r="54" fill="#ffffff" opacity="0.09" filter="url(#bokeh)"/>
+<circle cx="911" cy="318" r="30" fill="#ffffff" opacity="0.11" filter="url(#bokeh)"/>
+<circle cx="278" cy="630" r="39" fill="#ffffff" opacity="0.08" filter="url(#bokeh)"/>
+<circle cx="1104" cy="651" r="55" fill="#ffffff" opacity="0.05" filter="url(#bokeh)"/>
+<circle cx="165" cy="428" r="56" fill="#7FD6CC" opacity="0.06" filter="url(#bokeh)"/>
+<circle cx="277" cy="50" r="50" fill="#ffffff" opacity="0.06" filter="url(#bokeh)"/>
+<circle cx="769" cy="281" r="36" fill="#20A89B" opacity="0.07" filter="url(#bokeh)"/>
+<circle cx="350" cy="63" r="50" fill="#ffffff" opacity="0.06" filter="url(#bokeh)"/>
+<circle cx="141" cy="334" r="60" fill="#7FD6CC" opacity="0.11" filter="url(#bokeh)"/>
+<circle cx="1652" cy="292" r="53" fill="#ffffff" opacity="0.09" filter="url(#bokeh)"/>
+<circle cx="1591" cy="542" r="29" fill="#ffffff" opacity="0.06" filter="url(#bokeh)"/>
+<path d="M0 860 C500 800 1400 800 1920 860 V1080 H0 Z" fill="#0B2230" opacity=".55"/>
+<path d="M0 860 C500 800 1400 800 1920 860" fill="none" stroke="#20A89B" stroke-opacity=".5" stroke-width="3"/>
+<g transform="translate(1330 120)" filter="url(#blur)">
+  <rect x="-40" y="-30" width="560" height="760" rx="28" fill="#ffffff" fill-opacity=".035" stroke="#7FD6CC" stroke-opacity=".18" stroke-width="2"/>
+  <g transform="scale(.8) translate(10 10)">
+<g fill="none" stroke="#7FD6CC" stroke-linecap="round" stroke-linejoin="round">
+  <!-- esophagus -->
+  <path d="M300 0 C300 60 296 120 298 190 C300 230 306 250 318 262" stroke-width="10" opacity=".55"/>
+  <!-- liver (soft outline) -->
+  <path d="M90 250 C150 200 260 205 300 240 C285 300 230 340 150 345 C105 345 75 300 90 250 Z" stroke-width="4" opacity=".35"/>
+  <!-- stomach -->
+  <path d="M318 262 C370 240 450 250 470 300 C492 360 450 420 380 430 C330 438 300 420 278 400
+           M318 262 C340 290 360 330 340 360 C325 382 300 392 278 400" stroke-width="6" opacity=".6"/>
+  <!-- duodenum -->
+  <path d="M278 400 C250 410 236 440 250 470 C262 496 300 498 318 480" stroke-width="6" opacity=".5"/>
+  <!-- large intestine frame -->
+  <path d="M170 690 C150 640 140 560 150 500 C160 470 190 462 240 466
+           C330 470 420 462 470 470 C510 478 516 520 512 580 C508 640 500 690 470 715
+           C430 745 330 748 300 720" stroke-width="18" opacity=".28"/>
+  <!-- small intestine coils -->
+  <path d="M318 480 C360 500 420 500 430 530 C440 560 380 560 340 560 C290 560 230 560 230 590
+           C230 620 300 615 350 615 C410 615 450 620 440 650 C430 680 360 670 320 670
+           C280 670 240 672 250 695 C258 712 290 712 300 720" stroke-width="7" opacity=".45"/>
+  <!-- appendix + rectum -->
+  <path d="M170 690 C165 710 168 725 178 735" stroke-width="6" opacity=".3"/>
+  <path d="M300 720 C300 740 302 755 302 760" stroke-width="10" opacity=".3"/>
+</g>
+<g fill="#7FD6CC">
+  <circle cx="380" cy="330" r="7" opacity=".9"/>
+  <circle cx="380" cy="330" r="18" opacity=".18"/>
+</g>
+</g>
+</g>
+<g opacity=".14" filter="url(#blur)" fill="none" stroke="#7FD6CC" stroke-width="4">
+  <path d="M60 520 H230 L255 460 L285 590 L315 500 L335 520 H520"/>
+  <path d="M150 300 h40 v-40 h40 v40 h40 v40 h-40 v40 h-40 v-40 h-40 Z"/>
+</g>
+<rect width="1920" height="1080" fill="url(#vig)"/>
+</svg>
