@@ -181,7 +181,7 @@ PAGES = [
 <p>Không dùng nội dung trên website để tự chẩn đoán hay tự điều trị. Xem <a href="/mien-tru-trach-nhiem/">Miễn trừ trách nhiệm</a>.</p>""",
     ),
     dict(
-        slug="chinh-sach-bao-mat", title="Chính sách bảo mật", draft_only=False, replace_if_missing="Google Analytics",
+        slug="chinh-sach-bao-mat", title="Chính sách bảo mật", draft_only=False, replace_if_missing="OneShield",
         excerpt="Family Doctor tôn trọng quyền riêng tư của bạn đọc.",
         seo_title="Chính sách bảo mật | Family Doctor",
         seo_description="Chính sách bảo mật của Family Doctor: dữ liệu thu thập, Google Analytics 4, cookie, công cụ tính trên trình duyệt và lưu trữ.",
@@ -197,6 +197,9 @@ PAGES = [
 <li>Chúng tôi không dùng dữ liệu này để quảng cáo.</li>
 </ul>
 <p>Bạn có thể tắt hoặc xóa cookie trong cài đặt trình duyệt, hoặc dùng tiện ích chặn Google Analytics của Google.</p>
+
+<h2>Bảo vệ chống robot của nhà cung cấp hosting</h2>
+<p>Hosting của website có dịch vụ chống robot truy cập tự động (OneShield của iNET). Theo thông tin công khai của nhà cung cấp, dịch vụ này có thể đặt một cookie tên <b>__osh_v</b> (lưu tối đa 30 ngày) và thu một số tín hiệu của trình duyệt ở dạng đã nhóm, ví dụ nhóm kích thước màn hình, nhóm số lõi CPU, múi giờ, mức cuộn trang và số lần di chuyển chuột, để phân biệt người thật với robot. Nhà cung cấp cho biết không thu nội dung trang, không thu dữ liệu nhập vào biểu mẫu, không lưu lịch sử địa chỉ và không có mã định danh liên website. Mục đích duy nhất là bảo vệ website khỏi truy cập tự động.</p>
 
 <h2>Công cụ BMI và đọc chỉ số huyết áp</h2>
 <p>Các số bạn nhập được tính ngay trên trình duyệt của bạn. Chúng không được gửi tới máy chủ của website và không được lưu lại.</p>
