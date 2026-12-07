@@ -81,10 +81,10 @@ Sỏi túi mật không phải lúc nào cũng cần phẫu thuật. Điều qua
 
 ## Tài liệu tham khảo
 
-- NICE. Gallstone disease: diagnosis and management (CG188). [https://www.nice.org.uk/guidance/cg188](https://www.nice.org.uk/guidance/cg188)
-- Ratnasekera A, et al. Acute cholecystitis in high-risk patients: a systematic review, meta-analysis, and practice management guideline from EAST. Trauma Surg Acute Care Open. 2026;11:e002191. [https://doi.org/10.1136/tsaco-2025-002191](https://doi.org/10.1136/tsaco-2025-002191)
-- Cransberg J, Weber DG. Evolving Management of Acute Cholecystitis and Biliary Emergencies: A Review. Current Surgery Reports. Published 21 Nov 2026. [https://doi.org/10.1007/s40137-026-00552-5](https://doi.org/10.1007/s40137-026-00552-5)
-- Tokyo Guidelines 2018: Diagnostic criteria and severity grading of acute cholecystitis. [https://doi.org/10.1002/jhbp.515](https://doi.org/10.1002/jhbp.515)
-- Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. Journal of Gastroenterology. 2023. [https://doi.org/10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)
+- National Institute for Health and Care Excellence (NICE). Gallstone disease: diagnosis and management (CG188). Công bố 29/10/2014. [https://www.nice.org.uk/guidance/cg188](https://www.nice.org.uk/guidance/cg188)
+- Ratnasekera A, Rattan R, Bhattacharya B, Zhang Z, Harris M, Seng SS, et al. Acute cholecystitis in high-risk patients: a systematic review, meta-analysis, and practice management guideline from the Eastern Association for the Surgery of Trauma (EAST). Trauma Surgery & Acute Care Open. 2026;11(3):e002191. [https://doi.org/10.1136/tsaco-2025-002191](https://doi.org/10.1136/tsaco-2025-002191)
+- Cransberg J, Weber DG. Evolving Management of Acute Cholecystitis and Biliary Emergencies: A Review. Current Surgery Reports. 2026;15(1):5. Công bố 21/11/2026. [https://doi.org/10.1007/s40137-026-00552-5](https://doi.org/10.1007/s40137-026-00552-5)
+- Yokoe M, Hata J, Takada T, Strasberg SM, Asbun HJ, Wakabayashi G, et al. Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis (with videos). Journal of Hepato-Biliary-Pancreatic Sciences. 2018;25(1):41–54. [https://doi.org/10.1002/jhbp.515](https://doi.org/10.1002/jhbp.515)
+- Fujita N, Yasuda I, Endo I, Isayama H, Iwashita T, Ueki T, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. Journal of Gastroenterology. 2023;58(9):801–833. [https://doi.org/10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)
 
 *Bài viết cung cấp thông tin giáo dục sức khỏe, không thay thế chẩn đoán hoặc tư vấn trực tiếp từ bác sĩ.*
