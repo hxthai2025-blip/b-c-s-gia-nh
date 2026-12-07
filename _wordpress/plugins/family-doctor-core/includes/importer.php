@@ -172,7 +172,7 @@ function fdc_run_import( $data, $publish ) {
 			wp_slash(
 				array(
 					'post_type'     => 'post',
-					'post_status'   => $publish ? 'publish' : 'draft',
+					'post_status'   => ( $publish && empty( $a['draft_only'] ) ) ? 'publish' : 'draft',
 					'post_title'    => $a['title'],
 					'post_name'     => $slug,
 					'post_content'  => $a['content'],
@@ -194,7 +194,9 @@ function fdc_run_import( $data, $publish ) {
 		$wpdb->update( $wpdb->posts, array( 'post_modified_gmt' => $mod, 'post_modified' => get_date_from_gmt( $mod ) ), array( 'ID' => $id ) );
 		clean_post_cache( $id );
 
-		wp_set_object_terms( $id, array( $a['series'] ), 'chuyen_de' );
+		if ( ! empty( $a['series'] ) ) {
+			wp_set_object_terms( $id, array( $a['series'] ), 'chuyen_de' );
+		}
 		$faq = array();
 		foreach ( $a['faq'] as $f ) {
 			$faq[] = $f[0] . "\n" . $f[1];
@@ -221,7 +223,7 @@ function fdc_run_import( $data, $publish ) {
 			}
 		}
 		++$out['created'];
-		$out['rows'][] = array( $a['title'], ( $publish ? 'Đã tạo và đăng' : 'Đã tạo (bản nháp)' ) . ' · <a href="' . esc_url( get_edit_post_link( $id, 'raw' ) ) . '">Sửa</a>' );
+		$out['rows'][] = array( $a['title'], ( ( $publish && empty( $a['draft_only'] ) ) ? 'Đã tạo và đăng' : 'Đã tạo (bản nháp)' ) . ' · <a href="' . esc_url( get_edit_post_link( $id, 'raw' ) ) . '">Sửa</a>' );
 	}
 	flush_rewrite_rules( false );
 	return $out;

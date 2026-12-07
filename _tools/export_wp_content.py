@@ -18,6 +18,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "_tools"))
 import build_gerd as g  # noqa: E402
 import wp_new_pages as npg  # noqa: E402
+import wp_new_articles as nart  # noqa: E402
 import build_ro as r  # noqa: E402
 import tri_content as tc  # noqa: E402
 
@@ -140,6 +141,7 @@ def main():
         print("page", pg["slug"], len(pg["content"]), "bytes")
     slugs = sorted(SERIES, key=lambda k: (SERIES[k][0], SERIES[k][1]))
     data = [export_one(sl) for sl in slugs]
+    data += nart.new_articles()  # bài mới: luôn là bản nháp, chưa có người duyệt
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     for d in data:

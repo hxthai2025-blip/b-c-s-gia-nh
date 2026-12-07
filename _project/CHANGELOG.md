@@ -2,6 +2,13 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 07/12/2026 – Bài “Sỏi túi mật” (gói bàn giao của chủ website) – CHỜ DUYỆT, chưa đăng
+- Thêm `_tools/wp_new_articles.py` + `_tools/content/…md` (nguồn bài), nối vào `export_wp_content.py`; bài vào `articles.json` với `draft_only` (luôn bản nháp, không có người duyệt/ngày duyệt).
+- Công cụ nhập của plugin: tôn trọng `draft_only` kể cả khi chọn “Đăng ngay”; cho phép bài không thuộc chuyên đề.
+- Chuyên mục: Gan mật tụy (`gan-mat-tuy`). Hình WebP 4 tệp đặt ở `assets/img/soi-tui-mat/` (gói hình của plugin).
+- Không dùng JSON-LD kèm gói (tác giả là Tổ chức, trùng với schema của plugin); plugin tự xuất MedicalWebPage + FAQPage.
+- Cần xác minh trước khi đăng: 5 tài liệu tham khảo (có 2 mục đề năm 2026), nội dung điều trị được bác sĩ duyệt; ảnh OG trong gói là địa chỉ giữ chỗ.
+
 ## 04/12/2026 (tối muộn) – Đăng 6 trang, hồ sơ tên miền xong
 - Chủ dự án đăng 6 trang giới thiệu/chính sách trên bản thử; đã kiểm tra: 200, nội dung đúng, sơ đồ trang đủ, liên kết nội bộ không lỗi.
 - Phát hiện trang khung `/tai-lieu-tham-khao/` bị đăng nhầm (còn dòng “[Bản nháp…]”); đã gỡ về Draft, sơ đồ trang sạch.
