@@ -4,6 +4,13 @@
 
 Nguyên tắc: không đổi DNS cho đến khi tất cả mục ở **Phần 1** được đánh dấu xong. Một số bước phụ thuộc cách OnePanel của iNET hoạt động (mình chưa thấy giao diện đầy đủ), nên được ghi rõ là **cần xác nhận với iNET**.
 
+## Cập nhật 11/12/2026 – kế hoạch ra mắt dự kiến
+- **Cửa sổ ra mắt:** sáng thứ Hai **14/12/2026, sau 8h30** (iNET hỗ trợ 1900 9250, thứ Hai–thứ Sáu 8h00–17h30). Không ra mắt cuối tuần.
+- **IP hosting đã xác nhận: `202.92.6.37`.** Bảng DNS trước/sau xem `DNS_TRUOC_RA_MAT.md`. Bản ghi `@` để bảo vệ OneShield **Tắt** lúc ra mắt; bật sau khi iNET mở dải IP OneShield.
+- **Chặn ra mắt (phải xong trước):** (1) hồ sơ tên miền vẫn “Chờ bổ sung hồ sơ”, cần iNET nói thiếu gì; (2) bản sao lưu thủ công mới khi site tốt; (3) bật lại 2FA (hiện tắt bằng `mu-plugins/tat-2fa-tam.php`); (4) thu hồi mật khẩu ứng dụng `Claude`.
+- **Bài “Sỏi túi mật” không lên web khi ra mắt** (vẫn bản nháp, chờ BS. Thái Hoàng duyệt).
+- **Lưu ý khôi phục:** không dùng “Khôi phục tất cả” trên site đang chạy (07/12 gây lỗi cơ sở dữ liệu). Hỏi iNET cách khôi phục riêng cơ sở dữ liệu.
+
 ## Phần 1. Điều kiện trước ngày ra mắt
 
 | # | Việc | Ai làm | Xong |
