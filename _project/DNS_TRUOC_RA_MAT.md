@@ -36,6 +36,6 @@ Sau khi site ổn và SSL đã cài, nhờ iNET mở dải IP OneShield trên m�
 Đặt lại đúng 4 bản ghi A của `@` và CNAME `www` như bảng đầu tài liệu.
 
 ## Còn mở
-1. Hồ sơ tên miền: iNET cần giấy tờ gì (ticket chưa trả lời).
+1. Hồ sơ tên miền: ticket iNET (11/12 21:54) trả lời “tên miền đã đủ hồ sơ”. **Chủ dự án cần kiểm tra lại trạng thái trong Tên miền** trên OnePortal (không còn “Chờ bổ sung hồ sơ”) trước khi ra mắt.
 2. Khôi phục sao lưu an toàn (riêng cơ sở dữ liệu / vị trí tạm): ticket chưa trả lời.
 3. Bật lại 2FA trước ra mắt (đang tắt bằng tệp tạm `mu-plugins/tat-2fa-tam.php`).
