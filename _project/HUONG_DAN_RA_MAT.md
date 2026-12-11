@@ -62,30 +62,26 @@ Nguyên tắc: không đổi DNS cho đến khi tất cả mục ở **Phần 1*
 
 **Hiện trạng đã xác nhận (iNET, 11/12 22:58):** gói `wphosting_WPH_1` (IP `202.92.6.37`, PHP 8.5) có hai addon `bacsi115.com` và `staging.bacsi115.com`; **cả hai cùng trỏ thư mục `/home/vxyklorphosting/domains/staging.bacsi115.com`**. DNS chưa đổi; website thật vẫn ở GitHub Pages. Cách này **không cần đổi tên miền chính**, không cài lại WordPress, giữ nguyên dữ liệu.
 
-**Vì sao vẫn phải đặt `WP_HOME`/`WP_SITEURL`:** địa chỉ site đang lưu là `https://staging.bacsi115.com`. Không đặt thì WordPress chuyển hướng `bacsi115.com` về staging. Chỉ đặt **đúng lúc đổi DNS** (bước 3), vì từ đó wp-admin ở địa chỉ staging không dùng được cho đến hết bước 5.
+**Địa chỉ site theo tên miền (đã làm, 11/12):** địa chỉ lưu trong CSDL là `https://staging.bacsi115.com`. `wp-config.php` bị OnePanel ẩn và iNET không hỗ trợ sửa, nên **không đụng `wp-config.php`**. Thay vào đó đã tạo mu-plugin `wp-content/mu-plugins/fd-dia-chi-ra-mat.php`: khi khách vào bằng `bacsi115.com`/`www` thì WordPress dùng `https://bacsi115.com`; vào bằng staging thì giữ địa chỉ cũ và có tiêu đề noindex. Đã kiểm tra staging vẫn 200, đăng nhập 200, có `X-Robots-Tag: noindex`.
 
 **Cửa sổ:** thứ Hai **14/12/2026, sau 8h30**, trong giờ hỗ trợ iNET (1900 9250, T2–T6 8h00–17h30). Gọi hotline trước khi bắt đầu. Cần 1–2 giờ liền.
 
 **Điều kiện bắt buộc trước khi bắt đầu:** tên miền `Đang hoạt động` (xong, iNET xác nhận đủ hồ sơ); bản sao lưu thủ công mới; 2FA bật lại và đăng nhập được; mật khẩu ứng dụng `Claude` đã thu hồi; ảnh DNS lưu (`DNS_TRUOC_RA_MAT.md`).
 
-1. **Sao lưu** (OnePanel → Sao lưu và khôi phục → tạo bản thủ công) và **tải về máy `wp-config.php`**. Không bấm “Khôi phục tất cả” trong cả quá trình.
+1. **Sao lưu** (OnePanel → Sao lưu và khôi phục → tạo bản thủ công). Không bấm “Khôi phục tất cả” trong cả quá trình.
 2. Chắc chắn trang đăng nhập hiện tại vào được (`https://staging.bacsi115.com/wp-login.php`).
-3. **Sửa `wp-config.php`** (Quản lý tệp → Edit), thêm hai dòng *trước* dòng `/* That's all, stop editing! */`:
-   ```
-   define( 'WP_HOME',    'https://bacsi115.com' );
-   define( 'WP_SITEURL', 'https://bacsi115.com' );
-   ```
+3. (Đã xong) Tệp `mu-plugins/fd-dia-chi-ra-mat.php` đã có; không cần sửa `wp-config.php`.
 4. **DNS tại iNET (OneShield → Bản ghi DNS):** xóa 4 bản ghi A của `@` (185.199.108–111.153); thêm **1 bản ghi A `@` → `202.92.6.37`**, bảo vệ OneShield **Tắt**, TTL 5 phút. `www`: CNAME → `bacsi115.com` (bảo vệ Tắt). **Giữ nguyên** MX, SPF, DKIM, DMARC, TXT Google và `staging`.
 5. **Cài SSL:** hosting → Cài đặt SSL → Let's Encrypt cho `bacsi115.com` (bật **Include WWW**); chờ “Đã cài đặt”. Chỉ cấp được khi DNS đã trỏ về hosting; dự phòng 15–60 phút có thể thấy cảnh báo chứng chỉ.
 6. Kiểm tra `https://bacsi115.com` bằng mạng 4G, đăng nhập `https://bacsi115.com/wp-admin`, `http` → `https`, `www` → gốc.
 7. Chạy `KIEM_TRA_SAU_RA_MAT.md` (Claude kiểm tra từ bên ngoài). Chỉ sau đó mới làm mục 3.5 (bỏ “Ngăn công cụ tìm kiếm”).
 8. Sau khi ổn định: nhờ iNET mở dải IP OneShield trên máy chủ gốc, rồi bật bảo vệ cho `@`. Không bật sớm (nguy cơ lỗi 5xx).
 
-> **Sau ra mắt `staging.bacsi115.com` sẽ chuyển hướng về `bacsi115.com`** vì dùng chung một site; không còn bản thử riêng. Muốn có bản thử: tạo site mới ở addon riêng + nhập lại bằng công cụ nhập.
+> **Sau ra mắt `staging.bacsi115.com` vẫn vào được** (cùng một site, không chuyển hướng), luôn có noindex; không phải bản thử riêng, mọi chỉnh sửa ảnh hưởng cả hai. Muốn có bản thử thật: tạo site mới ở addon riêng + nhập lại bằng công cụ nhập.
 
 **Quay lui nếu lỗi nghiêm trọng (5xx/404 > 15 phút):**
 - (a) Xóa bản ghi A `@` mới, đặt lại 4 bản ghi A GitHub và CNAME `www` → `hxthai2025-blip.github.io` (xem `DNS_TRUOC_RA_MAT.md`). GitHub Pages vẫn nguyên.
-- (b) Nếu cần dùng lại wp-admin của staging: đặt lại `wp-config.php` đã tải ở bước 1 (xóa hai dòng `WP_HOME`/`WP_SITEURL`).
+- (b) wp-admin của staging luôn dùng được; muốn gỡ hẳn cách đặt địa chỉ theo tên miền thì xóa tệp `fd-dia-chi-ra-mat.php`.
 
 ### 3.2a. Các cách đã cân nhắc (iNET xác nhận 04/12 và 11/12)
 | Cách | Mô tả | Kết luận |
