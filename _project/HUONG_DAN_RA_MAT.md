@@ -58,37 +58,41 @@ Nguyên tắc: không đổi DNS cho đến khi tất cả mục ở **Phần 1*
 3. Gắn tag Git `pre-wordpress-launch` trên nhánh `main` của repo.
 4. Sao lưu thủ công bản WordPress (OnePanel → Backup & Restore).
 
-### 3.2. Trình tự chuyển sang tên miền chính (theo hướng dẫn của iNET, 04/12/2026)
+### 3.2. Trình tự ra mắt theo cách (a): dùng chung thư mục với staging (cập nhật 11/12/2026)
 
-iNET xác nhận: hosting có chức năng **Đổi tên miền chính** trên portal (Hosting → trang chi tiết → khối *Thông tin chung* → dòng *Tên miền chính* → **Đổi tên miền chính**, hoặc Hosting → Danh sách → menu ba chấm). Sau khi đổi, **tên miền cũ (`staging.bacsi115.com`) không còn trỏ tới hosting này**. iNET chưa có hướng dẫn cho "thêm tên miền" hay "nhân bản site", nên **sau ra mắt sẽ không còn bản thử trên hosting này**.
+**Hiện trạng đã xác nhận (iNET, 11/12 22:58):** gói `wphosting_WPH_1` (IP `202.92.6.37`, PHP 8.5) có hai addon `bacsi115.com` và `staging.bacsi115.com`; **cả hai cùng trỏ thư mục `/home/vxyklorphosting/domains/staging.bacsi115.com`**. DNS chưa đổi; website thật vẫn ở GitHub Pages. Cách này **không cần đổi tên miền chính**, không cài lại WordPress, giữ nguyên dữ liệu.
 
-**Thứ tự quan trọng.** Nếu đảo thứ tự, trang quản trị WordPress có thể tự chuyển hướng về địa chỉ không còn tồn tại và bạn bị khóa ngoài. Hãy làm liền mạch trong khung giờ ít người đọc:
+**Vì sao vẫn phải đặt `WP_HOME`/`WP_SITEURL`:** địa chỉ site đang lưu là `https://staging.bacsi115.com`. Không đặt thì WordPress chuyển hướng `bacsi115.com` về staging. Chỉ đặt **đúng lúc đổi DNS** (bước 3), vì từ đó wp-admin ở địa chỉ staging không dùng được cho đến hết bước 5.
 
-1. **Sao lưu** (OnePanel Backup & Restore) và **tải về máy một bản `wp-config.php`**.
-2. **Sửa `wp-config.php`** (Quản lý tệp → Edit): thêm hai dòng *trước* dòng `/* That's all, stop editing! */`:
+**Cửa sổ:** thứ Hai **14/12/2026, sau 8h30**, trong giờ hỗ trợ iNET (1900 9250, T2–T6 8h00–17h30). Gọi hotline trước khi bắt đầu. Cần 1–2 giờ liền.
+
+**Điều kiện bắt buộc trước khi bắt đầu:** tên miền `Đang hoạt động` (xong, iNET xác nhận đủ hồ sơ); bản sao lưu thủ công mới; 2FA bật lại và đăng nhập được; mật khẩu ứng dụng `Claude` đã thu hồi; ảnh DNS lưu (`DNS_TRUOC_RA_MAT.md`).
+
+1. **Sao lưu** (OnePanel → Sao lưu và khôi phục → tạo bản thủ công) và **tải về máy `wp-config.php`**. Không bấm “Khôi phục tất cả” trong cả quá trình.
+2. Chắc chắn trang đăng nhập hiện tại vào được (`https://staging.bacsi115.com/wp-login.php`).
+3. **Sửa `wp-config.php`** (Quản lý tệp → Edit), thêm hai dòng *trước* dòng `/* That's all, stop editing! */`:
    ```
    define( 'WP_HOME',    'https://bacsi115.com' );
    define( 'WP_SITEURL', 'https://bacsi115.com' );
    ```
-   Từ lúc này trang quản trị ở địa chỉ staging sẽ không dùng được cho đến hết bước 5.
-3. **Portal iNET → Đổi tên miền chính** → nhập `bacsi115.com` → **Xác nhận đổi**.
-4. **DNS tại iNET:** thay bốn bản ghi **A** của `@` (GitHub, `185.199.108–111.153`) bằng **một bản ghi A** trỏ **IP hosting** (xem ở khối *Thông tin quản trị* của hosting); `www` → CNAME tới `bacsi115.com` (hoặc A tới IP hosting). TTL 300 giây.
-5. **Cài SSL:** hosting → khối *Thao tác* → **Cài đặt SSL** → **SSL Let's Encrypt**, điền `bacsi115.com`, bấm **Cài đặt SSL**; chờ trạng thái **Đã cài đặt**. Làm tương tự cho `www.bacsi115.com` nếu có. iNET: chứng chỉ chỉ cấp được khi tên miền **đã trỏ về hosting**, nên bước 5 chỉ làm được sau bước 4.
-6. Kiểm tra `https://bacsi115.com` (dùng mạng 4G). Đăng nhập `https://bacsi115.com/wp-admin`.
-7. Bật chuyển hướng HTTP → HTTPS nếu chưa tự động (kiểm tra `http://bacsi115.com`).
+4. **DNS tại iNET (OneShield → Bản ghi DNS):** xóa 4 bản ghi A của `@` (185.199.108–111.153); thêm **1 bản ghi A `@` → `202.92.6.37`**, bảo vệ OneShield **Tắt**, TTL 5 phút. `www`: CNAME → `bacsi115.com` (bảo vệ Tắt). **Giữ nguyên** MX, SPF, DKIM, DMARC, TXT Google và `staging`.
+5. **Cài SSL:** hosting → Cài đặt SSL → Let's Encrypt cho `bacsi115.com` (bật **Include WWW**); chờ “Đã cài đặt”. Chỉ cấp được khi DNS đã trỏ về hosting; dự phòng 15–60 phút có thể thấy cảnh báo chứng chỉ.
+6. Kiểm tra `https://bacsi115.com` bằng mạng 4G, đăng nhập `https://bacsi115.com/wp-admin`, `http` → `https`, `www` → gốc.
+7. Chạy `KIEM_TRA_SAU_RA_MAT.md` (Claude kiểm tra từ bên ngoài). Chỉ sau đó mới làm mục 3.5 (bỏ “Ngăn công cụ tìm kiếm”).
+8. Sau khi ổn định: nhờ iNET mở dải IP OneShield trên máy chủ gốc, rồi bật bảo vệ cho `@`. Không bật sớm (nguy cơ lỗi 5xx).
 
-> **Khoảng gián đoạn không tránh khỏi:** từ lúc DNS đổi (bước 4) đến lúc SSL cài xong (bước 5), người truy cập `https://bacsi115.com` có thể thấy cảnh báo chứng chỉ. iNET không nêu thời gian cấp SSL; hãy dự phòng 15 đến 60 phút và chọn khung giờ ít người đọc.
+> **Sau ra mắt `staging.bacsi115.com` sẽ chuyển hướng về `bacsi115.com`** vì dùng chung một site; không còn bản thử riêng. Muốn có bản thử: tạo site mới ở addon riêng + nhập lại bằng công cụ nhập.
 
-**Quay lui nếu lỗi:** (a) DNS trả `@` về bốn IP GitHub (ảnh chụp DNS ở mục 3.1); website cũ trên GitHub Pages vẫn nguyên. (b) Nếu cần khôi phục hosting: Đổi tên miền chính lại thành `staging.bacsi115.com`, đặt lại `wp-config.php` đã tải về ở bước 1.
+**Quay lui nếu lỗi nghiêm trọng (5xx/404 > 15 phút):**
+- (a) Xóa bản ghi A `@` mới, đặt lại 4 bản ghi A GitHub và CNAME `www` → `hxthai2025-blip.github.io` (xem `DNS_TRUOC_RA_MAT.md`). GitHub Pages vẫn nguyên.
+- (b) Nếu cần dùng lại wp-admin của staging: đặt lại `wp-config.php` đã tải ở bước 1 (xóa hai dòng `WP_HOME`/`WP_SITEURL`).
 
-### 3.2a. Ba cách đưa site sang tên miền chính (iNET xác nhận 04/12)
-| Cách | Mô tả | Giữ bản thử? | Công sức |
-|---|---|---|---|
-| **A. Đổi tên miền chính** | Đổi tên miền chính của hosting sang `bacsi115.com`; tệp và cơ sở dữ liệu giữ nguyên | Không | Ít nhất (mục 3.2) |
-| B. Alias Domain | `bacsi115.com` là bí danh trỏ về cùng nội dung | Không thật sự (WordPress chuyển hướng về một địa chỉ) | Ít |
-| **C. Addon tên miền** | `bacsi115.com` là tên miền riêng, thư mục riêng; cài WordPress mới ở đó rồi nhập lại theme, plugin, bài (công cụ nhập đã có) | **Có** | Nhiều hơn (khoảng 1 đến 2 giờ cấu hình lại Rank Math, hồ sơ, cài đặt) |
-
-Gói hiện tại cho tối đa 3 website. Sau khi chọn cách A, vẫn có thể tạo lại bản thử bất cứ lúc nào bằng Addon tên miền cộng WordPress mới cộng công cụ nhập. Mỗi tên miền cần SSL riêng.
+### 3.2a. Các cách đã cân nhắc (iNET xác nhận 04/12 và 11/12)
+| Cách | Mô tả | Kết luận |
+|---|---|---|
+| **(a) Dùng chung thư mục (đã làm bước chuẩn bị)** | Addon `bacsi115.com` trỏ cùng thư mục WordPress với staging | **Chọn.** Giữ dữ liệu, không đổi tên miền chính |
+| Đổi tên miền chính | Đổi tên miền chính của gói sang `bacsi115.com` | Không dùng: ảnh hưởng cả gói |
+| Cài WordPress mới ở `bacsi115.com` | Site trắng + nhập lại | Không dùng: công sức lớn, form cài đặt có công tắc “Ghi đè” nguy hiểm |
 
 ### 3.2b. Địa chỉ tuyệt đối còn gắn tên miền staging
 Một số thiết lập lưu **địa chỉ đầy đủ** có tên miền cũ: logo và ảnh chia sẻ mặc định trong Rank Math (`…/wp-content/uploads/2026/12/logo-512.png`, `og-default.png`), các ảnh đã tải lên Thư viện Media. Sau khi đổi tên miền:
