@@ -92,3 +92,8 @@ Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần 
 | 17/11/2026 | #3 | 12 hình minh họa cho chuyên đề GERD |
 | 17/11/2026 | #2 | Chuyên đề GERD (6 bài) và trang tổng quan |
 | 16/11/2026 | #1 | Website Family Doctor ban đầu (`index.html`); tên miền `bacsi115.com` (CNAME) |
+
+## 13/12/2026 — Đổi DNS, bacsi115.com chạy WordPress
+- DNS `@` A → 202.92.6.37, `www` CNAME → bacsi115.com; SSL Let's Encrypt cấp qua OnePanel (SSL Certificates).
+- mu-plugin `fd-dia-chi-ra-mat.php` (bản lưu ở `_wordpress/mu-plugins/`) đặt địa chỉ theo tên miền, sửa đường dẫn wp-content và JSON-LD Rank Math.
+- Kiểm tra: 19 URL cũ đều 200, http→https và www→gốc đúng. Site còn noindex, chờ bỏ sau khi xem điện thoại.
