@@ -4,6 +4,7 @@
 Chạy từ thư mục gốc:  python3 _wordpress/build_zips.py
 Kết quả trong _wordpress/dist/:
   familydoctor-theme.zip       (Giao diện → Thêm mới → Tải lên)
+  familydoctor-v4-theme.zip    (giao diện con: chỉ đổi trang chủ; cài sau theme gốc, xem trước trước khi bật)
   family-doctor-core.zip       (Plugin → Cài mới → Tải lên)
   assets-img.zip               (giải nén vào thư mục gốc của website: tạo /assets/img/...)
 """
@@ -43,6 +44,7 @@ embedded.write_bytes(img_zip.read_bytes())
 
 # 2) theme và plugin
 zip_dir(WP / "themes/familydoctor", "familydoctor-theme.zip", "familydoctor")
+zip_dir(WP / "themes/familydoctor-v4", "familydoctor-v4-theme.zip", "familydoctor-v4")
 zip_dir(WP / "plugins/family-doctor-core", "family-doctor-core.zip", "family-doctor-core")
 
 # Bản cập nhật nhẹ: không kèm gói hình (dùng khi hình đã được cài)
