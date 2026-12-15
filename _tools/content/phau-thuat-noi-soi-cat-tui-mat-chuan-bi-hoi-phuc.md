@@ -14,6 +14,8 @@
 
 Túi mật là một túi nhỏ nằm dưới gan. Nó chứa và cô đặc dịch mật, là chất giúp tiêu hóa mỡ. Gan vẫn tiếp tục sản xuất dịch mật dù không còn túi mật. Sau khi cắt, dịch mật chảy thẳng từ gan xuống ruột. Vì vậy người ta vẫn sống và ăn uống bình thường khi không có túi mật.
 
+![Dịch mật đi đâu khi không còn túi mật (hình minh họa)](assets/dich-mat-truoc-sau-cat.webp)
+
 Khi sỏi làm tắc, gây đau hoặc viêm, cắt túi mật loại bỏ "ổ" tạo sỏi và nguồn gây các cơn đau, viêm tái đi tái lại.
 
 ## 2. Khi nào nên cắt túi mật?
@@ -35,6 +37,8 @@ Bác sĩ rạch vài vết nhỏ trên bụng, bơm khí CO₂ để tạo kho�
 
 Một số trường hợp phải đổi sang mổ mở ngay trong lúc mổ, thường vì viêm dính nhiều hoặc khó nhìn rõ cấu trúc. Đây là quyết định để bảo đảm an toàn, không phải thất bại.
 
+![So sánh mổ nội soi và mổ mở (hình minh họa)](assets/noi-soi-va-mo-mo.webp)
+
 ## 4. Chuẩn bị trước mổ
 
 - **Khám và xét nghiệm:** siêu âm bụng, xét nghiệm máu (kể cả chức năng gan), có thể thêm chụp cộng hưởng từ đường mật (MRCP) nếu nghi sỏi ống mật chủ.
@@ -42,7 +46,11 @@ Một số trường hợp phải đổi sang mổ mở ngay trong lúc mổ, th
 - **Nhịn ăn, uống** theo hướng dẫn của bệnh viện (thường vài giờ trước mổ). 【Cần BS xác nhận: quy định nhịn ăn tại cơ sở.】
 - Nếu mổ theo kế hoạch và sức khỏe tốt, nhiều nơi cho **mổ và về trong ngày** (mổ trong ngày), nếu tình trạng của bạn phù hợp.
 
+![Chuẩn bị trước mổ cắt túi mật (hình minh họa)](assets/chuan-bi-truoc-mo.webp)
+
 ## 5. Sau mổ: hồi phục thế nào?
+
+![Hành trình điều trị bằng mổ nội soi (hình minh họa)](assets/hanh-trinh-dieu-tri.webp)
 
 - **Đau:** thường đau nhẹ đến vừa ở vết mổ; có thể đau vai hoặc đầy bụng vì khí CO₂ còn sót lại và tự giảm sau vài ngày. 【Cần BS xác nhận】
 - **Ăn uống:** thường ăn nhẹ trở lại sớm, rồi tăng dần. Ban đầu nên hạn chế đồ quá béo, chiên rán, vì có thể gây đầy bụng hoặc tiêu chảy; đa số người bệnh dần ăn lại bình thường. 【Cần BS xác nhận】
