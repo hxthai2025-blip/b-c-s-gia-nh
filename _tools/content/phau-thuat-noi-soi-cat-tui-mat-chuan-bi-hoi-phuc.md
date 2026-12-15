@@ -4,6 +4,8 @@
 **Đơn vị biên soạn:** Family Doctor – Bacsi115.com  
 **Thời gian đọc:** khoảng 8–10 phút
 
+![Minh họa phẫu thuật nội soi cắt túi mật (hình minh họa)](assets/mo-noi-soi-cat-tui-mat.webp)
+
 > **Tóm tắt:** Cắt túi mật nội soi là cách mổ phổ biến nhất khi sỏi túi mật gây triệu chứng hoặc biến chứng. Bác sĩ đưa camera và dụng cụ nhỏ qua vài vết rạch trên bụng để lấy túi mật ra. Sỏi chưa gây triệu chứng thường không cần mổ. Khi bị viêm túi mật cấp, hướng dẫn hiện nay khuyên mổ sớm nếu sức khỏe cho phép. Sau mổ, đa số người bệnh hồi phục tốt, nhưng cần biết dấu hiệu bất thường để đi khám kịp thời.
 
 > 【Bản nháp: các đoạn đánh dấu 【Cần BS xác nhận】 phải được bác sĩ kiểm tra và xóa dấu trước khi đăng.】
@@ -22,6 +24,8 @@ Quyết định luôn do bác sĩ cân nhắc theo từng người. Các nguyên
 - **Sỏi không gây triệu chứng**, túi mật và đường mật bình thường: thường **không cần điều trị**, chỉ theo dõi, trừ một số trường hợp đặc biệt bác sĩ sẽ nói rõ.
 - **Viêm túi mật cấp:** nếu sức khỏe cho phép, nên mổ nội soi **sớm**, trong vòng khoảng 1 tuần kể từ khi chẩn đoán.
 - **Sỏi nằm trong ống mật chủ:** cần lấy sỏi ra khỏi ống mật và cắt túi mật; bác sĩ sẽ chọn cách lấy sỏi (mổ cùng lúc hoặc nội soi mật tụy ngược dòng, gọi tắt là ERCP).
+
+![Khi nào cần cắt túi mật: sơ đồ tóm tắt theo NICE CG188 (hình minh họa)](assets/khi-nao-cat-tui-mat.webp)
 
 Bạn có thể xem thêm bài [Sỏi túi mật: nguyên nhân, dấu hiệu, chẩn đoán và điều trị](/gan-mat-tuy/soi-tui-mat-nguyen-nhan-trieu-chung-dieu-tri/).
 
@@ -54,6 +58,8 @@ Một số trường hợp phải đổi sang mổ mở ngay trong lúc mổ, th
 - **Vàng da, vàng mắt**, nước tiểu sẫm màu hoặc phân bạc màu.
 - Vết mổ đỏ, nóng, chảy mủ.
 - Khó thở, đau ngực hoặc sưng đau một bên chân.
+
+![Dấu hiệu cần đi khám sớm sau mổ cắt túi mật (hình minh họa)](assets/dau-hieu-can-kham-sau-mo.webp)
 
 ## 7. Rủi ro và biến chứng có thể gặp
 
