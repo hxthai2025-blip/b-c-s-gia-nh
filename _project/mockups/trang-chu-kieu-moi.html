@@ -1,0 +1,71 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trang chủ kiểu mới – bản phác thảo</title><style>
+:root{--navy:#123D68;--navy7:#0D2E4F;--blue:#2385B8;--bt:#1B6F9A;--b50:#E9F4F9;--soft:#F5F9FC;--text:#1F2937;--muted:#5B6B80;--border:#E2E8F0;--danger:#B42318}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,'DejaVu Sans',sans-serif;color:var(--text);background:#fff}
+a{color:inherit;text-decoration:none}.c{max-width:1180px;margin:0 auto;padding:0 20px}
+.top{background:var(--navy7);color:#dbe7f2;font-size:13px}.top .c{display:flex;gap:18px;align-items:center;justify-content:space-between;min-height:38px}
+.top b{color:#fff}.top .em{background:var(--danger);color:#fff;padding:4px 10px;border-radius:999px;font-weight:700}
+header{background:#fff;border-bottom:1px solid var(--border)}header .c{display:flex;align-items:center;gap:24px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--navy)}.logo svg{width:40px;height:40px}
+nav{display:flex;gap:22px;margin-left:auto;font-size:15px;font-weight:600;color:var(--navy)}nav a.on{color:var(--blue);border-bottom:2px solid var(--blue);padding-bottom:4px}
+.btn{display:inline-block;border-radius:8px;padding:12px 20px;font-weight:700;font-size:15px}.bp{background:var(--blue);color:#fff}.bo{border:2px solid #fff;color:#fff}.bn{background:var(--navy);color:#fff}.bl{border:2px solid var(--navy);color:var(--navy)}
+.strip{background:var(--soft);border-bottom:1px solid var(--border)}.strip .c{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:14px 20px}
+.si{display:flex;gap:12px;align-items:center}.si i{width:38px;height:38px;border-radius:10px;background:var(--b50);display:flex;align-items:center;justify-content:center}
+.si b{display:block;color:var(--navy);font-size:14px}.si span{font-size:12.5px;color:var(--muted)}
+.hero{position:relative;background:linear-gradient(90deg,var(--navy) 0%,var(--navy) 46%,rgba(18,61,104,.0) 46%),url('../../assets/img/soi-tui-mat/soi-tui-mat-giai-phau.webp') right center/58% auto no-repeat,#0f3459}
+.hero .c{min-height:430px;display:flex;align-items:center}.ht{max-width:520px;color:#fff;padding:40px 0}
+.ht small{letter-spacing:.12em;text-transform:uppercase;color:#9fd0ea;font-weight:700;font-size:13px}
+.ht h1{font-size:46px;line-height:1.12;margin:12px 0 14px}.ht h1 em{font-style:normal;color:#7FC4E6}.ht p{font-size:17px;line-height:1.55;color:#dbe7f2;margin:0 0 24px}
+.ht .btns{display:flex;gap:12px;flex-wrap:wrap}
+.ph{position:absolute;right:28px;top:16px;background:rgba(13,46,79,.86);color:#fff;font-size:12.5px;padding:8px 12px;border-radius:8px}
+.cards{margin-top:-46px;position:relative}.cards .g{display:grid;grid-template-columns:repeat(5,1fr);background:#fff;border:1px solid var(--border);box-shadow:0 14px 34px rgba(18,61,104,.10);border-radius:12px;overflow:hidden}
+.cd{padding:24px 14px;text-align:center;border-right:1px solid var(--border)}.cd:last-child{border-right:0}
+.cd svg{width:44px;height:44px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cd b{display:block;color:var(--navy);margin:10px 0 4px;font-size:16px}.cd span{font-size:13px;color:var(--muted)}
+.about .c{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:70px 20px}
+.about small{color:var(--bt);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:12.5px}
+.about h2{font-size:32px;color:var(--navy);margin:8px 0 14px;line-height:1.2}.about p{color:var(--muted);line-height:1.65}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:18px 0 26px;padding:0;list-style:none}.feat li{display:flex;gap:10px;align-items:center;font-size:15px}
+.feat li:before{content:"";width:18px;height:18px;border-radius:50%;background:var(--b50) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10l3 3 7-7' stroke='%232385B8' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat;flex:none}
+.photo{position:relative;border-radius:14px;min-height:420px;border:2px dashed #9cb6cf;background:var(--soft);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);padding:30px;font-size:15px;line-height:1.5}
+.photo .tag{position:absolute;left:18px;right:18px;bottom:18px;background:var(--navy);color:#fff;border-radius:10px;padding:12px 16px;font-weight:600}
+.posts{background:var(--soft)}.posts .c{padding:60px 20px}.posts h2{color:var(--navy);font-size:28px;margin:0 0 22px}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.pc{background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--border)}
+.pc img{width:100%;height:180px;object-fit:cover;background:var(--b50)}.pc div{padding:16px}.pc em{font-style:normal;font-size:12px;font-weight:700;color:var(--bt);text-transform:uppercase}
+.pc h3{font-size:17px;color:var(--navy);margin:6px 0 0;line-height:1.35}
+.note{font-size:12.5px;color:var(--muted);text-align:center;padding:16px}
+@media(max-width:760px){nav,.top .hide{display:none}.strip .c{grid-template-columns:1fr}.hero{background:var(--navy)}.ht h1{font-size:32px}.ph{display:none}
+.cards{margin-top:16px}.cards .g{grid-template-columns:1fr 1fr}.cd{border-bottom:1px solid var(--border)}.about .c{grid-template-columns:1fr;padding:40px 20px}.feat{grid-template-columns:1fr}.pg{grid-template-columns:1fr}.photo{min-height:340px;align-items:flex-start;padding-top:60px}}
+</style></head><body>
+<div class="top"><div class="c"><span class="em">Cấp cứu: gọi 115</span><span class="hide">Thông tin giáo dục sức khỏe, không thay thế khám bệnh trực tiếp</span><span><b>Hỏi bác sĩ qua Zalo</b></span></div></div>
+<header><div class="c"><a class="logo" href="#"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#123D68"/><path d="M10 30 32 11l22 19" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 27v23h32V27" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="29.5" y="28" width="5" height="19" rx="1.5" fill="#7FC4E6"/><rect x="22.5" y="35" width="19" height="5" rx="1.5" fill="#7FC4E6"/></svg>Family Doctor</a>
+<nav><a class="on" href="#">Trang chủ</a><a href="#">Tra cứu bệnh lý</a><a href="#">Triệu chứng</a><a href="#">Sức khỏe gia đình</a><a href="#">Kiến thức y khoa</a><a href="#">Công cụ</a><a href="#">Về chúng tôi</a></nav></div></header>
+<div class="strip"><div class="c">
+<div class="si"><i>✓</i><div><b>Bác sĩ duyệt nội dung</b><span>Mỗi bài có người duyệt và ngày duyệt</span></div></div>
+<div class="si"><i>✓</i><div><b>Nguồn kiểm chứng được</b><span>Khuyến cáo chuyên khoa, có tài liệu tham khảo</span></div></div>
+<div class="si"><i>✓</i><div><b>Ngôn ngữ dễ hiểu</b><span>Cho người bệnh và bác sĩ trẻ</span></div></div></div></div>
+<section class="hero"><div class="c"><div class="ht"><small>Family Doctor – Bacsi115.com</small>
+<h1>Hiểu đúng bệnh.<br><em>Chăm sóc đúng cách.</em></h1>
+<p>Kiến thức y khoa dễ hiểu, cập nhật theo khuyến cáo mới, do bác sĩ ngoại khoa biên soạn và duyệt.</p>
+<div class="btns"><a class="btn bp" href="#">Tra cứu bệnh lý</a><a class="btn bo" href="#">Hỏi bác sĩ (Zalo)</a></div></div></div>
+<div class="ph">Hình nền: ảnh minh họa có sẵn trên site (có thể thay bằng ảnh thật)</div></section>
+<section class="cards"><div class="c"><div class="g">
+<a class="cd" href="#"><svg viewBox="0 0 48 48"><path d="M14 10c-4 6-4 14 0 20 3 4 8 6 12 6M30 10c4 6 3 13-1 18"/><circle cx="31" cy="36" r="4"/></svg><b>Tiêu hóa</b><span>GERD, dạ dày</span></a>
+<a class="cd" href="#"><svg viewBox="0 0 48 48"><path d="M10 22c0-8 8-12 16-10s12 8 10 14-10 8-16 6"/><ellipse cx="30" cy="30" rx="5" ry="7"/></svg><b>Gan mật tụy</b><span>Sỏi mật, túi mật</span></a>
+<a class="cd" href="#"><svg viewBox="0 0 48 48"><path d="M24 8v32M12 20h24"/><circle cx="24" cy="24" r="18"/></svg><b>Hậu môn – trực tràng</b><span>Trĩ, rò hậu môn</span></a>
+<a class="cd" href="#"><svg viewBox="0 0 48 48"><path d="M8 24h8l4-10 8 20 4-10h8"/></svg><b>Triệu chứng</b><span>Khi nào cần đi khám</span></a>
+<a class="cd" href="#"><svg viewBox="0 0 48 48"><rect x="10" y="8" width="28" height="32" rx="4"/><path d="M16 16h16M16 24h6M26 24h6M16 32h6M26 32h6"/></svg><b>Công cụ sức khỏe</b><span>BMI, huyết áp</span></a>
+</div></div></section>
+<section class="about"><div class="c"><div><small>Về Family Doctor</small>
+<h2>Kiến thức y khoa đáng tin cậy, viết cho mọi gia đình</h2>
+<p>Family Doctor chia sẻ kiến thức về bệnh tiêu hóa, gan mật và ngoại khoa thường gặp. Mỗi bài được bác sĩ duyệt, trích nguồn kiểm chứng được và ghi rõ ngày cập nhật.</p>
+<ul class="feat"><li>Tra cứu bệnh lý A–Z</li><li>Dấu hiệu cần đi khám</li><li>Chế độ ăn uống, sinh hoạt</li><li>Hộp kiến thức cho bác sĩ trẻ</li><li>Cập nhật khuyến cáo mới</li><li>Công cụ BMI, huyết áp</li></ul>
+<a class="btn bl" href="#">Quy trình biên tập</a> <a class="btn bn" href="#">Đội ngũ chuyên môn</a></div>
+<div class="photo"><div>Chỗ dành cho <b>ảnh thật của BS. Thái Hoàng</b><br>(bạn cung cấp; không dùng ảnh người mẫu hay ảnh AI)</div><div class="tag">BS. Thái Hoàng – Khoa Ngoại tổng hợp, Bệnh viện Nhân dân 115</div></div></div></section>
+<section class="posts"><div class="c"><h2>Bài viết mới</h2><div class="pg">
+<a class="pc" href="#"><img src="../../assets/img/soi-tui-mat/soi-tui-mat-giai-phau.webp" alt=""><div><em>Gan mật tụy</em><h3>Sỏi túi mật: Nguyên nhân, dấu hiệu nhận biết, chẩn đoán và điều trị</h3></div></a>
+<a class="pc" href="#"><img src="../../assets/img/gerd/gerd-giai-phau-trao-nguoc-co-nhan.jpg" alt=""><div><em>Tiêu hóa</em><h3>GERD là gì? Cách nhận biết và phân biệt với viêm loét dạ dày</h3></div></a>
+<a class="pc" href="#"><img src="../../assets/img/tri/tri-giai-phau-tri-noi-tri-ngoai.svg" alt=""><div><em>Hậu môn – trực tràng</em><h3>Bệnh trĩ là gì? Nguyên nhân, triệu chứng và cách điều trị</h3></div></a>
+</div></div></section>
+<div class="note">Bản phác thảo bố cục theo mẫu bạn gửi, dùng màu navy và nội dung thật của bacsi115.com. Chưa áp dụng lên website.</div>
+</body></html>
