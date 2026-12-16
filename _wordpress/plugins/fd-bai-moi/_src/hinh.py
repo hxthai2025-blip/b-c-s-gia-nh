@@ -1,0 +1,177 @@
+# -*- coding: utf-8 -*-
+"""Sinh hình minh họa SVG cho bài mới (tự vẽ, không dùng ảnh có bản quyền). Chạy: python3 _src/hinh.py"""
+import pathlib
+from html import escape as e
+OUT = pathlib.Path(__file__).resolve().parents[1] / "img"
+FONT = "'Be Vietnam Pro','Segoe UI',Roboto,Arial,sans-serif"
+NAVY, INK, MUTED = "#123D68", "#0D2E4F", "#4A5C70"
+
+def svg(w, h, body, title):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{e(title)}" font-family="{FONT}">'
+            f'<title>{e(title)}</title><rect width="{w}" height="{h}" rx="28" fill="#F5F9FD"/>{body}</svg>')
+
+def t(x, y, s, size=24, w=400, fill=INK, anchor="start"):
+    return f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{w}" fill="{fill}" text-anchor="{anchor}">{e(s)}</text>'
+
+def lines(x, y, arr, size=22, gap=30, w=400, fill=MUTED, anchor="start"):
+    return "".join(t(x, y + i * gap, s, size, w, fill, anchor) for i, s in enumerate(arr))
+
+def head(w, title, sub):
+    return t(40, 66, title, 32, 800, NAVY) + (t(40, 102, sub, 20, 400, MUTED) if sub else "")
+
+def foot(w, h, src):
+    return t(40, h - 26, src, 16, 400, "#7A8A9B")
+
+files = {}
+
+# ---------- 1. Phân loại huyết áp ----------
+W, H = 760, 760
+rows = [("Bình thường", "Dưới 120", "và dưới 80", "#12B76A", "#E8F8F0"),
+        ("Tăng", "120–129", "và dưới 80", "#9ACD32", "#F3F9E6"),
+        ("Tăng huyết áp|độ 1", "130–139", "hoặc 80–89", "#F79009", "#FFF4E5"),
+        ("Tăng huyết áp|độ 2", "Từ 140", "hoặc từ 90", "#E5484D", "#FFECEE"),
+        ("Tăng huyết áp|nặng", "Trên 180", "và/hoặc trên 120", "#9F1239", "#FDE7EF")]
+b = head(W, "Huyết áp bao nhiêu là cao?", "Đo tại phòng khám, người lớn, đơn vị mmHg (AHA/ACC 2025)")
+b += t(330, 150, "Tâm thu (số trên)", 18, 700, MUTED) + t(530, 150, "Tâm trương (số dưới)", 18, 700, MUTED)
+for i, (n, s, d, c, bg) in enumerate(rows):
+    y = 170 + i * 92
+    b += f'<rect x="40" y="{y}" width="680" height="78" rx="16" fill="{bg}"/><rect x="40" y="{y}" width="10" height="78" rx="5" fill="{c}"/>'
+    b += lines(66, y + 34, n.split("|"), 19, 24, 700, INK) + t(330, y + 49, s, 26, 800, c) + t(530, y + 48, d, 21, 600, INK)
+b += f'<rect x="40" y="640" width="680" height="70" rx="16" fill="#fff" stroke="#D7E6F2"/>'
+b += lines(60, 668, ["Hướng dẫn châu Âu ESC 2024 chẩn đoán tăng huyết áp từ 140/90 mmHg.", "Chẩn đoán cần dựa trên nhiều lần đo, tốt nhất có thêm đo tại nhà."], 17, 26)
+files["ha-phan-loai.svg"] = svg(W, H, b + foot(W, H + 0, ""), "Bảng phân loại huyết áp ở người lớn")
+
+# ---------- 2. Đo huyết áp tại nhà ----------
+W, H = 760, 900
+steps = [("1", "Chuẩn bị", ["Không cà phê, thuốc lá, tập thể dục", "trong 30 phút trước khi đo; đi tiểu trước."]),
+         ("2", "Ngồi nghỉ 5 phút", ["Lưng tựa ghế, hai bàn chân chạm sàn,", "không bắt chéo chân, không nói chuyện."]),
+         ("3", "Tay đặt ngang tim", ["Đặt cánh tay lên bàn, quấn băng đo vào", "cánh tay trần, mép dưới trên khuỷu 2–3 cm."]),
+         ("4", "Đo 2 lần, cách 1 phút", ["Ghi cả hai kết quả. Dùng máy đo bắp tay", "đã được kiểm định, không dùng máy cổ tay."]),
+         ("5", "Sáng và tối, 7 ngày", ["Buổi sáng đo trước khi uống thuốc và ăn sáng.", "Mang bảng ghi cho bác sĩ xem."])]
+b = head(W, "Đo huyết áp tại nhà đúng cách", "5 bước giúp kết quả chính xác")
+for i, (n, ti, de) in enumerate(steps):
+    y = 140 + i * 140
+    b += f'<rect x="40" y="{y}" width="680" height="120" rx="20" fill="#fff" stroke="#D7E6F2"/>'
+    b += f'<circle cx="98" cy="{y+60}" r="34" fill="{NAVY}"/>' + t(98, y + 72, n, 32, 800, "#fff", "middle")
+    b += t(156, y + 46, ti, 25, 800, INK) + lines(156, y + 78, de, 19, 26)
+b += f'<rect x="40" y="842" width="680" height="34" rx="10" fill="#E6F3FC"/>' + t(380, 866, "Trung bình đo tại nhà từ 135/85 mmHg trở lên: nên đi khám (ESC 2024)", 17, 600, NAVY, "middle")
+files["ha-do-tai-nha.svg"] = svg(W, H + 10, b, "Năm bước đo huyết áp tại nhà")
+
+# ---------- 3. Lối sống hạ huyết áp ----------
+W, H = 760, 820
+items = [("#E5484D", "Ăn nhạt", ["Muối dưới 5 g/ngày (khoảng 1 thìa cà phê),", "tính cả nước mắm, bột canh, mì gói, đồ hộp."]),
+         ("#12B76A", "Nhiều rau, trái cây, ngũ cốc nguyên hạt", ["Kiểu ăn DASH; người bệnh thận hỏi bác sĩ", "trước khi tăng thực phẩm nhiều kali."]),
+         ("#2D9CDB", "Vận động 150 phút mỗi tuần", ["Đi bộ nhanh, đạp xe, bơi; thêm bài tập", "sức bền 2–3 buổi mỗi tuần."]),
+         ("#8E6BD8", "Giữ cân nặng hợp lý", ["Giảm cân nếu thừa cân; vòng eo", "nam dưới 90 cm, nữ dưới 80 cm."]),
+         ("#F79009", "Hạn chế rượu bia, bỏ thuốc lá", ["Tốt nhất là không uống rượu bia;", "bỏ thuốc lá để giảm nguy cơ tim mạch."]),
+         ("#4F6BED", "Ngủ đủ, giảm căng thẳng", ["Ngủ 7–9 giờ; ngáy to, ngưng thở khi ngủ", "nên đi khám."])]
+b = head(W, "6 thay đổi lối sống giúp hạ huyết áp", "Áp dụng cho mọi người, kể cả khi đang uống thuốc")
+for i, (c, ti, de) in enumerate(items):
+    y = 140 + i * 110
+    b += f'<rect x="40" y="{y}" width="680" height="96" rx="18" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="12" height="96" rx="6" fill="{c}"/>'
+    b += f'<circle cx="100" cy="{y+48}" r="24" fill="{c}" opacity=".15"/><circle cx="100" cy="{y+48}" r="10" fill="{c}"/>'
+    b += t(140, y + 40, ti, 22, 800, INK) + lines(140, y + 68, de, 18, 22)
+files["ha-loi-song.svg"] = svg(W, H, b, "Sáu thay đổi lối sống giúp hạ huyết áp")
+
+# ---------- 4. Chẩn đoán đái tháo đường ----------
+W, H = 760, 700
+b = head(W, "Chỉ số chẩn đoán đái tháo đường", "Theo Hiệp hội Đái tháo đường Hoa Kỳ (ADA), Standards of Care 2027")
+cols = [("Bình thường", "#12B76A"), ("Tiền đái tháo đường", "#F79009"), ("Đái tháo đường", "#E5484D")]
+for j, (n, c) in enumerate(cols):
+    x = 290 + j * 145
+    b += f'<rect x="{x}" y="132" width="138" height="56" rx="12" fill="{c}"/>'
+    b += lines(x + 69, 156, n.split(" ", 1) if len(n) > 12 else [n], 16, 20, 700, "#fff", "middle") if len(n) > 12 else t(x + 69, 167, n, 17, 700, "#fff", "middle")
+tests = [("Đường huyết đói", "(nhịn ăn ≥ 8 giờ)", ["Dưới 100 mg/dL", "100–125", "Từ 126"], ["< 5,6 mmol/L", "5,6–6,9", "≥ 7,0"]),
+         ("HbA1c", "(trung bình 3 tháng)", ["Dưới 5,7%", "5,7–6,4%", "Từ 6,5%"], ["", "", ""]),
+         ("Nghiệm pháp 75 g", "(2 giờ sau uống glucose)", ["Dưới 140 mg/dL", "140–199", "Từ 200"], ["< 7,8 mmol/L", "7,8–11,0", "≥ 11,1"])]
+for i, (n, sub, v, m) in enumerate(tests):
+    y = 206 + i * 120
+    b += f'<rect x="40" y="{y}" width="680" height="106" rx="16" fill="#fff" stroke="#D7E6F2"/>'
+    b += t(58, y + 44, n, 19, 800, INK) + t(58, y + 72, sub, 15, 400, MUTED)
+    for j in range(3):
+        x = 290 + j * 145 + 69
+        b += t(x, y + 50, v[j], 19, 700, cols[j][1], "middle") + (t(x, y + 78, m[j], 15, 400, MUTED, "middle") if m[j] else "")
+b += f'<rect x="40" y="572" width="680" height="96" rx="16" fill="#FFF4E5"/>'
+b += lines(60, 604, ["Đường huyết bất kỳ từ 200 mg/dL (11,1 mmol/L) kèm khát nhiều, tiểu nhiều,", "sụt cân cũng đủ để chẩn đoán. Các trường hợp khác cần xét nghiệm lại", "lần hai để khẳng định."], 17, 24, 400, INK)
+files["dtd-chan-doan.svg"] = svg(W, H, b, "Bảng chỉ số chẩn đoán đái tháo đường và tiền đái tháo đường")
+
+# ---------- 5. Đĩa ăn ----------
+W, H = 760, 640
+b = head(W, "Phương pháp “đĩa ăn”", "Cho người đái tháo đường: đĩa khoảng 23 cm, mỗi bữa chính")
+cx, cy, r = 225, 370, 170
+b += f'<circle cx="{cx}" cy="{cy}" r="{r+14}" fill="#fff" stroke="#D7E6F2" stroke-width="3"/>'
+b += f'<path d="M{cx} {cy} L{cx} {cy-r} A{r} {r} 0 0 0 {cx} {cy+r} Z" fill="#3FA34D"/>'
+b += f'<path d="M{cx} {cy} L{cx} {cy-r} A{r} {r} 0 0 1 {cx+r} {cy} Z" fill="#E5484D"/>'
+b += f'<path d="M{cx} {cy} L{cx+r} {cy} A{r} {r} 0 0 1 {cx} {cy+r} Z" fill="#F0A52B"/>'
+b += t(cx - 95, cy + 6, "1/2", 40, 800, "#fff", "middle") + t(cx + 75, cy - 62, "1/4", 32, 800, "#fff", "middle") + t(cx + 75, cy + 84, "1/4", 32, 800, "#fff", "middle")
+b += f'<rect x="460" y="180" width="26" height="26" rx="6" fill="#3FA34D"/>' + t(496, 200, "Rau không chứa tinh bột", 19, 800, INK) + lines(496, 228, ["rau xanh, bắp cải, cà chua,", "dưa leo, bí xanh, nấm"], 16, 22)
+b += f'<rect x="460" y="300" width="26" height="26" rx="6" fill="#E5484D"/>' + t(496, 320, "Chất đạm", 19, 800, INK) + lines(496, 348, ["cá, thịt nạc, trứng,", "đậu phụ, các loại đậu"], 16, 22)
+b += f'<rect x="460" y="420" width="26" height="26" rx="6" fill="#F0A52B"/>' + t(496, 440, "Tinh bột", 19, 800, INK) + lines(496, 468, ["ưu tiên gạo lứt, khoai,", "bánh mì nguyên cám"], 16, 22)
+b += f'<rect x="40" y="588" width="680" height="36" rx="10" fill="#E6F3FC"/>' + t(380, 612, "Uống nước lọc thay nước ngọt; trái cây ăn cả miếng, không ép lấy nước.", 16, 600, NAVY, "middle")
+files["dtd-dia-an.svg"] = svg(W, H, b, "Phương pháp đĩa ăn: một nửa rau, một phần tư đạm, một phần tư tinh bột")
+
+# ---------- 6. Kiểm tra định kỳ ----------
+W, H = 760, 700
+items = [("#E5484D", "Mỗi 3–6 tháng", ["HbA1c (3 tháng nếu chưa đạt mục tiêu)", "Huyết áp mỗi lần khám, mục tiêu dưới 130/80"]),
+         ("#2D9CDB", "Mắt: mỗi năm", ["Khám đáy mắt để phát hiện sớm bệnh võng mạc", "(có thể 1–2 năm/lần nếu nhiều lần bình thường)"]),
+         ("#3FA34D", "Thận: mỗi năm", ["Xét nghiệm albumin niệu và chức năng thận (eGFR)", ""]),
+         ("#8E6BD8", "Bàn chân: mỗi năm", ["Kiểm tra cảm giác, mạch, vết loét", "Tự xem bàn chân mỗi ngày ở nhà"]),
+         ("#F79009", "Mỡ máu: lúc chẩn đoán và định kỳ", ["Nhiều người cần thuốc statin", "để bảo vệ tim mạch"])]
+b = head(W, "Lịch kiểm tra cho người đái tháo đường type 2", "Phát hiện sớm biến chứng ở mắt, thận, bàn chân, tim mạch")
+for i, (c, ti, de) in enumerate(items):
+    y = 140 + i * 108
+    b += f'<rect x="40" y="{y}" width="680" height="94" rx="18" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="12" height="94" rx="6" fill="{c}"/>'
+    b += t(72, y + 38, ti, 22, 800, INK) + lines(72, y + 66, [d for d in de if d], 17, 22)
+files["dtd-kiem-tra.svg"] = svg(W, H, b, "Lịch kiểm tra định kỳ cho người đái tháo đường type 2")
+
+# ---------- 7. Cúm hay cảm lạnh ----------
+W, H = 760, 700
+rows = [("Khởi phát", "Đột ngột, vài giờ", "Từ từ"), ("Sốt", "Thường sốt cao 38–40°C", "Ít khi, sốt nhẹ"),
+        ("Đau nhức cơ, mệt", "Nhiều, rõ rệt", "Nhẹ"), ("Ớn lạnh, đau đầu", "Thường gặp", "Ít gặp"),
+        ("Hắt hơi, nghẹt mũi", "Có thể có", "Thường gặp"), ("Ho, đau họng", "Thường gặp", "Thường gặp"),
+        ("Biến chứng nặng", "Có thể (viêm phổi…)", "Hiếm")]
+b = head(W, "Cúm hay cảm lạnh?", "Hai bệnh đều do virus, nhưng cúm thường nặng hơn")
+b += f'<rect x="300" y="128" width="200" height="50" rx="12" fill="#E5484D"/>' + t(400, 161, "Cúm", 22, 800, "#fff", "middle")
+b += f'<rect x="520" y="128" width="200" height="50" rx="12" fill="#2D9CDB"/>' + t(620, 161, "Cảm lạnh", 22, 800, "#fff", "middle")
+for i, (a, x1, x2) in enumerate(rows):
+    y = 190 + i * 66
+    b += f'<rect x="40" y="{y}" width="680" height="56" rx="12" fill="{"#fff" if i % 2 == 0 else "#EEF5FB"}"/>'
+    b += t(58, y + 36, a, 19, 700, INK) + t(400, y + 36, x1, 18, 600, "#B42318", "middle") + t(620, y + 36, x2, 18, 400, INK, "middle")
+b += t(40, 680, "Chỉ xét nghiệm mới phân biệt chắc chắn; bảng chỉ để tham khảo.", 16, 400, "#7A8A9B")
+files["cum-so-sanh.svg"] = svg(W, H, b, "Bảng so sánh cúm và cảm lạnh")
+
+# ---------- 8. Nhóm nguy cơ cao ----------
+W, H = 760, 660
+grp = [("#E5484D", "Người từ 65 tuổi"), ("#F79009", "Trẻ dưới 5 tuổi, nhất là dưới 2 tuổi"), ("#D63384", "Phụ nữ mang thai và 2 tuần sau sinh"),
+       ("#2D9CDB", "Bệnh mạn tính: hen, COPD, tim, thận, gan, đái tháo đường"), ("#3FA34D", "Suy giảm miễn dịch, đang hóa trị"), ("#8E6BD8", "Béo phì nặng (BMI từ 40)"), ("#4F6BED", "Người sống ở viện dưỡng lão")]
+b = head(W, "Ai dễ bị cúm nặng?", "Nhóm này nên đi khám sớm khi có triệu chứng và tiêm vắc xin hằng năm")
+for i, (c, n) in enumerate(grp):
+    y = 136 + i * 68
+    b += f'<rect x="40" y="{y}" width="680" height="56" rx="14" fill="#fff" stroke="#D7E6F2"/><circle cx="76" cy="{y+28}" r="14" fill="{c}"/>'
+    b += t(106, y + 36, n, 19, 600, INK)
+b += t(40, 640, "Theo IDSA 2018 (Uyeki và cộng sự).", 16, 400, "#7A8A9B")
+files["cum-nguy-co.svg"] = svg(W, H, b, "Các nhóm người dễ bị cúm nặng")
+
+# ---------- 9. Dấu hiệu cần đi viện ----------
+W, H = 760, 760
+ad = ["Khó thở, thở nhanh", "Đau hoặc tức ngực kéo dài", "Lú lẫn, lơ mơ, co giật", "Sốt cao trên 3 ngày hoặc sốt lại sau khi đã đỡ", "Bệnh mạn tính nặng lên", "Không đi tiểu, chóng mặt khi đứng"]
+ch = ["Thở nhanh, rút lõm lồng ngực, môi tím", "Không chịu uống, không bú, không đi tiểu 8 giờ", "Li bì, khó đánh thức, quấy khóc không dỗ được", "Co giật", "Sốt kèm phát ban", "Trẻ dưới 3 tháng tuổi sốt từ 38°C"]
+b = head(W, "Khi bị cúm, đi viện ngay nếu có", "Gọi 115 hoặc đến cơ sở y tế gần nhất")
+b += f'<rect x="40" y="132" width="330" height="560" rx="20" fill="#fff" stroke="#F7B4AE"/>' + f'<rect x="40" y="132" width="330" height="56" rx="20" fill="#E5484D"/>' + t(205, 169, "Người lớn", 22, 800, "#fff", "middle")
+b += f'<rect x="390" y="132" width="330" height="560" rx="20" fill="#fff" stroke="#F7B4AE"/>' + f'<rect x="390" y="132" width="330" height="56" rx="20" fill="#E5484D"/>' + t(555, 169, "Trẻ em", 22, 800, "#fff", "middle")
+import textwrap
+def block(x, arr):
+    out, y = "", 222
+    for s in arr:
+        ws = textwrap.wrap(s, 26)
+        out += f'<circle cx="{x+20}" cy="{y-6}" r="6" fill="#E5484D"/>' + lines(x + 36, y, ws, 18, 24, 600, INK)
+        y += 24 * len(ws) + 26
+    return out
+b += block(52, ad) + block(402, ch)
+b += t(40, 730, "Danh sách đầy đủ: bacsi115.com/dau-hieu-nguy-hiem/", 16, 600, NAVY)
+files["cum-dau-hieu-nguy-hiem.svg"] = svg(W, H, b, "Dấu hiệu nguy hiểm khi bị cúm ở người lớn và trẻ em")
+
+OUT.mkdir(exist_ok=True)
+for k, v in files.items():
+    (OUT / k).write_text(v, encoding="utf-8")
+print("ok", len(files))

@@ -7,6 +7,7 @@ Kết quả trong _wordpress/dist/:
   familydoctor-v4-theme.zip    (giao diện con: chỉ đổi trang chủ; cài sau theme gốc, xem trước trước khi bật)
   family-doctor-core.zip       (Plugin → Cài mới → Tải lên)
   fd-bodymap.zip               (plugin Bản đồ sức khỏe, Dấu hiệu nguy hiểm, Tra cứu triệu chứng)
+  fd-bai-moi.zip               (gói bài ưu tiên: tăng huyết áp, đái tháo đường type 2, cúm mùa)
   assets-img.zip               (giải nén vào thư mục gốc của website: tạo /assets/img/...)
 """
 import pathlib
@@ -49,6 +50,8 @@ zip_dir(WP / "themes/familydoctor-v4", "familydoctor-v4-theme.zip", "familydocto
 zip_dir(WP / "plugins/family-doctor-core", "family-doctor-core.zip", "family-doctor-core")
 SKIP.add("trieu_chung.py")  # mã nguồn sinh dữ liệu, không cần trên máy chủ
 zip_dir(WP / "plugins/fd-bodymap", "fd-bodymap.zip", "fd-bodymap")
+SKIP.update({"hinh.py", "bai_viet.py"})
+zip_dir(WP / "plugins/fd-bai-moi", "fd-bai-moi.zip", "fd-bai-moi")
 
 # Bản cập nhật nhẹ: không kèm gói hình (dùng khi hình đã được cài)
 out = DIST / "family-doctor-core-nhe.zip"

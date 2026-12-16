@@ -16,7 +16,7 @@ function fdbm_config() {
 			'cats'     => array( 'ho-hap' ),
 			'dest'     => 'ho-hap',
 			'series'   => array(),
-			'diseases' => array( array( 'Cúm mùa', '' ), array( 'Viêm họng', '' ), array( 'Viêm phổi', '' ), array( 'Hen phế quản', '' ), array( 'Viêm mũi dị ứng', '' ) ),
+			'diseases' => array( array( 'Cúm mùa', 'cum-mua-trieu-chung-dieu-tri-phong-ngua' ), array( 'Viêm họng', '' ), array( 'Viêm phổi', '' ), array( 'Hen phế quản', '' ), array( 'Viêm mũi dị ứng', '' ) ),
 		),
 		'tim-mach'             => array(
 			'name'     => 'Tim mạch',
@@ -26,7 +26,7 @@ function fdbm_config() {
 			'cats'     => array( 'tim-mach' ),
 			'dest'     => 'tim-mach',
 			'series'   => array(),
-			'diseases' => array( array( 'Tăng huyết áp', '' ), array( 'Bệnh mạch vành', '' ), array( 'Suy tim', '' ) ),
+			'diseases' => array( array( 'Tăng huyết áp', 'tang-huyet-ap-chan-doan-dieu-tri-theo-huong-dan-moi' ), array( 'Bệnh mạch vành', '' ), array( 'Suy tim', '' ) ),
 		),
 		'tieu-hoa-gan-mat-tuy' => array(
 			'name'     => 'Tiêu hóa – Gan mật tụy',
@@ -62,7 +62,7 @@ function fdbm_config() {
 			'cats'     => array( 'noi-tiet' ),
 			'dest'     => 'noi-tiet',
 			'series'   => array(),
-			'diseases' => array( array( 'Đái tháo đường type 2', '' ), array( 'Rối loạn mỡ máu', '' ), array( 'Bệnh tuyến giáp', '' ) ),
+			'diseases' => array( array( 'Đái tháo đường type 2', 'dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri' ), array( 'Rối loạn mỡ máu', '' ), array( 'Bệnh tuyến giáp', '' ) ),
 		),
 		'co-xuong-khop'        => array(
 			'name'     => 'Cơ xương khớp',
@@ -93,8 +93,8 @@ function fdbm_popular_config() {
 		array( 'GERD – trào ngược dạ dày', 'post:gerd-la-gi-trieu-chung-phan-biet-viem-loet-da-day' ),
 		array( 'Trĩ và rò hậu môn', 'term:hau-mon-truc-trang' ),
 		array( 'Sỏi túi mật', 'post:soi-tui-mat-nguyen-nhan-trieu-chung-dieu-tri' ),
-		array( 'Tăng huyết áp', '' ),
-		array( 'Đái tháo đường', '' ),
+		array( 'Tăng huyết áp', 'post:tang-huyet-ap-chan-doan-dieu-tri-theo-huong-dan-moi' ),
+		array( 'Đái tháo đường', 'post:dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri' ),
 		array( 'Thoát vị đĩa đệm', '' ),
 		array( 'Viêm phổi', '' ),
 		array( 'Viêm đại tràng', '' ),
@@ -136,7 +136,7 @@ function fdbm_ref_url( $ref ) {
 
 /** Dữ liệu đầy đủ cho bản đồ (có bộ nhớ đệm 1 giờ, xóa khi bài thay đổi). */
 function fdbm_data() {
-	$cached = get_transient( 'fdbm_data_v1' );
+	$cached = get_transient( 'fdbm_data_' . FDBM_VER );
 	if ( is_array( $cached ) ) {
 		return $cached;
 	}
@@ -257,7 +257,7 @@ function fdbm_data() {
 	}
 
 	$data = array( 'groups' => $groups, 'popular' => $popular, 'index' => $index );
-	set_transient( 'fdbm_data_v1', $data, HOUR_IN_SECONDS );
+	set_transient( 'fdbm_data_' . FDBM_VER, $data, HOUR_IN_SECONDS );
 	return $data;
 }
 
