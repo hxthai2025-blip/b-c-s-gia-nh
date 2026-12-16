@@ -48,6 +48,10 @@
     box.addEventListener("change", update);
   });
 
+  addEventListener("hashchange", function () {
+    var id = (location.hash || "").slice(1);
+    if (root.querySelector('.fd-tc-box[data-id="' + id + '"]')) show(id, true);
+  });
   var start = (location.hash || "").slice(1);
   show(root.querySelector('.fd-tc-box[data-id="' + start + '"]') ? start : boxes[0].dataset.id, !!start);
 })();

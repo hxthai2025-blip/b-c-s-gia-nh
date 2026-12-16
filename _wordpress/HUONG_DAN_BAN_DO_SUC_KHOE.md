@@ -1,4 +1,4 @@
-# Hướng dẫn cài plugin “Bản đồ sức khỏe” (fd-bodymap 1.0.0)
+# Hướng dẫn cài plugin “Bản đồ sức khỏe” (fd-bodymap 1.0.1)
 
 Plugin gồm 3 phần:
 

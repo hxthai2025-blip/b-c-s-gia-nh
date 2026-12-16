@@ -1,0 +1,36 @@
+ĐẠT  Trang chủ có bản đồ, đúng 1 thẻ H1: 1
+ĐẠT  Có 7 thẻ chuyên đề
+ĐẠT  Vẽ 7 đường nối
+ĐẠT  Mặc định mở bảng Tiêu hóa
+ĐẠT  Bấm vào tim → bảng Tim mạch
+ĐẠT  Tim mạch chưa có bài → không có nút "Xem tất cả"
+ĐẠT  Thẻ Tim mạch được đánh dấu chọn
+ĐẠT  Bấm thẻ không rời trang (mở bảng)
+ĐẠT  Tất cả 12 liên kết trong bảng Tiêu hóa trả về 200
+ĐẠT  Bàn phím: Tab tới não + Enter → Thần kinh
+ĐẠT  Gõ "tri" (không dấu) → gợi ý có "trĩ" (8 mục)
+ĐẠT  Gõ "dau bung" → gợi ý công cụ tra cứu Đau bụng
+ĐẠT  Từ khóa không có → báo "Chưa có bài"
+ĐẠT  Tất cả 8 liên kết trong khối bản đồ trả về 200
+ĐẠT  JSON-LD hợp lệ, có ItemList (ItemList)
+ĐẠT  1100px: không tràn ngang
+ĐẠT  Điện thoại: chưa chọn thì không mở bảng
+ĐẠT  Điện thoại: chạm thẻ Hô hấp → bảng + nút "Quay lại bản đồ"
+ĐẠT  Nút "Quay lại bản đồ" cuộn về hình người
+ĐẠT  Điện thoại: không tràn ngang
+ĐẠT  Công cụ: 16 triệu chứng
+ĐẠT  Chỉ hiện 1 triệu chứng một lúc
+ĐẠT  Chọn Đau ngực → địa chỉ có #dau-nguc (gửi link được)
+ĐẠT  Đánh dấu "nóng rát sau xương ức" → Trào ngược lên đầu
+ĐẠT  Chưa có dấu hiệu nguy hiểm → không cảnh báo
+ĐẠT  Đánh dấu "đau bóp nghẹt >15 phút" → khung đỏ Gọi 115
+ĐẠT  Bệnh cảnh cấp cứu được đưa lên đầu
+ĐẠT  Bỏ đánh dấu → khung đỏ ẩn
+ĐẠT  Liên kết nội bộ trong công cụ (6) đều 200
+ĐẠT  Mở link có #sot-tre-em → đúng mục Sốt ở trẻ em
+ĐẠT  Tắt JavaScript: thẻ Tiêu hóa vẫn là liên kết thật
+ĐẠT  Tắt JavaScript: công cụ vẫn đọc được toàn bộ nội dung
+ĐẠT  Trang Dấu hiệu nguy hiểm: 200, 12 tình huống người lớn
+ĐẠT  Có nút gọi tel:115
+ĐẠT  21 tài liệu tham khảo
+ĐẠT  Không có lỗi JavaScript
