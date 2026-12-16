@@ -1,0 +1,32 @@
+<svg class="bm-body" viewBox="0 0 300 650" role="group" aria-label="Hình người: chọn chuyên đề" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <clipPath id="bm-clip-torso"><path d="M138 106C120 108 106 112 99 124C97 150 97 190 99 222C100 242 108 252 111 266C108 292 102 312 103 338H197C198 312 192 292 189 266C192 252 200 242 201 222C203 190 203 150 201 124C194 112 180 108 162 106Z"/></clipPath>
+  <path id="bm-arm" d="M201 124C222 126 237 140 241 166C246 200 251 236 255 264C259 282 263 296 257 310C251 316 245 310 244 300C242 288 239 278 237 268C230 238 222 208 211 182L201 176Z"/>
+  <path id="bm-leg" d="M152 334H197C202 380 201 432 197 484L193 588C193 602 198 614 206 622C208 632 192 636 178 636H166C160 632 164 618 166 602L170 484C168 438 160 396 152 360Z"/>
+  <radialGradient id="bm-halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#CFE9F7"/><stop offset="1" stop-color="#CFE9F7" stop-opacity="0"/></radialGradient>
+ </defs>
+ <ellipse cx="150" cy="330" rx="145" ry="310" fill="url(#bm-halo)" opacity=".7"/>
+ <ellipse cx="150" cy="626" rx="86" ry="12" fill="#D6EAF6" opacity=".9"/>
+ <ellipse cx="150" cy="626" rx="58" ry="7" fill="none" stroke="#9CCBE6" stroke-width="1.5"/>
+ <!-- Cơ xương khớp: tay và chân -->
+ <g class="bm-zone" id="zone-co-xuong-khop" data-group="co-xuong-khop" tabindex="-1">
+  <use href="#bm-arm"/><use href="#bm-arm" transform="translate(300 0) scale(-1 1)"/>
+  <use href="#bm-leg"/><use href="#bm-leg" transform="translate(300 0) scale(-1 1)"/>
+  <ellipse cx="177" cy="470" rx="16" ry="20" class="bm-joint"/><ellipse cx="123" cy="470" rx="16" ry="20" class="bm-joint"/>
+ </g>
+ <!-- Thân: các dải màu -->
+ <g clip-path="url(#bm-clip-torso)">
+  <g class="bm-zone" id="zone-ho-hap" data-group="ho-hap"><rect x="90" y="100" width="120" height="92"/></g>
+  <g class="bm-zone" id="zone-tieu-hoa" data-group="tieu-hoa-gan-mat-tuy"><rect x="90" y="192" width="120" height="76"/></g>
+  <g class="bm-zone" id="zone-noi-tiet" data-group="noi-tiet-chuyen-hoa"><rect x="90" y="268" width="120" height="76"/></g>
+  <g class="bm-zone" id="zone-tim-mach" data-group="tim-mach"><ellipse cx="164" cy="158" rx="20" ry="24"/></g>
+ </g>
+ <!-- Đầu và cổ: thần kinh -->
+ <g class="bm-zone" id="zone-than-kinh" data-group="than-kinh"><ellipse cx="150" cy="52" rx="29" ry="36"/><rect x="138" y="84" width="24" height="26" rx="6"/></g>
+ <!-- Da liễu và bệnh lý khác: toàn thân, hiện bằng viền -->
+ <g class="bm-zone bm-skin" id="zone-da-lieu" data-group="da-lieu-benh-ly-khac">
+  <ellipse cx="150" cy="52" rx="29" ry="36"/>
+  <path d="M138 106C120 108 106 112 99 124C97 150 97 190 99 222C100 242 108 252 111 266C108 292 102 312 103 338H197C198 312 192 292 189 266C192 252 200 242 201 222C203 190 203 150 201 124C194 112 180 108 162 106Z"/>
+  <use href="#bm-arm"/><use href="#bm-arm" transform="translate(300 0) scale(-1 1)"/><use href="#bm-leg"/><use href="#bm-leg" transform="translate(300 0) scale(-1 1)"/>
+ </g>
+</svg>
