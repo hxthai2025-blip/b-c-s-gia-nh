@@ -1,5 +1,7 @@
 # Xem thử trang chủ v4 trên staging (chưa bật cho khách)
 
+> **Lưu ý 16/12/2026:** bản v4 chỉ nói về bụng và tiêu hóa, chưa đúng định hướng y học gia đình. Đừng cài gói v4. Bản v5 (định hướng y học gia đình) đang chờ bạn duyệt phác thảo trước khi làm lại theme.
+
 **Cần biết trước:** `staging.bacsi115.com` và `bacsi115.com` dùng chung một bản WordPress và một cơ sở dữ liệu.
 Nếu bấm **Kích hoạt** theme mới, trang chủ bacsi115.com đổi theo ngay. Vì vậy hướng dẫn này chỉ **cài và xem thử**, không kích hoạt.
 
