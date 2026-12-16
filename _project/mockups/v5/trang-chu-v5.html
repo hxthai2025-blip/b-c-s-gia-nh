@@ -53,24 +53,26 @@ img{max-width:100%;display:block}
 .by{font-size:14.5px;color:#8FB0CB;margin:18px 0 0;max-width:52ch}
 .by b{color:#fff;font-weight:500}
 
-.mapbox{justify-self:center;width:100%;max-width:440px}
-.map{position:relative;aspect-ratio:300/520;width:100%;margin-bottom:8px}
+.mapbox{justify-self:center;width:100%;max-width:520px}
+.map{position:relative;aspect-ratio:520/560;width:100%;margin-bottom:64px}
 .map>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.reg{all:unset;box-sizing:border-box;position:absolute;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px;font:500 clamp(11px,1.25vw,14px)/1.2 var(--sans);color:#A9C6DC;border-radius:8px;transition:background-color .35s,color .35s,box-shadow .35s}
-.reg:hover{color:#fff;background:rgba(127,196,230,.14)}
-.reg.has{color:#fff}
-.reg.has::before{content:"";position:absolute;top:7px;right:7px;width:7px;height:7px;border-radius:50%;background:var(--sky);box-shadow:0 0 10px var(--sky)}
-.reg[aria-pressed="true"]{background:rgba(190,228,247,.92);color:var(--night);font-weight:600;box-shadow:0 0 0 1px #fff,0 0 48px 10px rgba(127,196,230,.55)}
-.reg[aria-pressed="true"]::before{background:var(--night);box-shadow:none}
-.reg:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.z-head{left:36%;top:2.2%;width:28%;height:11%}
-.z-chest{left:30%;top:19%;width:40%;height:15%}
-.z-belly{left:30%;top:36%;width:40%;height:14%}
-.z-pelvis{left:31%;top:52%;width:38%;height:8.5%}
-.z-limb{left:31%;top:68%;width:38%;height:12%;background:rgba(127,196,230,.07)}
-.z-all{left:8%;right:8%;top:91.5%;width:auto;height:7%;border:1px dashed rgba(127,196,230,.5)}
-.legend{font-size:13px;color:#7FA6C4;margin:16px 0 0;text-align:center;line-height:1.5}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.mapbox{order:2;max-width:460px}.hero .txt{display:contents}.hero h1,.hero .lead{order:1}.ans{order:3}.by{order:4}}
+.pill{all:unset;box-sizing:border-box;position:absolute;width:29.5%;min-height:9.6%;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:1px;padding:6px 12px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(127,196,230,.28);color:#fff;transition:background-color .3s,border-color .3s,box-shadow .3s}
+.pill b{font:600 clamp(11px,1.15vw,13.5px)/1.2 var(--sans)}
+.pill i{font:400 clamp(10px,1vw,12px)/1.2 var(--sans);font-style:normal;color:#8FB0CB}
+.pill.has i{color:var(--sky);font-weight:600}
+.pill:hover{background:rgba(127,196,230,.16);border-color:rgba(127,196,230,.6)}
+.pill[aria-pressed="true"]{background:#fff;border-color:#fff;box-shadow:0 10px 36px rgba(127,196,230,.35)}
+.pill[aria-pressed="true"] b{color:var(--ink)}.pill[aria-pressed="true"] i{color:var(--muted)}
+.pill:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.pill.all{left:0;right:0;width:auto;top:100%;margin-top:18px;min-height:0;flex-direction:row;justify-content:space-between;align-items:center;border-style:dashed}
+.hs .ring{fill:rgba(127,196,230,.16);stroke:rgba(127,196,230,.5);stroke-width:1}
+.hs .core{fill:#7FC4E6}
+.hs.on .ring{fill:rgba(255,255,255,.25);stroke:#fff}.hs.on .core{fill:#fff}
+@media (prefers-reduced-motion:no-preference){.hs.on .ring{animation:pulse 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}}
+@keyframes pulse{50%{transform:scale(1.45);opacity:.5}}
+.legend{font-size:13px;color:#7FA6C4;margin:0;text-align:center;line-height:1.5;max-width:46ch;margin-inline:auto}
+
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.mapbox{order:2;max-width:480px}.hero .txt{display:contents}.hero h1,.hero .lead{order:1}.ans{order:3}.by{order:4}}
 @media(max-width:480px){.ans{grid-template-columns:1fr}.ans .pic{height:120px}}
 
 /* chuyển động duy nhất khi vào trang: vẽ hình, rồi vùng được chọn sáng lên */
@@ -91,14 +93,19 @@ img{max-width:100%;display:block}
 .fam a.soon{background:var(--soft);border:1px dashed #9DBBD3}
 .fam a.soon span{color:var(--muted);font-weight:400}
 @media(max-width:820px){.fam{grid-template-columns:1fr 1fr}}
-.spec{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
-.spec a{padding:22px 20px 22px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.spec b{font:500 22px/1.2 var(--serif)}
-.spec span{font-size:13.5px;color:var(--muted);white-space:nowrap}
-.spec a:not(.soon):hover b{text-decoration:underline;text-underline-offset:4px}
-.spec .soon b{color:#6C8196}
-@media(max-width:900px){.spec{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.spec{grid-template-columns:1fr}}
+.spec{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sp{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:24px;border:1px solid var(--line);border-radius:12px;background:#fff;text-decoration:none;color:var(--ink);transition:box-shadow .25s,border-color .25s,transform .25s}
+.sp:hover{border-color:var(--blue);box-shadow:0 14px 34px rgba(18,61,104,.12)}
+.sp .ic{display:grid;place-items:center;width:68px;height:68px;border-radius:50%;background:var(--pale);color:var(--navy);margin-bottom:10px}
+.sp .ic svg{width:38px;height:38px}
+.sp b{font:500 24px/1.15 var(--serif)}
+.sp .d{font-size:14.5px;color:var(--muted);line-height:1.5;flex:1}
+.sp .bd{font-style:normal;font-size:13px;font-weight:600;color:#fff;background:var(--navy);border-radius:999px;padding:3px 12px;margin-top:10px}
+.sp .bd.soon{background:#EEF3F7;color:#6C8196;font-weight:500}
+.sp.soon{background:var(--soft)}.sp.soon .ic{background:#EAF0F5;color:#6C8196}.sp.soon b{color:#4a6076}
+.sp.soon:hover{box-shadow:none;border-color:var(--line)}
+@media(max-width:980px){.spec{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.spec{grid-template-columns:1fr}}
 .tools{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .tools a{padding:26px;border-radius:6px;background:var(--navy);color:#fff;text-decoration:none}
 .tools b{display:block;font:500 28px/1.15 var(--serif);margin-bottom:6px}
@@ -115,7 +122,7 @@ img{max-width:100%;display:block}
 .tp .im{flex:1;min-height:0;overflow:hidden;background:#fff}
 .tp img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .tp:hover img{transform:scale(1.03)}
-.tp.big img{object-fit:contain}
+.tp.big img{object-fit:cover;object-position:50% 30%}
 @media(max-width:520px){.logo{font-size:19px;gap:8px}.logo svg{width:32px;height:32px}.call{padding:8px 12px;font-size:14px}.menu-m{padding:7px 10px}.top .wrap{gap:10px}}
 .tp .tx{padding:clamp(18px,2.4vw,30px)}
 .tp.big{grid-row:span 2}
@@ -187,35 +194,42 @@ footer p{margin:0;max-width:78ch}
 <section class="hero" aria-labelledby="h1">
  <div class="wrap">
   <div class="txt">
-   <h1 id="h1">Cả gia đình bạn đang lo về điều gì?</h1>
+   <h1 id="h1">Bạn và gia đình đang lo về điều gì?</h1>
    <p class="lead">Chọn nơi khó chịu trên cơ thể. Bạn sẽ thấy các bài bác sĩ đã viết bằng lời dễ hiểu, kèm dấu hiệu cho biết khi nào cần đi khám.</p>
    <div class="ans" id="ans" aria-live="polite"></div>
    <p class="by">Mọi bài do <b>BS. Thái Hoàng</b>, Khoa Ngoại tổng hợp, Bệnh viện Nhân dân 115 biên soạn.</p>
   </div>
   <div class="mapbox">
    <div class="map" role="group" aria-label="Chọn vùng cơ thể">
-    <svg viewBox="0 0 300 520" fill="none" aria-hidden="true">
-     <g stroke="url(#fade)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-      <circle class="draw" cx="150" cy="42" r="30"/>
-      <path class="draw" d="M138 70V90M162 70V90"/>
-      <path class="draw" d="M138 90C100 94 82 104 80 130V300M162 90C200 94 218 104 220 130V300"/>
-      <path class="draw" d="M80 130C66 170 58 220 54 270M220 130C234 170 242 220 246 270"/>
-      <path class="draw" d="M80 300C84 322 96 346 104 388L108 446H138L146 340M220 300C216 322 204 346 196 388L192 446H162L154 340"/>
+    <svg viewBox="0 0 520 560" fill="none" aria-hidden="true">
+     <defs>
+      <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="560"><stop offset="0" stop-color="#2B6C9E" stop-opacity=".55"/><stop offset=".55" stop-color="#1A4F7D" stop-opacity=".35"/><stop offset="1" stop-color="#0D2E4F" stop-opacity=".05"/></linearGradient>
+      <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="560"><stop offset="0" stop-color="#9AD3EF"/><stop offset="1" stop-color="#4F8DB8" stop-opacity=".6"/></linearGradient>
+      <radialGradient id="glow" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#7FC4E6" stop-opacity=".28"/><stop offset="1" stop-color="#7FC4E6" stop-opacity="0"/></radialGradient>
+      <path id="half" d="M150 74H162V92C192 95 218 101 230 118C241 142 246 196 250 262C252 280 256 292 251 306C246 314 239 308 238 298C236 288 235 278 234 268C230 216 224 176 214 152C210 190 214 232 219 262C225 292 228 318 218 340C215 380 213 420 209 470C207 500 209 520 205 540L216 552H182C178 520 176 480 172 440C168 400 160 372 150 352"/>
+     </defs>
+     <ellipse cx="260" cy="300" rx="250" ry="280" fill="url(#glow)"/>
+     <g transform="translate(110 0)">
+      <g class="body">
+       <use href="#half" fill="url(#body)"/><use href="#half" transform="translate(300 0) scale(-1 1)" fill="url(#body)"/>
+       <ellipse cx="150" cy="44" rx="25" ry="31" fill="url(#body)"/>
+       <use class="edge" href="#half" stroke="url(#edge)" stroke-width="2" fill="none" stroke-linejoin="round"/><use class="edge" href="#half" transform="translate(300 0) scale(-1 1)" stroke="url(#edge)" stroke-width="2" fill="none" stroke-linejoin="round"/>
+       <ellipse class="edge" cx="150" cy="44" rx="25" ry="31" stroke="url(#edge)" stroke-width="2"/>
+      </g>
      </g>
-     <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FC4E6"/><stop offset="1" stop-color="#7FC4E6"/></linearGradient></defs>
-     <g class="plane" stroke="#4F7FA6" stroke-width="1.4" stroke-dasharray="5 6"><path d="M70 100H230M72 192H228M76 276H224"/></g>
+     <g class="lead" stroke="#5F92BA" stroke-width="1.2" stroke-dasharray="3 4"><path d="M154 50H246" /><path d="M366 140H274" /><path d="M154 208H246" /><path d="M366 288H274" /><path d="M154 420H208" /></g>
+     <g class="hs" id="hs-dau"><circle class="ring" cx="260" cy="50" r="11"/><circle class="core" cx="260" cy="50" r="4.5"/></g><g class="hs" id="hs-nguc"><circle class="ring" cx="260" cy="140" r="11"/><circle class="core" cx="260" cy="140" r="4.5"/></g><g class="hs" id="hs-bung"><circle class="ring" cx="260" cy="208" r="11"/><circle class="core" cx="260" cy="208" r="4.5"/></g><g class="hs" id="hs-chau"><circle class="ring" cx="260" cy="288" r="11"/><circle class="core" cx="260" cy="288" r="4.5"/></g><g class="hs" id="hs-chi"><circle class="ring" cx="222" cy="420" r="11"/><circle class="core" cx="222" cy="420" r="4.5"/></g>
     </svg>
-    <button class="reg z-head" type="button" data-k="dau" aria-pressed="false">Đầu – cổ</button>
-    <button class="reg z-chest" type="button" data-k="nguc" aria-pressed="false">Ngực</button>
-    <button class="reg z-belly" type="button" data-k="bung" aria-pressed="true">Bụng</button>
-    <button class="reg z-pelvis" type="button" data-k="chau" aria-pressed="false">Vùng chậu – hậu môn</button>
-    <button class="reg z-limb" type="button" data-k="chi" aria-pressed="false">Tay – chân – khớp</button>
-    <button class="reg z-all" type="button" data-k="toan" aria-pressed="false">Cả người: sốt, mệt</button>
+    <button class="pill " type="button" data-k="dau" aria-pressed="false" style="top:4.11%;left:0"><b>Đầu – cổ</b><i>Đang biên soạn</i></button>
+    <button class="pill " type="button" data-k="nguc" aria-pressed="false" style="top:20.18%;right:0"><b>Ngực</b><i>Đang biên soạn</i></button>
+    <button class="pill has" type="button" data-k="bung" aria-pressed="true" style="top:32.32%;left:0"><b>Bụng</b><i>3 bài</i></button>
+    <button class="pill has" type="button" data-k="chau" aria-pressed="false" style="top:46.61%;right:0"><b>Vùng chậu – hậu môn</b><i>3 bài</i></button>
+    <button class="pill " type="button" data-k="chi" aria-pressed="false" style="top:70.18%;left:0"><b>Tay – chân – khớp</b><i>Đang biên soạn</i></button>
+    <button class="pill all" type="button" data-k="toan" aria-pressed="false"><b>Cả người: sốt, mệt, sụt cân</b><i>Đang biên soạn</i></button>
    </div>
-   <p class="legend">Chấm sáng là vùng đã có bài. Các vùng còn lại đang được biên soạn và chỉ đăng khi bác sĩ đã duyệt.</p>
+   <p class="legend">Chấm sáng và số bài cho biết vùng đã có bài. Vùng còn lại đang được biên soạn và chỉ đăng khi bác sĩ đã duyệt.</p>
   </div>
- </div>
-</section>
+ </section>
 
 <section class="sec" id="gia-dinh">
  <div class="wrap">
@@ -260,16 +274,16 @@ footer p{margin:0;max-width:78ch}
 <section class="sec" id="chuyen-khoa">
  <div class="wrap">
   <h2 class="t">Theo chuyên khoa</h2>
-  <p class="sub">Y học gia đình bao quát nhiều lĩnh vực. Chuyên khoa nào chưa có bài thì ghi rõ là đang biên soạn.</p>
+  <p class="sub">Y học gia đình bao quát nhiều lĩnh vực. Chuyên khoa nào chưa có bài thì ghi rõ là đang biên soạn, và chỉ đăng khi bác sĩ đã duyệt.</p>
   <div class="spec">
-   <a href="/kien-thuc-tieu-hoa/"><b>Tiêu hóa</b><span>14 bài</span></a>
-   <a href="/gan-mat-tuy/"><b>Gan mật tụy</b><span>1 bài</span></a>
-   <a class="soon" href="#"><b>Tim mạch</b><span>Đang biên soạn</span></a>
-   <a class="soon" href="#"><b>Nội tiết</b><span>Đang biên soạn</span></a>
-   <a class="soon" href="#"><b>Hô hấp</b><span>Đang biên soạn</span></a>
-   <a class="soon" href="#"><b>Thần kinh</b><span>Đang biên soạn</span></a>
-   <a class="soon" href="#"><b>Cơ xương khớp</b><span>Đang biên soạn</span></a>
-   <a class="soon" href="#"><b>Sức khỏe gia đình</b><span>Đang biên soạn</span></a>
+   <a class="sp" href="/kien-thuc-tieu-hoa/"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6h6M18 6v10c0 5-8 8-8 16a10 10 0 0 0 20 0c0-8-8-10-8-16"/></svg></span><b>Tiêu hóa</b><span class="d">Dạ dày, trào ngược, ruột, trĩ</span><em class="bd">14 bài</em></a>
+   <a class="sp" href="/gan-mat-tuy/"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20c0-6 6-10 14-10h22c0 14-6 26-18 26C14 36 6 30 6 20z"/><circle cx="30" cy="28" r="3.5"/></svg></span><b>Gan mật tụy</b><span class="d">Sỏi túi mật, gan, tụy</span><em class="bd">1 bài</em></a>
+   <a class="sp soon" href="#"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 40C10 30 6 22 6 16a9 9 0 0 1 18-2 9 9 0 0 1 18 2c0 6-4 14-18 24z"/></svg></span><b>Tim mạch</b><span class="d">Tăng huyết áp</span><em class="bd soon">Đang biên soạn</em></a>
+   <a class="sp soon" href="#"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6S12 20 12 28a12 12 0 0 0 24 0C36 20 24 6 24 6z"/><path d="M18 30a6 6 0 0 0 6 6"/></svg></span><b>Nội tiết</b><span class="d">Đái tháo đường, rối loạn mỡ máu</span><em class="bd soon">Đang biên soạn</em></a>
+   <a class="sp soon" href="#"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v16M20 10v14c0 8-4 12-10 12-3 0-4-3-3-8l4-14c1-4 5-5 9-4zM28 10v14c0 8 4 12 10 12 3 0 4-3 3-8l-4-14c-1-4-5-5-9-4z"/></svg></span><b>Hô hấp</b><span class="d">Cúm, viêm họng, hen, viêm mũi dị ứng</span><em class="bd soon">Đang biên soạn</em></a>
+   <a class="sp soon" href="#"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10a6 6 0 0 0-8 6 6 6 0 0 0-2 8 6 6 0 0 0 4 9 6 6 0 0 0 10 4V8a5 5 0 0 0-4 2zM30 10a6 6 0 0 1 8 6 6 6 0 0 1 2 8 6 6 0 0 1-4 9 6 6 0 0 1-10 4V8a5 5 0 0 1 4 2z"/></svg></span><b>Thần kinh</b><span class="d">Đau đầu do căng thẳng</span><em class="bd soon">Đang biên soạn</em></a>
+   <a class="sp soon" href="#"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 31 31 17"/><circle cx="13" cy="31" r="4"/><circle cx="17" cy="35" r="4"/><circle cx="31" cy="13" r="4"/><circle cx="35" cy="17" r="4"/></svg></span><b>Cơ xương khớp</b><span class="d">Đau thắt lưng, gút</span><em class="bd soon">Đang biên soạn</em></a>
+   <a class="sp soon" href="#"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="17" cy="16" r="5"/><circle cx="32" cy="19" r="4"/><path d="M8 38c0-7 4-11 9-11s9 4 9 11M26 38c0-5 2-8 6-8s6 3 6 8"/></svg></span><b>Sức khỏe gia đình</b><span class="d">Tầm soát, dinh dưỡng, sức khỏe theo tuổi</span><em class="bd soon">Đang biên soạn</em></a>
   </div>
  </div>
 </section>
@@ -356,12 +370,12 @@ const D={
 };
 const ans=document.getElementById('ans');
 function show(btn){
-  document.querySelectorAll('.reg').forEach(b=>b.setAttribute('aria-pressed',b===btn?'true':'false'));
-  const d=D[btn.dataset.k], name=btn.textContent.trim();
+  document.querySelectorAll('.pill').forEach(b=>b.setAttribute('aria-pressed',b===btn?'true':'false'));document.querySelectorAll('.hs').forEach(g=>g.classList.toggle('on',g.id==='hs-'+btn.dataset.k));
+  const d=D[btn.dataset.k], name=btn.querySelector('b').textContent.trim();
   if(d){ans.className='ans';ans.innerHTML='<div class="pic" style="background-image:url('+d.img+')"></div><div class="body"><h2>'+d.t+'</h2><p>'+d.p+'</p><ul>'+d.l.map(x=>'<li><a href="'+x[1]+'">'+x[0]+'</a></li>').join('')+'</ul></div>';}
   else{ans.className='ans empty';ans.innerHTML='<div class="body"><h2>'+name+'</h2><p class="none">Chưa có bài cho mục này, bài đang được biên soạn. <b>Nếu bạn đau dữ dội hoặc đột ngột, hãy gọi 115</b> hoặc đến cấp cứu thay vì chờ đọc bài.</p></div>';}
 }
-document.querySelectorAll('.reg').forEach(b=>{if(D[b.dataset.k])b.classList.add('has');b.addEventListener('click',()=>show(b))});
+document.querySelectorAll('.pill').forEach(b=>{b.addEventListener('click',()=>show(b))});
 show(document.querySelector('[data-k=bung]'));
 </script>
 </body>
