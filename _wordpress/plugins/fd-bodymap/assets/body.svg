@@ -1,0 +1,76 @@
+<svg class="bm-body" viewBox="0 0 320 690" role="group" aria-label="Hình người: chọn một cơ quan để xem chuyên đề" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <radialGradient id="bm-skin" gradientUnits="userSpaceOnUse" cx="160" cy="200" r="380"><stop offset="0" stop-color="#F4F9FF"/><stop offset=".55" stop-color="#DCEAF8"/><stop offset="1" stop-color="#BCD3EE"/></radialGradient>
+ <linearGradient id="bm-shade" gradientUnits="userSpaceOnUse" x1="40" x2="280" y1="0" y2="0"><stop offset="0" stop-color="#7FA3CC" stop-opacity=".28"/><stop offset=".3" stop-color="#7FA3CC" stop-opacity="0"/><stop offset=".7" stop-color="#7FA3CC" stop-opacity="0"/><stop offset="1" stop-color="#7FA3CC" stop-opacity=".28"/></linearGradient>
+ <radialGradient id="g-than-kinh" cx="40%" cy="35%"><stop offset="0" stop-color="#B9C4FF"/><stop offset="1" stop-color="#4F6BED"/></radialGradient>
+ <radialGradient id="g-ho-hap" cx="40%" cy="30%"><stop offset="0" stop-color="#9AD6F7"/><stop offset="1" stop-color="#2D9CDB"/></radialGradient>
+ <radialGradient id="g-tim-mach" cx="40%" cy="30%"><stop offset="0" stop-color="#FF9A9D"/><stop offset="1" stop-color="#D93A40"/></radialGradient>
+ <radialGradient id="g-tieu-hoa" cx="40%" cy="30%"><stop offset="0" stop-color="#FFC48A"/><stop offset="1" stop-color="#E9761C"/></radialGradient>
+ <radialGradient id="g-gan" cx="40%" cy="30%"><stop offset="0" stop-color="#F3A27A"/><stop offset="1" stop-color="#C2552B"/></radialGradient>
+ <radialGradient id="g-noi-tiet" cx="40%" cy="30%"><stop offset="0" stop-color="#A6E3A1"/><stop offset="1" stop-color="#2F9142"/></radialGradient>
+ <radialGradient id="g-xk" cx="40%" cy="30%"><stop offset="0" stop-color="#D9CBFF"/><stop offset="1" stop-color="#7D58D3"/></radialGradient>
+ <filter id="bm-soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#2a5a8f" flood-opacity=".22"/></filter>
+ <filter id="bm-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <path id="bm-half" d="M159 98 L171 98 C172 108 174 116 180 120 C196 127 214 128 227 134 C241 141 248 155 249 172 C251 200 254 232 258 262 C261 288 266 318 270 346 C272 360 276 374 278 388 C281 400 283 414 277 424 C271 432 262 430 260 420 C258 408 256 398 254 388 C250 366 246 344 240 320 C236 296 232 272 230 250 C228 232 225 214 221 200 C221 226 219 252 217 276 C216 300 221 322 225 346 C229 372 230 398 226 424 C222 470 218 516 214 560 C212 590 212 618 214 636 C218 648 224 658 217 664 C207 669 187 669 180 662 C178 650 180 640 180 632 C178 600 176 560 174 520 C172 480 170 440 166 400 C164 388 162 380 159 376 Z"/>
+ <path id="bm-full" d="M149 98 L171 98 C172 108 174 116 180 120 C196 127 214 128 227 134 C241 141 248 155 249 172 C251 200 254 232 258 262 C261 288 266 318 270 346 C272 360 276 374 278 388 C281 400 283 414 277 424 C271 432 262 430 260 420 C258 408 256 398 254 388 C250 366 246 344 240 320 C236 296 232 272 230 250 C228 232 225 214 221 200 C221 226 219 252 217 276 C216 300 221 322 225 346 C229 372 230 398 226 424 C222 470 218 516 214 560 C212 590 212 618 214 636 C218 648 224 658 217 664 C207 669 187 669 180 662 C178 650 180 640 180 632 C178 600 176 560 174 520 C172 480 170 440 166 400 C164 388 162 380 159 376 C158 380 156 388 154 400 C150 440 148 480 146 520 C144 560 142 600 140 632 C140 640 142 650 140 662 C133 669 113 669 103 664 C96 658 102 648 106 636 C108 618 108 590 106 560 C102 516 98 470 94 424 C90 398 91 372 95 346 C99 322 104 300 103 276 C101 252 99 226 99 200 C95 214 92 232 90 250 C88 272 84 296 80 320 C74 344 70 366 66 388 C64 398 62 408 60 420 C58 430 49 432 43 424 C37 414 39 400 42 388 C44 374 48 360 50 346 C54 318 59 288 62 262 C66 232 69 200 71 172 C72 155 79 141 93 134 C106 128 124 127 140 120 C146 116 148 108 149 98 Z"/>
+</defs>
+<ellipse cx="160" cy="676" rx="70" ry="9" fill="#1d4f86" opacity=".12"/>
+<g class="bm-zone bm-skinz" id="zone-da-lieu" data-group="da-lieu-benh-ly-khac">
+ <g filter="url(#bm-soft)">
+  <ellipse cx="160" cy="58" rx="35" ry="43" fill="url(#bm-skin)"/>
+  <use href="#bm-full" fill="url(#bm-skin)"/>
+ </g>
+ <use href="#bm-full" fill="url(#bm-shade)"/>
+ <g class="bm-outline" fill="none" stroke="#9DBBDD" stroke-width="2"><path d="M146 99C132 94 125 78 125 58c0-24 16-43 35-43s35 19 35 43c0 20-7 36-21 41"/><use href="#bm-full"/></g>
+ <rect x="150" y="95" width="20" height="6" fill="#E3EEF9"/>
+ <path d="M146 300c4 4 24 4 28 0" stroke="#9DB8D8" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".7"/>
+ <circle cx="160" cy="300" r="1.8" fill="#9DB8D8"/>
+</g>
+<g class="bm-zone" id="zone-than-kinh" data-group="than-kinh">
+ <path class="o" d="M160 22c-18-2-32 8-34 24-1 9 2 17 8 22 6 6 16 8 26 8s20-2 26-8c6-5 9-13 8-22-2-16-16-26-34-24z" fill="url(#g-than-kinh)"/>
+ <path d="M160 24v50M138 36c6 2 8 8 6 14m-12 6c6-2 12 2 12 8m28-28c-6 2-8 8-6 14m12 6c-6-2-12 2-12 8M146 30c2 4 6 6 10 5m18-5c-2 4-6 6-10 5" stroke="#fff" stroke-opacity=".75" stroke-width="2" fill="none" stroke-linecap="round"/>
+ <path d="M160 76v22" stroke="url(#g-than-kinh)" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g class="bm-zone" id="zone-noi-tiet" data-group="noi-tiet-chuyen-hoa">
+ <circle cx="160" cy="113" r="20" fill="transparent"/>
+ <path class="o" d="M159 106c-4-6-14-6-15 3-1 8 4 14 10 13 3 0 4-3 5-6h2c1 3 2 6 5 6 6 1 11-5 10-13-1-9-11-9-15-3z" fill="url(#g-noi-tiet)"/>
+ <ellipse class="o" cx="133" cy="285" rx="6" ry="4" fill="url(#g-noi-tiet)" opacity=".9"/><ellipse class="o" cx="187" cy="285" rx="6" ry="4" fill="url(#g-noi-tiet)" opacity=".9"/>
+</g>
+<g class="bm-zone" id="zone-ho-hap" data-group="ho-hap">
+ <path d="M160 100v34m0 0c-6 4-10 8-14 14m14-14c6 4 10 8 14 14" stroke="#6DB7E3" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <path class="o" d="M151 140c-12-4-28 6-35 26-6 18-7 38-3 52 9 6 26 6 37-4 4-20 5-50 1-74z" fill="url(#g-ho-hap)"/>
+ <path class="o" d="M169 140c12-4 28 6 35 26 6 18 7 38 3 52-9 6-24 6-33-2-2-12-12-16-8-28 3-14 4-34 3-48z" fill="url(#g-ho-hap)"/>
+ <path d="M125 175c6 6 14 8 20 6m-22 20c8 4 16 4 22 0m53-26c-5 5-10 7-15 6m17 20c-5 3-9 4-13 3" stroke="#fff" stroke-opacity=".6" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+</g>
+<g class="bm-zone" id="zone-tim-mach" data-group="tim-mach">
+ <path class="o" d="M166 162c10-8 28-4 30 12 2 16-10 30-26 38-12-8-20-20-18-32 1-10 6-16 14-18z" fill="url(#g-tim-mach)"/>
+ <path d="M168 160c0-8 4-14 10-16m-4 18c4-6 10-8 16-6" stroke="#D93A40" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <path d="M160 186h8l4-8 5 16 4-8h8" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="bm-zone" id="zone-tieu-hoa" data-group="tieu-hoa-gan-mat-tuy">
+ <path class="o" d="M114 226c18-12 52-12 70-4-2 14-14 26-36 32-16 4-30 2-36-8-2-8-1-14 2-20z" fill="url(#g-gan)"/>
+ <ellipse class="o" cx="146" cy="252" rx="5" ry="8" fill="#4FAE5A" transform="rotate(-20 146 252)"/>
+ <path class="o" d="M184 222c12-8 28-2 28 14 1 18-12 32-28 32-10 0-14-8-8-14 6-4 8-10 6-16-1-6-4-10 2-16z" fill="url(#g-tieu-hoa)"/>
+ <path class="o" d="M140 262c10 4 30 4 44 0 4 0 5 4 1 6-12 6-34 6-46 0-3-2-2-6 1-6z" fill="#F5B35C"/>
+ <path class="o" d="M126 336v-52c0-8 6-12 12-12h44c8 0 12 4 12 12v52" fill="none" stroke="url(#g-tieu-hoa)" stroke-width="11" stroke-linecap="round"/>
+ <path class="o" d="M142 288c8-4 14 4 22 0s14 4 16 2M140 302c8-4 16 4 24 0s14 4 16 2M142 316c8-4 14 4 22 0s12 4 14 2" stroke="#F7A14A" stroke-width="7" fill="none" stroke-linecap="round"/>
+ <path class="o" d="M160 338v14" stroke="#E9761C" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g class="bm-zone" id="zone-co-xuong-khop" data-group="co-xuong-khop">
+ <g class="bm-bones" stroke="#B9A6EE" stroke-width="5" stroke-linecap="round" opacity=".75">
+  <path d="M196 372l8 126M124 372l-8 126M200 512l-2 122M120 512l2 122M226 160l16 96M94 160l-16 96M246 270l14 116M74 270l-14 116"/>
+ </g>
+ <g fill="url(#g-xk)" stroke="#fff" stroke-width="2">
+  <circle class="o" cx="226" cy="150" r="10"/><circle class="o" cx="94" cy="150" r="10"/>
+  <circle class="o" cx="243" cy="262" r="8.5"/><circle class="o" cx="77" cy="262" r="8.5"/>
+  <circle class="o" cx="197" cy="362" r="10"/><circle class="o" cx="123" cy="362" r="10"/>
+  <circle class="o" cx="200" cy="505" r="11"/><circle class="o" cx="120" cy="505" r="11"/>
+ </g>
+</g>
+<g aria-hidden="true" class="bm-anchors" fill="none">
+ <circle id="anchor-than-kinh" cx="190" cy="44" r="1"/><circle id="anchor-noi-tiet-chuyen-hoa" cx="174" cy="113" r="1"/>
+ <circle id="anchor-ho-hap" cx="116" cy="166" r="1"/><circle id="anchor-tim-mach" cx="156" cy="196" r="1"/>
+ <circle id="anchor-tieu-hoa-gan-mat-tuy" cx="120" cy="234" r="1"/><circle id="anchor-co-xuong-khop" cx="243" cy="262" r="1"/>
+ <circle id="anchor-da-lieu-benh-ly-khac" cx="222" cy="440" r="1"/>
+</g>
+</svg>

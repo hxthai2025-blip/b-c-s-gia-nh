@@ -57,7 +57,8 @@ p{margin:0}
   .main-nav.open a{padding:12px 4px;border-bottom:1px solid var(--border);font-size:1rem}
 }
 @media (min-width:1180px){.main-nav{display:block}.menu-btn{display:none}.hd-actions{margin-left:8px}}
-@media (min-width:1180px) and (max-width:1399px){.hd-cta{display:none}}
+@media (min-width:1180px) and (max-width:1559px){.hd-cta{display:none}}
+.logo{flex:none}.hd-cta{white-space:nowrap}
 .search-panel{background:var(--bg-soft);border-bottom:1px solid var(--border);padding:14px 0}
 .search-panel[hidden]{display:none}
 .search-form{display:flex;gap:8px;max-width:640px}

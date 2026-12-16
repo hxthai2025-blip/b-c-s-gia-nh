@@ -1,0 +1,273 @@
+<?php
+/**
+ * Cấu hình 7 nhóm chuyên đề và cách lấy dữ liệu thật từ WordPress.
+ * Không có URL nào được viết tay: mọi liên kết đều lấy từ bài, chuyên mục, chuyên đề đã đăng.
+ * Bệnh chưa có bài đã đăng hiển thị "Đang biên soạn" và không có liên kết.
+ */
+defined( 'ABSPATH' ) || exit;
+
+function fdbm_config() {
+	return array(
+		'ho-hap'               => array(
+			'name'     => 'Hô hấp',
+			'icon'     => 'hohap',
+			'col'      => 'l',
+			'desc'     => 'Cúm, viêm họng, viêm phổi, hen phế quản, viêm mũi dị ứng.',
+			'cats'     => array( 'ho-hap' ),
+			'dest'     => 'ho-hap',
+			'series'   => array(),
+			'diseases' => array( array( 'Cúm mùa', '' ), array( 'Viêm họng', '' ), array( 'Viêm phổi', '' ), array( 'Hen phế quản', '' ), array( 'Viêm mũi dị ứng', '' ) ),
+		),
+		'tim-mach'             => array(
+			'name'     => 'Tim mạch',
+			'icon'     => 'timmach',
+			'col'      => 'l',
+			'desc'     => 'Tăng huyết áp, bệnh mạch vành, suy tim, rối loạn nhịp.',
+			'cats'     => array( 'tim-mach' ),
+			'dest'     => 'tim-mach',
+			'series'   => array(),
+			'diseases' => array( array( 'Tăng huyết áp', '' ), array( 'Bệnh mạch vành', '' ), array( 'Suy tim', '' ) ),
+		),
+		'tieu-hoa-gan-mat-tuy' => array(
+			'name'     => 'Tiêu hóa – Gan mật tụy',
+			'icon'     => 'tieuhoa',
+			'col'      => 'l',
+			'desc'     => 'Dạ dày, thực quản, đại tràng, hậu môn, gan, mật, tụy.',
+			'cats'     => array( 'kien-thuc-tieu-hoa', 'gan-mat-tuy' ),
+			'dest'     => 'kien-thuc-tieu-hoa',
+			'series'   => array( 'gerd', 'hau-mon-truc-trang' ),
+			'diseases' => array(
+				array( 'GERD – trào ngược dạ dày thực quản', 'gerd-la-gi-trieu-chung-phan-biet-viem-loet-da-day' ),
+				array( 'Bệnh trĩ', 'benh-tri-la-gi-nguyen-nhan-trieu-chung-dieu-tri' ),
+				array( 'Rò hậu môn (mạch lươn)', 'ro-hau-mon-mach-luon' ),
+				array( 'Sỏi túi mật', 'soi-tui-mat-nguyen-nhan-trieu-chung-dieu-tri' ),
+				array( 'Viêm đại tràng', '' ),
+			),
+		),
+		'than-kinh'            => array(
+			'name'     => 'Thần kinh',
+			'icon'     => 'thankinh',
+			'col'      => 'r',
+			'desc'     => 'Đau đầu, chóng mặt, đột quỵ, mất ngủ.',
+			'cats'     => array( 'than-kinh' ),
+			'dest'     => 'than-kinh',
+			'series'   => array(),
+			'diseases' => array( array( 'Đau đầu do căng thẳng', '' ), array( 'Đột quỵ', '' ), array( 'Chóng mặt', '' ) ),
+		),
+		'noi-tiet-chuyen-hoa'  => array(
+			'name'     => 'Nội tiết – Chuyển hóa',
+			'icon'     => 'noitiet',
+			'col'      => 'r',
+			'desc'     => 'Đái tháo đường, rối loạn mỡ máu, tuyến giáp, béo phì.',
+			'cats'     => array( 'noi-tiet' ),
+			'dest'     => 'noi-tiet',
+			'series'   => array(),
+			'diseases' => array( array( 'Đái tháo đường type 2', '' ), array( 'Rối loạn mỡ máu', '' ), array( 'Bệnh tuyến giáp', '' ) ),
+		),
+		'co-xuong-khop'        => array(
+			'name'     => 'Cơ xương khớp',
+			'icon'     => 'xuongkhop',
+			'col'      => 'r',
+			'desc'     => 'Đau lưng, thoát vị đĩa đệm, thoái hóa khớp, gút.',
+			'cats'     => array( 'co-xuong-khop' ),
+			'dest'     => 'co-xuong-khop',
+			'series'   => array(),
+			'diseases' => array( array( 'Đau thắt lưng cấp', '' ), array( 'Thoát vị đĩa đệm', '' ), array( 'Thoái hóa khớp gối', '' ), array( 'Gút (gout)', '' ) ),
+		),
+		'da-lieu-benh-ly-khac' => array(
+			'name'     => 'Da liễu và bệnh lý khác',
+			'icon'     => 'dalieu',
+			'col'      => 'r',
+			'desc'     => 'Bệnh da thường gặp, bệnh truyền nhiễm, mắt, tai mũi họng.',
+			'cats'     => array(),
+			'dest'     => '',
+			'series'   => array(),
+			'diseases' => array( array( 'Tay chân miệng', '' ), array( 'Sốt xuất huyết', '' ), array( 'Đau mắt đỏ', '' ), array( 'Mề đay', '' ) ),
+		),
+	);
+}
+
+/** 8 bệnh lý phổ biến ở cột "Tìm nhanh". Mục thứ hai trỏ tới chuyên đề (taxonomy chuyen_de). */
+function fdbm_popular_config() {
+	return array(
+		array( 'GERD – trào ngược dạ dày', 'post:gerd-la-gi-trieu-chung-phan-biet-viem-loet-da-day' ),
+		array( 'Trĩ và rò hậu môn', 'term:hau-mon-truc-trang' ),
+		array( 'Sỏi túi mật', 'post:soi-tui-mat-nguyen-nhan-trieu-chung-dieu-tri' ),
+		array( 'Tăng huyết áp', '' ),
+		array( 'Đái tháo đường', '' ),
+		array( 'Thoát vị đĩa đệm', '' ),
+		array( 'Viêm phổi', '' ),
+		array( 'Viêm đại tràng', '' ),
+	);
+}
+
+/** Đường dẫn bài đã đăng theo slug (bài viết hoặc bệnh lý), hoặc chuỗi rỗng. */
+function fdbm_post_url( $slug ) {
+	if ( ! $slug ) {
+		return '';
+	}
+	$p = get_posts(
+		array(
+			'name'           => $slug,
+			'post_type'      => array( 'post', 'benh_ly' ),
+			'post_status'    => 'publish',
+			'posts_per_page' => 1,
+			'no_found_rows'  => true,
+		)
+	);
+	return $p ? get_permalink( $p[0] ) : '';
+}
+
+function fdbm_ref_url( $ref ) {
+	if ( ! $ref ) {
+		return '';
+	}
+	list( $type, $slug ) = array_pad( explode( ':', $ref, 2 ), 2, '' );
+	if ( 'term' === $type && taxonomy_exists( 'chuyen_de' ) ) {
+		$t = get_term_by( 'slug', $slug, 'chuyen_de' );
+		if ( $t && ! is_wp_error( $t ) && $t->count > 0 ) {
+			$l = get_term_link( $t );
+			return is_wp_error( $l ) ? '' : $l;
+		}
+		return '';
+	}
+	return fdbm_post_url( $slug );
+}
+
+/** Dữ liệu đầy đủ cho bản đồ (có bộ nhớ đệm 1 giờ, xóa khi bài thay đổi). */
+function fdbm_data() {
+	$cached = get_transient( 'fdbm_data_v1' );
+	if ( is_array( $cached ) ) {
+		return $cached;
+	}
+	$groups = array();
+	foreach ( fdbm_config() as $slug => $c ) {
+		$cat_ids = array();
+		$topics  = array();
+		foreach ( $c['cats'] as $cs ) {
+			$cat = get_category_by_slug( $cs );
+			if ( $cat ) {
+				$cat_ids[] = $cat->term_id;
+				if ( $cs !== $c['dest'] && $cat->count > 0 ) {
+					$topics[] = array( 'name' => $cat->name . ' (' . $cat->count . ' bài)', 'url' => get_category_link( $cat ) );
+				}
+			}
+		}
+		foreach ( $c['series'] as $ss ) {
+			$t = taxonomy_exists( 'chuyen_de' ) ? get_term_by( 'slug', $ss, 'chuyen_de' ) : null;
+			if ( $t && ! is_wp_error( $t ) && $t->count > 0 ) {
+				$l = get_term_link( $t );
+				if ( ! is_wp_error( $l ) ) {
+					array_unshift( $topics, array( 'name' => 'Chuyên đề ' . $t->name . ' (' . $t->count . ' bài)', 'url' => $l ) );
+				}
+			}
+		}
+		$count    = 0;
+		$articles = array();
+		if ( $cat_ids ) {
+			$q     = new WP_Query(
+				array(
+					'post_type'           => 'post',
+					'post_status'         => 'publish',
+					'category__in'        => $cat_ids,
+					'posts_per_page'      => 4,
+					'ignore_sticky_posts' => true,
+				)
+			);
+			$count = (int) $q->found_posts;
+			foreach ( $q->posts as $p ) {
+				$articles[] = array( 'title' => get_the_title( $p ), 'url' => get_permalink( $p ) );
+			}
+		}
+		$dest = '';
+		if ( $c['dest'] && $count > 0 ) {
+			$dc = get_category_by_slug( $c['dest'] );
+			if ( $dc && $dc->count > 0 ) {
+				$dest = get_category_link( $dc );
+			}
+		}
+		$diseases = array();
+		foreach ( $c['diseases'] as $d ) {
+			$diseases[] = array( 'name' => $d[0], 'url' => fdbm_post_url( $d[1] ) );
+		}
+		$groups[] = array(
+			'slug'            => $slug,
+			'name'            => $c['name'],
+			'icon'            => $c['icon'],
+			'col'             => $c['col'],
+			'description'     => $c['desc'],
+			'count'           => $count,
+			'destination_url' => $dest,
+			'topics'          => $topics,
+			'diseases'        => $diseases,
+			'articles'        => $articles,
+		);
+	}
+	$popular = array();
+	foreach ( fdbm_popular_config() as $p ) {
+		$popular[] = array( 'name' => $p[0], 'url' => fdbm_ref_url( $p[1] ) );
+	}
+
+	/* chỉ mục tìm nhanh: bài, bệnh lý, chuyên mục, chuyên đề đã đăng + mục của công cụ tra cứu triệu chứng */
+	$index = array();
+	$posts = get_posts(
+		array(
+			'post_type'      => array( 'post', 'benh_ly' ),
+			'post_status'    => 'publish',
+			'posts_per_page' => 400,
+			'no_found_rows'  => true,
+		)
+	);
+	foreach ( $posts as $p ) {
+		$cats    = get_the_category( $p->ID );
+		$index[] = array(
+			'n' => wp_strip_all_tags( get_the_title( $p ) ),
+			'u' => get_permalink( $p ),
+			't' => $cats ? $cats[0]->name : 'Bệnh lý',
+		);
+	}
+	foreach ( get_categories( array( 'hide_empty' => true ) ) as $cat ) {
+		$index[] = array( 'n' => $cat->name, 'u' => get_category_link( $cat ), 't' => 'Chuyên mục' );
+	}
+	if ( taxonomy_exists( 'chuyen_de' ) ) {
+		$terms = get_terms( array( 'taxonomy' => 'chuyen_de', 'hide_empty' => true ) );
+		foreach ( is_wp_error( $terms ) ? array() : $terms as $t ) {
+			$l = get_term_link( $t );
+			if ( ! is_wp_error( $l ) ) {
+				$index[] = array( 'n' => 'Chuyên đề ' . $t->name, 'u' => $l, 't' => 'Chuyên đề' );
+			}
+		}
+	}
+	$tool = fdbm_tool_url();
+	if ( $tool ) {
+		foreach ( fdbm_symptom_data()['symptoms'] as $s ) {
+			$index[] = array( 'n' => $s['name'], 'u' => $tool . '#' . $s['id'], 't' => 'Tra cứu triệu chứng' );
+		}
+	}
+	$danger = fdbm_danger_url();
+	if ( $danger ) {
+		$index[] = array( 'n' => 'Dấu hiệu nguy hiểm – khi nào gọi 115', 'u' => $danger, 't' => 'Cấp cứu' );
+	}
+	foreach ( $groups as $g ) {
+		foreach ( $g['diseases'] as $d ) {
+			if ( ! $d['url'] ) {
+				$index[] = array( 'n' => $d['name'], 'u' => '', 't' => 'Đang biên soạn' );
+			}
+		}
+	}
+
+	$data = array( 'groups' => $groups, 'popular' => $popular, 'index' => $index );
+	set_transient( 'fdbm_data_v1', $data, HOUR_IN_SECONDS );
+	return $data;
+}
+
+function fdbm_page_url( $path ) {
+	$p = get_page_by_path( $path );
+	return ( $p && 'publish' === $p->post_status ) ? get_permalink( $p ) : '';
+}
+function fdbm_danger_url() {
+	return fdbm_page_url( 'dau-hieu-nguy-hiem' );
+}
+function fdbm_tool_url() {
+	return fdbm_page_url( 'cong-cu-suc-khoe/tra-cuu-theo-trieu-chung' );
+}

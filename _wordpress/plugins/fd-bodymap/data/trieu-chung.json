@@ -1,0 +1,1792 @@
+{
+ "updated": "2026-12-16",
+ "levels": {
+  "115": "Gọi 115 hoặc đến cấp cứu ngay",
+  "24h": "Đi khám trong ngày (trong 24 giờ)",
+  "hen": "Đặt lịch khám trong vài ngày",
+  "nha": "Có thể tự chăm sóc tại nhà, theo dõi"
+ },
+ "refs": {
+  "ng51": {
+   "title": "NICE NG51 – Suspected sepsis: recognition, diagnosis and early management",
+   "url": "https://www.nice.org.uk/guidance/ng51"
+  },
+  "ng143": {
+   "title": "NICE NG143 – Fever in under 5s: assessment and initial management",
+   "url": "https://www.nice.org.uk/guidance/ng143"
+  },
+  "ng240": {
+   "title": "NICE NG240 – Meningitis (bacterial) and meningococcal disease",
+   "url": "https://www.nice.org.uk/guidance/ng240"
+  },
+  "ng128": {
+   "title": "NICE NG128 – Stroke and transient ischaemic attack in over 16s",
+   "url": "https://www.nice.org.uk/guidance/ng128"
+  },
+  "cg95": {
+   "title": "NICE CG95 – Recent-onset chest pain of suspected cardiac origin",
+   "url": "https://www.nice.org.uk/guidance/cg95"
+  },
+  "ng185": {
+   "title": "NICE NG185 – Acute coronary syndromes",
+   "url": "https://www.nice.org.uk/guidance/ng185"
+  },
+  "cg187": {
+   "title": "NICE CG187 – Acute heart failure: diagnosis and management",
+   "url": "https://www.nice.org.uk/guidance/cg187"
+  },
+  "ng245": {
+   "title": "BTS/NICE/SIGN NG245 – Asthma: diagnosis, monitoring and chronic asthma management",
+   "url": "https://www.nice.org.uk/guidance/ng245"
+  },
+  "ng120": {
+   "title": "NICE NG120 – Cough (acute): antimicrobial prescribing",
+   "url": "https://www.nice.org.uk/guidance/ng120"
+  },
+  "ng138": {
+   "title": "NICE NG138 – Pneumonia (community-acquired): antimicrobial prescribing",
+   "url": "https://www.nice.org.uk/guidance/ng138"
+  },
+  "ng84": {
+   "title": "NICE NG84 – Sore throat (acute): antimicrobial prescribing",
+   "url": "https://www.nice.org.uk/guidance/ng84"
+  },
+  "ng79": {
+   "title": "NICE NG79 – Sinusitis (acute): antimicrobial prescribing",
+   "url": "https://www.nice.org.uk/guidance/ng79"
+  },
+  "cg150": {
+   "title": "NICE CG150 – Headaches in over 12s: diagnosis and management",
+   "url": "https://www.nice.org.uk/guidance/cg150"
+  },
+  "cg109": {
+   "title": "NICE CG109 – Transient loss of consciousness ('blackouts') in over 16s",
+   "url": "https://www.nice.org.uk/guidance/cg109"
+  },
+  "cg184": {
+   "title": "NICE CG184 – Gastro-oesophageal reflux disease and dyspepsia in adults",
+   "url": "https://www.nice.org.uk/guidance/cg184"
+  },
+  "cg61": {
+   "title": "NICE CG61 – Irritable bowel syndrome in adults",
+   "url": "https://www.nice.org.uk/guidance/cg61"
+  },
+  "cg141": {
+   "title": "NICE CG141 – Acute upper gastrointestinal bleeding in over 16s",
+   "url": "https://www.nice.org.uk/guidance/cg141"
+  },
+  "ng12": {
+   "title": "NICE NG12 – Suspected cancer: recognition and referral",
+   "url": "https://www.nice.org.uk/guidance/ng12"
+  },
+  "cg84": {
+   "title": "NICE CG84 – Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+   "url": "https://www.nice.org.uk/guidance/cg84"
+  },
+  "ng126": {
+   "title": "NICE NG126 – Ectopic pregnancy and miscarriage",
+   "url": "https://www.nice.org.uk/guidance/ng126"
+  },
+  "ng109": {
+   "title": "NICE NG109 – Urinary tract infection (lower): antimicrobial prescribing",
+   "url": "https://www.nice.org.uk/guidance/ng109"
+  },
+  "ng59": {
+   "title": "NICE NG59 – Low back pain and sciatica in over 16s",
+   "url": "https://www.nice.org.uk/guidance/ng59"
+  },
+  "ng226": {
+   "title": "NICE NG226 – Osteoarthritis in over 16s",
+   "url": "https://www.nice.org.uk/guidance/ng226"
+  },
+  "ng219": {
+   "title": "NICE NG219 – Gout: diagnosis and management",
+   "url": "https://www.nice.org.uk/guidance/ng219"
+  },
+  "ng100": {
+   "title": "NICE NG100 – Rheumatoid arthritis in adults: management",
+   "url": "https://www.nice.org.uk/guidance/ng100"
+  },
+  "cg57": {
+   "title": "NICE CG57 – Atopic eczema in under 12s",
+   "url": "https://www.nice.org.uk/guidance/cg57"
+  },
+  "cg134": {
+   "title": "NICE CG134 – Anaphylaxis: assessment and referral after emergency treatment",
+   "url": "https://www.nice.org.uk/guidance/cg134"
+  },
+  "who-dengue": {
+   "title": "WHO (2009) – Dengue: guidelines for diagnosis, treatment, prevention and control",
+   "url": null
+  }
+ },
+ "symptoms": [
+  {
+   "id": "sot",
+   "name": "Sốt (người lớn)",
+   "icon": "thermo",
+   "area": "Toàn thân",
+   "intro": "Sốt là khi nhiệt độ đo ở nách hoặc miệng từ 38°C trở lên. Phần lớn do nhiễm virus và tự khỏi sau vài ngày, nhưng sốt kèm dấu hiệu bất thường có thể là nhiễm khuẩn nặng.",
+   "features": [
+    {
+     "id": "ho",
+     "label": "Ho, sổ mũi, đau họng"
+    },
+    {
+     "id": "dau-minh",
+     "label": "Đau mỏi cơ, đau đầu, mệt"
+    },
+    {
+     "id": "tieu-buot",
+     "label": "Tiểu buốt, tiểu rắt, đau hông lưng"
+    },
+    {
+     "id": "sot-3",
+     "label": "Sốt cao liên tục 2–7 ngày, đau sau hốc mắt, mùa mưa"
+    },
+    {
+     "id": "tieu-chay",
+     "label": "Tiêu chảy, nôn"
+    },
+    {
+     "id": "kho-tho",
+     "label": "Khó thở, thở nhanh"
+    },
+    {
+     "id": "lu-lan",
+     "label": "Lú lẫn, lơ mơ, nói khó hiểu",
+     "red": true
+    },
+    {
+     "id": "cung-gay",
+     "label": "Đau đầu dữ dội kèm cứng gáy hoặc sợ ánh sáng",
+     "red": true
+    },
+    {
+     "id": "ban-xh",
+     "label": "Nốt ban đỏ tím không mất khi ấn ly thủy tinh lên",
+     "red": true
+    },
+    {
+     "id": "da-tim",
+     "label": "Da tái, tím, nổi vân; không đi tiểu cả ngày",
+     "red": true
+    },
+    {
+     "id": "chay-mau",
+     "label": "Chảy máu chân răng, chảy máu mũi, đau bụng nhiều hoặc nôn liên tục khi đã hết sốt",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Cảm lạnh, cúm mùa",
+     "match": [
+      "ho",
+      "dau-minh"
+     ],
+     "desc": "Sốt kèm sổ mũi, đau họng, ho, đau mỏi người; thường đỡ dần sau 3–7 ngày.",
+     "level": "nha",
+     "advice": "Nghỉ ngơi, uống đủ nước, hạ sốt bằng paracetamol đúng liều. Đi khám nếu sốt quá 3 ngày, khó thở hoặc người có bệnh mạn tính, người cao tuổi, phụ nữ mang thai."
+    },
+    {
+     "name": "Sốt xuất huyết Dengue",
+     "match": [
+      "sot-3",
+      "dau-minh",
+      "chay-mau"
+     ],
+     "desc": "Sốt cao đột ngột 2–7 ngày, đau đầu, đau sau hốc mắt, đau cơ khớp, có thể nổi ban. Giai đoạn nguy hiểm thường là lúc hết sốt (ngày 3–7).",
+     "level": "24h",
+     "advice": "Đi khám để xét nghiệm máu và theo dõi. Chỉ hạ sốt bằng paracetamol, không dùng aspirin hoặc ibuprofen. Đến viện ngay nếu đau bụng, nôn nhiều, chảy máu, lừ đừ, tiểu ít."
+    },
+    {
+     "name": "Nhiễm khuẩn đường tiết niệu, viêm thận – bể thận",
+     "match": [
+      "tieu-buot"
+     ],
+     "desc": "Sốt kèm tiểu buốt, tiểu rắt; nếu có đau hông lưng, rét run thì nghĩ tới nhiễm khuẩn lan lên thận.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày để xét nghiệm nước tiểu và dùng kháng sinh phù hợp."
+    },
+    {
+     "name": "Viêm phổi",
+     "match": [
+      "ho",
+      "kho-tho"
+     ],
+     "desc": "Sốt, ho có đờm, đau ngực khi hít sâu, thở nhanh hoặc khó thở; người cao tuổi có thể chỉ thấy mệt, lú lẫn.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày. Gọi 115 nếu khó thở nặng, môi tím hoặc lơ mơ."
+    },
+    {
+     "name": "Nhiễm trùng tiêu hóa",
+     "match": [
+      "tieu-chay"
+     ],
+     "desc": "Sốt kèm tiêu chảy, nôn, đau quặn bụng, thường sau ăn đồ không đảm bảo.",
+     "level": "nha",
+     "advice": "Uống bù nước (oresol). Đi khám nếu phân có máu, mất nước, sốt cao kéo dài trên 2 ngày."
+    },
+    {
+     "name": "Nhiễm khuẩn huyết, viêm màng não",
+     "match": [
+      "lu-lan",
+      "cung-gay",
+      "ban-xh",
+      "da-tim",
+      "kho-tho"
+     ],
+     "desc": "Sốt hoặc hạ thân nhiệt kèm lú lẫn, thở nhanh, da tái tím, ban xuất huyết hoặc cứng gáy. Đây là cấp cứu.",
+     "level": "115",
+     "advice": "Gọi 115 ngay. Không chờ thuốc hạ sốt có tác dụng."
+    }
+   ],
+   "refs": [
+    "ng51",
+    "ng240",
+    "who-dengue",
+    "ng138",
+    "ng109"
+   ]
+  },
+  {
+   "id": "sot-tre-em",
+   "name": "Sốt ở trẻ em",
+   "icon": "child",
+   "area": "Trẻ em",
+   "intro": "Trẻ dưới 5 tuổi sốt rất thường gặp, đa số do virus. Điều quan trọng là nhận ra các dấu hiệu nguy hiểm theo bảng phân loại của NICE.",
+   "features": [
+    {
+     "id": "so-mui",
+     "label": "Sổ mũi, ho, đau họng"
+    },
+    {
+     "id": "keo-tai",
+     "label": "Kéo tai, quấy khóc, đau tai"
+    },
+    {
+     "id": "tieu-chay",
+     "label": "Tiêu chảy, nôn"
+    },
+    {
+     "id": "ban-phong",
+     "label": "Phát ban, bóng nước ở tay chân miệng"
+    },
+    {
+     "id": "sot-5",
+     "label": "Sốt từ 5 ngày trở lên"
+    },
+    {
+     "id": "bo-bu",
+     "label": "Bú kém hoặc ăn uống kém, tiểu ít hơn bình thường"
+    },
+    {
+     "id": "duoi-3t",
+     "label": "Trẻ dưới 3 tháng tuổi sốt từ 38°C",
+     "red": true
+    },
+    {
+     "id": "li-bi",
+     "label": "Li bì, khó đánh thức, khóc yếu hoặc khóc thét bất thường",
+     "red": true
+    },
+    {
+     "id": "tho-nhanh",
+     "label": "Thở rên, thở nhanh, rút lõm ngực",
+     "red": true
+    },
+    {
+     "id": "tim-tai",
+     "label": "Da, môi tái hoặc tím, nổi bông",
+     "red": true
+    },
+    {
+     "id": "ban-xh",
+     "label": "Ban đỏ tím không mất khi ấn ly thủy tinh",
+     "red": true
+    },
+    {
+     "id": "co-giat",
+     "label": "Co giật, cứng cổ, thóp phồng",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Nhiễm virus đường hô hấp trên",
+     "match": [
+      "so-mui"
+     ],
+     "desc": "Sốt kèm sổ mũi, ho, đau họng; trẻ vẫn chơi, bú, uống được.",
+     "level": "nha",
+     "advice": "Cho trẻ uống đủ nước, bú nhiều lần; hạ sốt khi trẻ khó chịu (paracetamol hoặc ibuprofen theo cân nặng). Không lau nước lạnh, không ủ ấm."
+    },
+    {
+     "name": "Viêm tai giữa cấp",
+     "match": [
+      "keo-tai",
+      "so-mui"
+     ],
+     "desc": "Sốt, quấy, kéo tai, có thể chảy dịch tai sau đợt sổ mũi.",
+     "level": "hen",
+     "advice": "Đi khám trong vài ngày; khám sớm hơn nếu chảy mủ tai, sưng sau tai hoặc trẻ dưới 2 tuổi đau cả hai tai."
+    },
+    {
+     "name": "Tay chân miệng",
+     "match": [
+      "ban-phong"
+     ],
+     "desc": "Sốt, loét miệng, bóng nước ở lòng bàn tay, bàn chân, mông.",
+     "level": "24h",
+     "advice": "Đi khám để đánh giá mức độ. Đến viện ngay nếu trẻ giật mình chới với, sốt cao khó hạ, nôn nhiều, run chi, đi loạng choạng."
+    },
+    {
+     "name": "Tiêu chảy cấp, mất nước",
+     "match": [
+      "tieu-chay",
+      "bo-bu"
+     ],
+     "desc": "Sốt kèm tiêu chảy, nôn; mất nước khi trẻ khát nhiều, môi khô, tiểu ít, mắt trũng.",
+     "level": "24h",
+     "advice": "Cho uống oresol từng thìa nhỏ, tiếp tục cho bú. Đi khám nếu nôn hết mọi thứ, phân có máu hoặc trẻ lừ đừ."
+    },
+    {
+     "name": "Bệnh cần đánh giá sớm (ví dụ bệnh Kawasaki, nhiễm khuẩn tiết niệu)",
+     "match": [
+      "sot-5",
+      "bo-bu"
+     ],
+     "desc": "Sốt kéo dài từ 5 ngày hoặc sốt không rõ nguyên nhân cần khám để tìm ổ nhiễm khuẩn.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày."
+    },
+    {
+     "name": "Nhiễm khuẩn nặng (nhiễm khuẩn huyết, viêm màng não, viêm phổi nặng)",
+     "match": [
+      "duoi-3t",
+      "li-bi",
+      "tho-nhanh",
+      "tim-tai",
+      "ban-xh",
+      "co-giat"
+     ],
+     "desc": "Một trong các dấu hiệu “đỏ” theo NICE NG143. Đây là cấp cứu.",
+     "level": "115",
+     "advice": "Gọi 115 hoặc đưa trẻ đến cấp cứu ngay."
+    }
+   ],
+   "refs": [
+    "ng143",
+    "cg84",
+    "ng240"
+   ]
+  },
+  {
+   "id": "ho",
+   "name": "Ho",
+   "icon": "lungs",
+   "area": "Hô hấp",
+   "intro": "Ho cấp tính sau cảm lạnh thường kéo dài 2–3 tuần và tự khỏi. Ho kèm khó thở, ho ra máu hoặc ho kéo dài trên 3 tuần cần được khám.",
+   "features": [
+    {
+     "id": "so-mui",
+     "label": "Sổ mũi, đau họng, mới bị cảm"
+    },
+    {
+     "id": "dom",
+     "label": "Ho đờm đặc, sốt"
+    },
+    {
+     "id": "kho-khe",
+     "label": "Khò khè, nặng ngực, ho về đêm hoặc khi gắng sức"
+    },
+    {
+     "id": "o-nong",
+     "label": "Ợ nóng, ợ chua, ho khi nằm hoặc sau ăn"
+    },
+    {
+     "id": "3-tuan",
+     "label": "Ho kéo dài trên 3 tuần"
+    },
+    {
+     "id": "sut-can",
+     "label": "Sụt cân, sốt về chiều, ra mồ hôi đêm"
+    },
+    {
+     "id": "hut-thuoc",
+     "label": "Hút thuốc lá lâu năm"
+    },
+    {
+     "id": "ho-mau",
+     "label": "Ho ra máu",
+     "red": true
+    },
+    {
+     "id": "kho-tho-nang",
+     "label": "Khó thở nặng, không nói trọn câu, môi tím",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Viêm đường hô hấp trên, viêm phế quản cấp",
+     "match": [
+      "so-mui"
+     ],
+     "desc": "Ho sau cảm lạnh, có thể có đờm trong hoặc vàng; thường khỏi trong 3 tuần. Đa số không cần kháng sinh.",
+     "level": "nha",
+     "advice": "Uống nước ấm, mật ong (trẻ trên 1 tuổi), nghỉ ngơi. Đi khám nếu sốt cao, khó thở, ho trên 3 tuần."
+    },
+    {
+     "name": "Viêm phổi",
+     "match": [
+      "dom",
+      "kho-tho-nang"
+     ],
+     "desc": "Ho đờm, sốt, đau ngực khi hít sâu, thở nhanh.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày."
+    },
+    {
+     "name": "Hen phế quản",
+     "match": [
+      "kho-khe"
+     ],
+     "desc": "Ho, khò khè, nặng ngực từng đợt, hay về đêm, khi gắng sức hoặc tiếp xúc dị nguyên.",
+     "level": "hen",
+     "advice": "Đi khám để đo chức năng hô hấp. Nếu đã có thuốc cắt cơn mà không đỡ: gọi 115."
+    },
+    {
+     "name": "Ho do trào ngược dạ dày – thực quản",
+     "match": [
+      "o-nong"
+     ],
+     "desc": "Ho khan kéo dài, nặng hơn sau ăn hoặc khi nằm, kèm ợ nóng.",
+     "level": "hen",
+     "advice": "Ăn tối sớm, kê cao đầu giường, đi khám nếu kéo dài.",
+     "link": "/chuyen-de/gerd/"
+    },
+    {
+     "name": "Lao phổi, ung thư phổi, COPD",
+     "match": [
+      "3-tuan",
+      "sut-can",
+      "hut-thuoc",
+      "ho-mau"
+     ],
+     "desc": "Ho kéo dài trên 3 tuần, nhất là kèm sụt cân, sốt về chiều, ho ra máu hoặc ở người hút thuốc.",
+     "level": "24h",
+     "advice": "Đi khám sớm để chụp X-quang phổi và xét nghiệm đờm."
+    }
+   ],
+   "refs": [
+    "ng120",
+    "ng138",
+    "ng245",
+    "ng12",
+    "cg184"
+   ]
+  },
+  {
+   "id": "dau-hong",
+   "name": "Đau họng",
+   "icon": "throat",
+   "area": "Hô hấp",
+   "intro": "Đa số đau họng do virus, tự khỏi sau khoảng 1 tuần và không cần kháng sinh.",
+   "features": [
+    {
+     "id": "so-mui",
+     "label": "Sổ mũi, ho, khàn tiếng"
+    },
+    {
+     "id": "mu",
+     "label": "Sốt, có mủ trắng trên amidan, hạch cổ sưng đau, không ho"
+    },
+    {
+     "id": "nghet-mui",
+     "label": "Nghẹt mũi, chảy mũi đặc, đau nhức vùng mặt trên 10 ngày"
+    },
+    {
+     "id": "o-chua",
+     "label": "Ợ chua, đau rát họng buổi sáng"
+    },
+    {
+     "id": "kho-nuot",
+     "label": "Không nuốt được nước bọt, chảy dãi, há miệng hạn chế",
+     "red": true
+    },
+    {
+     "id": "kho-tho",
+     "label": "Khó thở, thở rít",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Viêm họng do virus",
+     "match": [
+      "so-mui"
+     ],
+     "desc": "Đau họng kèm sổ mũi, ho, khàn tiếng.",
+     "level": "nha",
+     "advice": "Súc họng nước muối, uống ấm, giảm đau bằng paracetamol."
+    },
+    {
+     "name": "Viêm họng do liên cầu khuẩn",
+     "match": [
+      "mu"
+     ],
+     "desc": "Sốt, amidan có mủ, hạch cổ sưng đau, không ho (tiêu chí FeverPAIN/Centor).",
+     "level": "hen",
+     "advice": "Đi khám để bác sĩ quyết định có cần kháng sinh hay không."
+    },
+    {
+     "name": "Viêm xoang cấp",
+     "match": [
+      "nghet-mui"
+     ],
+     "desc": "Nghẹt mũi, chảy mũi đặc, đau nhức vùng mặt kéo dài trên 10 ngày hoặc nặng lên sau khi đã đỡ.",
+     "level": "hen",
+     "advice": "Rửa mũi nước muối; đi khám nếu kéo dài."
+    },
+    {
+     "name": "Trào ngược họng – thanh quản",
+     "match": [
+      "o-chua"
+     ],
+     "desc": "Rát họng, hắng giọng, nặng hơn buổi sáng, kèm ợ chua.",
+     "level": "hen",
+     "advice": "Điều chỉnh ăn uống; đi khám nếu kéo dài trên 3 tuần.",
+     "link": "/chuyen-de/gerd/"
+    },
+    {
+     "name": "Áp xe quanh amidan, viêm nắp thanh quản",
+     "match": [
+      "kho-nuot",
+      "kho-tho"
+     ],
+     "desc": "Đau họng dữ dội một bên, không nuốt được, khó há miệng, thở rít.",
+     "level": "115",
+     "advice": "Gọi 115 hoặc đến cấp cứu ngay."
+    }
+   ],
+   "refs": [
+    "ng84",
+    "ng79"
+   ]
+  },
+  {
+   "id": "kho-tho",
+   "name": "Khó thở",
+   "icon": "lungs",
+   "area": "Hô hấp – Tim mạch",
+   "intro": "Khó thở xuất hiện đột ngột hoặc nặng dần đều cần được đánh giá. Khó thở khi nghỉ là dấu hiệu nặng.",
+   "features": [
+    {
+     "id": "kho-khe",
+     "label": "Khò khè, có tiền sử hen hoặc dị ứng"
+    },
+    {
+     "id": "phu",
+     "label": "Phù chân, khó thở khi nằm phải kê cao gối, tăng cân nhanh"
+    },
+    {
+     "id": "sot-ho",
+     "label": "Sốt, ho đờm"
+    },
+    {
+     "id": "hut-thuoc",
+     "label": "Hút thuốc lâu năm, khó thở tăng dần khi gắng sức"
+    },
+    {
+     "id": "lo-au",
+     "label": "Hồi hộp, tê tay, xuất hiện khi căng thẳng"
+    },
+    {
+     "id": "dot-ngot",
+     "label": "Khó thở đột ngột kèm đau ngực",
+     "red": true
+    },
+    {
+     "id": "noi-kho",
+     "label": "Không nói trọn câu, môi tím, li bì",
+     "red": true
+    },
+    {
+     "id": "phu-moi",
+     "label": "Sưng môi, lưỡi, họng hoặc nổi mề đay sau ăn, thuốc, côn trùng đốt",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Cơn hen phế quản, đợt cấp COPD",
+     "match": [
+      "kho-khe",
+      "hut-thuoc"
+     ],
+     "desc": "Khò khè, nặng ngực, ho; nặng lên khi cảm cúm hoặc tiếp xúc khói bụi.",
+     "level": "24h",
+     "advice": "Dùng thuốc cắt cơn theo đơn. Gọi 115 nếu không đỡ hoặc không nói trọn câu."
+    },
+    {
+     "name": "Suy tim",
+     "match": [
+      "phu"
+     ],
+     "desc": "Khó thở khi gắng sức, khi nằm, phù chân, mệt.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày; gọi 115 nếu khó thở khi nghỉ."
+    },
+    {
+     "name": "Viêm phổi",
+     "match": [
+      "sot-ho"
+     ],
+     "desc": "Sốt, ho đờm, thở nhanh.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày."
+    },
+    {
+     "name": "Rối loạn lo âu, tăng thông khí",
+     "match": [
+      "lo-au"
+     ],
+     "desc": "Thở nhanh, hồi hộp, tê quanh miệng, tay khi căng thẳng. Chỉ nghĩ tới sau khi đã loại trừ nguyên nhân thực thể.",
+     "level": "hen",
+     "advice": "Đi khám để loại trừ bệnh tim phổi."
+    },
+    {
+     "name": "Nhồi máu cơ tim, thuyên tắc phổi, phản vệ",
+     "match": [
+      "dot-ngot",
+      "noi-kho",
+      "phu-moi"
+     ],
+     "desc": "Khó thở đột ngột, đau ngực, tím tái hoặc sưng môi lưỡi sau tiếp xúc dị nguyên.",
+     "level": "115",
+     "advice": "Gọi 115 ngay."
+    }
+   ],
+   "refs": [
+    "ng245",
+    "cg187",
+    "ng138",
+    "cg134"
+   ]
+  },
+  {
+   "id": "dau-nguc",
+   "name": "Đau ngực",
+   "icon": "heart",
+   "area": "Tim mạch",
+   "intro": "Đau ngực có nhiều nguyên nhân, từ cơ thành ngực đến tim mạch. Đau ngực kiểu bóp nghẹt kéo dài là cấp cứu.",
+   "features": [
+    {
+     "id": "o-nong",
+     "label": "Nóng rát sau xương ức, ợ chua, liên quan bữa ăn"
+    },
+    {
+     "id": "an-dau",
+     "label": "Đau tăng khi ấn vào ngực, khi xoay người"
+    },
+    {
+     "id": "ho-sot",
+     "label": "Đau khi hít sâu, kèm sốt, ho"
+    },
+    {
+     "id": "gang-suc",
+     "label": "Đau khi gắng sức, đỡ khi nghỉ vài phút"
+    },
+    {
+     "id": "lo-au",
+     "label": "Hồi hộp, run tay, xảy ra khi lo lắng"
+    },
+    {
+     "id": "bop-nghet",
+     "label": "Đau bóp nghẹt, đè nặng giữa ngực trên 15 phút",
+     "red": true
+    },
+    {
+     "id": "lan",
+     "label": "Đau lan tay trái, cổ, hàm, lưng; vã mồ hôi, buồn nôn",
+     "red": true
+    },
+    {
+     "id": "kho-tho",
+     "label": "Khó thở, ngất, tim đập rất nhanh",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Trào ngược dạ dày – thực quản",
+     "match": [
+      "o-nong"
+     ],
+     "desc": "Nóng rát sau xương ức, ợ chua, nặng hơn khi nằm hoặc sau ăn no.",
+     "level": "hen",
+     "advice": "Đi khám nếu thường xuyên; lần đầu đau ngực cần loại trừ bệnh tim.",
+     "link": "/chuyen-de/gerd/"
+    },
+    {
+     "name": "Đau cơ – sụn thành ngực",
+     "match": [
+      "an-dau"
+     ],
+     "desc": "Đau chói khu trú, tăng khi ấn hoặc cử động.",
+     "level": "nha",
+     "advice": "Nghỉ ngơi, chườm ấm; đi khám nếu không đỡ."
+    },
+    {
+     "name": "Viêm phổi, viêm màng phổi",
+     "match": [
+      "ho-sot"
+     ],
+     "desc": "Đau khi hít sâu, sốt, ho.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày."
+    },
+    {
+     "name": "Đau thắt ngực ổn định",
+     "match": [
+      "gang-suc"
+     ],
+     "desc": "Đau, nặng ngực khi gắng sức, đỡ khi nghỉ.",
+     "level": "24h",
+     "advice": "Đi khám tim mạch sớm. Nếu đau kéo dài trên 15 phút khi nghỉ: gọi 115."
+    },
+    {
+     "name": "Rối loạn lo âu",
+     "match": [
+      "lo-au"
+     ],
+     "desc": "Đau nhói, hồi hộp khi căng thẳng; chỉ kết luận sau khi đã loại trừ bệnh tim.",
+     "level": "hen",
+     "advice": "Đi khám."
+    },
+    {
+     "name": "Hội chứng vành cấp (nhồi máu cơ tim)",
+     "match": [
+      "bop-nghet",
+      "lan",
+      "kho-tho"
+     ],
+     "desc": "Đau bóp nghẹt giữa ngực, lan tay trái, hàm, kèm vã mồ hôi, khó thở.",
+     "level": "115",
+     "advice": "Gọi 115 ngay, ngồi nghỉ, không tự lái xe đến viện."
+    }
+   ],
+   "refs": [
+    "cg95",
+    "ng185",
+    "cg184"
+   ]
+  },
+  {
+   "id": "dau-dau",
+   "name": "Đau đầu",
+   "icon": "brain",
+   "area": "Thần kinh",
+   "intro": "Phần lớn đau đầu là đau đầu nguyên phát (căng thẳng, migraine). Đau đầu dữ dội đột ngột hoặc kèm dấu thần kinh là cấp cứu.",
+   "features": [
+    {
+     "id": "that-chat",
+     "label": "Đau như đội mũ chật, hai bên, khi căng thẳng, thiếu ngủ"
+    },
+    {
+     "id": "mot-ben",
+     "label": "Đau giật một bên, buồn nôn, sợ ánh sáng, tiếng ồn"
+    },
+    {
+     "id": "nghet-mui",
+     "label": "Nghẹt mũi, đau vùng trán – má"
+    },
+    {
+     "id": "thuoc",
+     "label": "Dùng thuốc giảm đau trên 10–15 ngày mỗi tháng"
+    },
+    {
+     "id": "huyet-ap",
+     "label": "Huyết áp đo được từ 180/120 mmHg trở lên"
+    },
+    {
+     "id": "set-danh",
+     "label": "Đau dữ dội đột ngột như sét đánh, đạt đỉnh trong vài giây đến 1 phút",
+     "red": true
+    },
+    {
+     "id": "sot-cung",
+     "label": "Sốt, cứng gáy, nôn vọt",
+     "red": true
+    },
+    {
+     "id": "yeu-liet",
+     "label": "Yếu liệt, méo miệng, nói khó, nhìn mờ đột ngột",
+     "red": true
+    },
+    {
+     "id": "chan-thuong",
+     "label": "Sau chấn thương đầu, lơ mơ, nôn nhiều",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Đau đầu do căng thẳng",
+     "match": [
+      "that-chat"
+     ],
+     "desc": "Đau âm ỉ hai bên như bó chặt, không buồn nôn.",
+     "level": "nha",
+     "advice": "Ngủ đủ, thư giãn, giảm đau đơn giản; tránh dùng thuốc giảm đau quá thường xuyên."
+    },
+    {
+     "name": "Migraine (đau nửa đầu)",
+     "match": [
+      "mot-ben"
+     ],
+     "desc": "Đau giật một bên, buồn nôn, sợ ánh sáng, có thể có tiền triệu nhìn thấy chớp sáng.",
+     "level": "hen",
+     "advice": "Đi khám để có kế hoạch điều trị và phòng cơn."
+    },
+    {
+     "name": "Viêm xoang",
+     "match": [
+      "nghet-mui"
+     ],
+     "desc": "Đau trán, má, tăng khi cúi, kèm nghẹt mũi.",
+     "level": "hen",
+     "advice": "Rửa mũi; đi khám nếu kéo dài."
+    },
+    {
+     "name": "Đau đầu do lạm dụng thuốc",
+     "match": [
+      "thuoc"
+     ],
+     "desc": "Đau đầu gần như hằng ngày ở người dùng thuốc giảm đau thường xuyên.",
+     "level": "hen",
+     "advice": "Đi khám để được hướng dẫn ngừng thuốc an toàn."
+    },
+    {
+     "name": "Tăng huyết áp nặng",
+     "match": [
+      "huyet-ap"
+     ],
+     "desc": "Huyết áp ≥180/120 mmHg kèm đau đầu.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày; gọi 115 nếu kèm đau ngực, khó thở, yếu liệt, nhìn mờ."
+    },
+    {
+     "name": "Xuất huyết não, đột quỵ, viêm màng não",
+     "match": [
+      "set-danh",
+      "sot-cung",
+      "yeu-liet",
+      "chan-thuong"
+     ],
+     "desc": "Đau đầu dữ dội đột ngột, hoặc kèm sốt cứng gáy, yếu liệt, lơ mơ.",
+     "level": "115",
+     "advice": "Gọi 115 ngay, ghi lại giờ bắt đầu triệu chứng."
+    }
+   ],
+   "refs": [
+    "cg150",
+    "ng128",
+    "ng240"
+   ]
+  },
+  {
+   "id": "chong-mat",
+   "name": "Chóng mặt, ngất",
+   "icon": "brain",
+   "area": "Thần kinh – Tim mạch",
+   "intro": "Chóng mặt có thể là cảm giác quay cuồng (rối loạn tiền đình) hoặc choáng váng sắp ngất. Ngất khi gắng sức hoặc kèm đau ngực là dấu hiệu nguy hiểm.",
+   "features": [
+    {
+     "id": "xoay-dau",
+     "label": "Quay cuồng vài chục giây khi xoay đầu, trở mình"
+    },
+    {
+     "id": "dung-day",
+     "label": "Choáng váng khi đứng dậy nhanh, đứng lâu, nơi nóng"
+    },
+    {
+     "id": "u-tai",
+     "label": "Ù tai, giảm nghe, buồn nôn"
+    },
+    {
+     "id": "thuoc",
+     "label": "Mới dùng thuốc huyết áp, thuốc tiểu đường"
+    },
+    {
+     "id": "doi",
+     "label": "Bỏ bữa, vã mồ hôi, run tay"
+    },
+    {
+     "id": "gang-suc",
+     "label": "Ngất khi đang gắng sức hoặc kèm đau ngực, hồi hộp",
+     "red": true
+    },
+    {
+     "id": "than-kinh",
+     "label": "Kèm nói khó, nhìn đôi, yếu tay chân, đi loạng choạng",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Chóng mặt tư thế kịch phát lành tính",
+     "match": [
+      "xoay-dau"
+     ],
+     "desc": "Quay cuồng ngắn khi thay đổi tư thế đầu.",
+     "level": "hen",
+     "advice": "Đi khám; bác sĩ có thể hướng dẫn nghiệm pháp tái định vị."
+    },
+    {
+     "name": "Ngất phản xạ, hạ huyết áp tư thế",
+     "match": [
+      "dung-day",
+      "thuoc"
+     ],
+     "desc": "Choáng, tối sầm mắt khi đứng lâu hoặc đứng dậy nhanh; có thể do thuốc.",
+     "level": "hen",
+     "advice": "Ngồi hoặc nằm xuống ngay khi choáng; đi khám để rà soát thuốc."
+    },
+    {
+     "name": "Bệnh Ménière, viêm thần kinh tiền đình",
+     "match": [
+      "u-tai"
+     ],
+     "desc": "Chóng mặt kéo dài hàng giờ, ù tai, buồn nôn.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày."
+    },
+    {
+     "name": "Hạ đường huyết",
+     "match": [
+      "doi",
+      "thuoc"
+     ],
+     "desc": "Run, vã mồ hôi, đói, choáng, nhất là người dùng thuốc tiểu đường.",
+     "level": "24h",
+     "advice": "Ăn uống ngay thứ có đường; gọi 115 nếu lơ mơ, không ăn uống được."
+    },
+    {
+     "name": "Rối loạn nhịp tim, đột quỵ",
+     "match": [
+      "gang-suc",
+      "than-kinh"
+     ],
+     "desc": "Ngất khi gắng sức, kèm đau ngực, hồi hộp; hoặc chóng mặt kèm dấu thần kinh.",
+     "level": "115",
+     "advice": "Gọi 115 ngay."
+    }
+   ],
+   "refs": [
+    "cg109",
+    "ng128"
+   ]
+  },
+  {
+   "id": "dau-bung",
+   "name": "Đau bụng",
+   "icon": "stomach",
+   "area": "Tiêu hóa",
+   "intro": "Vị trí và tính chất cơn đau gợi ý nguyên nhân, nhưng đau bụng dữ dội, bụng cứng hoặc kèm sốt, nôn liên tục cần khám ngay.",
+   "features": [
+    {
+     "id": "thuong-vi",
+     "label": "Đau, nóng rát vùng thượng vị, liên quan bữa ăn"
+    },
+    {
+     "id": "ha-suon-phai",
+     "label": "Đau hạ sườn phải sau ăn nhiều dầu mỡ, lan ra lưng"
+    },
+    {
+     "id": "ho-chau-phai",
+     "label": "Đau quanh rốn rồi chuyển xuống hố chậu phải, sốt nhẹ"
+    },
+    {
+     "id": "di-ngoai",
+     "label": "Đau quặn kèm tiêu chảy hoặc táo bón, đỡ sau đi ngoài"
+    },
+    {
+     "id": "tieu-buot",
+     "label": "Đau hạ vị, tiểu buốt, tiểu rắt"
+    },
+    {
+     "id": "quan-than",
+     "label": "Đau quặn từng cơn vùng hông lưng lan xuống bẹn"
+    },
+    {
+     "id": "cham-kinh",
+     "label": "Đang chậm kinh hoặc có thể đang mang thai",
+     "red": true
+    },
+    {
+     "id": "bung-cung",
+     "label": "Đau dữ dội, bụng cứng, không trung tiện, nôn liên tục",
+     "red": true
+    },
+    {
+     "id": "vang-da",
+     "label": "Sốt, rét run, vàng da",
+     "red": true
+    },
+    {
+     "id": "non-mau",
+     "label": "Nôn ra máu hoặc đi ngoài phân đen",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Khó tiêu, viêm loét dạ dày, GERD",
+     "match": [
+      "thuong-vi"
+     ],
+     "desc": "Đau, nóng rát thượng vị, đầy bụng, ợ chua.",
+     "level": "hen",
+     "advice": "Đi khám nếu kéo dài trên 2–4 tuần, hoặc ngay nếu sụt cân, nôn ra máu, phân đen.",
+     "link": "/chuyen-de/gerd/"
+    },
+    {
+     "name": "Sỏi túi mật, viêm túi mật",
+     "match": [
+      "ha-suon-phai",
+      "vang-da"
+     ],
+     "desc": "Cơn đau hạ sườn phải sau bữa nhiều dầu mỡ; sốt, vàng da gợi ý biến chứng.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày; gọi 115 nếu sốt rét run, vàng da.",
+     "link": "/gan-mat-tuy/soi-tui-mat-nguyen-nhan-trieu-chung-dieu-tri/"
+    },
+    {
+     "name": "Viêm ruột thừa",
+     "match": [
+      "ho-chau-phai"
+     ],
+     "desc": "Đau quanh rốn rồi khu trú hố chậu phải, chán ăn, sốt nhẹ.",
+     "level": "115",
+     "advice": "Đến cấp cứu ngay; không tự uống thuốc giảm đau, không chườm nóng."
+    },
+    {
+     "name": "Hội chứng ruột kích thích, viêm dạ dày – ruột",
+     "match": [
+      "di-ngoai"
+     ],
+     "desc": "Đau quặn kèm thay đổi đi ngoài, đỡ sau đi ngoài.",
+     "level": "hen",
+     "advice": "Đi khám nếu kéo dài hoặc có máu trong phân, sụt cân."
+    },
+    {
+     "name": "Nhiễm khuẩn tiết niệu, sỏi thận",
+     "match": [
+      "tieu-buot",
+      "quan-than"
+     ],
+     "desc": "Đau hạ vị kèm tiểu buốt, hoặc cơn đau quặn thận lan xuống bẹn.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày."
+    },
+    {
+     "name": "Thai ngoài tử cung",
+     "match": [
+      "cham-kinh"
+     ],
+     "desc": "Đau bụng dưới, ra máu âm đạo ở người chậm kinh; choáng, ngất, đau vai là dấu hiệu vỡ.",
+     "level": "115",
+     "advice": "Gọi 115 hoặc đến cấp cứu sản ngay."
+    },
+    {
+     "name": "Thủng tạng rỗng, tắc ruột, xuất huyết tiêu hóa",
+     "match": [
+      "bung-cung",
+      "non-mau"
+     ],
+     "desc": "Đau dữ dội đột ngột, bụng cứng, nôn liên tục, bí trung đại tiện, nôn ra máu.",
+     "level": "115",
+     "advice": "Gọi 115; nhịn ăn uống."
+    }
+   ],
+   "refs": [
+    "cg184",
+    "cg61",
+    "ng126",
+    "cg141",
+    "ng109"
+   ]
+  },
+  {
+   "id": "tieu-chay",
+   "name": "Tiêu chảy, nôn",
+   "icon": "stomach",
+   "area": "Tiêu hóa",
+   "intro": "Tiêu chảy cấp thường do virus hoặc thức ăn và tự khỏi sau vài ngày. Nguy cơ chính là mất nước, nhất là ở trẻ nhỏ và người cao tuổi.",
+   "features": [
+    {
+     "id": "an-uong",
+     "label": "Nhiều người cùng ăn cũng bị, sau ăn đồ lạ"
+    },
+    {
+     "id": "khang-sinh",
+     "label": "Mới dùng kháng sinh"
+    },
+    {
+     "id": "keo-dai",
+     "label": "Kéo dài trên 2 tuần, sụt cân"
+    },
+    {
+     "id": "mau",
+     "label": "Phân có máu, sốt cao"
+    },
+    {
+     "id": "mat-nuoc",
+     "label": "Khát nhiều, môi khô, tiểu ít, mệt lả",
+     "red": true
+    },
+    {
+     "id": "non-het",
+     "label": "Nôn hết mọi thứ, không uống được",
+     "red": true
+    },
+    {
+     "id": "li-bi",
+     "label": "Li bì, lơ mơ, trẻ khóc không có nước mắt",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Viêm dạ dày – ruột do virus, ngộ độc thức ăn",
+     "match": [
+      "an-uong"
+     ],
+     "desc": "Nôn, tiêu chảy toàn nước, đau quặn bụng, có thể sốt nhẹ.",
+     "level": "nha",
+     "advice": "Uống oresol từng ngụm nhỏ, ăn nhẹ. Không tự dùng thuốc cầm tiêu chảy cho trẻ em."
+    },
+    {
+     "name": "Lỵ do vi khuẩn",
+     "match": [
+      "mau"
+     ],
+     "desc": "Đi ngoài nhiều lần, phân có máu, mũi, sốt, mót rặn.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày."
+    },
+    {
+     "name": "Tiêu chảy liên quan kháng sinh",
+     "match": [
+      "khang-sinh"
+     ],
+     "desc": "Tiêu chảy khi đang hoặc sau dùng kháng sinh.",
+     "level": "hen",
+     "advice": "Báo bác sĩ kê đơn; khám ngay nếu sốt, đau bụng nhiều, phân có máu."
+    },
+    {
+     "name": "Bệnh viêm ruột, kém hấp thu, u đại trực tràng",
+     "match": [
+      "keo-dai"
+     ],
+     "desc": "Tiêu chảy kéo dài, sụt cân, thiếu máu.",
+     "level": "hen",
+     "advice": "Đi khám sớm (trong vòng 2 tuần) để được nội soi nếu cần."
+    },
+    {
+     "name": "Mất nước nặng",
+     "match": [
+      "mat-nuoc",
+      "non-het",
+      "li-bi"
+     ],
+     "desc": "Khát nhiều hoặc không uống được, tiểu rất ít, lừ đừ.",
+     "level": "115",
+     "advice": "Đến cơ sở y tế ngay để truyền dịch."
+    }
+   ],
+   "refs": [
+    "cg84",
+    "ng12"
+   ]
+  },
+  {
+   "id": "o-nong",
+   "name": "Ợ nóng, khó tiêu",
+   "icon": "stomach",
+   "area": "Tiêu hóa",
+   "intro": "Ợ nóng, ợ chua thường gặp và đa số đáp ứng với thay đổi lối sống và thuốc. Người trên 55 tuổi hoặc có dấu hiệu báo động cần nội soi.",
+   "features": [
+    {
+     "id": "sau-an",
+     "label": "Nóng rát sau xương ức, ợ chua sau ăn hoặc khi nằm"
+    },
+    {
+     "id": "day-bung",
+     "label": "Đầy bụng, no sớm, đau thượng vị"
+    },
+    {
+     "id": "thuoc",
+     "label": "Dùng thuốc giảm đau chống viêm (NSAID), aspirin"
+    },
+    {
+     "id": "ko-do",
+     "label": "Đã dùng thuốc 8 tuần không đỡ"
+    },
+    {
+     "id": "nuot-nghen",
+     "label": "Nuốt nghẹn, nuốt đau",
+     "red": true
+    },
+    {
+     "id": "sut-can",
+     "label": "Sụt cân không chủ ý, thiếu máu",
+     "red": true
+    },
+    {
+     "id": "non-mau",
+     "label": "Nôn ra máu, phân đen",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Trào ngược dạ dày – thực quản (GERD)",
+     "match": [
+      "sau-an"
+     ],
+     "desc": "Ợ nóng, ợ chua, có thể ho, khàn tiếng.",
+     "level": "hen",
+     "advice": "Xem chuyên đề GERD; đi khám nếu kéo dài.",
+     "link": "/chuyen-de/gerd/"
+    },
+    {
+     "name": "Khó tiêu chức năng",
+     "match": [
+      "day-bung"
+     ],
+     "desc": "Đầy bụng, no sớm, đau thượng vị không có tổn thương khi nội soi.",
+     "level": "hen",
+     "advice": "Ăn chậm, chia bữa nhỏ; đi khám nếu kéo dài."
+    },
+    {
+     "name": "Viêm loét dạ dày – tá tràng",
+     "match": [
+      "day-bung",
+      "thuoc"
+     ],
+     "desc": "Đau thượng vị, liên quan bữa ăn, nhất là khi dùng NSAID hoặc nhiễm H. pylori.",
+     "level": "hen",
+     "advice": "Đi khám; không tự ý dùng thêm thuốc giảm đau."
+    },
+    {
+     "name": "GERD kháng trị",
+     "match": [
+      "ko-do"
+     ],
+     "desc": "Triệu chứng còn dù đã dùng thuốc đúng cách.",
+     "level": "hen",
+     "advice": "Đi khám chuyên khoa tiêu hóa.",
+     "link": "/kien-thuc-tieu-hoa/gerd-khang-tri-uong-thuoc-trao-nguoc-khong-khoi/"
+    },
+    {
+     "name": "Cần nội soi sớm (loại trừ ung thư, hẹp, chảy máu)",
+     "match": [
+      "nuot-nghen",
+      "sut-can",
+      "non-mau"
+     ],
+     "desc": "Nuốt nghẹn, sụt cân, thiếu máu, nôn ra máu là dấu hiệu báo động.",
+     "level": "24h",
+     "advice": "Đi khám sớm; nôn ra máu hoặc phân đen: gọi 115."
+    }
+   ],
+   "refs": [
+    "cg184",
+    "ng12",
+    "cg141"
+   ]
+  },
+  {
+   "id": "di-ngoai-ra-mau",
+   "name": "Đi ngoài ra máu, đau hậu môn",
+   "icon": "stomach",
+   "area": "Hậu môn – trực tràng",
+   "intro": "Máu đỏ tươi dính giấy hoặc nhỏ giọt sau đi ngoài thường do trĩ hoặc nứt kẽ hậu môn, nhưng người trên 40–50 tuổi cần được khám để loại trừ ung thư đại trực tràng.",
+   "features": [
+    {
+     "id": "nho-giot",
+     "label": "Máu đỏ tươi nhỏ giọt, không đau, có búi lòi ra"
+    },
+    {
+     "id": "dau-rat",
+     "label": "Đau rát dữ dội khi đi ngoài, táo bón"
+    },
+    {
+     "id": "u-cang",
+     "label": "Khối sưng đau, căng, sốt quanh hậu môn"
+    },
+    {
+     "id": "chay-dich",
+     "label": "Lỗ rỉ dịch, mủ cạnh hậu môn kéo dài"
+    },
+    {
+     "id": "thay-doi",
+     "label": "Thay đổi thói quen đi ngoài, sụt cân, trên 50 tuổi"
+    },
+    {
+     "id": "nhieu-mau",
+     "label": "Ra nhiều máu, choáng, phân đen",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Bệnh trĩ",
+     "match": [
+      "nho-giot"
+     ],
+     "desc": "Máu đỏ tươi sau đi ngoài, búi trĩ sa; đau khi trĩ tắc mạch.",
+     "level": "hen",
+     "advice": "Xem chuyên đề Hậu môn – trực tràng.",
+     "link": "/kien-thuc-tieu-hoa/dau-hieu-benh-tri-di-ngoai-ra-mau/"
+    },
+    {
+     "name": "Nứt kẽ hậu môn",
+     "match": [
+      "dau-rat"
+     ],
+     "desc": "Đau rát như dao cắt khi đi ngoài, ít máu đỏ tươi.",
+     "level": "hen",
+     "advice": "Ăn nhiều chất xơ, ngâm nước ấm; đi khám nếu không đỡ."
+    },
+    {
+     "name": "Áp xe hậu môn",
+     "match": [
+      "u-cang"
+     ],
+     "desc": "Khối sưng nóng đỏ đau, sốt.",
+     "level": "24h",
+     "advice": "Đi khám ngoại khoa trong ngày để dẫn lưu."
+    },
+    {
+     "name": "Rò hậu môn (mạch lươn)",
+     "match": [
+      "chay-dich"
+     ],
+     "desc": "Lỗ rò cạnh hậu môn rỉ dịch, mủ tái đi tái lại.",
+     "level": "hen",
+     "advice": "Đi khám ngoại khoa.",
+     "link": "/kien-thuc-tieu-hoa/ro-hau-mon-mach-luon/"
+    },
+    {
+     "name": "Polyp, ung thư đại trực tràng",
+     "match": [
+      "thay-doi"
+     ],
+     "desc": "Máu lẫn phân, thay đổi thói quen đi ngoài, sụt cân, thiếu máu.",
+     "level": "24h",
+     "advice": "Đi khám sớm để được nội soi đại tràng."
+    },
+    {
+     "name": "Xuất huyết tiêu hóa",
+     "match": [
+      "nhieu-mau"
+     ],
+     "desc": "Ra nhiều máu, choáng váng, phân đen như bã cà phê.",
+     "level": "115",
+     "advice": "Gọi 115."
+    }
+   ],
+   "refs": [
+    "ng12",
+    "cg141"
+   ]
+  },
+  {
+   "id": "tieu-buot",
+   "name": "Tiểu buốt, tiểu rắt",
+   "icon": "drop",
+   "area": "Tiết niệu",
+   "intro": "Ở phụ nữ, tiểu buốt và tiểu rắt thường do viêm bàng quang. Nam giới, người mang thai hoặc có sốt cần đi khám.",
+   "features": [
+    {
+     "id": "nu",
+     "label": "Phụ nữ, không sốt, không đau lưng"
+    },
+    {
+     "id": "sot-lung",
+     "label": "Sốt, rét run, đau hông lưng"
+    },
+    {
+     "id": "tieu-mau",
+     "label": "Nước tiểu có máu, đau quặn hông lưng"
+    },
+    {
+     "id": "nam-gia",
+     "label": "Nam giới lớn tuổi, tiểu yếu, tiểu đêm"
+    },
+    {
+     "id": "dich",
+     "label": "Tiết dịch bất thường, mới có bạn tình mới"
+    },
+    {
+     "id": "thai",
+     "label": "Đang mang thai"
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Viêm bàng quang",
+     "match": [
+      "nu"
+     ],
+     "desc": "Tiểu buốt, tiểu rắt, đau hạ vị, không sốt.",
+     "level": "hen",
+     "advice": "Uống đủ nước, đi khám để xét nghiệm nước tiểu và dùng kháng sinh nếu cần."
+    },
+    {
+     "name": "Viêm thận – bể thận",
+     "match": [
+      "sot-lung"
+     ],
+     "desc": "Sốt, rét run, đau hông lưng, có thể nôn.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày; gọi 115 nếu lơ mơ, tụt huyết áp."
+    },
+    {
+     "name": "Sỏi tiết niệu",
+     "match": [
+      "tieu-mau"
+     ],
+     "desc": "Cơn đau quặn thận, tiểu máu.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày."
+    },
+    {
+     "name": "Phì đại tuyến tiền liệt, viêm tuyến tiền liệt",
+     "match": [
+      "nam-gia"
+     ],
+     "desc": "Tiểu yếu, tiểu đêm, tiểu không hết.",
+     "level": "hen",
+     "advice": "Đi khám tiết niệu; bí tiểu hoàn toàn cần đến cấp cứu."
+    },
+    {
+     "name": "Bệnh lây truyền qua đường tình dục",
+     "match": [
+      "dich"
+     ],
+     "desc": "Tiểu buốt kèm tiết dịch niệu đạo hoặc âm đạo.",
+     "level": "hen",
+     "advice": "Đi khám; báo bạn tình cùng khám."
+    },
+    {
+     "name": "Nhiễm khuẩn tiết niệu khi mang thai",
+     "match": [
+      "thai"
+     ],
+     "desc": "Cần điều trị sớm để tránh biến chứng cho mẹ và thai.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày."
+    }
+   ],
+   "refs": [
+    "ng109"
+   ]
+  },
+  {
+   "id": "dau-lung",
+   "name": "Đau lưng",
+   "icon": "bone",
+   "area": "Cơ xương khớp",
+   "intro": "Hơn 90% đau thắt lưng cấp là không đặc hiệu, cải thiện trong vài tuần với vận động nhẹ nhàng. Cần nhận ra dấu hiệu chèn ép tủy – chùm đuôi ngựa.",
+   "features": [
+    {
+     "id": "mang-vac",
+     "label": "Sau mang vác, cúi người, đau khu trú ở lưng"
+    },
+    {
+     "id": "lan-chan",
+     "label": "Đau lan xuống mông, chân, tê bì"
+    },
+    {
+     "id": "cung-sang",
+     "label": "Cứng lưng buổi sáng trên 30 phút, người trẻ"
+    },
+    {
+     "id": "tieu-buot",
+     "label": "Sốt, tiểu buốt, đau hông lưng một bên"
+    },
+    {
+     "id": "ung-thu",
+     "label": "Tiền sử ung thư, sụt cân, đau cả khi nằm nghỉ"
+    },
+    {
+     "id": "duoi-ngua",
+     "label": "Tê vùng hậu môn – sinh dục, bí tiểu hoặc tiểu không tự chủ",
+     "red": true
+    },
+    {
+     "id": "yeu-chan",
+     "label": "Yếu hai chân tiến triển",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Đau thắt lưng cấp không đặc hiệu",
+     "match": [
+      "mang-vac"
+     ],
+     "desc": "Đau cơ lưng sau vận động, không lan.",
+     "level": "nha",
+     "advice": "Duy trì vận động nhẹ, tránh nằm lâu, giảm đau đơn giản. Đi khám nếu không đỡ sau 2–4 tuần."
+    },
+    {
+     "name": "Thoát vị đĩa đệm, đau thần kinh tọa",
+     "match": [
+      "lan-chan"
+     ],
+     "desc": "Đau lan theo rễ thần kinh xuống chân, tê bì.",
+     "level": "hen",
+     "advice": "Đi khám; đa số cải thiện với điều trị bảo tồn."
+    },
+    {
+     "name": "Viêm cột sống dính khớp",
+     "match": [
+      "cung-sang"
+     ],
+     "desc": "Đau, cứng lưng về sáng, đỡ khi vận động, khởi phát trước 45 tuổi.",
+     "level": "hen",
+     "advice": "Đi khám cơ xương khớp."
+    },
+    {
+     "name": "Viêm thận – bể thận, sỏi thận",
+     "match": [
+      "tieu-buot"
+     ],
+     "desc": "Đau hông lưng kèm sốt, tiểu buốt.",
+     "level": "24h",
+     "advice": "Đi khám trong ngày."
+    },
+    {
+     "name": "Bệnh lý nghiêm trọng cột sống (ung thư di căn, nhiễm khuẩn)",
+     "match": [
+      "ung-thu"
+     ],
+     "desc": "Đau tăng dần, đau đêm, sụt cân, có tiền sử ung thư.",
+     "level": "24h",
+     "advice": "Đi khám sớm."
+    },
+    {
+     "name": "Hội chứng chùm đuôi ngựa",
+     "match": [
+      "duoi-ngua",
+      "yeu-chan"
+     ],
+     "desc": "Tê vùng yên ngựa, rối loạn tiểu tiện, yếu chân.",
+     "level": "115",
+     "advice": "Đến cấp cứu ngay."
+    }
+   ],
+   "refs": [
+    "ng59",
+    "ng12"
+   ]
+  },
+  {
+   "id": "dau-khop",
+   "name": "Đau, sưng khớp",
+   "icon": "bone",
+   "area": "Cơ xương khớp",
+   "intro": "Đau khớp ở người lớn tuổi thường do thoái hóa. Sưng nóng đỏ đột ngột một khớp cần khám sớm để loại trừ viêm khớp nhiễm khuẩn.",
+   "features": [
+    {
+     "id": "van-dong",
+     "label": "Đau khi vận động, đỡ khi nghỉ, trên 45 tuổi, khớp gối"
+    },
+    {
+     "id": "ngon-cai",
+     "label": "Sưng nóng đỏ đau dữ dội ngón chân cái, sau bữa nhậu"
+    },
+    {
+     "id": "doi-xung",
+     "label": "Sưng đau nhiều khớp nhỏ hai bàn tay, cứng khớp buổi sáng trên 30 phút"
+    },
+    {
+     "id": "chan-thuong",
+     "label": "Sau chấn thương, bong gân"
+    },
+    {
+     "id": "sot-khop",
+     "label": "Một khớp sưng nóng đỏ kèm sốt",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Thoái hóa khớp",
+     "match": [
+      "van-dong"
+     ],
+     "desc": "Đau tăng khi vận động, cứng khớp sáng ngắn dưới 30 phút.",
+     "level": "hen",
+     "advice": "Tập vận động, giảm cân, giảm đau đơn giản; đi khám để được tư vấn."
+    },
+    {
+     "name": "Gút (gout)",
+     "match": [
+      "ngon-cai"
+     ],
+     "desc": "Cơn sưng nóng đỏ đau dữ dội, thường ngón chân cái, khởi phát về đêm.",
+     "level": "24h",
+     "advice": "Đi khám để điều trị cơn và xét nghiệm acid uric."
+    },
+    {
+     "name": "Viêm khớp dạng thấp",
+     "match": [
+      "doi-xung"
+     ],
+     "desc": "Viêm nhiều khớp nhỏ đối xứng, cứng khớp buổi sáng kéo dài.",
+     "level": "hen",
+     "advice": "Đi khám cơ xương khớp sớm; điều trị sớm giúp tránh biến dạng khớp."
+    },
+    {
+     "name": "Chấn thương phần mềm, bong gân",
+     "match": [
+      "chan-thuong"
+     ],
+     "desc": "Đau sưng sau chấn thương.",
+     "level": "nha",
+     "advice": "Nghỉ, chườm lạnh, băng ép, kê cao; đi khám nếu không chịu lực được."
+    },
+    {
+     "name": "Viêm khớp nhiễm khuẩn",
+     "match": [
+      "sot-khop"
+     ],
+     "desc": "Một khớp sưng nóng đỏ, sốt, không cử động được.",
+     "level": "115",
+     "advice": "Đến cấp cứu ngay."
+    }
+   ],
+   "refs": [
+    "ng226",
+    "ng219",
+    "ng100"
+   ]
+  },
+  {
+   "id": "phat-ban",
+   "name": "Phát ban, ngứa",
+   "icon": "skin",
+   "area": "Da liễu",
+   "intro": "Đa số phát ban là lành tính, nhưng ban kèm sốt cao, ban xuất huyết hoặc sưng môi lưỡi cần được xử trí ngay.",
+   "features": [
+    {
+     "id": "tung-dam",
+     "label": "Sẩn phù từng đám, ngứa, thay đổi trong vài giờ"
+    },
+    {
+     "id": "kho-ngua",
+     "label": "Da khô, ngứa, mảng đỏ ở khuỷu, khoeo, mặt (trẻ em)"
+    },
+    {
+     "id": "tiep-xuc",
+     "label": "Ngứa đỏ đúng chỗ tiếp xúc hóa chất, mỹ phẩm"
+    },
+    {
+     "id": "sot-ban",
+     "label": "Sốt rồi nổi ban, mùa mưa"
+    },
+    {
+     "id": "bong-nuoc",
+     "label": "Bóng nước ở tay, chân, miệng (trẻ nhỏ)"
+    },
+    {
+     "id": "phu-moi",
+     "label": "Sưng môi, lưỡi, họng, khó thở",
+     "red": true
+    },
+    {
+     "id": "ban-xh",
+     "label": "Ban đỏ tím không mất khi ấn ly thủy tinh, kèm sốt",
+     "red": true
+    },
+    {
+     "id": "bong-da",
+     "label": "Bong tróc da, loét miệng, mắt sau khi dùng thuốc",
+     "red": true
+    }
+   ],
+   "conditions": [
+    {
+     "name": "Mề đay cấp",
+     "match": [
+      "tung-dam"
+     ],
+     "desc": "Sẩn phù ngứa, mất trong 24 giờ, có thể do thức ăn, thuốc, nhiễm virus.",
+     "level": "nha",
+     "advice": "Tránh yếu tố nghi ngờ, thuốc kháng histamin; đi khám nếu tái diễn."
+    },
+    {
+     "name": "Viêm da cơ địa (chàm)",
+     "match": [
+      "kho-ngua"
+     ],
+     "desc": "Da khô, ngứa, mảng đỏ tái phát.",
+     "level": "hen",
+     "advice": "Dưỡng ẩm thường xuyên, đi khám để được hướng dẫn thuốc bôi."
+    },
+    {
+     "name": "Viêm da tiếp xúc",
+     "match": [
+      "tiep-xuc"
+     ],
+     "desc": "Ngứa đỏ giới hạn ở vùng tiếp xúc.",
+     "level": "nha",
+     "advice": "Tránh chất gây kích ứng; đi khám nếu lan rộng."
+    },
+    {
+     "name": "Sốt phát ban, sốt xuất huyết",
+     "match": [
+      "sot-ban"
+     ],
+     "desc": "Sốt kèm ban; sốt xuất huyết có ban xuất huyết, chảy máu chân răng.",
+     "level": "24h",
+     "advice": "Đi khám để xét nghiệm."
+    },
+    {
+     "name": "Tay chân miệng",
+     "match": [
+      "bong-nuoc"
+     ],
+     "desc": "Bóng nước ở lòng bàn tay, bàn chân, loét miệng.",
+     "level": "24h",
+     "advice": "Đi khám; theo dõi dấu hiệu thần kinh."
+    },
+    {
+     "name": "Phản vệ, nhiễm khuẩn huyết do não mô cầu, phản ứng thuốc nặng",
+     "match": [
+      "phu-moi",
+      "ban-xh",
+      "bong-da"
+     ],
+     "desc": "Sưng môi lưỡi, khó thở, ban xuất huyết kèm sốt, bong da sau dùng thuốc.",
+     "level": "115",
+     "advice": "Gọi 115 ngay."
+    }
+   ],
+   "refs": [
+    "cg57",
+    "cg134",
+    "ng240",
+    "who-dengue"
+   ]
+  }
+ ]
+}

@@ -36,6 +36,12 @@ if ( $fd_uid && function_exists( 'fdc_person' ) ) {
 	$fd_team = fdc_person( $fd_uid );
 }
 ?>
+<?php
+/* Plugin "Bản đồ sức khỏe" (fd-bodymap) có thể thay khối hero bằng bản đồ tương tác. */
+if ( apply_filters( 'fd_front_hero_on', false ) ) :
+	do_action( 'fd_front_hero' );
+else :
+	?>
 <section class="hero" aria-labelledby="hero-title"><div class="wrap"><div class="inner">
 	<span class="eyebrow">Family Doctor · bacsi115.com</span>
 	<h1 id="hero-title">Hiểu đúng bệnh. Chăm sóc đúng cách.</h1>
@@ -47,6 +53,7 @@ if ( $fd_uid && function_exists( 'fdc_person' ) ) {
 		<?php endforeach; ?>
 	</div>
 </div></div></section>
+<?php endif; ?>
 
 <section class="sec" aria-labelledby="h-ck"><div class="wrap">
 	<div class="section-head"><div><span class="kicker">Chuyên khoa</span><h2 id="h-ck">Tra cứu theo chuyên khoa</h2></div></div>
