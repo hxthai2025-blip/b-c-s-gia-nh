@@ -97,3 +97,9 @@ Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần 
 - DNS `@` A → 202.92.6.37, `www` CNAME → bacsi115.com; SSL Let's Encrypt cấp qua OnePanel (SSL Certificates).
 - mu-plugin `fd-dia-chi-ra-mat.php` (bản lưu ở `_wordpress/mu-plugins/`) đặt địa chỉ theo tên miền, sửa đường dẫn wp-content và JSON-LD Rank Math.
 - Kiểm tra: 19 URL cũ đều 200, http→https và www→gốc đúng. Site còn noindex, chờ bỏ sau khi xem điện thoại.
+
+## 15–16/12/2026 — Bài sỏi túi mật, kế hoạch lên bài, trang chủ v4, kiểm tra sau ra mắt
+- 15/12: bài "Sỏi túi mật" đã đăng (200, index, canonical, MedicalWebPage/FAQPage/BreadcrumbList), đã yêu cầu lập chỉ mục.
+- Kế hoạch lên bài và rà soát chiến lược nội dung (`KE_HOACH_LEN_BAI.md`, `RA_SOAT_CHIEN_LUOC_NOI_DUNG.md`); bản nháp và hình cho bài cắt túi mật nội soi (chưa đăng, còn 9 chỗ chờ bác sĩ xác nhận).
+- Trang chủ v4 (bản đồ chín vùng của bụng): phác thảo `_project/mockups/v4/` và theme con `_wordpress/themes/familydoctor-v4` (gói `dist/familydoctor-v4-theme.zip`). Chưa cài, chưa kích hoạt; hướng dẫn xem thử ở `_wordpress/HUONG_DAN_XEM_THU_TRANG_CHU_V4.md`.
+- 16/12 09:00: kiểm tra sau ra mắt từ bên ngoài. 20 URL đúng, canonical/robots/sitemap/JSON-LD đạt, không còn tham chiếu staging, staging noindex. Thiếu header bảo mật (HSTS…) — xem `KIEM_TRA_SAU_RA_MAT.md`.
