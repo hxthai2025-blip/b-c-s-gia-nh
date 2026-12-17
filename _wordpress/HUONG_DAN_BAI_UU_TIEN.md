@@ -56,7 +56,7 @@ Mỗi bài lấp một mục “Đang biên soạn” trên Bản đồ sức kh
 
 ---
 
-# Bổ sung 17/12/2026: Thoái hóa khớp gối (fd-bai-moi 1.1.0, fd-bodymap 1.0.3)
+# Bổ sung 17/12/2026: Thoái hóa khớp gối (fd-bai-moi 1.1.1, fd-bodymap 1.0.3)
 
 Nguồn: bài do biên tập gửi (`bacsi115_bai_01_thoai_hoa_khop_goi_seo.md` + 3 ảnh WebP), lưu tại `_wordpress/plugins/fd-bai-moi/_src/nguon/`.
 Trạng thái gốc: `draft_for_medical_review`, nên chỉ tạo **bản nháp**.
@@ -64,6 +64,7 @@ Trạng thái gốc: `draft_for_medical_review`, nên chỉ tạo **bản nháp*
 Đường dẫn: `/co-xuong-khop/thoai-hoa-khop-goi-nguyen-nhan-trieu-chung-chan-doan-dieu-tri/`
 
 **Giữ nguyên nội dung y khoa.** Kiểm tra tự động: 109/109 đoạn chữ khớp nguyên văn với bản gốc. Chỉ đổi cách trình bày:
+- **Bỏ mục "Dành cho bác sĩ trẻ"** theo yêu cầu (fd-bai-moi 1.1.1).
 - Hình 1 làm ảnh đầu bài; Hình 2, 3 giữ đúng vị trí và chú thích gốc. Ảnh được thu về 1280 px (38–60 KB mỗi ảnh).
 - Các đoạn "Thông tin dành cho người đọc", "Điểm cần nhớ", "Lưu ý", "Thông điệp" thành khung nổi bật; danh sách dấu hiệu cần đến cơ sở y tế khẩn cấp thành khung đỏ.
 - Bỏ mục lục viết tay (giao diện tự tạo mục lục).

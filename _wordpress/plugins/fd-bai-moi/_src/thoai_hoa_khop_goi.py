@@ -6,6 +6,7 @@ Chỉ đổi cách trình bày:
 - Hình 1 dùng làm ảnh đầu bài; Hình 2, 3 giữ đúng vị trí với chú thích gốc.
 - Các đoạn "Thông tin dành cho người đọc", "Điểm cần nhớ", "Lưu ý", "Thông điệp" thành khung nổi bật.
 - Danh sách dấu hiệu cần đến cơ sở y tế khẩn cấp thành khung cảnh báo đỏ.
+- Bỏ mục "Dành cho bác sĩ trẻ" (yêu cầu 17/12/2026).
 - Mục "Câu hỏi thường gặp" chuyển vào ô Hỏi đáp của giao diện (hiển thị cuối bài, có dữ liệu cấu trúc FAQ);
   vì vậy "11. Kết luận" đánh số lại thành "10. Kết luận".
 - Tài liệu tham khảo chuyển vào ô Tài liệu tham khảo (DOI/URL thành liên kết).
@@ -98,9 +99,9 @@ def build():
     assert len(refs) == 5
     h = h[: m.start()] + h[m.end():]
 
-    # Mục dành cho bác sĩ trẻ: đặt danh sách trong khung.
-    h = re.sub(r'(<h2 id="[^"]*">Dành cho bác sĩ trẻ[^<]*</h2>)\s*(<ol[^>]*>.*?</ol>)',
-               lambda m: m.group(1) + box("info", "Điểm thực hành", m.group(2)), h, flags=re.S)
+    # Bỏ mục "Dành cho bác sĩ trẻ" (theo yêu cầu 17/12/2026: bài chỉ dành cho người đọc phổ thông).
+    h, n = re.subn(r'<h2 id="[^"]*">Dành cho bác sĩ trẻ[^<]*</h2>\s*<ol[^>]*>.*?</ol>\s*', "", h, flags=re.S)
+    assert n == 1
 
     # Bảng: khung cuộn ngang trên điện thoại, bỏ độ rộng cột cố định.
     h = re.sub(r"<colgroup>.*?</colgroup>", "", h, flags=re.S)
