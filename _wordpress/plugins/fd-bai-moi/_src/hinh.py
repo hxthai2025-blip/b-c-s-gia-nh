@@ -171,6 +171,26 @@ b += block(52, ad) + block(402, ch)
 b += t(40, 730, "Danh sách đầy đủ: bacsi115.com/dau-hieu-nguy-hiem/", 16, 600, NAVY)
 files["cum-dau-hieu-nguy-hiem.svg"] = svg(W, H, b, "Dấu hiệu nguy hiểm khi bị cúm ở người lớn và trẻ em")
 
+
+# ---------- 10. Bậc thang điều trị thoái hóa khớp gối (tóm tắt mục 6–8 của bài) ----------
+W, H = 760, 760
+tiers = [  # từ đỉnh xuống đáy
+    ("#9F1239", "#FDE7EF", "Phẫu thuật thay khớp gối", ["Khi đau, hạn chế vận động nặng và điều trị", "không phẫu thuật không còn hiệu quả"]),
+    ("#F79009", "#FFF4E5", "Tiêm nội khớp", ["Chỉ cân nhắc ở một số trường hợp,", "không phải điều trị đầu tay"]),
+    ("#2D9CDB", "#E6F3FC", "Thuốc", ["Ưu tiên NSAID dạng bôi; NSAID uống khi cần,", "cân nhắc nguy cơ dạ dày, thận, tim mạch"]),
+    ("#12B76A", "#E8F8F0", "Nền tảng cho mọi người bệnh", ["Hiểu bệnh và tự quản lý · Tập luyện, phục hồi chức năng", "Kiểm soát cân nặng · Dụng cụ hỗ trợ khi cần"]),
+]
+b = head(W, "Các bậc điều trị thoái hóa khớp gối", "Đi từ nền tảng lên; bậc trên không thay thế bậc dưới")
+for i, (c, bg, ti, de) in enumerate(tiers):
+    inset = (3 - i) * 46
+    x, y, w = 40 + inset, 140 + i * 132, 680 - 2 * inset
+    b += f'<rect x="{x}" y="{y}" width="{w}" height="116" rx="18" fill="{bg}" stroke="{c}" stroke-opacity=".35"/>'
+    b += f'<rect x="{x}" y="{y}" width="12" height="116" rx="6" fill="{c}"/>'
+    b += t(380, y + 42, ti, 23, 800, c if i < 3 else "#0B7A47", "middle") + lines(380, y + 72, de, 17, 24, 400, INK, "middle")
+b += f'<rect x="40" y="680" width="680" height="44" rx="12" fill="#fff" stroke="#D7E6F2"/>'
+b += t(380, 708, "Kế hoạch điều trị cần cá thể hóa, trao đổi với bác sĩ", 17, 600, NAVY, "middle")
+files["thkg-bac-dieu-tri.svg"] = svg(W, H, b, "Các bậc điều trị thoái hóa khớp gối")
+
 OUT.mkdir(exist_ok=True)
 for k, v in files.items():
     (OUT / k).write_text(v, encoding="utf-8")

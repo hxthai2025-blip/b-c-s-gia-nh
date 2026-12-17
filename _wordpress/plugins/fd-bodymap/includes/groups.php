@@ -72,7 +72,7 @@ function fdbm_config() {
 			'cats'     => array( 'co-xuong-khop' ),
 			'dest'     => 'co-xuong-khop',
 			'series'   => array(),
-			'diseases' => array( array( 'Đau thắt lưng cấp', '' ), array( 'Thoát vị đĩa đệm', '' ), array( 'Thoái hóa khớp gối', '' ), array( 'Gút (gout)', '' ) ),
+			'diseases' => array( array( 'Đau thắt lưng cấp', '' ), array( 'Thoát vị đĩa đệm', '' ), array( 'Thoái hóa khớp gối', 'thoai-hoa-khop-goi-nguyen-nhan-trieu-chung-chan-doan-dieu-tri' ), array( 'Gút (gout)', '' ) ),
 		),
 		'da-lieu-benh-ly-khac' => array(
 			'name'     => 'Da liễu và bệnh lý khác',

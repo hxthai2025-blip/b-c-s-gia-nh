@@ -53,3 +53,30 @@ Mỗi bài lấp một mục “Đang biên soạn” trên Bản đồ sức kh
 - `_wordpress/plugins/fd-bai-moi/_src/bai_viet.py`: nội dung bài, chạy ra `data/articles.json`.
 - `_wordpress/plugins/fd-bai-moi/_src/hinh.py`: vẽ 9 hình SVG trong `img/`.
 - Đóng gói: `python3 _wordpress/build_zips.py`.
+
+---
+
+# Bổ sung 17/12/2026: Thoái hóa khớp gối (fd-bai-moi 1.1.0, fd-bodymap 1.0.3)
+
+Nguồn: bài do biên tập gửi (`bacsi115_bai_01_thoai_hoa_khop_goi_seo.md` + 3 ảnh WebP), lưu tại `_wordpress/plugins/fd-bai-moi/_src/nguon/`.
+Trạng thái gốc: `draft_for_medical_review`, nên chỉ tạo **bản nháp**.
+
+Đường dẫn: `/co-xuong-khop/thoai-hoa-khop-goi-nguyen-nhan-trieu-chung-chan-doan-dieu-tri/`
+
+**Giữ nguyên nội dung y khoa.** Kiểm tra tự động: 109/109 đoạn chữ khớp nguyên văn với bản gốc. Chỉ đổi cách trình bày:
+- Hình 1 làm ảnh đầu bài; Hình 2, 3 giữ đúng vị trí và chú thích gốc. Ảnh được thu về 1280 px (38–60 KB mỗi ảnh).
+- Các đoạn "Thông tin dành cho người đọc", "Điểm cần nhớ", "Lưu ý", "Thông điệp" thành khung nổi bật; danh sách dấu hiệu cần đến cơ sở y tế khẩn cấp thành khung đỏ.
+- Bỏ mục lục viết tay (giao diện tự tạo mục lục).
+- "Câu hỏi thường gặp" chuyển vào ô Hỏi đáp của giao diện (cuối bài, có dữ liệu FAQ cho Google), nên "11. Kết luận" thành "10. Kết luận".
+- Tài liệu tham khảo vào ô riêng; DOI/URL thành liên kết. Hai DOI (OARSI 2019, Kellgren–Lawrence 1957) đã khớp Crossref.
+- Thêm 1 đồ họa "Các bậc điều trị", chỉ tóm tắt mục 6–8 của bài.
+- Phần "Thông tin SEO" và "Ghi chú bàn giao" là ghi chú nội bộ, không đăng.
+- Thẻ, từ khóa chính "thoái hóa khớp gối", tiêu đề/mô tả chia sẻ mạng xã hội được điền vào Rank Math.
+
+**Không làm theo bản gốc, cần anh quyết định:**
+- `canonical_url` trong bản gốc không có chuyên mục (`/thoai-hoa-khop-goi-.../`), trong khi web dùng dạng `/chuyen-muc/bai-viet/`. Nếu đặt canonical như bản gốc sẽ trỏ tới trang không tồn tại, nên để Rank Math tự lấy đúng đường dẫn thật.
+- Tác giả trong bản gốc là "Ban biên tập y khoa Bacsi115.com"; người kiểm duyệt còn để trống. Web hiển thị tài khoản bấm "Tạo bản nháp". Nhãn "Đang chờ duyệt chuyên môn" còn tới khi điền người/ngày duyệt.
+- 5 liên kết nội bộ dự kiến (`/tiem-khop-la-gi/`…) chưa có bài nên không gắn.
+- Chưa kiểm tra được 2 nguồn VA/DoD 2026 và ACE Singapore 2026 (máy chủ của mình không truy cập được các trang đó); nên mở thử trước khi đăng.
+
+**Cài đặt:** tải lên và **Thay thế bản hiện tại** cho `fd-bodymap.zip` và `fd-bai-moi.zip` → Công cụ → Nhập bài mới → **Tạo bản nháp** (3 bài cũ được bỏ qua) → Xem trước → Đăng → xóa bộ nhớ đệm LiteSpeed.

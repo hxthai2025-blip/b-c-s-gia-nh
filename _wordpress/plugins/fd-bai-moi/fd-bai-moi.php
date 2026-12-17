@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Family Doctor – Bài viết mới
- * Description: Gói bài viết ưu tiên (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa) kèm hình minh họa. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
- * Version: 1.0.0
+ * Description: Gói bài viết mới (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối) kèm hình minh họa. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
+ * Version: 1.1.0
  * Requires PHP: 7.4
  * Author: Family Doctor
  * Text Domain: fd-bai-moi
@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FDBN_VER', '1.0.0' );
+define( 'FDBN_VER', '1.1.0' );
 
 add_action( 'admin_menu', function () {
 	add_management_page( 'Nhập bài mới', 'Nhập bài mới', 'manage_options', 'fd-bai-moi', 'fdbn_page' );
@@ -33,6 +33,29 @@ function fdbn_find( $slug ) {
 	return $ids ? get_post( $ids[0] ) : null;
 }
 
+/** Thẻ, từ khóa chính và tiêu đề chia sẻ (chỉ điền khi còn trống, không ghi đè). */
+function fdbn_extra_meta( $data ) {
+	foreach ( $data as $a ) {
+		$p = fdbn_find( $a['slug'] );
+		if ( ! $p ) {
+			continue;
+		}
+		if ( ! empty( $a['tags'] ) && ! wp_get_post_tags( $p->ID ) ) {
+			wp_set_post_tags( $p->ID, $a['tags'] );
+		}
+		$map = array(
+			'rank_math_focus_keyword'        => $a['focus_keyword'] ?? '',
+			'rank_math_facebook_title'       => $a['og_title'] ?? '',
+			'rank_math_facebook_description' => $a['og_description'] ?? '',
+		);
+		foreach ( $map as $k => $v ) {
+			if ( '' !== $v && '' === (string) get_post_meta( $p->ID, $k, true ) ) {
+				update_post_meta( $p->ID, $k, wp_slash( $v ) );
+			}
+		}
+	}
+}
+
 function fdbn_page() {
 	if ( ! current_user_can( 'manage_options' ) ) {
 		return;
@@ -46,6 +69,7 @@ function fdbn_page() {
 		}
 		unset( $a );
 		$result = fdc_run_import( $data, false );
+		fdbn_extra_meta( $data );
 		if ( function_exists( 'fdbm_flush' ) ) {
 			fdbm_flush();
 		}
@@ -53,7 +77,7 @@ function fdbn_page() {
 	?>
 	<div class="wrap">
 		<h1>Nhập bài mới</h1>
-		<p>Gói này có <?php echo count( $data ); ?> bài, soạn theo hướng dẫn mới nhất (AHA/ACC 2025, ESC 2024, ADA 2027, IDSA, NICE), kèm hình minh họa.
+		<p>Gói này có <?php echo count( $data ); ?> bài, kèm hình minh họa.
 		Bài được tạo dưới dạng <b>bản nháp</b>. Bài đã có cùng đường dẫn sẽ được bỏ qua, không ghi đè.</p>
 		<?php if ( ! $core ) : ?>
 			<div class="notice notice-error"><p>Cần bật plugin <b>Family Doctor Core</b> trước.</p></div>

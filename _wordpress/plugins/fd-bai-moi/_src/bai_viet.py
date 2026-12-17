@@ -504,6 +504,10 @@ ARTICLES = [
 ]
 
 if __name__ == "__main__":
+    import sys
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    from thoai_hoa_khop_goi import build as thkg
+    ARTICLES.append(thkg())
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(ARTICLES, ensure_ascii=False, indent=1), encoding="utf-8")
     for a in ARTICLES:
