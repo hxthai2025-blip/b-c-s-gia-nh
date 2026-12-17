@@ -106,3 +106,28 @@ Nguồn: `bacsi115_bai_02_viem_quanh_khop_vai_seo.md` (trạng thái gốc `draf
 - **SEO:** bản gốc không có tiêu đề SEO riêng nên dùng tiêu đề chia sẻ "Viêm quanh khớp vai: Dấu hiệu, chẩn đoán và điều trị". Canonical để Rank Math tự lấy đúng đường dẫn có chuyên mục (bản gốc ghi thiếu chuyên mục).
 - **Tài liệu tham khảo:** DOI JOSPT 2025 đã khớp Crossref. Hai nguồn AAOS 2025 chưa mở được từ máy của mình; mục 2 và 3 là cùng một hướng dẫn (trang web và bản PDF), giữ nguyên như bản gốc.
 - **Bản đồ sức khỏe 1.0.4:** thêm "Viêm quanh khớp vai" vào nhóm Cơ xương khớp, tự có liên kết khi bài được đăng.
+
+---
+
+# Đợt 2 (17/12/2026): 4 bài mới (fd-bai-moi 1.3.0, fd-bodymap 1.0.5)
+
+Bài do Family Doctor biên soạn, chỉ tạo **bản nháp**. Mỗi bài có 2–3 hình minh họa SVG tự vẽ (ghi rõ "vẽ lại từ hướng dẫn được trích dẫn"), tóm tắt nhanh, 5 câu hỏi thường gặp, khung dấu hiệu cấp cứu dẫn tới `/dau-hieu-nguy-hiem/`.
+
+| Bài | Đường dẫn | Hình |
+|---|---|---|
+| Rối loạn mỡ máu | `/tim-mach/roi-loan-mo-mau-chi-so-muc-tieu-ldl-dieu-tri/` | mm-muc-tieu-ldl (đầu bài), mm-chi-so, mm-bac-dieu-tri |
+| Hen phế quản người lớn | `/ho-hap/hen-phe-quan-nguoi-lon-chan-doan-dieu-tri/` | hen-ke-hoach (đầu bài), hen-thuoc, hen-binh-xit |
+| Đột quỵ | `/than-kinh/dot-quy-dau-hieu-be-fast-cap-cuu-phong-ngua/` | dq-be-fast (đầu bài), dq-trong-luc-cho, dq-gio-vang |
+| Viêm phổi mắc phải cộng đồng | `/ho-hap/viem-phoi-mac-phai-cong-dong-trieu-chung-dieu-tri/` | vp-crb65 (đầu bài), vp-hoi-phuc |
+
+**Nguồn:** mọi DOI đã đối chiếu Crossref (tên tác giả, số tập); trang NICE đã mở được. Ba hướng dẫn 2026 (ACC/AHA rối loạn mỡ máu, AHA/ASA đột quỵ cấp, AHA/ASA phục hồi chức năng) và ATS 2025 về viêm phổi **chưa đọc được toàn văn**. Bài chỉ nêu những điểm có trong tóm tắt hoặc tiêu đề bình luận; con số cụ thể lấy từ ESC/EAS 2019/2025, NICE, BTS/NICE/SIGN 2024, ATS/IDSA 2019.
+
+**Bác sĩ nên kiểm tra kỹ:**
+- Mỡ máu: bảng mục tiêu LDL-C (ESC/EAS), câu "ACC/AHA 2026 đưa trở lại khái niệm mục tiêu" (dựa trên tiêu đề bài bình luận Ahmad & Garg 2026), ngưỡng NICE NG238, mức hạ LDL-C của từng thuốc.
+- Hen: tóm tắt bậc điều trị AIR/MART theo NG245, câu "không dùng salbutamol đơn độc", các dấu hiệu cơn nặng.
+- Đột quỵ: mốc 4,5 giờ / 24 giờ, câu "hướng dẫn 2026 cập nhật lựa chọn thuốc tiêu sợi huyết, tiêu chuẩn lấy huyết khối, sàng lọc nuốt" (theo tóm tắt), tỷ lệ các loại đột quỵ.
+- Viêm phổi: kháng sinh 5 ngày (NICE), các câu về ATS 2025 (siêu âm phổi, xét nghiệm virus dương tính, corticoid ở ca nặng) chỉ nêu ở mức "đã xem xét" vì chưa đọc toàn văn, ngưỡng SpO2 92%, khuyến cáo vắc xin.
+
+**Bản đồ sức khỏe 1.0.5:** gắn liên kết Viêm phổi, Hen phế quản (Hô hấp), Đột quỵ (Thần kinh), Rối loạn mỡ máu (Nội tiết và thêm vào Tim mạch), Viêm phổi trong mục phổ biến. Liên kết tự hiện khi bài được đăng.
+
+**Cài đặt:** tải lên và **Thay thế bản hiện tại** cho `fd-bodymap.zip` và `fd-bai-moi.zip` → Công cụ → Nhập bài mới → **Tạo bản nháp** (5 bài cũ được bỏ qua) → Xem trước → Đăng → xóa bộ nhớ đệm LiteSpeed.

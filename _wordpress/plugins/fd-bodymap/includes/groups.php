@@ -16,7 +16,7 @@ function fdbm_config() {
 			'cats'     => array( 'ho-hap' ),
 			'dest'     => 'ho-hap',
 			'series'   => array(),
-			'diseases' => array( array( 'Cúm mùa', 'cum-mua-trieu-chung-dieu-tri-phong-ngua' ), array( 'Viêm họng', '' ), array( 'Viêm phổi', '' ), array( 'Hen phế quản', '' ), array( 'Viêm mũi dị ứng', '' ) ),
+			'diseases' => array( array( 'Cúm mùa', 'cum-mua-trieu-chung-dieu-tri-phong-ngua' ), array( 'Viêm họng', '' ), array( 'Viêm phổi', 'viem-phoi-mac-phai-cong-dong-trieu-chung-dieu-tri' ), array( 'Hen phế quản', 'hen-phe-quan-nguoi-lon-chan-doan-dieu-tri' ), array( 'Viêm mũi dị ứng', '' ) ),
 		),
 		'tim-mach'             => array(
 			'name'     => 'Tim mạch',
@@ -26,7 +26,7 @@ function fdbm_config() {
 			'cats'     => array( 'tim-mach' ),
 			'dest'     => 'tim-mach',
 			'series'   => array(),
-			'diseases' => array( array( 'Tăng huyết áp', 'tang-huyet-ap-chan-doan-dieu-tri-theo-huong-dan-moi' ), array( 'Bệnh mạch vành', '' ), array( 'Suy tim', '' ) ),
+			'diseases' => array( array( 'Tăng huyết áp', 'tang-huyet-ap-chan-doan-dieu-tri-theo-huong-dan-moi' ), array( 'Rối loạn mỡ máu', 'roi-loan-mo-mau-chi-so-muc-tieu-ldl-dieu-tri' ), array( 'Bệnh mạch vành', '' ), array( 'Suy tim', '' ) ),
 		),
 		'tieu-hoa-gan-mat-tuy' => array(
 			'name'     => 'Tiêu hóa – Gan mật tụy',
@@ -52,7 +52,7 @@ function fdbm_config() {
 			'cats'     => array( 'than-kinh' ),
 			'dest'     => 'than-kinh',
 			'series'   => array(),
-			'diseases' => array( array( 'Đau đầu do căng thẳng', '' ), array( 'Đột quỵ', '' ), array( 'Chóng mặt', '' ) ),
+			'diseases' => array( array( 'Đau đầu do căng thẳng', '' ), array( 'Đột quỵ', 'dot-quy-dau-hieu-be-fast-cap-cuu-phong-ngua' ), array( 'Chóng mặt', '' ) ),
 		),
 		'noi-tiet-chuyen-hoa'  => array(
 			'name'     => 'Nội tiết – Chuyển hóa',
@@ -62,7 +62,7 @@ function fdbm_config() {
 			'cats'     => array( 'noi-tiet' ),
 			'dest'     => 'noi-tiet',
 			'series'   => array(),
-			'diseases' => array( array( 'Đái tháo đường type 2', 'dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri' ), array( 'Rối loạn mỡ máu', '' ), array( 'Bệnh tuyến giáp', '' ) ),
+			'diseases' => array( array( 'Đái tháo đường type 2', 'dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri' ), array( 'Rối loạn mỡ máu', 'roi-loan-mo-mau-chi-so-muc-tieu-ldl-dieu-tri' ), array( 'Bệnh tuyến giáp', '' ) ),
 		),
 		'co-xuong-khop'        => array(
 			'name'     => 'Cơ xương khớp',
@@ -96,7 +96,7 @@ function fdbm_popular_config() {
 		array( 'Tăng huyết áp', 'post:tang-huyet-ap-chan-doan-dieu-tri-theo-huong-dan-moi' ),
 		array( 'Đái tháo đường', 'post:dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri' ),
 		array( 'Thoát vị đĩa đệm', '' ),
-		array( 'Viêm phổi', '' ),
+		array( 'Viêm phổi', 'post:viem-phoi-mac-phai-cong-dong-trieu-chung-dieu-tri' ),
 		array( 'Viêm đại tràng', '' ),
 	);
 }

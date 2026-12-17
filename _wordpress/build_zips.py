@@ -50,7 +50,7 @@ zip_dir(WP / "themes/familydoctor-v4", "familydoctor-v4-theme.zip", "familydocto
 zip_dir(WP / "plugins/family-doctor-core", "family-doctor-core.zip", "family-doctor-core")
 SKIP.add("trieu_chung.py")  # mã nguồn sinh dữ liệu, không cần trên máy chủ
 zip_dir(WP / "plugins/fd-bodymap", "fd-bodymap.zip", "fd-bodymap")
-SKIP.update({"hinh.py", "bai_viet.py", "thoai_hoa_khop_goi.py", "thoai-hoa-khop-goi.md", "viem_quanh_khop_vai.py", "viem-quanh-khop-vai.md"})
+SKIP.update({"hinh.py", "bai_viet.py", "thoai_hoa_khop_goi.py", "thoai-hoa-khop-goi.md", "viem_quanh_khop_vai.py", "viem-quanh-khop-vai.md", "bai_dot_2.py"})
 zip_dir(WP / "plugins/fd-bai-moi", "fd-bai-moi.zip", "fd-bai-moi")
 zip_dir(WP / "plugins/fd-duyet-chuyen-mon", "fd-duyet-chuyen-mon.zip", "fd-duyet-chuyen-mon")
 

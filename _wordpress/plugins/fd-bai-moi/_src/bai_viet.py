@@ -510,6 +510,8 @@ if __name__ == "__main__":
     ARTICLES.append(thkg())
     from viem_quanh_khop_vai import build as vqkv
     ARTICLES.append(vqkv())
+    from bai_dot_2 import build as dot2
+    ARTICLES.extend(dot2())
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(ARTICLES, ensure_ascii=False, indent=1), encoding="utf-8")
     for a in ARTICLES:
