@@ -81,3 +81,14 @@ Trạng thái gốc: `draft_for_medical_review`, nên chỉ tạo **bản nháp*
 - Chưa kiểm tra được 2 nguồn VA/DoD 2026 và ACE Singapore 2026 (máy chủ của mình không truy cập được các trang đó); nên mở thử trước khi đăng.
 
 **Cài đặt:** tải lên và **Thay thế bản hiện tại** cho `fd-bodymap.zip` và `fd-bai-moi.zip` → Công cụ → Nhập bài mới → **Tạo bản nháp** (3 bài cũ được bỏ qua) → Xem trước → Đăng → xóa bộ nhớ đệm LiteSpeed.
+
+---
+
+# Công cụ duyệt chuyên môn hàng loạt (fd-duyet-chuyen-mon 1.0.0)
+
+Tải `fd-duyet-chuyen-mon.zip` lên (Plugin → Cài mới → Tải plugin lên) và kích hoạt. Vào **Công cụ → Duyệt chuyên môn**:
+1. Chọn **Người duyệt**, nhập **Ngày duyệt** (ngày thật, không được sau hôm nay).
+2. Tích những bài người duyệt **đã đọc và đồng ý toàn bộ**; tích ô xác nhận.
+3. Bấm **Ghi duyệt cho các bài đã chọn**, rồi xóa bộ nhớ đệm LiteSpeed.
+
+Công cụ chỉ ghi cho bài được tích, không tự lấy ngày hôm nay. Nút **Xóa thông tin duyệt** đưa bài đã chọn về "Đang chờ duyệt". Không ghi gì nếu thiếu người duyệt, thiếu ngày, ngày tương lai, chưa tích bài hoặc chưa tích xác nhận.

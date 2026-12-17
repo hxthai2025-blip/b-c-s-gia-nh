@@ -52,6 +52,7 @@ SKIP.add("trieu_chung.py")  # mã nguồn sinh dữ liệu, không cần trên m
 zip_dir(WP / "plugins/fd-bodymap", "fd-bodymap.zip", "fd-bodymap")
 SKIP.update({"hinh.py", "bai_viet.py", "thoai_hoa_khop_goi.py", "thoai-hoa-khop-goi.md"})
 zip_dir(WP / "plugins/fd-bai-moi", "fd-bai-moi.zip", "fd-bai-moi")
+zip_dir(WP / "plugins/fd-duyet-chuyen-mon", "fd-duyet-chuyen-mon.zip", "fd-duyet-chuyen-mon")
 
 # Bản cập nhật nhẹ: không kèm gói hình (dùng khi hình đã được cài)
 out = DIST / "family-doctor-core-nhe.zip"
