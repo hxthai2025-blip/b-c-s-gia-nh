@@ -92,3 +92,17 @@ Tải `fd-duyet-chuyen-mon.zip` lên (Plugin → Cài mới → Tải plugin lê
 3. Bấm **Ghi duyệt cho các bài đã chọn**, rồi xóa bộ nhớ đệm LiteSpeed.
 
 Công cụ chỉ ghi cho bài được tích, không tự lấy ngày hôm nay. Nút **Xóa thông tin duyệt** đưa bài đã chọn về "Đang chờ duyệt". Không ghi gì nếu thiếu người duyệt, thiếu ngày, ngày tương lai, chưa tích bài hoặc chưa tích xác nhận.
+
+---
+
+# Bổ sung 17/12/2026: Viêm quanh khớp vai (fd-bai-moi 1.2.0, fd-bodymap 1.0.4)
+
+Nguồn: `bacsi115_bai_02_viem_quanh_khop_vai_seo.md` (trạng thái gốc `draft_for_medical_review`, nên chỉ tạo **bản nháp**), lưu tại `_wordpress/plugins/fd-bai-moi/_src/nguon/`.
+Đường dẫn: `/co-xuong-khop/viem-quanh-khop-vai-nguyen-nhan-trieu-chung-chan-doan-dieu-tri/`
+
+- **Nội dung y khoa giữ nguyên:** 80/80 đoạn chữ khớp nguyên văn với bản gốc (chỉ thêm khung "Bài liên quan"). Cách dàn trang như bài Thoái hóa khớp gối: khung nổi bật, hỏi đáp vào ô riêng (bỏ số 10.1–10.6 ở đầu câu hỏi, "11. Kết luận" thành "10. Kết luận"), tài liệu tham khảo vào ô riêng, ghi chú [1], [2] trong bài nhảy tới ô tài liệu.
+- **Ảnh có vấn đề, đã xử lý:** trong gói gốc, ảnh `tu-van` thực chất là ảnh ĐẦU GỐI (trùng hệt ảnh bài Thoái hóa khớp gối); hai ảnh còn lại là ảnh ghép 2 hàng. Mình tách ảnh ghép: hàng trên của `chop-xoay` (bác sĩ tư vấn đau vai) làm ảnh đầu bài; hàng dưới của `chop-xoay` là Hình 2; hàng dưới của `so-sanh` là Hình 3. Chỉ cắt, không vẽ lại. Nếu có ảnh đúng bản gốc, thay vào `img/viem-quanh-khop-vai-*.webp`.
+- **Bài liên quan:** thêm khung dẫn tới bài Thoái hóa khớp gối (bản gốc đề xuất đây là bài trụ cột; URL đã tồn tại). Các bài liên quan dự kiến khác chưa có nên không gắn.
+- **SEO:** bản gốc không có tiêu đề SEO riêng nên dùng tiêu đề chia sẻ "Viêm quanh khớp vai: Dấu hiệu, chẩn đoán và điều trị". Canonical để Rank Math tự lấy đúng đường dẫn có chuyên mục (bản gốc ghi thiếu chuyên mục).
+- **Tài liệu tham khảo:** DOI JOSPT 2025 đã khớp Crossref. Hai nguồn AAOS 2025 chưa mở được từ máy của mình; mục 2 và 3 là cùng một hướng dẫn (trang web và bản PDF), giữ nguyên như bản gốc.
+- **Bản đồ sức khỏe 1.0.4:** thêm "Viêm quanh khớp vai" vào nhóm Cơ xương khớp, tự có liên kết khi bài được đăng.

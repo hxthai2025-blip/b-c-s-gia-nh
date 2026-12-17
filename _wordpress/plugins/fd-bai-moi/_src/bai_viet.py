@@ -508,6 +508,8 @@ if __name__ == "__main__":
     sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
     from thoai_hoa_khop_goi import build as thkg
     ARTICLES.append(thkg())
+    from viem_quanh_khop_vai import build as vqkv
+    ARTICLES.append(vqkv())
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(ARTICLES, ensure_ascii=False, indent=1), encoding="utf-8")
     for a in ARTICLES:
