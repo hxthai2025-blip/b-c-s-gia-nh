@@ -315,18 +315,23 @@ for j, (c, bg, n, items) in enumerate([(GRN, "#E8F8F0", "NÊN", do), (RED, "#FFE
 files["dq-trong-luc-cho.svg"] = svg(W, H, b, "Việc nên và không nên làm khi chờ cấp cứu đột quỵ")
 
 # ---- 19. Giờ vàng ----
-W, H = 760, 560
+W, H = 760, 600
 b = head(W, "“Giờ vàng” trong đột quỵ nhồi máu não", "Mốc tính từ lúc người bệnh còn bình thường lần cuối")
 b += '<rect x="60" y="250" width="640" height="16" rx="8" fill="#E3ECF5"/>'
 b += '<rect x="60" y="250" width="140" height="16" rx="8" fill="#E5484D"/><rect x="200" y="250" width="500" height="16" rx="0" fill="#F79009" opacity=".55"/>'
 for x, lab, sub, c in [(60, "0 giờ", "Khởi phát", NAVY), (200, "4,5 giờ", "Thuốc tiêu sợi huyết", RED), (700, "24 giờ", "Lấy huyết khối", ORG)]:
     b += f'<circle cx="{x}" cy="258" r="14" fill="{c}"/>' + t(x, 222, lab, 20, 800, c, "middle") + t(x, 306, sub, 16, 600, INK, "middle")
-b += card(40, 350, 680, 170, BLU)
-b += lines(70, 390, ["• Thuốc tiêu sợi huyết đường tĩnh mạch: trong 4,5 giờ ở người đủ điều kiện.", "• Lấy huyết khối bằng dụng cụ qua đường mạch máu: cho tắc mạch máu", "  lớn, có thể tới 24 giờ ở người được chọn lọc qua chẩn đoán hình ảnh.", "• Cả hai đều cần chụp CT/MRI trước. Càng đến sớm, càng nhiều cơ hội."], 17, 30, 400, INK)
+b += card(40, 346, 680, 214, BLU)
+b += lines(70, 384, ["• Thuốc tiêu sợi huyết tĩnh mạch (tenecteplase hoặc alteplase):",
+                     "  trong 4,5 giờ ở người đủ điều kiện.",
+                     "• Đến muộn hơn hoặc đột quỵ lúc ngủ: một số người vẫn được",
+                     "  dùng thuốc nếu hình ảnh não cho thấy còn vùng cứu được.",
+                     "• Lấy huyết khối khi tắc mạch lớn: tới 24 giờ ở người được chọn.",
+                     "• Đều cần chụp CT/MRI trước. Đến càng sớm, cơ hội càng lớn."], 17, 30, 400, INK)
 files["dq-gio-vang.svg"] = svg(W, H, b, "Các mốc thời gian điều trị đột quỵ nhồi máu não")
 
 # ---- 20. CRB-65 ----
-W, H = 760, 820
+W, H = 760, 840
 b = head(W, "Thang điểm CRB-65", "Đánh giá mức độ viêm phổi ở cộng đồng; mỗi mục 1 điểm")
 items = [("C", "Confusion", "Lú lẫn mới xuất hiện"), ("R", "Respiratory rate", "Nhịp thở từ 30 lần/phút trở lên"),
          ("B", "Blood pressure", "HA tâm thu < 90 hoặc tâm trương ≤ 60 mmHg"), ("65", "Tuổi", "Từ 65 tuổi trở lên")]
@@ -335,12 +340,14 @@ for i, (L, en, vi) in enumerate(items):
     b += f'<rect x="40" y="{y}" width="680" height="82" rx="16" fill="#fff" stroke="#D7E6F2"/>'
     b += f'<rect x="56" y="{y+12}" width="76" height="58" rx="14" fill="{NAVY}"/>' + t(94, y + 52, L, 28, 800, "#fff", "middle")
     b += t(150, y + 34, en, 16, 600, MUTED) + t(150, y + 62, vi, 19, 700, INK)
-res = [(GRN, "#E8F8F0", "0 điểm", "Nguy cơ thấp: thường điều trị tại nhà"), (ORG, "#FFF4E5", "1–2 điểm", "Nguy cơ trung bình: cân nhắc đánh giá tại bệnh viện"),
-       (RED, "#FFECEE", "3–4 điểm", "Nguy cơ cao: cần nhập viện khẩn cấp")]
-for i, (c, bg, s, de) in enumerate(res):
-    y = 530 + i * 78
-    b += f'<rect x="40" y="{y}" width="680" height="66" rx="14" fill="{bg}"/>' + t(64, y + 42, s, 22, 800, c) + t(200, y + 41, de, 18, 600, INK)
-b += t(380, 790, "Theo NICE CG191; luôn kết hợp đánh giá lâm sàng của bác sĩ", 15, 400, "#7A8A9B", "middle")
+res = [(GRN, "#E8F8F0", "0 điểm", "Tử vong 30 ngày < 1%", "Thường điều trị ngoại trú, có hẹn theo dõi"),
+       (ORG, "#FFF4E5", "1 điểm", "Tử vong 1–10%", "Ngoại trú có theo dõi sát, hoặc chuyển viện"),
+       (RED, "#FFECEE", "2–4 điểm", "Từ 2 điểm: cân nhắc chuyển bệnh viện", "3–4 điểm: nguy cơ cao (tử vong > 10%)")]
+for i, (c, bg, sc, de, de2) in enumerate(res):
+    y = 520 + i * 90
+    b += f'<rect x="40" y="{y}" width="680" height="78" rx="14" fill="{bg}"/>' + t(64, y + 48, sc, 22, 800, c)
+    b += t(190, y + 33, de, 18, 700, INK) + t(190, y + 60, de2, 16, 400, MUTED)
+b += t(380, 812, "Theo NICE NG250 (2025); luôn kết hợp đánh giá lâm sàng của bác sĩ", 15, 400, "#7A8A9B", "middle")
 files["vp-crb65.svg"] = svg(W, H, b, "Thang điểm CRB-65 đánh giá mức độ viêm phổi")
 
 # ---- 21. Thời gian hồi phục ----
@@ -354,6 +361,90 @@ for i, (m, de, c) in enumerate(tl):
     b += f'<circle cx="99" cy="{y+20}" r="18" fill="{c}"/>' + t(140, y + 16, m, 22, 800, c) + t(140, y + 46, de, 19, 500, INK)
 b += t(380, 684, "Theo NICE CG191. Người cao tuổi, có bệnh nền có thể hồi phục chậm hơn.", 15, 400, "#7A8A9B", "middle")
 files["vp-hoi-phuc.svg"] = svg(W, H, b, "Các mốc hồi phục sau viêm phổi")
+
+
+# ======================= ĐỢT 2 (viết lại 21/12/2026): hình bổ sung =======================
+# ---- 22. So sánh mục tiêu LDL-C ----
+W, H = 760, 820
+b = head(W, "Mục tiêu LDL-C: châu Âu và Hoa Kỳ", "ESC/EAS 2019 (cập nhật 2025) so với ACC/AHA 2026")
+b += f'<rect x="40" y="126" width="680" height="52" rx="12" fill="{NAVY}"/>'
+b += t(60, 159, "Nhóm người bệnh", 17, 800, "#fff") + t(330, 159, "ESC/EAS", 17, 800, "#fff") + t(530, 159, "ACC/AHA 2026", 17, 800, "#fff")
+rows = [(RED, "#FFECEE", ["Bệnh tim mạch xơ vữa,", "nguy cơ rất cao"], ["< 1,4 mmol/L", "(< 55 mg/dL), giảm ≥ 50%"], ["< 55 mg/dL", "(< 1,4 mmol/L)"]),
+        (ORG, "#FFF4E5", ["Bệnh tim mạch xơ vữa", "khác / nguy cơ cao"], ["< 1,8 mmol/L", "(< 70 mg/dL), giảm ≥ 50%"], ["< 70 mg/dL", "(< 1,8 mmol/L)"]),
+        (BLU, "#E6F3FC", ["Nguy cơ trung bình", "(chưa có bệnh)"], ["< 2,6 mmol/L", "(< 100 mg/dL)"], ["< 100 mg/dL", "(< 2,6 mmol/L)"]),
+        (GRN, "#E8F8F0", ["Nguy cơ thấp"], ["< 3,0 mmol/L", "(< 116 mg/dL)"], ["Ưu tiên lối sống;", "thuốc tùy trường hợp"])]
+for i, (c, bg, g, eu, a2) in enumerate(rows):
+    y = 190 + i * 118
+    b += f'<rect x="40" y="{y}" width="680" height="106" rx="14" fill="{bg}"/><rect x="40" y="{y}" width="10" height="106" rx="5" fill="{c}"/>'
+    b += lines(64, y + 44, g, 17, 26, 800, c)
+    b += t(330, y + 46, eu[0], 20, 800, INK) + t(330, y + 74, eu[1], 14, 600, MUTED)
+    b += t(530, y + 46, a2[0], 20 if a2[0].startswith("<") else 16, 800, INK) + t(530, y + 74, a2[1], 14, 600, MUTED)
+b += f'<rect x="40" y="672" width="680" height="110" rx="14" fill="#fff" stroke="#D7E6F2"/>'
+b += lines(64, 706, ["• Hoa Kỳ ước tính nguy cơ bằng thang PREVENT (30–79 tuổi); châu Âu dùng SCORE2.",
+                     "• Cả hai khuyên đo Lp(a) ít nhất một lần trong đời.",
+                     "• Nhóm nguy cơ do bác sĩ xếp loại; cách chia nhóm hai bên không hoàn toàn giống nhau."], 15, 26, 400, INK)
+files["mm-so-sanh.svg"] = svg(W, H, b, "So sánh mục tiêu LDL-C theo ESC/EAS và ACC/AHA 2026")
+
+# ---- 23. Ăn uống khi mỡ máu cao ----
+W, H = 760, 800
+b = head(W, "Ăn uống khi mỡ máu cao", "Thay đổi loại chất béo quan trọng hơn kiêng tuyệt đối một món")
+uu = [["Cá, ưu tiên cá béo,", "ít nhất 2 lần mỗi tuần"], ["Đậu hũ, đậu nành, các loại đậu"], ["Rau xanh, trái cây ít ngọt"], ["Gạo lứt, yến mạch,", "ngũ cốc nguyên hạt"], ["Dầu đậu nành, ô liu, mè, hạt cải"], ["Một nắm nhỏ hạt mỗi ngày", "(đậu phộng, óc chó, hạnh nhân)"], ["Sữa ít béo, không đường"]]
+han = [["Mỡ heo, da gà, da vịt,", "lòng, óc, nội tạng"], ["Xúc xích, lạp xưởng, chả,", "thịt xông khói"], ["Đồ chiên ngập dầu, mì gói"], ["Bánh quy, bánh ngọt công nghiệp"], ["Nước cốt dừa, dầu cọ, bơ"], ["Nước ngọt, trà sữa, bánh kẹo"], ["Rượu bia (làm tăng triglycerid)"]]
+for j, (c, bg, n, items) in enumerate([(GRN, "#E8F8F0", "NÊN ƯU TIÊN", uu), (RED, "#FFECEE", "NÊN HẠN CHẾ", han)]):
+    x = 40 + j * 350
+    b += f'<rect x="{x}" y="130" width="330" height="560" rx="20" fill="{bg}"/><rect x="{x}" y="130" width="330" height="60" rx="20" fill="{c}"/>'
+    b += t(x + 165, 170, n, 22, 800, "#fff", "middle")
+    y = 232
+    for it in items:
+        b += f'<circle cx="{x+28}" cy="{y-6}" r="5" fill="{c}"/>' + lines(x + 42, y, it, 17, 24, 500, INK)
+        y += 24 * len(it) + 30
+b += t(380, 730, "Triglycerid cao: giảm đường, tinh bột tinh chế và rượu bia là quan trọng nhất.", 16, 600, NAVY, "middle")
+b += t(380, 760, "Thực phẩm chức năng không thay thế được thuốc đã được chứng minh.", 15, 400, "#7A8A9B", "middle")
+files["mm-an-uong.svg"] = svg(W, H, b, "Thực phẩm nên ưu tiên và nên hạn chế khi mỡ máu cao")
+
+# ---- 24. Các bậc điều trị hen (từ 12 tuổi, NICE NG245) ----
+W, H = 760, 900
+b = head(W, "Các bước điều trị hen từ 12 tuổi", "Theo BTS/NICE/SIGN 2024; GINA 2025 tương tự (“Lộ trình 1”)")
+st = [(GRN, "Mới chẩn đoán: AIR", ["Một bình ICS-formoterol liều thấp, chỉ hít khi có triệu chứng."]),
+      (BLU, "MART liều thấp", ["Hít ICS-formoterol đều mỗi ngày, và hít thêm", "chính bình đó khi có triệu chứng."]),
+      (PUR, "MART liều trung bình", ["Tăng liều duy trì nếu vẫn chưa kiểm soát."]),
+      (ORG, "Đo FeNO và bạch cầu ái toan", ["Tăng: chuyển chuyên khoa hen.", "Không tăng: thử thêm LTRA hoặc LAMA trong 8–12 tuần."]),
+      (RED, "Chuyên khoa hen nặng", ["Đánh giá kiểu viêm, cân nhắc thuốc sinh học."])]
+for i, (c, n, de) in enumerate(st):
+    y = 130 + i * 128
+    b += card(40, y, 680, 112, c) + f'<circle cx="92" cy="{y+56}" r="26" fill="{c}"/>' + t(92, y + 66, str(i + 1), 26, 800, "#fff", "middle")
+    b += t(136, y + 42, n, 22, 800, INK) + lines(136, y + 72, de, 16, 24, 400, MUTED)
+b += f'<rect x="40" y="782" width="680" height="96" rx="14" fill="#FFECEE"/>'
+b += lines(380, 816, ["Không dùng salbutamol đơn độc mà không có corticoid hít.", "Trước khi tăng bậc: kiểm tra kỹ thuật hít, việc dùng thuốc đều,", "hút thuốc và các yếu tố kích phát."], 15, 24, 600, "#B42318", "middle")
+files["hen-bac-dieu-tri.svg"] = svg(W, H, b, "Các bước điều trị hen phế quản từ 12 tuổi")
+
+# ---- 25. Phòng đột quỵ tái phát ----
+W, H = 760, 820
+b = head(W, "Phòng đột quỵ tái phát", "Những mục tiêu bác sĩ thường đặt ra sau đột quỵ nhồi máu não hoặc TIA")
+goals = [(RED, "Huyết áp", "Thường dưới 130/80 mmHg", "Đo tại nhà, uống thuốc đều"),
+         (ORG, "LDL-C", "Thường dưới 1,8 mmol/L (70 mg/dL)", "Có thể thấp hơn nữa theo nguy cơ"),
+         (PUR, "Thuốc chống huyết khối", "Chống kết tập tiểu cầu hoặc chống đông", "Uống mỗi ngày, không tự ngưng"),
+         (BLU, "Đường huyết", "Theo mục tiêu riêng (thường HbA1c ~7%)", "Nếu có đái tháo đường"),
+         (GRN, "Lối sống", "Bỏ thuốc lá; hạn chế rượu bia", "Vận động 150 phút/tuần; ăn nhạt")]
+for i, (c, n, v, de) in enumerate(goals):
+    y = 130 + i * 128
+    b += card(40, y, 680, 112, c) + t(70, y + 42, n, 22, 800, c) + t(70, y + 74, v, 19, 700, INK) + t(70, y + 98, de, 15, 400, MUTED)
+b += t(380, 790, "Mục tiêu cụ thể do bác sĩ đặt cho từng người.", 15, 600, NAVY, "middle")
+files["dq-phong-tai-phat.svg"] = svg(W, H, b, "Các mục tiêu phòng đột quỵ tái phát")
+
+# ---- 26. Dấu hiệu ổn định khi điều trị viêm phổi ----
+W, H = 760, 760
+b = head(W, "Khi nào viêm phổi được xem là “ổn định”?", "Bác sĩ dựa vào các dấu hiệu này để quyết định thời gian dùng kháng sinh")
+sig = [("Không sốt", "trong 48 giờ gần nhất"), ("Huyết áp tâm thu", "từ 90 mmHg trở lên"), ("Mạch", "không quá 100 lần/phút"),
+       ("Nhịp thở", "không quá 24 lần/phút"), ("SpO₂", "từ 90% trở lên khi thở khí trời")]
+for i, (n, de) in enumerate(sig):
+    y = 130 + i * 92
+    b += f'<rect x="40" y="{y}" width="680" height="78" rx="16" fill="#fff" stroke="#D7E6F2"/>'
+    b += f'<circle cx="86" cy="{y+39}" r="20" fill="{GRN}"/>' + t(86, y + 47, "✓", 22, 800, "#fff", "middle")
+    b += t(124, y + 47, n, 21, 800, INK) + t(400, y + 47, de, 18, 500, MUTED)
+b += f'<rect x="40" y="606" width="680" height="120" rx="14" fill="#E6F3FC"/>'
+b += lines(380, 642, ["NICE 2025: ngưng kháng sinh sau 5 ngày nếu đã ổn định.", "ATS 2025: ca không nặng có thể ngắn hơn (tối thiểu 3 ngày).", "Không tự ngưng hay tự kéo dài: bác sĩ quyết định."], 16, 28, 600, NAVY, "middle")
+files["vp-on-dinh.svg"] = svg(W, H, b, "Các dấu hiệu viêm phổi đã ổn định")
 
 OUT.mkdir(exist_ok=True)
 for k, v in files.items():

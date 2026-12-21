@@ -131,3 +131,36 @@ Bài do Family Doctor biên soạn, chỉ tạo **bản nháp**. Mỗi bài có 
 **Bản đồ sức khỏe 1.0.5:** gắn liên kết Viêm phổi, Hen phế quản (Hô hấp), Đột quỵ (Thần kinh), Rối loạn mỡ máu (Nội tiết và thêm vào Tim mạch), Viêm phổi trong mục phổ biến. Liên kết tự hiện khi bài được đăng.
 
 **Cài đặt:** tải lên và **Thay thế bản hiện tại** cho `fd-bodymap.zip` và `fd-bai-moi.zip` → Công cụ → Nhập bài mới → **Tạo bản nháp** (5 bài cũ được bỏ qua) → Xem trước → Đăng → xóa bộ nhớ đệm LiteSpeed.
+
+# Viết lại 21/12/2026: 4 bài Đợt 2 (fd-bai-moi 1.4.0)
+
+Viết lại toàn bộ 4 bài Đợt 2 cho chi tiết, dễ hiểu hơn và theo khuyến cáo mới nhất. **Đường dẫn giữ nguyên**, nên Bản đồ sức khỏe 1.0.5 không cần cài lại.
+
+| Bài | Nội dung thêm | Hình (đầu bài in đậm) |
+|---|---|---|
+| Rối loạn mỡ máu | Khung "Điểm mới 2025–2026"; bảng mức tham khảo; ai cần xét nghiệm; tăng cholesterol máu gia đình; đánh giá nguy cơ (PREVENT, SCORE2, QRISK3); so sánh mục tiêu ESC/EAS và ACC/AHA 2026; ăn uống; bảng cường độ statin; hiểu lầm về statin; nhóm đặc biệt; câu hỏi nên hỏi bác sĩ | **mm-muc-tieu-ldl**, mm-chi-so, mm-so-sanh (mới), mm-an-uong (mới), mm-bac-dieu-tri |
+| Hen phế quản người lớn | Phân biệt với COPD; ngưỡng xét nghiệm chẩn đoán NICE 2024; 5 bước AIR/MART; hen nặng và thuốc sinh học; bình hít bột khô; 4 câu hỏi kiểm soát GINA; kế hoạch hành động; hen khi mang thai | **hen-ke-hoach**, hen-thuoc, hen-bac-dieu-tri (mới), hen-binh-xit |
+| Đột quỵ | Tenecteplase; cửa sổ mở rộng; giờ đầu tại bệnh viện; đơn vị đột quỵ; xuất huyết não; phòng tái phát (DAPT 21 ngày, chống đông, mục tiêu HA, LDL-C); lưu ý thuốc chống huyết khối; phục hồi | **dq-be-fast**, dq-trong-luc-cho, dq-gio-vang (sửa), dq-phong-tai-phat (mới) |
+| Viêm phổi cộng đồng | Theo NICE NG250 (9/2025): CRB-65 mới, CURB-65, kháng sinh 5 ngày và dấu hiệu ổn định, corticoid ca nặng, quay lại khám sau 3 ngày, trẻ em 3 ngày kháng sinh, không chụp lại X-quang thường quy; ATS 2025 | **vp-crb65** (sửa), vp-on-dinh (mới), vp-hoi-phuc |
+
+Mỗi bài có 7 câu hỏi thường gặp, thẻ bài và từ khóa chính Rank Math. Tài liệu tham khảo: bỏ NICE CG191 và NG138 (đã bị NG250 thay thế), bỏ ACC/AHA 2018; thêm NICE NG250, NICE TA990 (tenecteplase), GINA 2025, bản tóm tắt ATS 2026 (Konstantinidis, Ann Am Thorac Soc). Mọi DOI đã đối chiếu Crossref.
+
+**Nguồn đã đọc trực tiếp:** NICE NG250, NG245, NG128, TA990, NG238.
+**Chỉ đọc qua bản tóm tắt** (máy chủ của hội không mở được từ môi trường biên soạn): ACC/AHA 2026 mỡ máu, AHA/ASA 2026 đột quỵ cấp và phục hồi, ATS 2025 viêm phổi, GINA 2025.
+
+**Bác sĩ nên kiểm tra kỹ các điểm lấy từ bản tóm tắt:**
+- Mỡ máu: mốc nguy cơ PREVENT (dưới 3%, 3–5%, 5–10%, từ 10%); mục tiêu ACC/AHA 2026 (dưới 55, 70, 100 mg/dL và non-HDL-C tương ứng); "đo Lp(a) ít nhất một lần"; "không khuyến cáo thực phẩm bổ sung"; "thêm ezetimibe, PCSK9 hoặc acid bempedoic là hợp lý"; câu "thuốc hạ Lp(a) đặc hiệu vẫn đang được nghiên cứu".
+- Hen: "tối đa 12 nhát budesonid-formoterol mỗi ngày"; "hạn chế ICS liều cao 3–6 tháng" (GINA 2025); cảnh báo montelukast.
+- Đột quỵ: tenecteplase 0,25 mg/kg trong 4,5 giờ; tiêu sợi huyết muộn khi còn vùng não cứu được; lấy huyết khối cho vùng nhồi máu lớn; DAPT khoảng 21 ngày cho đột quỵ nhẹ hoặc TIA nguy cơ cao; không dùng tiêu sợi huyết cho đột quỵ nhẹ không gây tàn phế.
+- Viêm phổi: ATS 2025 (siêu âm phổi thay X-quang; kháng sinh tối thiểu 3 ngày cho ca không nặng đã ổn định; không dùng corticoid ca không nặng; câu thận trọng về xét nghiệm virus dương tính); ngưỡng SpO2 dưới 92% trong khung cấp cứu (không có trong NG250, là ngưỡng cảnh báo tại nhà thường dùng).
+
+**Cập nhật bản nháp đã nhập từ bản 1.3.0:**
+1. Tải `fd-bai-moi.zip` lên, chọn **Thay thế bản hiện tại**.
+2. Vào Công cụ → Nhập bài mới. Cột Trạng thái cho biết từng bài:
+   - "Bản nháp cũ, có thể cập nhật": bản nháp từ 1.3.0, chưa ai sửa;
+   - "Đã sửa tay, không ghi đè" hoặc "Đã đăng, không ghi đè": công cụ không đụng tới.
+3. Bấm **Cập nhật bản nháp lên phiên bản mới**. Chỉ các bài "Bản nháp cũ" được thay. Bản cũ được lưu trong mục **Bản sửa đổi** của từng bài (và một bản sao trong trường ẩn `_fdbn_ban_cu`), nên có thể khôi phục.
+4. Nếu chưa từng nhập 4 bài này, bấm **Tạo bản nháp** như bình thường.
+5. Xem trước, duyệt, rồi đăng; xóa bộ nhớ đệm LiteSpeed.
+
+Bài đã sửa tay mà muốn dùng bản mới: so sánh trong Bản sửa đổi hoặc chép thủ công từ `_src/bai_dot_2.py`. Công cụ không bao giờ tự ghi đè.

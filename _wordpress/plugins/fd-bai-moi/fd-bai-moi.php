@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Family Doctor – Bài viết mới
- * Description: Gói bài viết mới (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai) kèm hình minh họa. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
- * Version: 1.3.0
+ * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng). Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
+ * Version: 1.4.0
  * Requires PHP: 7.4
  * Author: Family Doctor
  * Text Domain: fd-bai-moi
@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FDBN_VER', '1.3.0' );
+define( 'FDBN_VER', '1.4.0' );
 
 add_action( 'admin_menu', function () {
 	add_management_page( 'Nhập bài mới', 'Nhập bài mới', 'manage_options', 'fd-bai-moi', 'fdbn_page' );
@@ -56,6 +56,93 @@ function fdbn_extra_meta( $data ) {
 	}
 }
 
+
+/**
+ * Bản nháp do gói trước tạo ra và CHƯA ai sửa thì có thể thay bằng phiên bản viết lại.
+ * Nhận biết "chưa sửa": ngày cập nhật của bài vẫn đúng mốc mà gói trước đã ghi (replaces_modified).
+ * Bài đã đăng hoặc đã được sửa tay thì không bao giờ bị ghi đè.
+ */
+function fdbn_ts( $day ) {
+	return gmdate( 'Y-m-d H:i:s', strtotime( $day . ' 08:00:00 +0700' ) );
+}
+
+function fdbn_update_state( $a, $p ) {
+	if ( ! $p || empty( $a['replaces_modified'] ) ) {
+		return '';
+	}
+	if ( $p->post_modified_gmt === fdbn_ts( $a['modified'] ) ) {
+		return 'current';
+	}
+	if ( ! in_array( $p->post_status, array( 'draft', 'pending' ), true ) ) {
+		return 'published';
+	}
+	return in_array( $p->post_modified_gmt, array_map( 'fdbn_ts', (array) $a['replaces_modified'] ), true ) ? 'old' : 'edited';
+}
+
+function fdbn_update_drafts( $data ) {
+	global $wpdb;
+	$rows = array();
+	$done = array();
+	foreach ( $data as $a ) {
+		$p = fdbn_find( $a['slug'] );
+		if ( 'old' !== fdbn_update_state( $a, $p ) ) {
+			continue;
+		}
+		// Giữ lại bản cũ: lưu thành một bản sửa đổi (nếu website bật) và sao lưu vào trường ẩn.
+		if ( function_exists( 'wp_revisions_enabled' ) && wp_revisions_enabled( $p ) ) {
+			_wp_put_post_revision( $p );
+		}
+		add_post_meta( $p->ID, '_fdbn_ban_cu', wp_slash( array( 'title' => $p->post_title, 'content' => $p->post_content, 'excerpt' => $p->post_excerpt, 'modified' => $p->post_modified_gmt ) ) );
+		$pub = fdbn_ts( $a['published'] );
+		$r   = wp_update_post(
+			wp_slash(
+				array(
+					'ID'            => $p->ID,
+					'post_title'    => $a['title'],
+					'post_content'  => $a['content'],
+					'post_excerpt'  => $a['excerpt'],
+					'post_date'     => get_date_from_gmt( $pub ),
+					'post_date_gmt' => $pub,
+				)
+			),
+			true
+		);
+		if ( is_wp_error( $r ) ) {
+			$rows[] = esc_html( $a['title'] ) . ': lỗi ' . esc_html( $r->get_error_message() );
+			continue;
+		}
+		$faq = array();
+		foreach ( $a['faq'] as $f ) {
+			$faq[] = $f[0] . "\n" . $f[1];
+		}
+		$meta = array(
+			'fdc_summary'           => implode( "\n", $a['summary'] ),
+			'fdc_faq'               => implode( "\n\n", $faq ),
+			'fdc_references'        => implode( "\n", $a['references'] ),
+			'fdc_read_time'         => $a['read_time'],
+			'fdc_hero_url'          => $a['hero']['url'] ?? '',
+			'fdc_hero_alt'          => $a['hero']['alt'] ?? '',
+			'fdc_hero_caption'      => $a['hero']['caption'] ?? '',
+			'fdc_seo_title'         => $a['seo_title'],
+			'fdc_seo_desc'          => $a['seo_description'],
+			'rank_math_title'       => $a['seo_title'],
+			'rank_math_description' => $a['seo_description'],
+		);
+		foreach ( $meta as $k => $v ) {
+			if ( '' !== $v ) {
+				update_post_meta( $p->ID, $k, wp_slash( $v ) );
+			}
+		}
+		$mod = fdbn_ts( $a['modified'] );
+		$wpdb->update( $wpdb->posts, array( 'post_modified_gmt' => $mod, 'post_modified' => get_date_from_gmt( $mod ) ), array( 'ID' => $p->ID ) );
+		clean_post_cache( $p->ID );
+		$rows[] = esc_html( $a['title'] );
+		$done[] = $a;
+	}
+	fdbn_extra_meta( $done ); // Thẻ, từ khóa chính: chỉ điền khi còn trống.
+	return $rows;
+}
+
 function fdbn_page() {
 	if ( ! current_user_can( 'manage_options' ) ) {
 		return;
@@ -63,6 +150,13 @@ function fdbn_page() {
 	$data   = fdbn_data();
 	$core   = function_exists( 'fdc_run_import' );
 	$result = null;
+	$updated = null;
+	if ( $core && isset( $_POST['fdbn_upd_nonce'] ) && wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['fdbn_upd_nonce'] ) ), 'fdbn_update' ) ) {
+		$updated = fdbn_update_drafts( $data );
+		if ( function_exists( 'fdbm_flush' ) ) {
+			fdbm_flush();
+		}
+	}
 	if ( $core && isset( $_POST['fdbn_nonce'] ) && wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['fdbn_nonce'] ) ), 'fdbn_import' ) ) {
 		foreach ( $data as &$a ) {
 			$a['draft_only'] = true; // Luôn tạo bản nháp; bác sĩ duyệt rồi mới đăng.
@@ -82,6 +176,9 @@ function fdbn_page() {
 		<?php if ( ! $core ) : ?>
 			<div class="notice notice-error"><p>Cần bật plugin <b>Family Doctor Core</b> trước.</p></div>
 		<?php endif; ?>
+		<?php if ( null !== $updated ) : ?>
+			<div class="notice notice-success"><p>Đã cập nhật <?php echo count( $updated ); ?> bản nháp lên phiên bản mới<?php echo $updated ? ': ' . implode( '; ', $updated ) : ''; // phpcs:ignore -- đã esc_html ở trên ?>. Bản cũ được giữ trong mục <b>Bản sửa đổi</b> của từng bài.</p></div>
+		<?php endif; ?>
 		<?php if ( $result ) : ?>
 			<div class="notice notice-success"><p>Đã tạo <?php echo (int) $result['created']; ?> bản nháp, bỏ qua <?php echo (int) $result['skipped']; ?> bài đã có.</p></div>
 		<?php endif; ?>
@@ -89,6 +186,7 @@ function fdbn_page() {
 			<thead><tr><th>Bài viết</th><th>Chuyên mục</th><th>Trạng thái</th><th></th></tr></thead>
 			<tbody>
 			<?php
+			$n_old = 0;
 			foreach ( $data as $a ) :
 				$p   = fdbn_find( $a['slug'] );
 				$cat = get_term_by( 'slug', $a['category'], 'category' );
@@ -96,7 +194,20 @@ function fdbn_page() {
 				<tr>
 					<td><b><?php echo esc_html( $a['title'] ); ?></b><br><code>/<?php echo esc_html( $a['category'] . '/' . $a['slug'] ); ?>/</code></td>
 					<td><?php echo $cat ? esc_html( $cat->name ) : '<span style="color:#b32d2e">Chưa có chuyên mục “' . esc_html( $a['category'] ) . '”</span>'; ?></td>
-					<td><?php echo $p ? esc_html( 'publish' === $p->post_status ? 'Đã đăng' : 'Bản nháp' ) : 'Chưa nhập'; ?></td>
+					<td>
+						<?php
+						echo $p ? esc_html( 'publish' === $p->post_status ? 'Đã đăng' : 'Bản nháp' ) : 'Chưa nhập';
+						$st = fdbn_update_state( $a, $p );
+						if ( 'old' === $st ) {
+							++$n_old;
+							echo '<br><span style="color:#b26200">Bản nháp cũ, có thể cập nhật</span>';
+						} elseif ( 'edited' === $st ) {
+							echo '<br><span style="color:#50575e">Đã sửa tay, không ghi đè</span>';
+						} elseif ( 'published' === $st ) {
+							echo '<br><span style="color:#50575e">Đã đăng, không ghi đè</span>';
+						}
+						?>
+					</td>
 					<td>
 						<?php if ( $p ) : ?>
 							<a href="<?php echo esc_url( get_preview_post_link( $p ) ); ?>" target="_blank">Xem trước</a> ·
@@ -111,6 +222,13 @@ function fdbn_page() {
 			<?php wp_nonce_field( 'fdbn_import', 'fdbn_nonce' ); ?>
 			<?php submit_button( 'Tạo bản nháp', 'primary', 'submit', false, $core ? array() : array( 'disabled' => 'disabled' ) ); ?>
 		</form>
+		<?php if ( $n_old ) : ?>
+			<form method="post" style="margin-top:12px;max-width:980px;padding:12px 16px;background:#fff8e5;border-left:4px solid #dba617">
+				<?php wp_nonce_field( 'fdbn_update', 'fdbn_upd_nonce' ); ?>
+				<p style="margin-top:0"><b><?php echo (int) $n_old; ?> bài</b> đang là bản nháp của phiên bản trước và chưa ai sửa. Bấm nút dưới đây để thay bằng phiên bản viết lại. Bản cũ được lưu trong mục <b>Bản sửa đổi</b> của bài; bài đã đăng hoặc đã sửa tay không bị đụng tới.</p>
+				<?php submit_button( 'Cập nhật bản nháp lên phiên bản mới', 'secondary', 'submit_upd', false ); ?>
+			</form>
+		<?php endif; ?>
 		<p style="max-width:980px;color:#50575e">Sau khi tạo: bấm <b>Xem trước</b> để đọc trên giao diện thật, sửa nếu cần, rồi bấm <b>Đăng</b> trong trang sửa bài.
 		Có thể đổi ngày đăng trong trang sửa bài. Bản đồ sức khỏe tự gắn liên kết khi bài được đăng.</p>
 	</div>
