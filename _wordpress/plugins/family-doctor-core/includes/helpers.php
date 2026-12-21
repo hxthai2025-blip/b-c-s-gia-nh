@@ -58,16 +58,35 @@ function fdc_review( $post_id ) {
 	);
 }
 
+/**
+ * Tách chuỗi thành các dòng.
+ * Bắt buộc có cờ u (UTF-8): không có cờ này, \R khớp cả byte 0x85 nằm trong chữ "ễ"
+ * (E1 BB 85), cắt đôi chữ và làm mất cả dòng khi hiển thị (ví dụ "nhiễm", "dễ", "diễn").
+ *
+ * @param string $raw     Chuỗi gốc.
+ * @param bool   $blocks  true: tách theo dòng trống (khối); false: tách theo từng dòng.
+ * @return string[]
+ */
+function fdc_split_lines( $raw, $blocks = false ) {
+	$raw   = (string) $raw;
+	$parts = preg_split( $blocks ? '/\R\s*\R/u' : '/\R/u', $raw );
+	if ( false === $parts ) {
+		// Chuỗi không phải UTF-8 hợp lệ: chỉ tách theo ký tự xuống dòng ASCII, không đụng tới byte khác.
+		$parts = preg_split( $blocks ? '/(?:\r\n|\r|\n)(?:[ \t]*(?:\r\n|\r|\n))+/' : '/\r\n|\r|\n/', $raw );
+	}
+	return is_array( $parts ) ? $parts : array( $raw );
+}
+
 /** Tóm tắt nhanh: mỗi dòng một ý. */
 function fdc_summary_items( $post_id ) {
 	$raw = (string) get_post_meta( $post_id, 'fdc_summary', true );
-	return array_values( array_filter( array_map( 'trim', preg_split( '/\R/', $raw ) ) ) );
+	return array_values( array_filter( array_map( 'trim', fdc_split_lines( $raw ) ) ) );
 }
 
 /** Tài liệu tham khảo: mỗi dòng một tài liệu (cho phép liên kết, in nghiêng). */
 function fdc_reference_items( $post_id ) {
 	$raw = (string) get_post_meta( $post_id, 'fdc_references', true );
-	return array_values( array_filter( array_map( 'trim', preg_split( '/\R/', $raw ) ) ) );
+	return array_values( array_filter( array_map( 'trim', fdc_split_lines( $raw ) ) ) );
 }
 
 /**
@@ -82,8 +101,8 @@ function fdc_faq_items( $post_id ) {
 		return array();
 	}
 	$out = array();
-	foreach ( preg_split( '/\R\s*\R/', $raw ) as $block ) {
-		$lines = preg_split( '/\R/', trim( $block ) );
+	foreach ( fdc_split_lines( $raw, true ) as $block ) {
+		$lines = fdc_split_lines( trim( $block ) );
 		$q     = trim( (string) array_shift( $lines ) );
 		$a     = trim( implode( ' ', $lines ) );
 		if ( '' !== $q && '' !== $a ) {

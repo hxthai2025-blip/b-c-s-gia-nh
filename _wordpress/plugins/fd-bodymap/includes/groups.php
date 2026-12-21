@@ -62,7 +62,7 @@ function fdbm_config() {
 			'cats'     => array( 'noi-tiet' ),
 			'dest'     => 'noi-tiet',
 			'series'   => array(),
-			'diseases' => array( array( 'Đái tháo đường type 2', 'dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri' ), array( 'Rối loạn mỡ máu', 'roi-loan-mo-mau-chi-so-muc-tieu-ldl-dieu-tri' ), array( 'Bệnh tuyến giáp', '' ) ),
+			'diseases' => array( array( 'Đái tháo đường type 2', 'dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri' ), array( 'Rối loạn mỡ máu', 'roi-loan-mo-mau-chi-so-muc-tieu-ldl-dieu-tri' ), array( 'Bệnh tuyến giáp', 'benh-tuyen-giap-suy-giap-cuong-giap-xet-nghiem-tsh' ) ),
 		),
 		'co-xuong-khop'        => array(
 			'name'     => 'Cơ xương khớp',
@@ -72,7 +72,7 @@ function fdbm_config() {
 			'cats'     => array( 'co-xuong-khop' ),
 			'dest'     => 'co-xuong-khop',
 			'series'   => array(),
-			'diseases' => array( array( 'Đau thắt lưng cấp', '' ), array( 'Thoát vị đĩa đệm', '' ), array( 'Thoái hóa khớp gối', 'thoai-hoa-khop-goi-nguyen-nhan-trieu-chung-chan-doan-dieu-tri' ), array( 'Viêm quanh khớp vai', 'viem-quanh-khop-vai-nguyen-nhan-trieu-chung-chan-doan-dieu-tri' ), array( 'Gút (gout)', '' ) ),
+			'diseases' => array( array( 'Đau thắt lưng cấp', 'dau-that-lung-thoat-vi-dia-dem-khi-nao-can-chup-dieu-tri' ), array( 'Thoát vị đĩa đệm', 'dau-that-lung-thoat-vi-dia-dem-khi-nao-can-chup-dieu-tri' ), array( 'Thoái hóa khớp gối', 'thoai-hoa-khop-goi-nguyen-nhan-trieu-chung-chan-doan-dieu-tri' ), array( 'Viêm quanh khớp vai', 'viem-quanh-khop-vai-nguyen-nhan-trieu-chung-chan-doan-dieu-tri' ), array( 'Gút (gout)', 'gut-con-cap-ha-acid-uric-dieu-tri-lau-dai' ) ),
 		),
 		'da-lieu-benh-ly-khac' => array(
 			'name'     => 'Da liễu và bệnh lý khác',
@@ -95,7 +95,7 @@ function fdbm_popular_config() {
 		array( 'Sỏi túi mật', 'post:soi-tui-mat-nguyen-nhan-trieu-chung-dieu-tri' ),
 		array( 'Tăng huyết áp', 'post:tang-huyet-ap-chan-doan-dieu-tri-theo-huong-dan-moi' ),
 		array( 'Đái tháo đường', 'post:dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri' ),
-		array( 'Thoát vị đĩa đệm', '' ),
+		array( 'Thoát vị đĩa đệm', 'post:dau-that-lung-thoat-vi-dia-dem-khi-nao-can-chup-dieu-tri' ),
 		array( 'Viêm phổi', 'post:viem-phoi-mac-phai-cong-dong-trieu-chung-dieu-tri' ),
 		array( 'Viêm đại tràng', '' ),
 	);

@@ -16,8 +16,8 @@ def t(x, y, s, size=24, w=400, fill=INK, anchor="start"):
 def lines(x, y, arr, size=22, gap=30, w=400, fill=MUTED, anchor="start"):
     return "".join(t(x, y + i * gap, s, size, w, fill, anchor) for i, s in enumerate(arr))
 
-def head(w, title, sub):
-    return t(40, 66, title, 32, 800, NAVY) + (t(40, 102, sub, 20, 400, MUTED) if sub else "")
+def head(w, title, sub, size=32):
+    return t(40, 66, title, size, 800, NAVY) + (t(40, 102, sub, 20, 400, MUTED) if sub else "")
 
 def foot(w, h, src):
     return t(40, h - 26, src, 16, 400, "#7A8A9B")
@@ -445,6 +445,276 @@ for i, (n, de) in enumerate(sig):
 b += f'<rect x="40" y="606" width="680" height="120" rx="14" fill="#E6F3FC"/>'
 b += lines(380, 642, ["NICE 2025: ngưng kháng sinh sau 5 ngày nếu đã ổn định.", "ATS 2025: ca không nặng có thể ngắn hơn (tối thiểu 3 ngày).", "Không tự ngưng hay tự kéo dài: bác sĩ quyết định."], 16, 28, 600, NAVY, "middle")
 files["vp-on-dinh.svg"] = svg(W, H, b, "Các dấu hiệu viêm phổi đã ổn định")
+
+# ======================= ĐỢT 3 (21/12/2026): đau lưng, gút, tuyến giáp, thận mạn =======================
+YEL, DGRN = "#F5B700", "#067647"
+SRC = "#7A8A9B"
+
+def num(cx, cy, n, c, r=26, size=24):
+    return f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}"/>' + t(cx, cy + round(size * 0.36), str(n), size, 800, "#fff", "middle")
+
+def column(x, y, w, h, c, bg, title, items, size=16, gap=24, sep=16):
+    s = (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="20" fill="{bg}"/>'
+         f'<rect x="{x}" y="{y}" width="{w}" height="58" rx="20" fill="{c}"/><rect x="{x}" y="{y+38}" width="{w}" height="20" fill="{c}"/>')
+    s += t(x + w / 2, y + 38, title, 20, 800, "#fff", "middle")
+    yy = y + 96
+    for it in items:
+        s += f'<circle cx="{x+26}" cy="{yy-6}" r="5" fill="{c}"/>' + lines(x + 40, yy, it, size, gap, 500, INK)
+        yy += gap * len(it) + sep
+    return s
+
+def panel(x, y, w, h, c, bg, title):
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="20" fill="{bg}"/>'
+            f'<rect x="{x}" y="{y}" width="{w}" height="56" rx="20" fill="{c}"/><rect x="{x}" y="{y+36}" width="{w}" height="20" fill="{c}"/>'
+            + t(x + w / 2, y + 37, title, 21, 800, "#fff", "middle"))
+
+def steps(items, y0=130, step=150, h=134, title_size=22, size=16):
+    s = ""
+    for i, (c, ti, de) in enumerate(items):
+        y = y0 + i * step
+        s += card(40, y, 680, h, c) + num(98, y + h // 2, i + 1, c, 28, 26)
+        s += t(146, y + 48, ti, title_size, 800, INK) + lines(146, y + 82, de, size, 26, 400, MUTED)
+    return s
+
+# ---- 27. Đau thắt lưng: diễn tiến và xử trí (hình đầu bài) ----
+W, H = 760, 880
+b = head(W, "Đau thắt lưng cấp: diễn tiến và xử trí", "Đa số đỡ nhiều sau vài tuần; mỗi giai đoạn có việc nên làm", 30)
+st = [(GRN, ["Tuần đầu"], "Tự chăm sóc", ["Giữ vận động nhẹ, sinh hoạt gần như bình thường;", "chườm ấm; thuốc kháng viêm ngắn ngày nếu an toàn."]),
+      (BLU, ["Sau 1–2 tuần", "chưa đỡ"], "Khám lại, phối hợp điều trị", ["Tập luyện, vật lý trị liệu, xoa bóp, nắn chỉnh,", "châm cứu; chỉnh thuốc giảm đau theo đơn."]),
+      (ORG, ["4–6 tuần", "vẫn đau"], "Đánh giá lại", ["Bác sĩ tìm nguyên nhân khác; cân nhắc chụp phim nếu", "kết quả giúp thay đổi cách điều trị."]),
+      (PUR, ["Trên", "3 tháng"], "Đau thắt lưng mạn", ["Chương trình tập luyện có hướng dẫn, hỗ trợ tâm lý,", "kế hoạch trở lại làm việc; tránh opioid kéo dài."])]
+for i, (c, tm, ti, de) in enumerate(st):
+    y = 130 + i * 150
+    b += f'<rect x="40" y="{y}" width="680" height="134" rx="18" fill="#fff" stroke="#D7E6F2"/>'
+    b += f'<rect x="40" y="{y}" width="150" height="134" rx="18" fill="{c}"/><rect x="172" y="{y}" width="18" height="134" fill="{c}"/>'
+    b += lines(115, y + (74 if len(tm) == 1 else 62), tm, 20, 28, 800, "#fff", "middle")
+    b += t(212, y + 46, ti, 22, 800, INK) + lines(212, y + 80, de, 16, 26, 400, MUTED)
+b += f'<rect x="40" y="736" width="680" height="92" rx="16" fill="#FFECEE"/>'
+b += lines(380, 772, ["Tê vùng hậu môn – sinh dục, bí tiểu, yếu chân tăng nhanh:", "đi cấp cứu ngay, ở bất kỳ giai đoạn nào."], 17, 28, 700, "#B42318", "middle")
+b += t(380, 860, "Theo hướng dẫn đau lưng cấp Hoa Kỳ 2026 và NICE NG59 (cập nhật 2026)", 14, 400, SRC, "middle")
+files["dl-dien-tien.svg"] = svg(W, H, b, "Diễn tiến và cách xử trí đau thắt lưng cấp theo từng giai đoạn")
+
+# ---- 28. Dấu hiệu cờ đỏ ----
+W, H = 760, 830
+b = head(W, "Đau lưng: khi nào cần đi khám ngay?", "Hiếm gặp nhưng không được bỏ qua", 30)
+A = ["Tê bì vùng hậu môn, bộ phận sinh dục, mặt trong đùi", "Bí tiểu, tiểu không tự chủ hoặc mất tự chủ đại tiện", "Yếu chân tăng nhanh, hoặc tê yếu cả hai chân"]
+B = ["Sốt, ớn lạnh kèm đau lưng", "Đang hoặc từng bị ung thư; sụt cân không rõ lý do", "Sau ngã, tai nạn; loãng xương, dùng corticoid lâu ngày",
+     "Đau liên tục, nặng về đêm, nằm nghỉ không đỡ", "Cứng lưng buổi sáng kéo dài, đỡ khi vận động", "Tê, yếu một chân ngày càng tăng"]
+b += panel(40, 130, 680, 216, RED, "#FFECEE", "ĐI CẤP CỨU NGAY")
+for i, s in enumerate(A):
+    y = 222 + i * 42
+    b += f'<circle cx="68" cy="{y-6}" r="6" fill="{RED}"/>' + t(86, y, s, 18, 600, INK)
+b += panel(40, 366, 680, 344, ORG, "#FFF4E5", "KHÁM SỚM TRONG VÀI NGÀY")
+for i, s in enumerate(B):
+    y = 458 + i * 42
+    b += f'<circle cx="68" cy="{y-6}" r="6" fill="{ORG}"/>' + t(86, y, s, 17, 500, INK)
+b += t(380, 752, "Đây là dấu hiệu gợi ý; bác sĩ sẽ khám và quyết định xét nghiệm, chụp phim.", 15, 600, NAVY, "middle")
+b += t(380, 800, "Theo NICE NG59 và khung đánh giá dấu hiệu cờ đỏ quốc tế (Finucane 2020)", 14, 400, SRC, "middle")
+files["dl-co-do.svg"] = svg(W, H, b, "Dấu hiệu cờ đỏ của đau lưng cần đi khám ngay")
+
+# ---- 29. Hình ảnh MRI ở người không đau lưng ----
+W, H = 760, 720
+b = head(W, "MRI: “thoái hóa” rất thường gặp", "Tỉ lệ ở người KHÔNG đau lưng, theo tuổi (Brinjikji 2015)")
+grp = [("Thoái hóa đĩa đệm", 37, 96), ("Phình đĩa đệm", 30, 84), ("Lồi đĩa đệm", 29, 43)]
+for i, (n, a20, a80) in enumerate(grp):
+    y = 150 + i * 150
+    b += t(40, y + 20, n, 21, 800, INK)
+    for j, (lab, v, c) in enumerate([("20 tuổi", a20, BLU), ("80 tuổi", a80, NAVY)]):
+        yy = y + 40 + j * 46
+        b += t(40, yy + 24, lab, 17, 600, MUTED)
+        b += f'<rect x="150" y="{yy}" width="500" height="32" rx="8" fill="#E3ECF5"/><rect x="150" y="{yy}" width="{v*5}" height="32" rx="8" fill="{c}"/>'
+        b += t(150 + v * 5 + 10, yy + 24, f"{v}%", 19, 800, c)
+b += f'<rect x="40" y="602" width="680" height="84" rx="14" fill="#E6F3FC"/>'
+b += lines(380, 636, ["Kết quả MRI cần được đối chiếu với triệu chứng và thăm khám.", "Chỉ chụp khi nghi bệnh nặng hoặc khi cần quyết định như phẫu thuật."], 16, 28, 600, NAVY, "middle")
+files["dl-mri.svg"] = svg(W, H, b, "Tỉ lệ hình ảnh thoái hóa cột sống trên MRI ở người không đau lưng")
+
+# ---- 30. Nên và không nên ----
+W, H = 760, 790
+b = head(W, "Đau thắt lưng: nên và không nên", "Tổng hợp từ NICE 2026, WHO 2023 và hướng dẫn Hoa Kỳ 2026")
+nen = [["Duy trì vận động, sinh hoạt;", "đi làm lại sớm khi có thể"], ["Chườm ấm"], ["Tập luyện có hướng dẫn"], ["Thuốc kháng viêm không", "steroid ngắn ngày, nếu an toàn"],
+       ["Xoa bóp, nắn chỉnh cột sống", "(kèm tập luyện)"], ["Hỗ trợ tâm lý khi đau kéo dài"]]
+khong = [["Nằm nghỉ tại giường nhiều ngày"], ["Chụp X-quang, MRI sớm khi", "không có dấu hiệu cờ đỏ"], ["Đai, nẹp lưng; kéo giãn", "cột sống"], ["Máy TENS, siêu âm trị liệu"],
+         ["Opioid (thuốc giảm đau gây", "nghiện) dùng thường quy"], ["Gabapentin, pregabalin cho", "đau thần kinh tọa"], ["Tiêm thuốc vào cột sống khi", "chỉ đau lưng đơn thuần"]]
+b += column(40, 130, 330, 470, GRN, "#E8F8F0", "NÊN", nen) + column(390, 130, 330, 470, RED, "#FFECEE", "KHÔNG NÊN THƯỜNG QUY", khong)
+b += f'<rect x="40" y="622" width="680" height="120" rx="14" fill="#fff" stroke="#D7E6F2"/>'
+b += lines(380, 658, ["Châm cứu: WHO 2023 và hướng dẫn Hoa Kỳ 2026 cho phép cân nhắc; NICE không.", "Paracetamol đơn độc: NICE không khuyến cáo cho đau lưng.",
+                      "Lựa chọn cụ thể tùy từng người: hãy trao đổi với bác sĩ."], 15, 28, 500, INK, "middle")
+files["dl-nen-khong-nen.svg"] = svg(W, H, b, "Những việc nên và không nên khi bị đau thắt lưng")
+
+# ---- 31. Gút: mục tiêu acid uric (hình đầu bài) ----
+W, H = 760, 770
+b = head(W, "Gút: mục tiêu acid uric máu", "Hạ acid uric đủ thấp để tinh thể urat tan dần")
+rows = [(RED, "#FFECEE", "Từ 405 µmol/L", "(6,8 mg/dL)", ["Tăng acid uric máu: urat dễ kết tinh", "trong khớp và mô quanh khớp"]),
+        (ORG, "#FFF4E5", "360–405 µmol/L", "(6–6,8 mg/dL)", ["Chưa đạt mục tiêu điều trị"]),
+        (GRN, "#E8F8F0", "Dưới 360 µmol/L", "(6 mg/dL)", ["MỤC TIÊU CHUNG khi dùng", "thuốc hạ acid uric"]),
+        (DGRN, "#DDF5E8", "Dưới 300 µmol/L", "(5 mg/dL)", ["Mục tiêu thấp hơn nếu có hạt tophi,", "viêm khớp gút mạn hoặc vẫn còn cơn"])]
+for i, (c, bg, v, v2, de) in enumerate(rows):
+    y = 140 + i * 118
+    b += f'<rect x="40" y="{y}" width="680" height="104" rx="16" fill="{bg}"/><rect x="40" y="{y}" width="12" height="104" rx="6" fill="{c}"/>'
+    b += t(72, y + 48, v, 24, 800, c) + t(72, y + 80, v2, 17, 600, MUTED)
+    b += lines(330, y + (60 if len(de) == 1 else 46), de, 17, 26, 600, INK)
+b += f'<rect x="40" y="630" width="680" height="86" rx="14" fill="#E6F3FC"/>'
+b += lines(380, 664, ["Tăng acid uric nhưng chưa từng lên cơn gút:", "thường không cần thuốc hạ acid uric (ACR 2020)."], 16, 28, 600, NAVY, "middle")
+b += t(380, 748, "Theo NICE NG219 (2022) và ACR 2020 · 1 mg/dL ≈ 59,5 µmol/L", 14, 400, SRC, "middle")
+files["gut-muc-tieu.svg"] = svg(W, H, b, "Mục tiêu acid uric máu khi điều trị bệnh gút")
+
+# ---- 32. Xử trí cơn gút cấp ----
+W, H = 760, 790
+b = head(W, "Khi lên cơn gút cấp", "Điều trị càng sớm, cơn càng mau dịu")
+b += steps([(BLU, "Chườm lạnh, nghỉ khớp", ["Chườm đá bọc trong khăn mỏng lên khớp đau;", "để khớp được nghỉ ngơi."]),
+            (PUR, "Dùng thuốc chống viêm sớm", ["Colchicine liều thấp, hoặc thuốc kháng viêm không steroid,", "hoặc corticoid uống ngắn ngày: theo đơn bác sĩ."]),
+            (ORG, "Không tự ngưng thuốc hạ acid uric", ["Đang dùng allopurinol hay febuxostat: hỏi bác sĩ", "trước khi ngưng; thuốc này thường dùng lâu dài."]),
+            (RED, "Đi khám ngay nếu", ["Sốt, ớn lạnh, mệt lả: cần loại trừ nhiễm trùng khớp.", "Cơn đầu tiên: nên khám để chẩn đoán chắc chắn."])])
+b += t(380, 764, "Theo NICE NG219 (2022) và ACR 2020", 14, 400, SRC, "middle")
+files["gut-con-cap.svg"] = svg(W, H, b, "Các bước xử trí khi lên cơn gút cấp")
+
+# ---- 33. Lộ trình hạ acid uric theo mục tiêu ----
+W, H = 760, 890
+b = head(W, "Hạ acid uric theo mục tiêu", "Thuốc thường dùng lâu dài, có khi suốt đời")
+b += steps([(BLU, "Bắt đầu liều thấp", ["Allopurinol từ 100 mg/ngày trở xuống (thấp hơn nếu", "bệnh thận), hoặc febuxostat từ 40 mg/ngày trở xuống."]),
+            (PUR, "Xét nghiệm acid uric", ["Thường mỗi tháng; lặp lại bước 2 và 3", "cho đến khi đạt mục tiêu."]),
+            (ORG, "Tăng liều từng bước", ["Đến khi acid uric dưới mục tiêu (thường dưới", "360 µmol/L, tức 6 mg/dL)."]),
+            (GRN, "Duy trì lâu dài", ["Đạt mục tiêu: tiếp tục dùng thuốc;", "kiểm tra acid uric mỗi năm."])], y0=130, step=136, h=120)
+b += f'<rect x="40" y="680" width="680" height="86" rx="14" fill="#E6F3FC"/>'
+b += lines(380, 714, ["3–6 tháng đầu: thường dùng kèm thuốc phòng cơn (như colchicine", "liều thấp), vì cơn gút có thể tăng khi acid uric bắt đầu giảm."], 16, 28, 600, NAVY, "middle")
+b += f'<rect x="40" y="780" width="680" height="70" rx="14" fill="#FFF4E5"/>'
+b += lines(380, 808, ["Người gốc Đông Nam Á: hỏi bác sĩ về xét nghiệm gen HLA-B*58:01", "trước khi dùng allopurinol (ACR 2020)."], 16, 26, 600, "#B54708", "middle")
+b += t(380, 874, "Theo NICE NG219 (2022) và ACR 2020", 14, 400, SRC, "middle")
+files["gut-lo-trinh.svg"] = svg(W, H, b, "Lộ trình điều trị hạ acid uric theo mục tiêu")
+
+# ---- 34. Ăn uống, lối sống khi bị gút ----
+W, H = 760, 610
+b = head(W, "Ăn uống, lối sống khi bị gút", "Hỗ trợ điều trị, không thay được thuốc hạ acid uric")
+nen = [["Ăn uống cân bằng, đa dạng"], ["Giảm cân nếu thừa cân, béo phì"], ["Kiểm soát huyết áp, đường", "huyết, mỡ máu"], ["Báo bác sĩ các thuốc đang", "dùng (một số thuốc lợi tiểu", "làm tăng acid uric)"]]
+han = [["Rượu, bia"], ["Nội tạng, thịt đỏ, hải sản", "(nhiều purin)"], ["Nước ngọt, đồ uống nhiều", "đường fructose"], ["Không cần uống thêm", "vitamin C"]]
+b += column(40, 130, 330, 340, GRN, "#E8F8F0", "NÊN", nen) + column(390, 130, 330, 340, RED, "#FFECEE", "NÊN HẠN CHẾ", han)
+b += f'<rect x="40" y="490" width="680" height="62" rx="14" fill="#fff" stroke="#D7E6F2"/>'
+b += t(380, 528, "NICE: chưa có chế độ ăn riêng nào được chứng minh ngăn được cơn gút.", 16, 600, NAVY, "middle")
+b += t(380, 588, "Theo NICE NG219 (2022) và ACR 2020", 14, 400, SRC, "middle")
+files["gut-an-uong.svg"] = svg(W, H, b, "Ăn uống và lối sống khi bị bệnh gút")
+
+# ---- 35. Đọc kết quả TSH và FT4 (hình đầu bài) ----
+W, H = 760, 830
+b = head(W, "Đọc nhanh kết quả TSH và FT4", "TSH là xét nghiệm đầu tiên; FT4 cho biết mức độ")
+b += f'<rect x="40" y="126" width="680" height="50" rx="12" fill="{NAVY}"/>'
+b += t(115, 158, "TSH", 18, 800, "#fff", "middle") + t(265, 158, "FT4", 18, 800, "#fff", "middle") + t(360, 158, "Thường gợi ý", 18, 800, "#fff")
+def chip(cx, y, s, c):
+    w = 26 + len(s) * 10
+    fg = INK if c == YEL else "#fff"
+    return f'<rect x="{cx-w/2}" y="{y}" width="{w}" height="34" rx="17" fill="{c}"/>' + t(cx, y + 23, s, 15, 800, fg, "middle")
+rows = [("CAO", RED, "THẤP", BLU, ["Suy giáp"]),
+        ("CAO", RED, "BÌNH THƯỜNG", GRN, ["Suy giáp cận lâm sàng (nhẹ)"]),
+        ("THẤP", BLU, "CAO", RED, ["Cường giáp"]),
+        ("THẤP", BLU, "BÌNH THƯỜNG", GRN, ["Cường giáp cận lâm sàng", "(bác sĩ thường đo thêm FT3)"]),
+        ("THẤP", BLU, "THẤP", BLU, ["Có thể do tuyến yên (hiếm):", "cần khám chuyên khoa"])]
+for i, (a, ca, f, cf, de) in enumerate(rows):
+    y = 188 + i * 92
+    b += f'<rect x="40" y="{y}" width="680" height="80" rx="14" fill="#fff" stroke="#D7E6F2"/>'
+    b += chip(115, y + 23, a, ca) + chip(265, y + 23, f, cf)
+    b += lines(360, y + (48 if len(de) == 1 else 35), de, 18 if len(de) == 1 else 17, 26, 700, INK)
+b += f'<rect x="40" y="664" width="680" height="110" rx="14" fill="#E6F3FC"/>'
+b += lines(64, 698, ["• Không xét nghiệm lúc đang ốm cấp, trừ khi nghi bệnh do tuyến giáp.", "• Đang uống biotin: báo bác sĩ; ngưng 2–3 ngày trước khi lấy máu.",
+                     "• Mỗi phòng xét nghiệm có khoảng tham chiếu riêng."], 16, 28, 500, NAVY)
+b += t(380, 808, "Theo NICE NG145 và Hiệp hội Tuyến giáp Hoa Kỳ (ATA)", 14, 400, SRC, "middle")
+files["tg-xet-nghiem.svg"] = svg(W, H, b, "Cách đọc nhanh kết quả xét nghiệm TSH và FT4")
+
+# ---- 36. Triệu chứng suy giáp và cường giáp ----
+W, H = 760, 740
+b = head(W, "Suy giáp và cường giáp", "Triệu chứng thường gặp; chỉ xét nghiệm máu mới khẳng định")
+suy = [["Mệt mỏi"], ["Sợ lạnh"], ["Da khô"], ["Táo bón"], ["Buồn chán, chán nản"], ["Hay quên"]]
+cuong = [["Đổ mồ hôi, sợ nóng"], ["Tim đập nhanh, không đều"], ["Run tay"], ["Lo âu, bồn chồn, dễ cáu"], ["Sụt cân dù ăn ngon"], ["Đi ngoài nhiều lần"], ["Khó ngủ"], ["Mắt lồi, cộm (bệnh Basedow)"]]
+b += column(40, 130, 330, 440, BLU, "#E6F3FC", "SUY GIÁP: cơ thể chậm lại", suy, 17, 24, 18)
+b += column(390, 130, 330, 440, RED, "#FFECEE", "CƯỜNG GIÁP: cơ thể tăng tốc", cuong, 17, 24, 18)
+b += f'<rect x="40" y="590" width="680" height="94" rx="14" fill="#fff" stroke="#D7E6F2"/>'
+b += lines(380, 626, ["Nhiều bệnh khác cũng gây các triệu chứng này: hãy để bác sĩ đánh giá.", "Bướu cổ lớn nhanh, khàn tiếng, khó nuốt, khó thở: đi khám sớm."], 16, 30, 600, NAVY, "middle")
+b += t(380, 716, "Theo tài liệu cho người bệnh của ATA và NICE NG145", 14, 400, SRC, "middle")
+files["tg-trieu-chung.svg"] = svg(W, H, b, "Triệu chứng thường gặp của suy giáp và cường giáp")
+
+# ---- 37. Uống levothyroxine đúng cách ----
+W, H = 760, 880
+b = head(W, "Uống levothyroxine đúng cách", "Hormon tuyến giáp dạng viên, thường dùng lâu dài")
+b += steps([(BLU, "Mỗi ngày một lần, đều đặn", ["Tốt nhất lúc bụng đói buổi sáng; hoặc buổi tối trước", "khi ngủ. Quan trọng nhất là ngày nào cũng giống nhau."]),
+            (PUR, "Uống cách xa một số thuốc", ["Sắt, canxi, đậu nành, thuốc kháng acid dạ dày làm giảm", "hấp thu: hỏi dược sĩ nên uống cách nhau bao lâu."]),
+            (ORG, "Quên một liều", ["Uống ngay khi nhớ ra, hoặc uống gấp đôi vào hôm sau.", "Quên quá 1–2 liều: hỏi bác sĩ."]),
+            (GRN, "Kiểm tra TSH định kỳ", ["Khoảng 6 tuần đến 3 tháng sau khi bắt đầu hoặc đổi liều;", "khi đã ổn định: mỗi năm một lần."]),
+            (RED, "Có thai hoặc định có thai", ["Báo bác sĩ ngay: thường phải tăng liều khoảng 20–30%", "và xét nghiệm thường xuyên hơn."])], y0=130, step=140, h=124)
+b += t(380, 852, "Theo NICE NG145 và tài liệu cho người bệnh của ATA", 14, 400, SRC, "middle")
+files["tg-levothyroxine.svg"] = svg(W, H, b, "Cách uống levothyroxine đúng")
+
+# ---- 38. Bảng nguy cơ bệnh thận mạn (hình đầu bài) ----
+W, H = 760, 800
+b = head(W, "Bệnh thận mạn: bảng nguy cơ", "Xếp loại theo eGFR (mức lọc) và ACR (albumin niệu)")
+b += f'<rect x="40" y="130" width="210" height="96" rx="12" fill="#E3ECF5"/>'
+b += lines(145, 170, ["Mức lọc cầu thận", "eGFR (mL/phút/1,73 m²)"], 15, 26, 700, INK, "middle")
+for j, (a, r1, r2) in enumerate([("A1", "< 3 mg/mmol", "(< 30 mg/g)"), ("A2", "3–30 mg/mmol", "(30–300 mg/g)"), ("A3", "> 30 mg/mmol", "(> 300 mg/g)")]):
+    x = 260 + j * 152
+    b += f'<rect x="{x}" y="130" width="146" height="96" rx="12" fill="{NAVY}"/>'
+    b += t(x + 73, 160, a, 20, 800, "#fff", "middle") + t(x + 73, 186, r1, 14, 600, "#fff", "middle") + t(x + 73, 208, r2, 13, 400, "#CFE0F0", "middle")
+RISK = {"L": (GRN, "Thấp"), "M": (YEL, "Trung bình"), "H": (ORG, "Cao"), "V": (RED, "Rất cao")}
+grid = [("G1", "≥ 90", "Bình thường hoặc cao", "LMH"), ("G2", "60–89", "Giảm nhẹ", "LMH"), ("G3a", "45–59", "Giảm nhẹ đến vừa", "MHV"),
+        ("G3b", "30–44", "Giảm vừa đến nặng", "HVV"), ("G4", "15–29", "Giảm nặng", "VVV"), ("G5", "< 15", "Suy thận", "VVV")]
+for i, (g, rng, de, rk) in enumerate(grid):
+    y = 234 + i * 64
+    b += f'<rect x="40" y="{y}" width="210" height="58" rx="10" fill="#fff" stroke="#D7E6F2"/>'
+    b += t(56, y + 26, f"{g} · {rng}", 18, 800, INK) + t(56, y + 47, de, 13, 500, MUTED)
+    for j, k in enumerate(rk):
+        c, lab = RISK[k]
+        x = 260 + j * 152
+        lab = lab + ("*" if k == "L" else "")
+        b += f'<rect x="{x}" y="{y}" width="146" height="58" rx="10" fill="{c}"/>' + t(x + 73, y + 36, lab, 16, 800, INK if c == YEL else "#fff", "middle")
+b += t(40, 654, "Mức nguy cơ:", 15, 800, INK)
+for x, k in zip((170, 285, 430, 530), "LMHV"):
+    c, lab = RISK[k]
+    b += f'<rect x="{x}" y="636" width="22" height="22" rx="6" fill="{c}"/>' + t(x + 32, 654, lab, 15, 600, INK)
+b += lines(40, 696, ["* G1–G2 kèm A1 chỉ là bệnh thận mạn khi có dấu hiệu tổn thương thận khác.", "Nguy cơ càng cao càng cần theo dõi sát và điều trị tích cực."], 15, 26, 500, MUTED)
+b += t(380, 776, "Theo NICE NG203 và KDIGO 2024", 14, 400, SRC, "middle")
+files["tm-phan-do.svg"] = svg(W, H, b, "Bảng phân loại nguy cơ bệnh thận mạn theo eGFR và ACR")
+
+# ---- 39. Ai nên kiểm tra thận ----
+W, H = 760, 860
+b = head(W, "Ai nên kiểm tra thận?", "Hai xét nghiệm đơn giản: máu (eGFR) và nước tiểu (ACR)")
+grp = ["Đái tháo đường", "Tăng huyết áp", "Bệnh tim mạch", "Từng bị tổn thương thận cấp", "Sỏi thận tái phát", "Phì đại tuyến tiền liệt",
+       "Bệnh gút", "Lupus, bệnh hệ thống khác", "Gia đình có người suy thận", "Có máu, đạm trong nước tiểu", "Dùng lâu dài lithium, NSAID", "Bất thường cấu trúc thận, tiết niệu"]
+for i, s in enumerate(grp):
+    x = 40 + (i % 2) * 350
+    y = 130 + (i // 2) * 56
+    b += f'<rect x="{x}" y="{y}" width="330" height="46" rx="12" fill="#fff" stroke="#D7E6F2"/><circle cx="{x+22}" cy="{y+23}" r="6" fill="{PUR}"/>' + t(x + 38, y + 29, s, 16, 600, INK)
+for j, (c, bg, ti, sub, de) in enumerate([(BLU, "#E6F3FC", "XÉT NGHIỆM MÁU", "Creatinine → tính eGFR", ["• Không ăn thịt trong 12 giờ", "  trước khi lấy máu", "• eGFR dưới 60 lần đầu:", "  làm lại trong vòng 2 tuần"]),
+                                          (PUR, "#F1ECFB", "XÉT NGHIỆM NƯỚC TIỂU", "Tỉ số albumin/creatinine (ACR)", ["• Dùng ACR, không dùng que", "  thử nước tiểu thông thường", "• ACR 3–70 mg/mmol: làm lại", "  với mẫu nước tiểu sáng sớm"])]):
+    x = 40 + j * 350
+    b += panel(x, 480, 330, 240, c, bg, ti) + t(x + 24, 568, sub, 16, 800, INK) + lines(x + 24, 606, de, 16, 30, 500, INK)
+b += f'<rect x="40" y="740" width="680" height="62" rx="14" fill="#fff" stroke="#D7E6F2"/>'
+b += t(380, 778, "Chẩn đoán bệnh thận mạn khi bất thường kéo dài trên 3 tháng.", 16, 700, NAVY, "middle")
+b += t(380, 838, "Theo NICE NG203 và KDIGO 2024", 14, 400, SRC, "middle")
+files["tm-sang-loc.svg"] = svg(W, H, b, "Những ai nên xét nghiệm kiểm tra bệnh thận mạn")
+
+# ---- 40. Các trụ cột bảo vệ thận ----
+W, H = 760, 870
+b = head(W, "Các trụ cột bảo vệ thận", "Lối sống và thuốc: làm chậm bệnh, bảo vệ tim mạch")
+b += steps([(GRN, "Ăn uống", ["Muối dưới 5 g/ngày; nhiều rau, đậu, ngũ cốc nguyên hạt;", "ít đồ chế biến sẵn. Đạm khoảng 0,8 g/kg/ngày nếu eGFR < 60."]),
+            (BLU, "Vận động, cân nặng, thuốc lá", ["Vận động phù hợp sức khỏe; giữ cân nặng hợp lý;", "không dùng thuốc lá dưới mọi hình thức."]),
+            (RED, "Huyết áp", ["KDIGO: tâm thu dưới 120 mmHg nếu dung nạp được;", "NICE: dưới 140/90, hoặc dưới 130/80 nếu ACR ≥ 70."]),
+            (PUR, "Thuốc bảo vệ thận và tim", ["Ức chế men chuyển hoặc chẹn thụ thể angiotensin,", "thuốc ức chế SGLT2, statin: theo chỉ định bác sĩ."]),
+            (ORG, "Dùng thuốc an toàn", ["Tránh tự dùng thuốc giảm đau kháng viêm kéo dài, thuốc", "nam, thực phẩm chức năng; tái khám đúng hẹn."])], y0=130, step=140, h=124)
+b += t(380, 846, "Theo KDIGO 2024 và NICE NG203", 14, 400, SRC, "middle")
+files["tm-bao-ve-than.svg"] = svg(W, H, b, "Các trụ cột bảo vệ thận ở người bệnh thận mạn")
+
+# ---- 41. Khi bị ốm, mất nước ----
+W, H = 760, 716
+b = head(W, "Ốm, mất nước: hỏi bác sĩ về thuốc", "Nôn, tiêu chảy, sốt cao làm thận dễ tổn thương cấp")
+cards = [(ORG, "Nhận biết", ["Nôn, tiêu chảy, sốt cao,", "ăn uống kém, mất nước."]),
+         (BLU, "Xem danh sách thuốc", ["Bác sĩ dặn trước những", "thuốc cần tạm ngưng khi ốm."]),
+         (PUR, "Tạm ngưng theo dặn", ["Thường gặp: metformin, thuốc", "ức chế SGLT2, ức chế men", "chuyển, chẹn thụ thể."]),
+         (GRN, "Dùng lại khi khỏe", ["Ăn uống bình thường trở lại:", "dùng lại thuốc theo hướng", "dẫn. Đừng quên uống lại!"])]
+for i, (c, ti, de) in enumerate(cards):
+    x = 40 + (i % 2) * 350
+    y = 130 + (i // 2) * 212
+    b += f'<rect x="{x}" y="{y}" width="330" height="196" rx="20" fill="#fff" stroke="#D7E6F2"/>' + num(x + 46, y + 50, i + 1, c, 26, 24)
+    b += t(x + 86, y + 58, ti, 20, 800, INK) + lines(x + 28, y + 108, de, 16, 28, 500, MUTED)
+b += f'<rect x="40" y="556" width="680" height="96" rx="14" fill="#FFECEE"/>'
+b += lines(380, 592, ["Tiểu rất ít, khó thở, phù tăng nhanh, lơ mơ: đi khám ngay.", "Không tự dùng thêm thuốc giảm đau kháng viêm khi đang ốm."], 16, 30, 700, "#B42318", "middle")
+b += t(380, 692, "Theo KDIGO 2024 (quản lý thuốc trong bệnh thận mạn)", 14, 400, SRC, "middle")
+files["tm-ngay-om.svg"] = svg(W, H, b, "Cách xử trí thuốc khi người bệnh thận bị ốm, mất nước")
 
 OUT.mkdir(exist_ok=True)
 for k, v in files.items():

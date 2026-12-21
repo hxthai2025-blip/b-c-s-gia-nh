@@ -164,3 +164,45 @@ Mỗi bài có 7 câu hỏi thường gặp, thẻ bài và từ khóa chính Ra
 5. Xem trước, duyệt, rồi đăng; xóa bộ nhớ đệm LiteSpeed.
 
 Bài đã sửa tay mà muốn dùng bản mới: so sánh trong Bản sửa đổi hoặc chép thủ công từ `_src/bai_dot_2.py`. Công cụ không bao giờ tự ghi đè.
+
+# Đợt 3 (21/12/2026): 4 bài cho phòng khám bác sĩ gia đình (fd-bai-moi 1.5.0, fd-bodymap 1.0.6, family-doctor-core 1.0.1)
+
+Chỉ tạo **bản nháp**. Mỗi bài có khung "Điểm mới", bảng tra cứu, hình SVG tự vẽ (ghi "vẽ lại từ hướng dẫn được trích dẫn"), tóm tắt nhanh, 7 câu hỏi thường gặp, mục "Câu hỏi nên hỏi bác sĩ", khung cấp cứu dẫn tới `/dau-hieu-nguy-hiem/`, thẻ bài và từ khóa chính Rank Math. Liên kết nội bộ chỉ trỏ tới bài **đã đăng** (Tăng huyết áp, Đái tháo đường type 2, Thoái hóa khớp gối, Dấu hiệu nguy hiểm).
+
+| Bài | Đường dẫn | Hình (đầu bài in đậm) | Tài liệu |
+|---|---|---|---|
+| Đau thắt lưng, thoát vị đĩa đệm | `/co-xuong-khop/dau-that-lung-thoat-vi-dia-dem-khi-nao-can-chup-dieu-tri/` | **dl-dien-tien**, dl-co-do, dl-mri, dl-nen-khong-nen | 10 |
+| Bệnh gút | `/co-xuong-khop/gut-con-cap-ha-acid-uric-dieu-tri-lau-dai/` | **gut-muc-tieu**, gut-con-cap, gut-lo-trinh, gut-an-uong | 6 |
+| Bệnh tuyến giáp | `/noi-tiet/benh-tuyen-giap-suy-giap-cuong-giap-xet-nghiem-tsh/` | **tg-xet-nghiem**, tg-trieu-chung, tg-levothyroxine | 10 |
+| Bệnh thận mạn | `/noi-tiet/benh-than-man-sang-loc-egfr-acr-bao-ve-than/` | **tm-phan-do**, tm-sang-loc, tm-bao-ve-than, tm-ngay-om | 6 |
+
+**Chuyên mục:** website chưa có chuyên mục Thận – Tiết niệu nên bài Bệnh thận mạn tạm để ở Nội tiết. Đường dẫn đi theo chuyên mục, nên nếu muốn đổi thì đổi **trước khi đăng**.
+
+**Nguồn đã đọc toàn văn:** NICE NG59 (đau thắt lưng, cập nhật 29/7/2026), NG219 (gút), NG145 (bệnh tuyến giáp), NG203 (bệnh thận mạn); bảng khuyến cáo WHO 2023 về đau thắt lưng mạn; ACR 2020 (gút); KDIGO 2024 (tóm tắt điều hành, toàn văn, 10 điểm chính cho người bệnh); các trang cho người bệnh của Hiệp hội Tuyến giáp Hoa Kỳ (ATA).
+**Chỉ đọc bản tóm tắt:** hướng dẫn đau thắt lưng cấp của Hoa Kỳ 2026 (Skelly và cs., Pain Medicine); Finucane 2020; Brinjikji 2015; BMJ 2019 (suy giáp cận lâm sàng); ETA 2018 (Basedow); ATA 2026 (tuyến giáp và thai kỳ: chỉ nêu phạm vi). Toàn văn trên PMC (máy chủ đòi xác minh chống robot) và SAGE (từ chối truy cập) không mở được, nên chưa đọc hướng dẫn suy giáp ATA 2014 và toàn văn ATA 2026.
+**Tên hướng dẫn Hoa Kỳ 2026:** bản tóm tắt không nêu tên hội ban hành, nên bài gọi là "hướng dẫn đa chuyên ngành của Hoa Kỳ về đau thắt lưng cấp (tạp chí Pain Medicine, 9/2026)". Nếu bác sĩ biết tên hội, có thể sửa.
+Mọi DOI đã đối chiếu Crossref.
+
+**Bác sĩ nên kiểm tra kỹ:**
+- Kết quả thử nghiệm được nêu theo kết quả đã công bố, chưa đọc lại toàn văn: OPAL (opioid không giảm đau hơn giả dược), Mathieson 2017 (pregabalin không giảm đau thần kinh tọa), Peul 2007 (mổ sớm hết đau chân nhanh hơn, sau 1 năm tương đương), CARES và FAST (febuxostat), TRUST (levothyroxine ở người lớn tuổi suy giáp cận lâm sàng), FLOW (semaglutide và thận).
+- Đau lưng: cột "Hoa Kỳ 2026" trong bảng so sánh (lấy từ bản tóm tắt); chỗ các hướng dẫn chưa thống nhất về châm cứu; câu về diễn tiến tự nhiên của thoát vị đĩa đệm; tỷ lệ hình ảnh thoái hóa trên MRI ở người không đau (Brinjikji).
+- Gút: ACR khuyên xét nghiệm HLA-B*58:01 cho "người gốc Đông Nam Á"; bài áp dụng cho người Việt là suy luận từ cụm từ này. Kiểm tra thêm câu về tương tác colchicine, mức liều allopurinol, dấu hiệu nhiễm trùng khớp.
+- Tuyến giáp: khoảng cách giữa levothyroxine và sắt, canxi (ATA không ghi số giờ, bài viết "cách xa"); chọn điều trị Basedow (ETA ưu tiên thuốc kháng giáp; NICE ưu tiên iod phóng xạ trừ khi khả năng lui bệnh cao); các điểm thai kỳ theo trang ATA.
+- Thận: câu về dự thảo KDIGO 2027 (chỉ nêu "đang lấy ý kiến"); ví dụ lượng đạm; mục tiêu huyết áp NICE và KDIGO; danh sách chuyển chuyên khoa.
+- Chung: số tập BMJ 365 (Crossref không ghi số tập); các câu khái quát về dấu hiệu cấp cứu.
+
+**Bản đồ sức khỏe 1.0.6:** Đau thắt lưng cấp và Thoát vị đĩa đệm trỏ tới bài đau lưng; Gút (gout) trỏ tới bài gút; Bệnh tuyến giáp trỏ tới bài tuyến giáp; "Thoát vị đĩa đệm" ở mục Tìm nhanh. Bản đồ chưa có mục cho bệnh thận; bài vẫn tự hiện trong danh sách bài của nhóm Nội tiết – Chuyển hóa. Liên kết chỉ hiện khi bài đã đăng; trước đó vẫn ghi "Đang biên soạn".
+
+**family-doctor-core 1.0.1, sửa lỗi hiển thị (ảnh hưởng cả bài đang đăng):** hàm tách dòng thiếu cờ UTF-8 nên cắt đôi chữ "ễ" (trong "nhiễm", "dễ", "diễn"...). Hậu quả: mất dòng tóm tắt, mất câu trả lời FAQ hoặc tài liệu có chữ này. Trên bacsi115.com ngày 21/12/2026:
+- bài Cúm mùa đang trống 3 trên 5 câu trả lời FAQ;
+- bài Viêm quanh khớp vai trống câu trả lời "Tiêm corticosteroid vai có nguy hiểm không?";
+- dữ liệu có cấu trúc FAQ có dấu "?" thay cho chữ.
+
+Bản sửa chỉ đổi cách đọc dữ liệu, không sửa nội dung trong cơ sở dữ liệu, và không chạy lại các bước thiết lập ban đầu.
+
+**Cài đặt:**
+1. Plugin → Cài mới → Tải plugin lên → `family-doctor-core-nhe.zip` → **Thay thế bản hiện tại**. Bản nhẹ không kèm gói hình; hình đã được cài trước đó.
+2. Làm tương tự với `fd-bodymap.zip` và `fd-bai-moi.zip`.
+3. Công cụ → Nhập bài mới → **Tạo bản nháp**: bài đã có được bỏ qua, chỉ tạo 4 bản nháp mới. Nếu 4 bài Đợt 2 vẫn là bản nháp cũ (từ 1.3.0), bấm thêm **Cập nhật bản nháp lên phiên bản mới** (xem mục "Viết lại 21/12/2026").
+4. Xóa bộ nhớ đệm LiteSpeed. Mở lại bài Cúm mùa và Viêm quanh khớp vai: phần Câu hỏi thường gặp phải hiện đủ câu trả lời.
+5. Xem trước 4 bài mới, duyệt, rồi đăng.

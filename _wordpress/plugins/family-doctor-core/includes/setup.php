@@ -117,13 +117,13 @@ function fdc_activate() {
  */
 add_action( 'init', 'fdc_mark_noindex_pages', 30 );
 function fdc_mark_noindex_pages() {
-	if ( get_option( 'fdc_noindex_marked' ) === FDC_VERSION . '-1' ) {
+	if ( get_option( 'fdc_noindex_marked' ) === FDC_SETUP_VERSION . '-1' ) {
 		return;
 	}
 	$page = get_page_by_path( 'ung-ho', OBJECT, 'page' );
 	if ( $page ) {
 		update_post_meta( $page->ID, 'rank_math_robots', array( 'noindex' ) );
-		update_option( 'fdc_noindex_marked', FDC_VERSION . '-1', false );
+		update_option( 'fdc_noindex_marked', FDC_SETUP_VERSION . '-1', false );
 	}
 }
 
@@ -140,7 +140,7 @@ function fdc_author_setup() {
 		$wp_rewrite->author_base      = 'bac-si';
 		$wp_rewrite->author_structure = null; // buộc tính lại cấu trúc đường dẫn
 	}
-	if ( get_option( 'fdc_author_setup_done' ) === FDC_VERSION . '-3' ) {
+	if ( get_option( 'fdc_author_setup_done' ) === FDC_SETUP_VERSION . '-3' ) {
 		return;
 	}
 	foreach ( get_users( array( 'fields' => array( 'ID', 'user_login', 'user_nicename', 'display_name' ) ) ) as $u ) {
@@ -156,7 +156,7 @@ function fdc_author_setup() {
 		wp_update_term( $cat->term_id, 'category', array( 'description' => 'Kiến thức về các bệnh tiêu hóa và hậu môn – trực tràng: dấu hiệu, nguyên nhân, cách điều trị và khi nào cần đi khám.' ) );
 	}
 	flush_rewrite_rules( false );
-	update_option( 'fdc_author_setup_done', FDC_VERSION . '-3', false );
+	update_option( 'fdc_author_setup_done', FDC_SETUP_VERSION . '-3', false );
 }
 
 // Khách xem không được dò danh sách người dùng bằng /?author=1.

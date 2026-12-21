@@ -2,6 +2,12 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 21/12/2026 – Đợt 3: 4 bài bác sĩ gia đình (bản nháp, chưa đăng); sửa lỗi FAQ mất chữ
+- fd-bai-moi 1.5.0: thêm bản nháp Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn; 15 hình SVG mới. Theo NICE NG59/NG219/NG145/NG203, WHO 2023, ACR 2020, KDIGO 2024, ATA.
+- fd-bodymap 1.0.6: gắn liên kết Đau thắt lưng cấp, Thoát vị đĩa đệm, Gút, Bệnh tuyến giáp (chỉ hiện khi bài đã đăng).
+- family-doctor-core 1.0.1: `preg_split('/\R/')` thiếu cờ `u` cắt đôi chữ "ễ" (byte 0x85), làm mất câu trả lời FAQ, dòng tóm tắt, tài liệu. Trên web thật: Cúm mùa mất 3/5 câu trả lời FAQ, Viêm quanh khớp vai mất 1. Thêm `FDC_SETUP_VERSION` để cập nhật không chạy lại thiết lập một lần.
+- Chi tiết và danh sách cần bác sĩ kiểm tra: `_wordpress/HUONG_DAN_BAI_UU_TIEN.md`, mục Đợt 3.
+
 ## 07/12/2026 – Bài “Sỏi túi mật” (gói bàn giao của chủ website) – CHỜ DUYỆT, chưa đăng
 - Thêm `_tools/wp_new_articles.py` + `_tools/content/…md` (nguồn bài), nối vào `export_wp_content.py`; bài vào `articles.json` với `draft_only` (luôn bản nháp, không có người duyệt/ngày duyệt).
 - Công cụ nhập của plugin: tôn trọng `draft_only` kể cả khi chọn “Đăng ngay”; cho phép bài không thuộc chuyên đề.
