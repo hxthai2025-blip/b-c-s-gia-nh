@@ -2,6 +2,12 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 22/12/2026 – Rà soát toàn trang, lập kế hoạch chỉnh sửa
+- Chủ website đổi mục tiêu: y học gia đình, người đọc là bệnh nhân và người nhà, tạo nhóm khách cho công việc bác sĩ gia đình (thay quyết định 15/12 về tạo lead).
+- Kế hoạch: `_project/KE_HOACH_CHINH_SUA_WEB.md` (37 mục, 4 đợt). Chưa sửa gì trên web thật.
+- Lỗi cần sửa trước: công cụ huyết áp báo 185/55 là "Huyết áp thấp" (`themes/familydoctor/assets/js/main.js`); túi mật trên Bản đồ sức khỏe nằm ở cẳng tay (`fd-bodymap/assets/body.svg`: `rotate(-20 146 252)` cộng với `transform-box:fill-box`).
+- Trước đó cùng ngày: thêm chuyên mục Thận – Tiết niệu, chuyển bài Bệnh thận mạn sang; 4 bài Đợt 3 đã đăng, đã kiểm tra từ ngoài.
+
 ## 21/12/2026 – Đợt 3: 4 bài bác sĩ gia đình (bản nháp, chưa đăng); sửa lỗi FAQ mất chữ
 - fd-bai-moi 1.5.0: thêm bản nháp Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn; 15 hình SVG mới. Theo NICE NG59/NG219/NG145/NG203, WHO 2023, ACR 2020, KDIGO 2024, ATA.
 - fd-bodymap 1.0.6: gắn liên kết Đau thắt lưng cấp, Thoát vị đĩa đệm, Gút, Bệnh tuyến giáp (chỉ hiện khi bài đã đăng).
