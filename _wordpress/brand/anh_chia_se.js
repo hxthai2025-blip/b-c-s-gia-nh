@@ -1,0 +1,82 @@
+/* Vẽ ảnh chia sẻ (1200×630) cho từng bài, dùng khi gửi liên kết qua Zalo, Facebook.
+ * Chạy: node _wordpress/brand/anh_chia_se.js   rồi   python3 _wordpress/brand/nen_anh_chia_se.py
+ * Kết quả: themes/familydoctor/assets/og/{slug}.png
+ * Chỉ ghi tên bài, chuyên mục và thương hiệu; không ghi tên bác sĩ, không ghi số liệu.
+ */
+const { chromium } = require('playwright');
+const fs = require('fs'), path = require('path'), url = require('url');
+const T = path.join(__dirname, '../themes/familydoctor/assets');
+const OUT = path.join(T, 'og');
+fs.mkdirSync(OUT, { recursive: true });
+
+// slug: [chuyên mục, tiêu đề lớn, dòng phụ, biểu tượng]
+const BAI = {
+  'tang-huyet-ap-chan-doan-dieu-tri-theo-huong-dan-moi': ['Tim mạch', 'Tăng huyết áp (cao huyết áp)', 'Cách đo tại nhà, đọc chỉ số và điều trị', 'heart-pulse'],
+  'dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri': ['Nội tiết', 'Đái tháo đường type 2 (tiểu đường)', 'Dấu hiệu, xét nghiệm và điều trị', 'droplet'],
+  'cum-mua-trieu-chung-dieu-tri-phong-ngua': ['Hô hấp', 'Cúm mùa', 'Chăm sóc tại nhà, thuốc và cách phòng ngừa', 'thermometer'],
+  'roi-loan-mo-mau-chi-so-muc-tieu-ldl-dieu-tri': ['Tim mạch', 'Rối loạn mỡ máu (mỡ máu cao)', 'Hiểu chỉ số, mục tiêu và cách điều trị', 'flask'],
+  'hen-phe-quan-nguoi-lon-chan-doan-dieu-tri': ['Hô hấp', 'Hen phế quản ở người lớn (hen suyễn)', 'Thuốc hít, kế hoạch hành động, xử trí cơn hen', 'wind'],
+  'dot-quy-dau-hieu-be-fast-cap-cuu-phong-ngua': ['Thần kinh', 'Đột quỵ (tai biến mạch máu não)', 'Nhận biết sớm và việc cần làm trong lúc chờ cấp cứu', 'brain'],
+  'viem-phoi-mac-phai-cong-dong-trieu-chung-dieu-tri': ['Hô hấp', 'Viêm phổi mắc phải cộng đồng', 'Triệu chứng, mức độ nặng, điều trị và phòng ngừa', 'wind'],
+  'dau-that-lung-thoat-vi-dia-dem-khi-nao-can-chup-dieu-tri': ['Cơ xương khớp', 'Đau thắt lưng, thoát vị đĩa đệm', 'Khi nào cần chụp phim và cách điều trị', 'bone'],
+  'gut-con-cap-ha-acid-uric-dieu-tri-lau-dai': ['Cơ xương khớp', 'Bệnh gút (thống phong)', 'Xử trí cơn cấp, hạ acid uric và điều trị lâu dài', 'bone'],
+  'benh-tuyen-giap-suy-giap-cuong-giap-xet-nghiem-tsh': ['Nội tiết', 'Bệnh tuyến giáp', 'Suy giáp, cường giáp và cách đọc xét nghiệm TSH', 'flask'],
+  'benh-than-man-sang-loc-egfr-acr-bao-ve-than': ['Thận – Tiết niệu', 'Bệnh thận mạn', 'Ai cần kiểm tra và cách bảo vệ thận', 'kidney'],
+  'gerd-la-gi-trieu-chung-phan-biet-viem-loet-da-day': ['Tiêu hóa', 'Trào ngược dạ dày (GERD) là gì?', 'Cách nhận biết và phân biệt với viêm loét dạ dày', 'stomach'],
+  'trao-nguoc-da-day-nen-an-gi-kieng-gi': ['Tiêu hóa', 'Trào ngược dạ dày nên ăn gì, kiêng gì?', 'Chế độ ăn cho người bị trào ngược', 'apple'],
+  'thuoc-dieu-tri-trao-nguoc-da-day-cach-dung-ppi': ['Tiêu hóa', 'Thuốc điều trị trào ngược dạ dày', 'Các nhóm thuốc và cách dùng an toàn', 'pill'],
+  'barrett-thuc-quan-la-gi-nguy-co-ung-thu-theo-doi': ['Tiêu hóa', 'Barrett thực quản', 'Khi nào trào ngược dạ dày trở nên đáng lo?', 'stomach'],
+  'benh-tri-la-gi-nguyen-nhan-trieu-chung-dieu-tri': ['Tiêu hóa', 'Bệnh trĩ là gì?', 'Nguyên nhân, triệu chứng và cách điều trị', 'book-open'],
+  'dau-hieu-benh-tri-di-ngoai-ra-mau': ['Tiêu hóa', 'Dấu hiệu bệnh trĩ', 'Khi nào đi ngoài ra máu cần đi khám?', 'droplet'],
+  'phan-biet-tri-noi-tri-ngoai-tri-hon-hop': ['Tiêu hóa', 'Phân biệt trĩ nội, trĩ ngoại và trĩ hỗn hợp', '', 'list-check'],
+  'phan-do-tri-goligher-chan-doan-benh-tri': ['Tiêu hóa', 'Bệnh trĩ có mấy độ?', 'Phân độ Goligher và cách bác sĩ chẩn đoán', 'list-check'],
+  'dieu-tri-benh-tri-tai-nha-an-uong-sinh-hoat-thuoc': ['Tiêu hóa', 'Điều trị bệnh trĩ tại nhà', 'Ăn uống, sinh hoạt và thuốc', 'leaf'],
+  'phuong-phap-dieu-tri-benh-tri-longo-laser-phau-thuat': ['Tiêu hóa', 'Thủ thuật và phẫu thuật điều trị bệnh trĩ', 'Thắt vòng, Longo, laser, cắt trĩ', 'stethoscope'],
+  'benh-tri-khi-mang-thai-tri-ngoai-tac-mach': ['Tiêu hóa', 'Bệnh trĩ khi mang thai và trĩ ngoại tắc mạch', '', 'baby'],
+};
+
+const sprite = fs.readFileSync(path.join(T, 'icons.svg'), 'utf8');
+const base = url.pathToFileURL(T).href;
+// Giữ từ ghép trên cùng một dòng
+const GHEP = ['bệnh trĩ', 'trĩ nội', 'trĩ ngoại', 'trĩ hỗn hợp', 'dạ dày', 'phẫu thuật', 'thủ thuật', 'tai biến', 'mắc phải', 'hành động', 'phân biệt', 'thực quản', 'tại nhà', 'mang thai', 'tắc mạch', 'hen suyễn', 'người lớn', 'điều trị', 'cấp cứu', 'xét nghiệm', 'cần làm', 'mạch máu não', 'tiểu đường'];
+const dinh = (s) => GHEP.reduce((x, g) => x.replace(new RegExp(g, 'gi'), (m) => m.replace(/ /g, '\u00a0')), s);
+const html = ([cat, title0, sub0, icon]) => {
+  const title = dinh(title0), sub = dinh(sub0);
+  const fs1 = title.length > 34 ? 66 : title.length > 22 ? 76 : 92;
+  return `<!doctype html><html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="${base}/fonts/fonts.css"><style>
+*{box-sizing:border-box}html,body{margin:0}body{width:1200px;height:630px;background:#123D68;font-family:"Be Vietnam Pro",sans-serif;position:relative;overflow:hidden;color:#fff}
+.r{position:absolute;right:-150px;top:55px;width:520px;height:520px;border-radius:50%;background:#1B4E80}
+.ic{position:absolute;right:70px;top:205px;width:220px;height:220px;fill:none;stroke:#9ED3EE;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
+.m{position:absolute;left:72px;top:64px;width:770px;height:400px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.k{font-size:28px;font-weight:600;color:#123D68;background:#CFE5F1;border-radius:999px;padding:8px 24px;line-height:1.3}
+h1{margin:26px 0 0;font-size:${fs1}px;line-height:1.16;font-weight:700;letter-spacing:-.5px;text-wrap:balance}
+p{margin:20px 0 0;font-size:35px;line-height:1.35;font-weight:500;color:#CFE5F1;text-wrap:balance}
+.f{position:absolute;left:0;right:0;bottom:0;height:110px;background:#0D2E4F;display:flex;align-items:center;gap:20px;padding:0 72px}
+.f img{width:60px;height:60px}.f b{font-size:36px}.f span{margin-left:auto;font-size:32px;font-weight:600;color:#9ED3EE}
+</style></head><body>${sprite}<div class="r"></div><svg class="ic" viewBox="0 0 24 24"><use href="#${icon}"/></svg>
+<div class="m"><span class="k">${cat}</span><h1>${title}</h1>${sub ? `<p>${sub}</p>` : ''}</div>
+<div class="f"><img src="${base}/logo-reversed.svg"><b>Family Doctor</b><span>bacsi115.com</span></div></body></html>`;
+};
+
+(async () => {
+  const tmp = fs.mkdtempSync(path.join(require('os').tmpdir(), 'og-'));
+  const b = await chromium.launch();
+  const c = await b.newContext({ viewport: { width: 1200, height: 630 } });
+  const ds = Object.keys(BAI);
+  let bad = 0;
+  await Promise.all([0, 1, 2, 3].map(async (k) => {
+    const p = await c.newPage();
+    for (let i = k; i < ds.length; i += 4) {
+      const f = path.join(tmp, ds[i] + '.html');
+      fs.writeFileSync(f, html(BAI[ds[i]]));
+      await p.goto(url.pathToFileURL(f).href);
+      await p.evaluate(() => document.fonts.ready);
+      const o = await p.evaluate(() => { const m = document.querySelector('.m'); return m.scrollHeight - m.clientHeight; });
+      if (o > 0) { bad++; console.log('TRÀN CHỮ', ds[i], o); }
+      await p.screenshot({ path: path.join(OUT, ds[i] + '.png') });
+    }
+  }));
+  await b.close();
+  fs.rmSync(tmp, { recursive: true });
+  console.log(ds.length + ' ảnh, tràn chữ: ' + bad);
+})();

@@ -50,7 +50,7 @@
 </g>
 <g class="bm-zone" id="zone-tieu-hoa" data-group="tieu-hoa-gan-mat-tuy">
  <path class="o" d="M114 226c18-12 52-12 70-4-2 14-14 26-36 32-16 4-30 2-36-8-2-8-1-14 2-20z" fill="url(#g-gan)"/>
- <ellipse class="o" cx="146" cy="252" rx="5" ry="8" fill="#4FAE5A" transform="rotate(-20 146 252)"/>
+ <g transform="rotate(-20 146 252)"><ellipse class="o" cx="146" cy="252" rx="5" ry="8" fill="#4FAE5A"/></g>
  <path class="o" d="M184 222c12-8 28-2 28 14 1 18-12 32-28 32-10 0-14-8-8-14 6-4 8-10 6-16-1-6-4-10 2-16z" fill="url(#g-tieu-hoa)"/>
  <path class="o" d="M140 262c10 4 30 4 44 0 4 0 5 4 1 6-12 6-34 6-46 0-3-2-2-6 1-6z" fill="#F5B35C"/>
  <path class="o" d="M126 336v-52c0-8 6-12 12-12h44c8 0 12 4 12 12v52" fill="none" stroke="url(#g-tieu-hoa)" stroke-width="11" stroke-linecap="round"/>
@@ -58,8 +58,8 @@
  <path class="o" d="M160 338v14" stroke="#E9761C" stroke-width="6" stroke-linecap="round"/>
 </g>
 <g class="bm-zone" id="zone-than-tiet-nieu" data-group="than-tiet-nieu">
- <path class="o" d="M112 266c-7 0-10 7-10 15s3 15 10 15c3 0 5-2 5-5 0-3-3-5-3-10s3-6 3-9c0-4-2-6-5-6z" fill="url(#g-tn)"/>
- <path class="o" d="M208 266c7 0 10 7 10 15s-3 15-10 15c-3 0-5-2-5-5 0-3 3-5 3-10s-3-6-3-9c0-4 2-6 5-6z" fill="url(#g-tn)"/>
+ <g transform="translate(17.2 30.9) scale(.89)"><path class="o" d="M112 266c-7 0-10 7-10 15s3 15 10 15c3 0 5-2 5-5 0-3-3-5-3-10s3-6 3-9c0-4-2-6-5-6z" fill="url(#g-tn)"/></g>
+ <g transform="translate(18 30.9) scale(.89)"><path class="o" d="M208 266c7 0 10 7 10 15s-3 15-10 15c-3 0-5-2-5-5 0-3 3-5 3-10s-3-6-3-9c0-4 2-6 5-6z" fill="url(#g-tn)"/></g>
  <path class="o" d="M147 362c0-8 6-12 13-12s13 4 13 12c0 7-6 11-13 11s-13-4-13-11z" fill="url(#g-tn)"/>
 </g>
 <g class="bm-zone" id="zone-co-xuong-khop" data-group="co-xuong-khop">

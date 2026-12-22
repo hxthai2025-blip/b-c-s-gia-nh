@@ -6,7 +6,7 @@ get_template_part( 'template-parts/page-head', null, array(
 	'crumbs' => array( array( 'Trang chủ', home_url( '/' ) ), array( $fd_term->name, '' ) ),
 	'kicker' => 'Chuyên mục',
 	'title'  => $fd_term->name,
-	'lead'   => wp_strip_all_tags( term_description() ),
+	'lead'   => fd_term_lead( $fd_term ),
 ) );
 ?>
 <div class="page-body"><div class="wrap">
@@ -19,7 +19,7 @@ if ( $fd_series_terms && ! is_wp_error( $fd_series_terms ) && ! is_paged() ) : ?
 	<div class="art-grid"><?php while ( have_posts() ) { the_post(); echo fd_card( get_post() ); } // phpcs:ignore WordPress.Security.EscapeOutput ?></div>
 	<?php get_template_part( 'template-parts/pagination' ); ?>
 <?php else : ?>
-	<?php get_template_part( 'template-parts/empty', null, array( 'msg' => 'Chuyên mục này đang được biên soạn. Các bài đã được bác sĩ duyệt sẽ xuất hiện tại đây.' ) ); ?>
+	<?php get_template_part( 'template-parts/empty', null, array( 'msg' => 'Chưa có bài trong chuyên mục này. Bạn có thể xem các chuyên mục khác ở trang Kiến thức y khoa.' ) ); ?>
 <?php endif; ?>
 </div></div>
 <?php get_footer(); ?>

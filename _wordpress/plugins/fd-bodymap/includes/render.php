@@ -42,7 +42,7 @@ function fdbm_card( $g ) {
 	$attr = $g['destination_url'] ? ' href="' . esc_url( $g['destination_url'] ) . '"' : ' type="button"';
 	$st   = $g['count'] > 0
 		? '<span class="st">' . (int) $g['count'] . ' bài đã đăng</span>'
-		: '<span class="st soon">Đang biên soạn</span>';
+		: ( ! empty( $g['destination_name'] ) ? '<span class="st">' . esc_html( $g['destination_name'] ) . '</span>' : '' );
 	return '<' . $tag . ' class="bm-card" data-group="' . esc_attr( $g['slug'] ) . '"' . $attr . '>'
 		. '<span class="ic">' . fdbm_icon( $g['icon'] ) . '</span>'
 		. '<span class="tx"><b>' . esc_html( $g['name'] ) . '</b><span class="d">' . esc_html( $g['description'] ) . '</span>' . $st . '</span>'
@@ -53,9 +53,7 @@ function fdbm_card( $g ) {
 function fdbm_popular_html( $popular ) {
 	$h = '<ul>';
 	foreach ( $popular as $p ) {
-		$h .= $p['url']
-			? '<li><a href="' . esc_url( $p['url'] ) . '">' . esc_html( $p['name'] ) . '</a></li>'
-			: '<li><span class="q">' . esc_html( $p['name'] ) . '<em>Đang biên soạn</em></span></li>';
+		$h .= '<li><a href="' . esc_url( $p['url'] ) . '">' . esc_html( $p['name'] ) . '</a></li>';
 	}
 	return $h . '</ul>';
 }
@@ -91,6 +89,10 @@ function fdbm_tool_html() {
 	return '<a class="bm-tool" href="' . esc_url( $tool ) . '">' . fdbm_icon( 'list' ) . '<span><b>Tra cứu theo triệu chứng</b><small>Chọn triệu chứng đang gặp để xem bệnh cảnh thường gặp và mức độ cần đi khám</small></span></a>';
 }
 
+function fdbm_life_item( $name, $desc, $icon, $color, $url, $note ) {
+	return '<a class="it" style="--lc:' . esc_attr( $color ) . '" href="' . esc_url( $url ) . '"><span class="li">' . fdbm_icon( $icon ) . '</span><span class="lt"><b>' . esc_html( $name ) . '</b><small>' . esc_html( $desc ) . '</small><span class="n">' . esc_html( $note ) . '</span></span></a>';
+}
+
 function fdbm_render_map() {
 	$data = fdbm_data();
 	$cols = array( 'l' => '', 'r' => '' );
@@ -99,15 +101,23 @@ function fdbm_render_map() {
 	}
 	$body = file_get_contents( FDBM_DIR . 'assets/body.svg' ); // phpcs:ignore WordPress.WP.AlternativeFunctions -- tệp nội bộ của plugin.
 
+	/* Bốn lối vào theo nhu cầu của gia đình; mục không có bài thì ẩn. */
 	$life  = '';
+	$fam   = function_exists( 'fdc_family_groups' ) ? fdc_family_groups() : array();
 	$lives = array(
-		array( 'Phòng bệnh', 'Chủ động bảo vệ sức khỏe', 'shield', '#1B6F9A' ),
-		array( 'Sức khỏe theo tuổi', 'Trẻ em, người trưởng thành, người cao tuổi', 'family', '#2D6CDF' ),
-		array( 'Bệnh mạn tính', 'Kiểm soát bệnh, sống khỏe hơn', 'pulse', '#E5484D' ),
-		array( 'Dinh dưỡng và lối sống', 'Ăn uống khoa học, vận động hợp lý', 'leaf', '#3FA34D' ),
+		array( 'Bệnh mạn tính', 'Theo dõi chỉ số, uống thuốc đều, tái khám đúng hẹn', 'pulse', '#C4343A', 'benh-man-tinh' ),
+		array( 'Phòng bệnh', 'Chủ động phòng và nhận biết sớm', 'shield', '#1B6F9A', 'phong-benh' ),
+		array( 'Ăn uống và sinh hoạt', 'Thay đổi nhỏ giúp đỡ triệu chứng', 'leaf', '#2C7F39', 'an-uong-sinh-hoat' ),
 	);
 	foreach ( $lives as $l ) {
-		$life .= '<div class="it" style="--lc:' . esc_attr( $l[3] ) . '"><span class="li">' . fdbm_icon( $l[2] ) . '</span><div><b>' . esc_html( $l[0] ) . '</b><small>' . esc_html( $l[1] ) . '</small><span class="soon">Đang biên soạn</span></div></div>';
+		if ( empty( $fam[ $l[4] ]['url'] ) ) {
+			continue;
+		}
+		$life .= fdbm_life_item( $l[0], $l[1], $l[2], $l[3], $fam[ $l[4] ]['url'], count( $fam[ $l[4] ]['items'] ) . ' bài' );
+	}
+	$tools = fdbm_page_url( 'cong-cu-suc-khoe' );
+	if ( $tools ) {
+		$life .= fdbm_life_item( 'Theo dõi tại nhà', 'Đọc chỉ số huyết áp, tính BMI', 'list', '#2D6CDF', $tools, 'Dùng công cụ' );
 	}
 	$explore = get_page_by_path( 'kien-thuc-y-khoa' );
 
@@ -115,7 +125,7 @@ function fdbm_render_map() {
 	$items = array();
 	$pos   = 1;
 	foreach ( $data['groups'] as $g ) {
-		if ( $g['destination_url'] ) {
+		if ( $g['destination_url'] && ! $g['destination_name'] ) {
 			$items[] = array( '@type' => 'ListItem', 'position' => $pos++, 'name' => $g['name'], 'url' => $g['destination_url'] );
 		}
 	}

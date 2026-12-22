@@ -2,7 +2,7 @@
 /**
  * Cấu hình 8 nhóm chuyên đề và cách lấy dữ liệu thật từ WordPress.
  * Không có URL nào được viết tay: mọi liên kết đều lấy từ bài, chuyên mục, chuyên đề đã đăng.
- * Bệnh chưa có bài đã đăng hiển thị "Đang biên soạn" và không có liên kết.
+ * Bệnh chưa có bài đã đăng thì không hiện. Nhóm chưa có bài thì dẫn tới công cụ Tra cứu theo triệu chứng.
  */
 defined( 'ABSPATH' ) || exit;
 
@@ -16,6 +16,7 @@ function fdbm_config() {
 			'cats'     => array( 'ho-hap' ),
 			'dest'     => 'ho-hap',
 			'series'   => array(),
+			'symptoms' => array( 'ho', 'dau-hong', 'kho-tho' ),
 			'diseases' => array( array( 'Cúm mùa', 'cum-mua-trieu-chung-dieu-tri-phong-ngua' ), array( 'Viêm họng', '' ), array( 'Viêm phổi', 'viem-phoi-mac-phai-cong-dong-trieu-chung-dieu-tri' ), array( 'Hen phế quản', 'hen-phe-quan-nguoi-lon-chan-doan-dieu-tri' ), array( 'Viêm mũi dị ứng', '' ) ),
 		),
 		'tim-mach'             => array(
@@ -26,6 +27,7 @@ function fdbm_config() {
 			'cats'     => array( 'tim-mach' ),
 			'dest'     => 'tim-mach',
 			'series'   => array(),
+			'symptoms' => array( 'dau-nguc', 'kho-tho' ),
 			'diseases' => array( array( 'Tăng huyết áp', 'tang-huyet-ap-chan-doan-dieu-tri-theo-huong-dan-moi' ), array( 'Rối loạn mỡ máu', 'roi-loan-mo-mau-chi-so-muc-tieu-ldl-dieu-tri' ), array( 'Bệnh mạch vành', '' ), array( 'Suy tim', '' ) ),
 		),
 		'tieu-hoa-gan-mat-tuy' => array(
@@ -36,6 +38,7 @@ function fdbm_config() {
 			'cats'     => array( 'kien-thuc-tieu-hoa', 'gan-mat-tuy' ),
 			'dest'     => 'kien-thuc-tieu-hoa',
 			'series'   => array( 'gerd', 'hau-mon-truc-trang' ),
+			'symptoms' => array( 'dau-bung', 'o-nong', 'tieu-chay', 'di-ngoai-ra-mau' ),
 			'diseases' => array(
 				array( 'GERD – trào ngược dạ dày thực quản', 'gerd-la-gi-trieu-chung-phan-biet-viem-loet-da-day' ),
 				array( 'Bệnh trĩ', 'benh-tri-la-gi-nguyen-nhan-trieu-chung-dieu-tri' ),
@@ -52,6 +55,7 @@ function fdbm_config() {
 			'cats'     => array( 'than-tiet-nieu' ),
 			'dest'     => 'than-tiet-nieu',
 			'series'   => array(),
+			'symptoms' => array( 'tieu-buot' ),
 			'diseases' => array( array( 'Bệnh thận mạn', 'benh-than-man-sang-loc-egfr-acr-bao-ve-than' ), array( 'Sỏi thận', '' ), array( 'Nhiễm trùng đường tiết niệu', '' ), array( 'Phì đại tuyến tiền liệt', '' ) ),
 		),
 		'than-kinh'            => array(
@@ -62,6 +66,7 @@ function fdbm_config() {
 			'cats'     => array( 'than-kinh' ),
 			'dest'     => 'than-kinh',
 			'series'   => array(),
+			'symptoms' => array( 'dau-dau', 'chong-mat' ),
 			'diseases' => array( array( 'Đau đầu do căng thẳng', '' ), array( 'Đột quỵ', 'dot-quy-dau-hieu-be-fast-cap-cuu-phong-ngua' ), array( 'Chóng mặt', '' ) ),
 		),
 		'noi-tiet-chuyen-hoa'  => array(
@@ -72,6 +77,7 @@ function fdbm_config() {
 			'cats'     => array( 'noi-tiet' ),
 			'dest'     => 'noi-tiet',
 			'series'   => array(),
+			'symptoms' => array(),
 			'diseases' => array( array( 'Đái tháo đường type 2', 'dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri' ), array( 'Rối loạn mỡ máu', 'roi-loan-mo-mau-chi-so-muc-tieu-ldl-dieu-tri' ), array( 'Bệnh tuyến giáp', 'benh-tuyen-giap-suy-giap-cuong-giap-xet-nghiem-tsh' ) ),
 		),
 		'co-xuong-khop'        => array(
@@ -82,6 +88,7 @@ function fdbm_config() {
 			'cats'     => array( 'co-xuong-khop' ),
 			'dest'     => 'co-xuong-khop',
 			'series'   => array(),
+			'symptoms' => array( 'dau-lung', 'dau-khop' ),
 			'diseases' => array( array( 'Đau thắt lưng cấp', 'dau-that-lung-thoat-vi-dia-dem-khi-nao-can-chup-dieu-tri' ), array( 'Thoát vị đĩa đệm', 'dau-that-lung-thoat-vi-dia-dem-khi-nao-can-chup-dieu-tri' ), array( 'Thoái hóa khớp gối', 'thoai-hoa-khop-goi-nguyen-nhan-trieu-chung-chan-doan-dieu-tri' ), array( 'Viêm quanh khớp vai', 'viem-quanh-khop-vai-nguyen-nhan-trieu-chung-chan-doan-dieu-tri' ), array( 'Gút (gout)', 'gut-con-cap-ha-acid-uric-dieu-tri-lau-dai' ) ),
 		),
 		'da-lieu-benh-ly-khac' => array(
@@ -92,6 +99,7 @@ function fdbm_config() {
 			'cats'     => array(),
 			'dest'     => '',
 			'series'   => array(),
+			'symptoms' => array( 'phat-ban', 'sot', 'sot-tre-em' ),
 			'diseases' => array( array( 'Tay chân miệng', '' ), array( 'Sốt xuất huyết', '' ), array( 'Đau mắt đỏ', '' ), array( 'Mề đay', '' ) ),
 		),
 	);
@@ -100,14 +108,32 @@ function fdbm_config() {
 /** 8 bệnh lý phổ biến ở cột "Tìm nhanh". Mục thứ hai trỏ tới chuyên đề (taxonomy chuyen_de). */
 function fdbm_popular_config() {
 	return array(
-		array( 'GERD – trào ngược dạ dày', 'post:gerd-la-gi-trieu-chung-phan-biet-viem-loet-da-day' ),
-		array( 'Trĩ và rò hậu môn', 'term:hau-mon-truc-trang' ),
-		array( 'Sỏi túi mật', 'post:soi-tui-mat-nguyen-nhan-trieu-chung-dieu-tri' ),
 		array( 'Tăng huyết áp', 'post:tang-huyet-ap-chan-doan-dieu-tri-theo-huong-dan-moi' ),
-		array( 'Đái tháo đường', 'post:dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri' ),
-		array( 'Thoát vị đĩa đệm', 'post:dau-that-lung-thoat-vi-dia-dem-khi-nao-can-chup-dieu-tri' ),
-		array( 'Viêm phổi', 'post:viem-phoi-mac-phai-cong-dong-trieu-chung-dieu-tri' ),
-		array( 'Viêm đại tràng', '' ),
+		array( 'Đái tháo đường (tiểu đường)', 'post:dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri' ),
+		array( 'Rối loạn mỡ máu', 'post:roi-loan-mo-mau-chi-so-muc-tieu-ldl-dieu-tri' ),
+		array( 'Bệnh gút', 'post:gut-con-cap-ha-acid-uric-dieu-tri-lau-dai' ),
+		array( 'Trào ngược dạ dày (GERD)', 'post:gerd-la-gi-trieu-chung-phan-biet-viem-loet-da-day' ),
+		array( 'Đau lưng, thoát vị đĩa đệm', 'post:dau-that-lung-thoat-vi-dia-dem-khi-nao-can-chup-dieu-tri' ),
+		array( 'Cúm mùa', 'post:cum-mua-trieu-chung-dieu-tri-phong-ngua' ),
+		array( 'Trĩ và rò hậu môn', 'term:hau-mon-truc-trang' ),
+	);
+}
+
+/** Tên người bệnh hay dùng, để ô Tìm nhanh tìm ra bài dù gõ tên dân gian. */
+function fdbm_aliases() {
+	return array(
+		'tang-huyet-ap-chan-doan-dieu-tri-theo-huong-dan-moi' => 'cao huyết áp, lên máu',
+		'dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri'   => 'tiểu đường, đường huyết cao',
+		'roi-loan-mo-mau-chi-so-muc-tieu-ldl-dieu-tri'        => 'mỡ máu cao, máu nhiễm mỡ, cholesterol cao',
+		'gut-con-cap-ha-acid-uric-dieu-tri-lau-dai'           => 'gout, thống phong, acid uric cao',
+		'dot-quy-dau-hieu-be-fast-cap-cuu-phong-ngua'         => 'tai biến mạch máu não, liệt nửa người',
+		'hen-phe-quan-nguoi-lon-chan-doan-dieu-tri'           => 'hen suyễn, suyễn',
+		'gerd-la-gi-trieu-chung-phan-biet-viem-loet-da-day'   => 'trào ngược dạ dày, ợ nóng, ợ chua, đau dạ dày',
+		'benh-than-man-sang-loc-egfr-acr-bao-ve-than'         => 'suy thận',
+		'ro-hau-mon-mach-luon'                                => 'mạch lươn, áp xe hậu môn',
+		'viem-quanh-khop-vai-nguyen-nhan-trieu-chung-chan-doan-dieu-tri' => 'đau vai, đông cứng khớp vai',
+		'thoai-hoa-khop-goi-nguyen-nhan-trieu-chung-chan-doan-dieu-tri' => 'đau đầu gối, khô khớp',
+		'soi-tui-mat-nguyen-nhan-trieu-chung-dieu-tri'        => 'sạn túi mật, sỏi mật',
 	);
 }
 
@@ -150,7 +176,14 @@ function fdbm_data() {
 	if ( is_array( $cached ) ) {
 		return $cached;
 	}
-	$groups = array();
+	$groups  = array();
+	$sym_url = array();
+	$tool    = fdbm_tool_url();
+	if ( $tool ) {
+		foreach ( fdbm_symptom_data()['symptoms'] as $s ) {
+			$sym_url[ $s['id'] ] = array( 'name' => $s['name'], 'url' => $tool . '#' . $s['id'] );
+		}
+	}
 	foreach ( fdbm_config() as $slug => $c ) {
 		$cat_ids = array();
 		$topics  = array();
@@ -198,8 +231,19 @@ function fdbm_data() {
 		}
 		$diseases = array();
 		foreach ( $c['diseases'] as $d ) {
-			$diseases[] = array( 'name' => $d[0], 'url' => fdbm_post_url( $d[1] ) );
+			$du = fdbm_post_url( $d[1] );
+			if ( $du ) {
+				$diseases[] = array( 'name' => $d[0], 'url' => $du );
+			}
 		}
+		$symptoms = array();
+		foreach ( $c['symptoms'] as $sid ) {
+			if ( isset( $sym_url[ $sid ] ) ) {
+				$symptoms[] = $sym_url[ $sid ];
+			}
+		}
+		/* Chưa có bài nhưng có mục tra cứu triệu chứng: thẻ dẫn tới triệu chứng đầu tiên của nhóm. */
+		$via_tool = 0 === $count && $symptoms;
 		$groups[] = array(
 			'slug'            => $slug,
 			'name'            => $c['name'],
@@ -207,19 +251,25 @@ function fdbm_data() {
 			'col'             => $c['col'],
 			'description'     => $c['desc'],
 			'count'           => $count,
-			'destination_url' => $dest,
+			'destination_url' => $via_tool ? $symptoms[0]['url'] : $dest,
+			'destination_name' => $via_tool ? 'Tra cứu ' . mb_strtolower( $symptoms[0]['name'] ) : '',
 			'topics'          => $topics,
 			'diseases'        => $diseases,
+			'symptoms'        => $symptoms,
 			'articles'        => $articles,
 		);
 	}
 	$popular = array();
 	foreach ( fdbm_popular_config() as $p ) {
-		$popular[] = array( 'name' => $p[0], 'url' => fdbm_ref_url( $p[1] ) );
+		$pu = fdbm_ref_url( $p[1] );
+		if ( $pu ) {
+			$popular[] = array( 'name' => $p[0], 'url' => $pu );
+		}
 	}
 
 	/* chỉ mục tìm nhanh: bài, bệnh lý, chuyên mục, chuyên đề đã đăng + mục của công cụ tra cứu triệu chứng */
 	$index = array();
+	$alias = fdbm_aliases();
 	$posts = get_posts(
 		array(
 			'post_type'      => array( 'post', 'benh_ly' ),
@@ -229,12 +279,16 @@ function fdbm_data() {
 		)
 	);
 	foreach ( $posts as $p ) {
-		$cats    = get_the_category( $p->ID );
-		$index[] = array(
+		$cats = get_the_category( $p->ID );
+		$row  = array(
 			'n' => wp_strip_all_tags( get_the_title( $p ) ),
 			'u' => get_permalink( $p ),
 			't' => $cats ? $cats[0]->name : 'Bệnh lý',
 		);
+		if ( isset( $alias[ $p->post_name ] ) ) {
+			$row['a'] = $alias[ $p->post_name ];
+		}
+		$index[] = $row;
 	}
 	foreach ( get_categories( array( 'hide_empty' => true ) ) as $cat ) {
 		$index[] = array( 'n' => $cat->name, 'u' => get_category_link( $cat ), 't' => 'Chuyên mục' );
@@ -248,24 +302,13 @@ function fdbm_data() {
 			}
 		}
 	}
-	$tool = fdbm_tool_url();
-	if ( $tool ) {
-		foreach ( fdbm_symptom_data()['symptoms'] as $s ) {
-			$index[] = array( 'n' => $s['name'], 'u' => $tool . '#' . $s['id'], 't' => 'Tra cứu triệu chứng' );
-		}
+	foreach ( $sym_url as $s ) {
+		$index[] = array( 'n' => $s['name'], 'u' => $s['url'], 't' => 'Tra cứu triệu chứng' );
 	}
 	$danger = fdbm_danger_url();
 	if ( $danger ) {
 		$index[] = array( 'n' => 'Dấu hiệu nguy hiểm – khi nào gọi 115', 'u' => $danger, 't' => 'Cấp cứu' );
 	}
-	foreach ( $groups as $g ) {
-		foreach ( $g['diseases'] as $d ) {
-			if ( ! $d['url'] ) {
-				$index[] = array( 'n' => $d['name'], 'u' => '', 't' => 'Đang biên soạn' );
-			}
-		}
-	}
-
 	$data = array( 'groups' => $groups, 'popular' => $popular, 'index' => $index );
 	set_transient( 'fdbm_data_' . FDBM_VER, $data, HOUR_IN_SECONDS );
 	return $data;

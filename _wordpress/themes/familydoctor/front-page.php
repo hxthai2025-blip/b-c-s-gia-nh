@@ -4,22 +4,7 @@
  */
 get_header();
 
-$fd_cats = get_categories( array( 'hide_empty' => false, 'orderby' => 'term_id' ) );
-$fd_by   = array();
-foreach ( $fd_cats as $c ) {
-	$fd_by[ $c->slug ] = $c;
-}
-$fd_order = array( 'kien-thuc-tieu-hoa', 'gan-mat-tuy', 'tim-mach', 'noi-tiet', 'than-tiet-nieu', 'ho-hap', 'than-kinh', 'co-xuong-khop', 'suc-khoe-gia-dinh' );
-
-$fd_featured = get_posts(
-	array(
-		'post_type'      => array( 'benh_ly', 'post' ),
-		'posts_per_page' => 4,
-		'meta_key'       => 'fdc_featured',
-		'meta_value'     => 1,
-		'no_found_rows'  => true,
-	)
-);
+$fd_topics = function_exists( 'fdc_home_topics' ) ? fdc_home_topics( 6 ) : array();
 $fd_latest = get_posts( array( 'post_type' => 'post', 'posts_per_page' => 6, 'no_found_rows' => true ) );
 $fd_pop_ids = function_exists( 'fdc_option' ) ? array_filter( array_map( 'absint', explode( ',', fdc_option( 'popular_ids', '' ) ) ) ) : array();
 $fd_popular = $fd_pop_ids ? get_posts( array( 'post_type' => array( 'post', 'benh_ly' ), 'post__in' => $fd_pop_ids, 'orderby' => 'post__in', 'posts_per_page' => 6, 'no_found_rows' => true ) ) : array();
@@ -58,31 +43,19 @@ else :
 <section class="sec" aria-labelledby="h-ck"><div class="wrap">
 	<div class="section-head"><div><span class="kicker">Chuyên khoa</span><h2 id="h-ck">Tra cứu theo chuyên khoa</h2></div></div>
 	<div class="cat-grid">
-	<?php
-	foreach ( $fd_order as $fd_slug ) :
-		if ( empty( $fd_by[ $fd_slug ] ) ) {
-			continue;
-		}
-		$fd_c  = $fd_by[ $fd_slug ];
-		$fd_n  = (int) $fd_c->count;
-		?>
-		<?php if ( $fd_n > 0 ) : ?>
-			<a class="cat-card" href="<?php echo esc_url( get_category_link( $fd_c ) ); ?>"><span class="ib"><?php echo fd_icon( fd_cat_icon( $fd_slug ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></span><b><?php echo esc_html( $fd_c->name ); ?></b><small><?php echo esc_html( $fd_n ); ?> bài</small></a>
-		<?php else : ?>
-			<div class="cat-card off"><span class="ib"><?php echo fd_icon( fd_cat_icon( $fd_slug ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></span><b><?php echo esc_html( $fd_c->name ); ?></b><small>Đang biên soạn</small></div>
-		<?php endif; ?>
-	<?php endforeach; ?>
+	<?php foreach ( fd_ordered_categories() as $fd_c ) { echo fd_cat_tile( $fd_c ); } // phpcs:ignore WordPress.Security.EscapeOutput ?>
 	</div>
 </div></section>
 
-<?php if ( $fd_featured ) : ?>
+<?php if ( $fd_topics ) : ?>
 <section class="sec soft" aria-labelledby="h-bl"><div class="wrap">
-	<div class="section-head"><div><span class="kicker">Bệnh lý nổi bật</span><h2 id="h-bl">Bệnh lý được quan tâm</h2></div>
+	<div class="section-head"><div><span class="kicker">Thường gặp trong gia đình</span><h2 id="h-bl">Bệnh lý được quan tâm</h2></div>
 		<a class="link-more" href="<?php echo esc_url( get_post_type_archive_link( 'benh_ly' ) ); ?>">Tra cứu bệnh lý <?php echo fd_icon( 'arrow-right' ); // phpcs:ignore WordPress.Security.EscapeOutput ?></a></div>
 	<div class="cond-grid">
-	<?php foreach ( $fd_featured as $fd_p ) : ?>
-		<a class="cond-card" href="<?php echo esc_url( get_permalink( $fd_p ) ); ?>">
-			<span class="thumb"><?php echo fd_thumb_html( $fd_p->ID, 'thumbnail' ) ?: fd_icon( 'stethoscope', 'lg' ); // phpcs:ignore WordPress.Security.EscapeOutput ?></span>
+	<?php foreach ( $fd_topics as $fd_p ) : ?>
+		<?php $fd_pc = function_exists( 'fdc_primary_category' ) ? fdc_primary_category( $fd_p->ID ) : null; ?>
+		<a class="cond-card ic" href="<?php echo esc_url( get_permalink( $fd_p ) ); ?>">
+			<span class="thumb"><?php echo fd_icon( $fd_pc ? fd_cat_icon( $fd_pc->slug ) : 'stethoscope' ); // phpcs:ignore WordPress.Security.EscapeOutput ?></span>
 			<span><b><?php echo esc_html( get_the_title( $fd_p ) ); ?></b><?php if ( has_excerpt( $fd_p ) ) : ?><span class="d"><?php echo esc_html( wp_trim_words( get_the_excerpt( $fd_p ), 16, '…' ) ); ?></span><?php endif; ?></span>
 		</a>
 	<?php endforeach; ?>
@@ -142,9 +115,21 @@ else :
 			array( 'gauge', 'Tính chỉ số BMI', 'Theo ngưỡng dành cho người châu Á.', '#bmi' ),
 			array( 'activity', 'Đọc chỉ số huyết áp', 'Hiểu kết quả đo huyết áp.', '#huyet-ap' ),
 		);
+		$fd_more_tools = array(
+			array( 'thermometer', 'Tra cứu theo triệu chứng', 'Mức độ cần đi khám theo từng triệu chứng.', fd_symptom_tool_url(), 'Tra cứu →' ),
+			array( 'phone', 'Khi nào gọi 115?', 'Dấu hiệu nguy hiểm ở người lớn, trẻ em, thai phụ.', function_exists( 'fdbm_danger_url' ) ? fdbm_danger_url() : '', 'Xem dấu hiệu →' ),
+		);
 		foreach ( $fd_tools as $fd_t ) :
 			?>
 			<a class="tool-card" href="<?php echo esc_url( home_url( '/cong-cu-suc-khoe/' ) . $fd_t[3] ); ?>"><span class="ib"><?php echo fd_icon( $fd_t[0] ); // phpcs:ignore WordPress.Security.EscapeOutput ?></span><b><?php echo esc_html( $fd_t[1] ); ?></b><span><?php echo esc_html( $fd_t[2] ); ?></span><em>Dùng công cụ →</em></a>
+		<?php endforeach; ?>
+		<?php
+		foreach ( $fd_more_tools as $fd_t ) :
+			if ( ! $fd_t[3] ) {
+				continue;
+			}
+			?>
+			<a class="tool-card" href="<?php echo esc_url( $fd_t[3] ); ?>"><span class="ib"><?php echo fd_icon( $fd_t[0] ); // phpcs:ignore WordPress.Security.EscapeOutput ?></span><b><?php echo esc_html( $fd_t[1] ); ?></b><span><?php echo esc_html( $fd_t[2] ); ?></span><em><?php echo esc_html( $fd_t[4] ); ?></em></a>
 		<?php endforeach; ?>
 	</div>
 </div></section>

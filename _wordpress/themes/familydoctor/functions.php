@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FD_VERSION', '1.1.1' );
+define( 'FD_VERSION', '1.2.0' );
 
 add_action( 'after_setup_theme', 'fd_setup' );
 function fd_setup() {
@@ -93,7 +93,7 @@ function fd_nav_items() {
 	return array(
 		array( 'Trang chủ', home_url( '/' ), is_front_page() ),
 		array( 'Tra cứu bệnh lý', get_post_type_archive_link( 'benh_ly' ) ?: home_url( '/benh-ly/' ), is_post_type_archive( 'benh_ly' ) || is_singular( 'benh_ly' ) ),
-		array( 'Triệu chứng', home_url( '/trieu-chung/' ), is_tax( 'trieu_chung' ) || is_page( 'trieu-chung' ) ),
+		array( 'Triệu chứng', fd_symptom_tool_url() ?: home_url( '/trieu-chung/' ), is_tax( 'trieu_chung' ) || is_page( array( 'trieu-chung', 'tra-cuu-theo-trieu-chung' ) ) ),
 		array( 'Sức khỏe gia đình', $cat( 'suc-khoe-gia-dinh' ), is_category( 'suc-khoe-gia-dinh' ) ),
 		array( 'Kiến thức y khoa', home_url( '/kien-thuc-y-khoa/' ), is_page( 'kien-thuc-y-khoa' ) || is_singular( 'post' ) || ( is_category() && ! is_category( 'suc-khoe-gia-dinh' ) ) || is_tax( 'chuyen_de' ) ),
 		array( 'Công cụ sức khỏe', home_url( '/cong-cu-suc-khoe/' ), is_page( 'cong-cu-suc-khoe' ) ),
@@ -116,6 +116,47 @@ function fd_cat_icon( $slug ) {
 		'ho-hap' => 'wind', 'than-kinh' => 'brain', 'co-xuong-khop' => 'bone', 'suc-khoe-gia-dinh' => 'users',
 	);
 	return $map[ $slug ] ?? 'book-open';
+}
+
+/** Địa chỉ công cụ Tra cứu theo triệu chứng (plugin Bản đồ sức khỏe), rỗng nếu chưa có. */
+function fd_symptom_tool_url() {
+	return function_exists( 'fdbm_tool_url' ) ? fdbm_tool_url() : '';
+}
+
+/** Lời giới thiệu của chuyên mục hoặc chuyên đề. */
+function fd_term_lead( $term ) {
+	return function_exists( 'fdc_term_intro' ) ? fdc_term_intro( $term ) : wp_strip_all_tags( term_description( $term ) );
+}
+
+/** Chuyên mục theo thứ tự ưu tiên của y học gia đình; chuyên mục lạ xếp cuối. */
+function fd_ordered_categories( $hide_empty = false ) {
+	$order = array( 'suc-khoe-gia-dinh', 'tim-mach', 'noi-tiet', 'ho-hap', 'kien-thuc-tieu-hoa', 'co-xuong-khop', 'than-kinh', 'than-tiet-nieu', 'gan-mat-tuy' );
+	$cats  = get_categories( array( 'hide_empty' => $hide_empty, 'orderby' => 'term_id' ) );
+	usort(
+		$cats,
+		static function ( $a, $b ) use ( $order ) {
+			$x = array_search( $a->slug, $order, true );
+			$y = array_search( $b->slug, $order, true );
+			return ( false === $x ? 99 : $x ) <=> ( false === $y ? 99 : $y );
+		}
+	);
+	return $cats;
+}
+
+/** Ô chuyên khoa. Chuyên mục chưa có bài thì ẩn, riêng Sức khỏe gia đình hiện khi trang cẩm nang đã có nội dung. */
+function fd_cat_tile( $term ) {
+	$hub = 'suc-khoe-gia-dinh' === $term->slug && function_exists( 'fdc_family_groups' ) && fdc_family_groups();
+	if ( ! $hub && (int) $term->count < 1 ) {
+		return '';
+	}
+	return '<a class="cat-card' . ( $hub ? ' hub' : '' ) . '" href="' . esc_url( get_category_link( $term ) ) . '"><span class="ib">' . fd_icon( fd_cat_icon( $term->slug ) ) . '</span><b>' . esc_html( $term->name ) . '</b><small>'
+		. ( $hub ? 'Cẩm nang cho cả nhà' : esc_html( $term->count ) . ' bài' ) . '</small></a>';
+}
+
+/** Một dòng trong danh sách bài gọn (Tra cứu bệnh lý, Sức khỏe gia đình). */
+function fd_list_item( $post, $label = '', $with_desc = false ) {
+	$desc = ( $with_desc && has_excerpt( $post ) ) ? wp_trim_words( get_the_excerpt( $post ), 20, '…' ) : '';
+	return '<li><a href="' . esc_url( get_permalink( $post ) ) . '"><span><b>' . esc_html( $label ?: get_the_title( $post ) ) . '</b>' . ( $desc ? '<small>' . esc_html( $desc ) . '</small>' : '' ) . '</span>' . fd_icon( 'arrow-right' ) . '</a></li>';
 }
 
 /** Thẻ bài viết dùng chung cho mọi danh sách. */
@@ -212,12 +253,35 @@ add_filter( 'excerpt_length', static function () {
 	return 30;
 } );
 
-/* ───────────── Ảnh chia sẻ mặc định (Zalo, Facebook) khi bài không có ảnh đại diện dùng được ─────────────
- * Rank Math: hai bộ lọc dưới đây đặt ảnh mặc định nếu chưa có ảnh. Nếu ảnh chia sẻ không hiện, đặt ảnh mặc định
+/* ───────────── Ảnh chia sẻ (Zalo, Facebook) khi bài không có ảnh đại diện dùng được ─────────────
+ * Bài có ảnh riêng trong assets/og/{đường-dẫn-bài}.png thì dùng ảnh đó thay cho ảnh mặc định chung.
+ * Ảnh đại diện của bài hoặc ảnh chọn tay trong Rank Math luôn được ưu tiên.
+ * Rank Math: các bộ lọc dưới đây đặt ảnh mặc định nếu chưa có ảnh. Nếu ảnh chia sẻ không hiện, đặt ảnh mặc định
  * thủ công trong Rank Math → Titles & Meta → Global Meta → OpenGraph Thumbnail.
  */
+function fd_share_cover_url() {
+	if ( ! is_singular( array( 'post', 'benh_ly' ) ) ) {
+		return '';
+	}
+	$file = '/assets/og/' . sanitize_file_name( get_post_field( 'post_name', get_queried_object_id() ) ) . '.png';
+	return file_exists( get_template_directory() . $file ) ? get_template_directory_uri() . $file : '';
+}
 function fd_default_og_image( $image = '' ) {
+	$is_default = ! $image || 0 === strpos( basename( (string) $image ), 'og-default' );
+	$cover      = $is_default ? fd_share_cover_url() : '';
+	if ( $cover ) {
+		return $cover;
+	}
 	return $image ? $image : get_template_directory_uri() . '/assets/og-default.png';
 }
+/** Kích thước và mô tả ảnh, để Zalo và Facebook hiện khung ảnh lớn ngay lần chia sẻ đầu tiên. */
+function fd_share_image_meta( $a ) {
+	if ( is_array( $a ) && ! empty( $a['url'] ) && preg_match( '#/assets/(og/[^/]+|og-default)\.png$#', $a['url'] ) ) {
+		$a = array_merge( $a, array( 'width' => 1200, 'height' => 630, 'type' => 'image/png', 'alt' => is_singular() ? wp_strip_all_tags( get_the_title( get_queried_object_id() ) ) : get_bloginfo( 'name' ) ) );
+	}
+	return $a;
+}
+add_filter( 'rank_math/opengraph/facebook/image_array', 'fd_share_image_meta', 20 );
+add_filter( 'rank_math/opengraph/twitter/image_array', 'fd_share_image_meta', 20 );
 add_filter( 'rank_math/opengraph/facebook/image', 'fd_default_og_image', 20 );
 add_filter( 'rank_math/opengraph/twitter/image', 'fd_default_og_image', 20 );

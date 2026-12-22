@@ -2,6 +2,13 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 22/12/2026 – Đợt 1 chỉnh sửa: xong trên bản thử, chưa cài lên web thật
+- **theme familydoctor 1.2.0:** công cụ huyết áp không còn báo "Huyết áp thấp" khi số trên cao (185/55 → độ 3); trang Sức khỏe gia đình (`category-suc-khoe-gia-dinh.php`); Tra cứu bệnh lý liệt kê toàn bộ bài theo chuyên khoa; trang Triệu chứng dẫn tới 16 triệu chứng của công cụ; menu Triệu chứng mở thẳng công cụ; "Bệnh lý được quan tâm" gồm 6 bệnh gia đình hay gặp; mục lục không đánh số hai lần; số trang hiện tại đọc được; 22 ảnh chia sẻ ở `assets/og/` (nguồn: `_wordpress/brand/anh_chia_se.js`).
+- **family-doctor-core 1.1.0:** `includes/family.php` gồm nhóm bài gia đình (không gắn thêm chuyên mục để giữ URL), mô tả mặc định cho trang chưa có mô tả, sửa dữ liệu tổ chức trong Rank Math, thay "Bài 2", "Bài 4" bằng tên bài khi hiển thị. `setup.php` tự tạo lại đường dẫn `/bac-si/…` nếu bị mất sau khi tắt rồi bật plugin.
+- **fd-bodymap 1.1.0:** túi mật và hai thận về đúng chỗ; bỏ nhãn "Đang biên soạn", bệnh chưa có bài thì không hiện (thay quyết định trước đó); thêm cột Tra cứu theo triệu chứng; ô Tìm nhanh hiểu tên thường gọi (cao huyết áp, tiểu đường, tai biến…); tăng độ đậm nhãn; dấu chữ "ĐỀ" ở tiêu đề không còn bị cắt.
+- Đã thử: 71 địa chỉ mở được, không có liên kết hoặc neo hỏng; máy tính và điện thoại không tràn ngang; tắt riêng core hoặc bodymap trang vẫn chạy.
+- Chờ bác sĩ: ngưỡng huyết áp, duyệt 8 bài, sửa một câu ở trang Miễn trừ trách nhiệm.
+
 ## 22/12/2026 – Rà soát toàn trang, lập kế hoạch chỉnh sửa
 - Chủ website đổi mục tiêu: y học gia đình, người đọc là bệnh nhân và người nhà, tạo nhóm khách cho công việc bác sĩ gia đình (thay quyết định 15/12 về tạo lead).
 - Kế hoạch: `_project/KE_HOACH_CHINH_SUA_WEB.md` (37 mục, 4 đợt). Chưa sửa gì trên web thật.

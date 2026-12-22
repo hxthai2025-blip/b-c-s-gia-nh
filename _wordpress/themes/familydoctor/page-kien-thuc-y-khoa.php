@@ -7,7 +7,6 @@ get_template_part( 'template-parts/page-head', null, array(
 	'title'  => 'Kiến thức y khoa',
 	'lead'   => 'Bài viết theo chuyên khoa và chuyên đề, có tóm tắt nhanh, tài liệu tham khảo và hướng dẫn khi nào cần đi khám.',
 ) );
-$fd_cats = get_categories( array( 'hide_empty' => false, 'exclude' => array(), 'orderby' => 'term_id' ) );
 $fd_ser  = get_terms( array( 'taxonomy' => 'chuyen_de', 'hide_empty' => true ) );
 $fd_pg   = max( 1, (int) get_query_var( 'paged' ), (int) get_query_var( 'page' ) );
 $fd_q    = new WP_Query( array( 'post_type' => 'post', 'posts_per_page' => 12, 'paged' => $fd_pg ) );
@@ -15,13 +14,7 @@ $fd_q    = new WP_Query( array( 'post_type' => 'post', 'posts_per_page' => 12, '
 <div class="page-body"><div class="wrap">
 	<h2 style="margin-bottom:16px">Chuyên khoa</h2>
 	<div class="cat-grid">
-	<?php foreach ( $fd_cats as $fd_c ) : ?>
-		<?php if ( $fd_c->count > 0 ) : ?>
-			<a class="cat-card" href="<?php echo esc_url( get_category_link( $fd_c ) ); ?>"><span class="ib"><?php echo fd_icon( fd_cat_icon( $fd_c->slug ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></span><b><?php echo esc_html( $fd_c->name ); ?></b><small><?php echo esc_html( $fd_c->count ); ?> bài</small></a>
-		<?php else : ?>
-			<div class="cat-card off"><span class="ib"><?php echo fd_icon( fd_cat_icon( $fd_c->slug ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></span><b><?php echo esc_html( $fd_c->name ); ?></b><small>Đang biên soạn</small></div>
-		<?php endif; ?>
-	<?php endforeach; ?>
+	<?php foreach ( fd_ordered_categories() as $fd_c ) { echo fd_cat_tile( $fd_c ); } // phpcs:ignore WordPress.Security.EscapeOutput ?>
 	</div>
 
 	<?php if ( $fd_ser && ! is_wp_error( $fd_ser ) ) : ?>

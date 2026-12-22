@@ -88,9 +88,20 @@ $fd_show_pending = apply_filters( 'fd_show_pending_review', true );
 			<ul><?php foreach ( $fd_summary as $fd_s ) : ?><li><?php echo esc_html( $fd_s ); ?></li><?php endforeach; ?></ul></section>
 		<?php endif; ?>
 
-		<?php if ( $fd_toc ) : ?>
+		<?php
+		if ( $fd_toc ) :
+			// Tiêu đề đã có sẵn số ("1. …") thì dùng chính số đó, không đánh số thêm lần nữa.
+			$fd_numbered = false;
+			foreach ( $fd_toc as $fd_i => $fd_t ) {
+				if ( preg_match( '/^(\d+)[.)]\s+(.+)$/us', $fd_t['title'], $fd_m ) ) {
+					$fd_toc[ $fd_i ]['n']     = $fd_m[1];
+					$fd_toc[ $fd_i ]['title'] = $fd_m[2];
+					$fd_numbered              = true;
+				}
+			}
+			?>
 		<nav class="toc" aria-labelledby="muc-luc"><h2 id="muc-luc">Nội dung bài viết</h2>
-			<ol><?php foreach ( $fd_toc as $fd_t ) : ?><li><a href="#<?php echo esc_attr( $fd_t['id'] ); ?>"><?php echo esc_html( $fd_t['title'] ); ?></a></li><?php endforeach; ?></ol></nav>
+			<ol<?php echo $fd_numbered ? ' class="own"' : ''; ?>><?php foreach ( $fd_toc as $fd_t ) : ?><li<?php echo $fd_numbered ? ' data-n="' . esc_attr( $fd_t['n'] ?? '•' ) . '"' : ''; ?>><a href="#<?php echo esc_attr( $fd_t['id'] ); ?>"><?php echo esc_html( $fd_t['title'] ); ?></a></li><?php endforeach; ?></ol></nav>
 		<?php endif; ?>
 
 		<div class="entry-content"><?php echo $fd_content; // phpcs:ignore WordPress.Security.EscapeOutput ?></div>

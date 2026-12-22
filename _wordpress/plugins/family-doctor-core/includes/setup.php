@@ -142,6 +142,11 @@ function fdc_author_setup() {
 		$wp_rewrite->author_structure = null; // buộc tính lại cấu trúc đường dẫn
 	}
 	if ( get_option( 'fdc_author_setup_done' ) === FDC_SETUP_VERSION . '-3' ) {
+		// Tắt rồi bật lại plugin làm mất luật đường dẫn /bac-si/<tên>/ (trang tác giả báo 404): tạo lại khi thấy thiếu.
+		$rules = get_option( 'rewrite_rules' );
+		if ( is_array( $rules ) && $rules && ! isset( $rules['^bac-si/([^/]+)/?$'] ) ) {
+			flush_rewrite_rules( false );
+		}
 		return;
 	}
 	foreach ( get_users( array( 'fields' => array( 'ID', 'user_login', 'user_nicename', 'display_name' ) ) ) as $u ) {

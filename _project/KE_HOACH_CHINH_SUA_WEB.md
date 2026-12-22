@@ -1,6 +1,6 @@
 # Kế hoạch chỉnh sửa bacsi115.com
 
-Ngày rà soát: 22/12/2026. Trạng thái: **kế hoạch, chưa sửa gì trên web thật.**
+Ngày rà soát: 22/12/2026. Trạng thái: **Đợt 1 đã làm và thử xong trên bản thử, chờ bác sĩ cài. Web thật chưa thay đổi.**
 
 Mục tiêu bác sĩ đặt ra:
 1. Website về y học gia đình.
@@ -113,6 +113,13 @@ Mục 1–7, 10–13, 18, 21, 24, 30, 32, 34, 37.
 |---|---|
 | Sửa công cụ huyết áp, bản đồ cơ thể, menu, Tra cứu bệnh lý, trang chủ | Chốt ngưỡng huyết áp (mục 2) |
 | 22 ảnh bìa chia sẻ, mô tả trang | Đọc và duyệt 8 bài (mục 18), chia 2 bài mỗi lần |
+
+**Tình trạng 22/12/2026:** phần của em đã xong trên bản thử: mục 1, 3–7, 10–13, 24, 30, 32, 34, 37. Còn lại:
+- Mục 2: chờ bác sĩ chốt ngưỡng 140/90 hay 130/80. Ngưỡng hiện tại giữ nguyên.
+- Mục 18: chờ bác sĩ đọc và duyệt 8 bài.
+- Mục 21: sửa tay một câu ở trang Miễn trừ trách nhiệm (Trang → Miễn trừ trách nhiệm → mục "Công cụ tra cứu").
+
+**Cài theo thứ tự:** `family-doctor-core-nhe.zip` → `fd-bodymap.zip` (Plugin → Cài mới → Tải plugin lên → Thay thế) → `familydoctor-theme.zip` (Giao diện → Thêm mới → Tải giao diện lên → Thay thế) → LiteSpeed Cache → Xóa tất cả.
 
 ### Đợt 2 – Con đường từ người đọc đến người khám
 Mục 19, 20, 22 và toàn bộ mục 5. Phần này **chờ câu trả lời ở mục 7**. Trước khi có câu trả lời, em chỉ dựng khung trên bản thử và để trống thông tin.

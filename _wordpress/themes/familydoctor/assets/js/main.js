@@ -66,7 +66,8 @@
         ["Mức tăng huyết áp độ 1", "Hãy đo lại vài lần vào những ngày khác nhau và đi khám để được đánh giá.", "warn"],
         ["Mức tăng huyết áp độ 2", "Nên đi khám sớm trong vài ngày tới để được đánh giá và điều trị.", "bad"],
         ["Mức tăng huyết áp độ 3", "Ngồi nghỉ 5 phút rồi đo lại. Nếu vẫn cao, đi khám ngay trong ngày. Nếu kèm đau ngực, khó thở, yếu liệt, nhìn mờ hoặc đau đầu dữ dội: gọi 115.", "bad"]][lv];
-      var low = (s < 90 || d < 60);
+      // Chỉ báo huyết áp thấp khi số trên không cao. Số trên cao mà số dưới thấp (ví dụ 185/55) phải xếp theo mức cao.
+      var low = s < 90 || (d < 60 && s < 130);
       show(o, low ? "warn" : R[2],
         '<span class="muted">Kết quả đo</span><span class="big">' + s + "/" + d + "</span><b>" + (low ? "Huyết áp thấp" : R[0]) + "</b>" +
         (low ? "<p>Huyết áp ở mức thấp. Nếu kèm chóng mặt, ngất, mệt lả, hãy đi khám.</p>" : "<p>" + R[1] + "</p>") +

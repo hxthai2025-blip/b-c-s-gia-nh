@@ -171,7 +171,7 @@ function fdc_fallback_meta() {
 		$type  = 'article';
 	} else {
 		$title = wp_get_document_title();
-		$desc  = is_front_page() ? get_bloginfo( 'description' ) : ( is_archive() ? wp_strip_all_tags( term_description() ) : '' );
+		$desc  = fdc_default_description() ?: ( is_archive() ? wp_strip_all_tags( term_description() ) : '' );
 		$url   = is_front_page() ? home_url( '/' ) : '';
 		$img   = '';
 		$type  = 'website';
@@ -218,7 +218,7 @@ function fdc_robots( $robots ) {
 	$thin = false;
 	if ( is_category() || is_tax() ) {
 		$term = get_queried_object();
-		$thin = $term && 0 === (int) $term->count;
+		$thin = $term && 0 === (int) $term->count && ! fdc_is_family_hub();
 	} elseif ( is_author() ) {
 		$thin = ! have_posts();
 	} elseif ( is_attachment() || is_tag() || is_date() || is_page( 'ung-ho' ) ) {

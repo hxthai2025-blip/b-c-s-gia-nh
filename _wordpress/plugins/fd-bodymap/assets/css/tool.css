@@ -62,8 +62,8 @@
 .fd-tc-c .mt{position:absolute;right:14px;bottom:12px;font-size:.72rem;font-weight:700;color:#1B6F9A}
 .fd-tc-c.hit{box-shadow:0 14px 28px -18px rgba(13,46,79,.6);border-color:#9CCDF0}
 .fd-tc-c.dim{opacity:.55}
-.lv-115{--lv:#D92D20}.lv-24h{--lv:#F79009}.lv-hen{--lv:#1B6F9A}.lv-nha{--lv:#12B76A}
-.fd-tc .lv{display:inline-block;padding:3px 10px;border-radius:999px;font-size:.74rem;font-weight:700;color:#fff;background:var(--lv);white-space:nowrap}
+.lv-115{--lv:#C4281C}.lv-24h{--lv:#B54708}.lv-hen{--lv:#1B6F9A}.lv-nha{--lv:#067647}
+.fd-tc .lv{display:inline-block;padding:3px 10px;border-radius:999px;font-size:.8rem;font-weight:700;color:#fff;background:var(--lv);white-space:nowrap}
 .fd-tc-refs{margin-top:16px;font-size:.86rem;color:var(--muted)}
 .fd-tc-refs summary{cursor:pointer;font-weight:600}
 .fd-tc-legend{margin-top:26px;padding:16px 18px;border-radius:16px;background:#F5F9FC;border:1px solid var(--line)}

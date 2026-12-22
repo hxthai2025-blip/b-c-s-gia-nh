@@ -11,7 +11,8 @@
 			<h2>Tra cứu</h2>
 			<ul>
 				<li><a href="<?php echo esc_url( get_post_type_archive_link( 'benh_ly' ) ?: home_url( '/benh-ly/' ) ); ?>">Tra cứu bệnh lý</a></li>
-				<li><a href="<?php echo esc_url( home_url( '/trieu-chung/' ) ); ?>">Triệu chứng</a></li>
+				<li><a href="<?php echo esc_url( fd_symptom_tool_url() ?: home_url( '/trieu-chung/' ) ); ?>">Tra cứu triệu chứng</a></li>
+				<li><a href="<?php echo esc_url( home_url( '/suc-khoe-gia-dinh/' ) ); ?>">Sức khỏe gia đình</a></li>
 				<li><a href="<?php echo esc_url( home_url( '/kien-thuc-y-khoa/' ) ); ?>">Kiến thức y khoa</a></li>
 				<li><a href="<?php echo esc_url( home_url( '/cong-cu-suc-khoe/' ) ); ?>">Công cụ sức khỏe</a></li>
 			</ul>
