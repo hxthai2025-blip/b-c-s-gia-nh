@@ -2,6 +2,14 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 22/12/2026 – Thiết kế lại công cụ huyết áp theo AHA/ACC 2025, chưa cài lên web thật
+- theme familydoctor 1.2.2 (thay 1.2.1): bảng phân loại trên trang dùng đúng số, tên mức và màu của hình trong bài Tăng huyết áp; dòng ứng với số đo được đánh dấu; lời khuyên lấy theo mục 2, 3, 7, 9, 10 của bài; thêm hướng dẫn đo đúng cách, mục tiêu điều trị, nguồn có DOI.
+- Mức nặng: **trên** 180 và/hoặc **trên** 120 (bảng của AHA). Lời khuyên khẩn và danh sách dấu hiệu gọi 115 hiện từ 180 hoặc từ 120, theo mục 10 của bài.
+- Thay các quy tắc cũ bên dưới: số dưới 110–119 nay là "khám sớm trong vài ngày"; số trên dưới 90 mới báo "Huyết áp thấp" (không thuộc bảng AHA/ACC); số dưới dưới 60 vẫn xếp theo bảng, kèm lưu ý.
+- Ô nhập để trống lúc mở trang, không còn hiện kết quả của số mẫu.
+- Đã thử 21.180 cặp số, không lệch bảng. Sửa thêm nút Menu tràn ngang ở màn hình 320 px.
+- Bảng AHA và mốc đo tại nhà được đối chiếu qua kết quả tìm kiếm trên heart.org và ahajournals.org; chưa mở được toàn văn hướng dẫn từ máy này.
+
 ## 22/12/2026 – Công cụ huyết áp dùng ngưỡng 130/80 (bác sĩ chốt), chưa cài lên web thật
 - theme familydoctor 1.2.1: phân loại theo AHA/ACC 2025: bình thường dưới 120/80; tăng 120–129 và số dưới dưới 80; độ 1 từ 130/80; độ 2 từ 140/90; nặng từ 180/120. Bỏ dòng "đang chờ bác sĩ duyệt lại", ghi rõ nguồn và khác biệt với ESC 2024.
 - Lời khuyên đi khám giữ mốc cũ cho số cao: từ 160/100 khám trong vài ngày, số trên từ 180 hoặc số dưới từ 110 khám trong ngày. "Huyết áp thấp": số trên dưới 90, hoặc số dưới dưới 60 khi số trên dưới 130.
