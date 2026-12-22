@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Family Doctor – Bài viết mới
- * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng, Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn). Tự tạo chuyên mục Thận – Tiết niệu nếu chưa có. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
- * Version: 1.6.0
+ * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng, Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn). Tự tạo chuyên mục Thận – Tiết niệu nếu chưa có. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng. Cùng trang đó có mục Sửa bài đã đăng: xem câu cũ và câu mới, bấm mới áp dụng, có hoàn tác.
+ * Version: 1.7.0
  * Requires PHP: 7.4
  * Author: Family Doctor
  * Text Domain: fd-bai-moi
@@ -10,7 +10,9 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FDBN_VER', '1.6.0' );
+define( 'FDBN_VER', '1.7.0' );
+
+require_once __DIR__ . '/sua-bai.php';
 
 add_action( 'admin_menu', function () {
 	add_management_page( 'Nhập bài mới', 'Nhập bài mới', 'manage_options', 'fd-bai-moi', 'fdbn_page' );
@@ -162,6 +164,7 @@ function fdbn_page() {
 	if ( ! current_user_can( 'manage_options' ) ) {
 		return;
 	}
+	$sua    = fdbn_sua_handle();
 	$data   = fdbn_data();
 	$core   = function_exists( 'fdc_run_import' );
 	$result = null;
@@ -247,6 +250,7 @@ function fdbn_page() {
 		<?php endif; ?>
 		<p style="max-width:980px;color:#50575e">Sau khi tạo: bấm <b>Xem trước</b> để đọc trên giao diện thật, sửa nếu cần, rồi bấm <b>Đăng</b> trong trang sửa bài.
 		Có thể đổi ngày đăng trong trang sửa bài. Bản đồ sức khỏe tự gắn liên kết khi bài được đăng.</p>
+		<?php fdbn_sua_section( $sua ); ?>
 	</div>
 	<?php
 }

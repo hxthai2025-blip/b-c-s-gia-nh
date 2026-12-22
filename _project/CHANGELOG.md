@@ -2,6 +2,14 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 22/12/2026 – Chỉ dùng AHA/ACC 2025 cho huyết áp; bộ tệp Đợt 1, chưa cài lên web thật
+- Bác sĩ chốt: huyết áp chỉ theo AHA/ACC 2025. Bỏ mốc ESC 2024 và nguồn NICE NG136 khỏi bài Tăng huyết áp, 2 hình trong bài và công cụ. Mốc đo tại nhà là 130/80.
+- Tài liệu tham khảo thêm tuyên bố chung AHA/AMA 2020 về tự đo tại nhà (doi:10.1161/CIR.0000000000000803, đã đối chiếu Crossref).
+- fd-bai-moi 1.7.0: mục **Sửa bài đã đăng** (Công cụ → Nhập bài mới): bảng trước/sau, bác sĩ bấm mới áp dụng, sao lưu và hoàn tác; câu đã sửa tay thì để nguyên. Dữ liệu `data/sua-bai.json`, sinh từ `_src/sua_bai.py`.
+- theme 1.2.3: bỏ dòng ESC trong công cụ.
+- Bộ tệp `_wordpress/dist/dot-1/` (4 zip đánh số và hướng dẫn). Đã cài đè thử lên bản sao chạy core 1.0.1, bodymap 1.0.7, bài mới 1.6.0, giao diện 1.1.1: 71 trang không lỗi.
+- Bài Bệnh thận mạn vẫn nêu mục tiêu huyết áp theo KDIGO và NICE; chờ bác sĩ quyết định.
+
 ## 22/12/2026 – Thiết kế lại công cụ huyết áp theo AHA/ACC 2025, chưa cài lên web thật
 - theme familydoctor 1.2.2 (thay 1.2.1): bảng phân loại trên trang dùng đúng số, tên mức và màu của hình trong bài Tăng huyết áp; dòng ứng với số đo được đánh dấu; lời khuyên lấy theo mục 2, 3, 7, 9, 10 của bài; thêm hướng dẫn đo đúng cách, mục tiêu điều trị, nguồn có DOI.
 - Mức nặng: **trên** 180 và/hoặc **trên** 120 (bảng của AHA). Lời khuyên khẩn và danh sách dấu hiệu gọi 115 hiện từ 180 hoặc từ 120, theo mục 10 của bài.

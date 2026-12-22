@@ -27,7 +27,7 @@ files = {}
 # ---------- 1. Phân loại huyết áp ----------
 W, H = 760, 760
 rows = [("Bình thường", "Dưới 120", "và dưới 80", "#12B76A", "#E8F8F0"),
-        ("Tăng", "120–129", "và dưới 80", "#9ACD32", "#F3F9E6"),
+        ("Huyết áp tăng", "120–129", "và dưới 80", "#9ACD32", "#F3F9E6"),
         ("Tăng huyết áp|độ 1", "130–139", "hoặc 80–89", "#F79009", "#FFF4E5"),
         ("Tăng huyết áp|độ 2", "Từ 140", "hoặc từ 90", "#E5484D", "#FFECEE"),
         ("Tăng huyết áp|nặng", "Trên 180", "và/hoặc trên 120", "#9F1239", "#FDE7EF")]
@@ -36,9 +36,9 @@ b += t(330, 150, "Tâm thu (số trên)", 18, 700, MUTED) + t(530, 150, "Tâm tr
 for i, (n, s, d, c, bg) in enumerate(rows):
     y = 170 + i * 92
     b += f'<rect x="40" y="{y}" width="680" height="78" rx="16" fill="{bg}"/><rect x="40" y="{y}" width="10" height="78" rx="5" fill="{c}"/>'
-    b += lines(66, y + 34, n.split("|"), 19, 24, 700, INK) + t(330, y + 49, s, 26, 800, c) + t(530, y + 48, d, 21, 600, INK)
+    b += lines(66, y + (34 if "|" in n else 46), n.split("|"), 19, 24, 700, INK) + t(330, y + 49, s, 26, 800, c) + t(530, y + 48, d, 21, 600, INK)
 b += f'<rect x="40" y="640" width="680" height="70" rx="16" fill="#fff" stroke="#D7E6F2"/>'
-b += lines(60, 668, ["Hướng dẫn châu Âu ESC 2024 chẩn đoán tăng huyết áp từ 140/90 mmHg.", "Chẩn đoán cần dựa trên nhiều lần đo, tốt nhất có thêm đo tại nhà."], 17, 26)
+b += lines(60, 668, ["Hai số thuộc hai mức khác nhau: lấy mức cao hơn.", "Chẩn đoán cần dựa trên nhiều lần đo, tốt nhất có thêm đo tại nhà."], 17, 26)
 files["ha-phan-loai.svg"] = svg(W, H, b + foot(W, H + 0, ""), "Bảng phân loại huyết áp ở người lớn")
 
 # ---------- 2. Đo huyết áp tại nhà ----------
@@ -54,7 +54,7 @@ for i, (n, ti, de) in enumerate(steps):
     b += f'<rect x="40" y="{y}" width="680" height="120" rx="20" fill="#fff" stroke="#D7E6F2"/>'
     b += f'<circle cx="98" cy="{y+60}" r="34" fill="{NAVY}"/>' + t(98, y + 72, n, 32, 800, "#fff", "middle")
     b += t(156, y + 46, ti, 25, 800, INK) + lines(156, y + 78, de, 19, 26)
-b += f'<rect x="40" y="842" width="680" height="34" rx="10" fill="#E6F3FC"/>' + t(380, 866, "Trung bình đo tại nhà từ 135/85 mmHg trở lên: nên đi khám (ESC 2024)", 17, 600, NAVY, "middle")
+b += f'<rect x="40" y="842" width="680" height="34" rx="10" fill="#E6F3FC"/>' + t(380, 866, "Trung bình đo tại nhà từ 130/80 mmHg trở lên: nên đi khám (AHA/ACC 2025)", 17, 600, NAVY, "middle")
 files["ha-do-tai-nha.svg"] = svg(W, H + 10, b, "Năm bước đo huyết áp tại nhà")
 
 # ---------- 3. Lối sống hạ huyết áp ----------

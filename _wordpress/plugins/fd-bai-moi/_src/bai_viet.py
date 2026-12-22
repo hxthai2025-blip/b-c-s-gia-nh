@@ -48,9 +48,8 @@ GRAPHIC = "Đồ họa: Family Doctor, vẽ lại từ hướng dẫn được t
 HA = "".join([
     "<p>Tăng huyết áp thường không gây triệu chứng. Nhiều người chỉ biết mình bị bệnh khi đo huyết áp tình cờ, "
     "hoặc khi đã có biến chứng như đột quỵ hay nhồi máu cơ tim. Vì vậy tăng huyết áp được gọi là “kẻ giết người thầm lặng”.</p>"
-    "<p>Bài viết tóm tắt cách nhận biết, đo và kiểm soát huyết áp theo các hướng dẫn mới nhất: "
-    "hướng dẫn của Hội Tim mạch Hoa Kỳ và Trường môn Tim mạch Hoa Kỳ (AHA/ACC) năm 2025 "
-    "và của Hội Tim mạch châu Âu (ESC) năm 2024.</p>",
+    "<p>Bài viết tóm tắt cách nhận biết, đo và kiểm soát huyết áp theo "
+    "hướng dẫn năm 2025 của Hội Tim mạch Hoa Kỳ và Trường môn Tim mạch Hoa Kỳ (AHA/ACC).</p>",
 
     h2(1, "tang-huyet-ap-la-gi", "Tăng huyết áp là gì?"),
     "<p>Huyết áp là áp lực của dòng máu lên thành động mạch, gồm hai chỉ số: "
@@ -60,22 +59,22 @@ HA = "".join([
     "Số còn lại là tăng huyết áp <b>thứ phát</b> do một bệnh khác gây ra.</p>",
 
     h2(2, "huyet-ap-bao-nhieu-la-cao", "Huyết áp bao nhiêu là cao?"),
-    fig("ha-phan-loai.svg", "Bảng phân loại huyết áp người lớn theo AHA/ACC 2025: bình thường dưới 120/80, tăng 120–129, tăng huyết áp độ 1 từ 130/80, độ 2 từ 140/90, nặng trên 180/120",
+    fig("ha-phan-loai.svg?v=2", "Bảng phân loại huyết áp người lớn theo AHA/ACC 2025: bình thường dưới 120/80, tăng 120–129, tăng huyết áp độ 1 từ 130/80, độ 2 từ 140/90, nặng trên 180/120",
         "Phân loại huyết áp đo tại phòng khám theo AHA/ACC 2025. " + GRAPHIC),
-    "<p>Hai hướng dẫn lớn dùng ngưỡng hơi khác nhau:</p>",
+    "<p>Theo AHA/ACC 2025:</p>",
     ul([
-        "<b>AHA/ACC 2025 (Hoa Kỳ)</b>: chẩn đoán tăng huyết áp khi huyết áp từ <b>130/80 mmHg</b> trở lên.",
-        "<b>ESC 2024 (châu Âu)</b>: chẩn đoán khi huyết áp phòng khám từ <b>140/90 mmHg</b> trở lên; "
-        "mức 120–139/70–89 được gọi là “huyết áp tăng” và cần đánh giá thêm nguy cơ tim mạch.",
+        "<b>Tăng huyết áp</b>: số trên từ <b>130</b> hoặc số dưới từ <b>80 mmHg</b> trở lên. Hai số thuộc hai mức khác nhau thì lấy mức cao hơn.",
+        "<b>Huyết áp tăng</b>: số trên 120–129 và số dưới thấp hơn 80. Mức này chưa phải tăng huyết áp, "
+        "nhưng nên thay đổi lối sống để phòng bệnh.",
     ]),
-    "<p>Điểm chung: không chẩn đoán dựa trên một lần đo. Bác sĩ cần nhiều lần đo ở các buổi khác nhau, "
+    "<p>Không chẩn đoán dựa trên một lần đo. Bác sĩ cần nhiều lần đo ở các buổi khác nhau, "
     "và nên kiểm tra thêm bằng <b>đo tại nhà</b> hoặc <b>đo huyết áp 24 giờ</b>. Cách này giúp phát hiện "
     "“tăng huyết áp áo choàng trắng” (chỉ cao khi gặp bác sĩ) và “tăng huyết áp ẩn giấu” (bình thường ở phòng khám nhưng cao ở nhà).</p>",
 
     h2(3, "do-huyet-ap-tai-nha", "Đo huyết áp tại nhà đúng cách"),
-    fig("ha-do-tai-nha.svg", "Năm bước đo huyết áp tại nhà: chuẩn bị, ngồi nghỉ 5 phút, tay đặt ngang tim, đo 2 lần cách 1 phút, đo sáng và tối trong 7 ngày",
+    fig("ha-do-tai-nha.svg?v=2", "Năm bước đo huyết áp tại nhà: chuẩn bị, ngồi nghỉ 5 phút, tay đặt ngang tim, đo 2 lần cách 1 phút, đo sáng và tối trong 7 ngày",
         "Năm bước đo huyết áp tại nhà. " + GRAPHIC),
-    "<p>Theo ESC 2024, nếu trung bình các lần đo tại nhà từ <b>135/85 mmHg</b> trở lên thì được xem là tăng huyết áp. "
+    "<p>Theo AHA/ACC 2025, mốc 130/80 dùng cho cả số đo tại phòng khám và tại nhà. Nếu trung bình các lần đo tại nhà từ <b>130/80 mmHg</b> trở lên, hãy đi khám để được đánh giá. "
     "Hãy mang sổ ghi hoặc ảnh chụp kết quả cho bác sĩ xem, kèm theo máy đo để bác sĩ kiểm tra độ chính xác khi cần.</p>",
     ul([
         "Chọn máy đo bắp tay tự động đã được kiểm định; vòng bít vừa cỡ tay (tay to cần vòng bít cỡ lớn).",
@@ -120,8 +119,8 @@ HA = "".join([
     h2(7, "muc-tieu-huyet-ap", "Mục tiêu điều trị"),
     ul([
         "<b>AHA/ACC 2025</b>: mục tiêu dưới <b>130/80 mmHg</b> cho đa số người lớn, và khuyến khích hạ tâm thu về dưới 120 nếu dung nạp được.",
-        "<b>ESC 2024</b>: mục tiêu tâm thu <b>120–129 mmHg</b> nếu người bệnh dung nạp tốt; "
-        "người rất cao tuổi, suy yếu hoặc dễ choáng khi đứng dậy cần mục tiêu cá thể hóa.",
+        "<b>Mục tiêu riêng</b>: người suy yếu, có nhiều bệnh nặng, đang được chăm sóc dài ngày tại cơ sở y tế "
+        "và phụ nữ mang thai cần bác sĩ đặt mức phù hợp, sau khi trao đổi cùng người bệnh và gia đình.",
     ]),
     "<p>Hạ huyết áp từ từ, theo dõi tại nhà, và báo bác sĩ nếu chóng mặt khi đứng dậy.</p>",
 
@@ -194,9 +193,8 @@ HA_FAQ = [
 HA_REF = [
     "<p>Jones DW, Ferdinand KC, Taler SJ, et al. 2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults. Circulation. 2025. "
     '<a href="https://doi.org/10.1161/CIR.0000000000001356" rel="noopener" target="_blank">doi:10.1161/CIR.0000000000001356</a></p>',
-    "<p>McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024. "
-    '<a href="https://doi.org/10.1093/eurheartj/ehae178" rel="noopener" target="_blank">doi:10.1093/eurheartj/ehae178</a></p>',
-    '<p>NICE. Hypertension in adults: diagnosis and management (NG136). <a href="https://www.nice.org.uk/guidance/ng136" rel="noopener" target="_blank">nice.org.uk/guidance/ng136</a></p>',
+    "<p>Shimbo D, Artinian NT, Basile JN, et al. Self-Measured Blood Pressure Monitoring at Home: A Joint Policy Statement From the American Heart Association and American Medical Association. Circulation. 2020;142(4). "
+    '<a href="https://doi.org/10.1161/CIR.0000000000000803" rel="noopener" target="_blank">doi:10.1161/CIR.0000000000000803</a></p>',
 ]
 
 # ---------------------------------------------------------------- 2. Đái tháo đường type 2
@@ -466,15 +464,15 @@ ARTICLES = [
         "Tăng huyết áp: ngưỡng chẩn đoán, cách đo tại nhà và điều trị theo hướng dẫn mới",
         "tim-mach", HA,
         ["Tăng huyết áp thường không có triệu chứng; cách duy nhất để biết là đo huyết áp.",
-         "AHA/ACC 2025 chẩn đoán từ 130/80 mmHg; ESC 2024 từ 140/90 mmHg tại phòng khám.",
+         "AHA/ACC 2025 chẩn đoán tăng huyết áp từ 130/80 mmHg, dùng cho cả số đo tại phòng khám và tại nhà.",
          "Đo tại nhà đúng cách giúp chẩn đoán chính xác và theo dõi điều trị.",
          "Ăn nhạt, vận động, giảm cân, hạn chế rượu bia là nền tảng; nhiều người cần 2 thuốc.",
          "Huyết áp từ 180/120 kèm đau ngực, khó thở, yếu liệt, lú lẫn: gọi 115."],
         HA_FAQ, HA_REF,
-        ("ha-phan-loai.svg", "Bảng phân loại huyết áp người lớn theo AHA/ACC 2025", "Phân loại huyết áp theo AHA/ACC 2025. " + GRAPHIC),
+        ("ha-phan-loai.svg?v=2", "Bảng phân loại huyết áp người lớn theo AHA/ACC 2025", "Phân loại huyết áp theo AHA/ACC 2025. " + GRAPHIC),
         "Tăng huyết áp: chẩn đoán, đo tại nhà, điều trị (hướng dẫn 2025)",
-        "Huyết áp bao nhiêu là cao theo AHA/ACC 2025 và ESC 2024, cách đo tại nhà đúng, thay đổi lối sống, thuốc và khi nào cần gọi 115.",
-        "Huyết áp bao nhiêu là cao, đo tại nhà thế nào cho đúng, khi nào cần uống thuốc và khi nào phải đi cấp cứu, theo hướng dẫn AHA/ACC 2025 và ESC 2024."),
+        "Huyết áp bao nhiêu là cao theo AHA/ACC 2025, cách đo tại nhà đúng, thay đổi lối sống, thuốc và khi nào cần gọi 115.",
+        "Huyết áp bao nhiêu là cao, đo tại nhà thế nào cho đúng, khi nào cần uống thuốc và khi nào phải đi cấp cứu, theo hướng dẫn AHA/ACC 2025."),
     art("dai-thao-duong-type-2-dau-hieu-chan-doan-dieu-tri",
         "Đái tháo đường type 2: dấu hiệu, chẩn đoán và điều trị theo ADA 2027",
         "noi-tiet", DTD,

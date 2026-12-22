@@ -70,7 +70,6 @@ get_template_part( 'template-parts/page-head', null, array(
 					<li>Hai số thuộc hai mức khác nhau thì lấy mức cao hơn.</li>
 					<li>Mốc 130/80 dùng cho cả số đo tại phòng khám và tại nhà.</li>
 					<li>Đang điều trị: mục tiêu cho đa số người lớn là dưới 130/80, trừ khi bác sĩ đặt mục tiêu khác cho bạn.</li>
-					<li>Hướng dẫn châu Âu ESC 2024 chẩn đoán từ 140/90 tại phòng khám, 135/85 tại nhà, nên kết luận ở nơi bạn khám có thể khác.</li>
 					<li>Bảng này không dùng cho trẻ em. Phụ nữ mang thai hoặc mới sinh có huyết áp từ 140/90 cần đi khám sớm.</li>
 				</ul>
 				<?php if ( $fd_ha_url ) : ?><p class="bp-more"><a href="<?php echo esc_url( $fd_ha_url ); ?>">Đọc bài Tăng huyết áp</a> · <a href="<?php echo esc_url( $fd_ha_url ); ?>#khi-nao-goi-115">Khi nào cần đi cấp cứu?</a></p><?php endif; ?>

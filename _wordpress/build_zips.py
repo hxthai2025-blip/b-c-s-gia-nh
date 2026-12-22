@@ -50,7 +50,7 @@ zip_dir(WP / "themes/familydoctor-v4", "familydoctor-v4-theme.zip", "familydocto
 zip_dir(WP / "plugins/family-doctor-core", "family-doctor-core.zip", "family-doctor-core")
 SKIP.add("trieu_chung.py")  # mã nguồn sinh dữ liệu, không cần trên máy chủ
 zip_dir(WP / "plugins/fd-bodymap", "fd-bodymap.zip", "fd-bodymap")
-SKIP.update({"hinh.py", "bai_viet.py", "thoai_hoa_khop_goi.py", "thoai-hoa-khop-goi.md", "viem_quanh_khop_vai.py", "viem-quanh-khop-vai.md", "bai_dot_2.py", "bai_dot_3.py"})
+SKIP.update({"hinh.py", "bai_viet.py", "thoai_hoa_khop_goi.py", "thoai-hoa-khop-goi.md", "viem_quanh_khop_vai.py", "viem-quanh-khop-vai.md", "bai_dot_2.py", "bai_dot_3.py", "sua_bai.py"})
 zip_dir(WP / "plugins/fd-bai-moi", "fd-bai-moi.zip", "fd-bai-moi")
 zip_dir(WP / "plugins/fd-duyet-chuyen-mon", "fd-duyet-chuyen-mon.zip", "fd-duyet-chuyen-mon")
 
@@ -61,3 +61,17 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         if f.is_file() and f.name not in SKIP and f.name != "assets-img.zip":
             z.write(f, f"family-doctor-core/{f.relative_to(WP / 'plugins/family-doctor-core').as_posix()}")
 print(f"family-doctor-core-nhe.zip: {out.stat().st_size // 1024} KB")
+
+# Bộ tệp của Đợt 1, đánh số theo thứ tự cài (WordPress nhận theo thư mục bên trong, tên tệp zip không ảnh hưởng)
+DOT1 = DIST / "dot-1"
+DOT1.mkdir(exist_ok=True)
+for f in DOT1.glob("*.zip"):
+    f.unlink()
+for i, (src, name) in enumerate([
+    ("family-doctor-core-nhe.zip", "family-doctor-core"),
+    ("fd-bodymap.zip", "fd-bodymap"),
+    ("fd-bai-moi.zip", "fd-bai-moi"),
+    ("familydoctor-theme.zip", "familydoctor-giao-dien"),
+], 1):
+    (DOT1 / f"{i}-{name}.zip").write_bytes((DIST / src).read_bytes())
+print("dot-1:", ", ".join(sorted(p.name for p in DOT1.glob("*.zip"))))
