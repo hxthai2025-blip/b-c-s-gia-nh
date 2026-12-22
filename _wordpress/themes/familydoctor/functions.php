@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FD_VERSION', '1.0.0' );
+define( 'FD_VERSION', '1.1.1' );
 
 add_action( 'after_setup_theme', 'fd_setup' );
 function fd_setup() {
@@ -112,7 +112,7 @@ function fd_breadcrumb( $items ) {
 
 function fd_cat_icon( $slug ) {
 	$map = array(
-		'kien-thuc-tieu-hoa' => 'stomach', 'gan-mat-tuy' => 'droplet', 'tim-mach' => 'heart-pulse', 'noi-tiet' => 'flask',
+		'kien-thuc-tieu-hoa' => 'stomach', 'gan-mat-tuy' => 'droplet', 'tim-mach' => 'heart-pulse', 'noi-tiet' => 'flask', 'than-tiet-nieu' => 'kidney',
 		'ho-hap' => 'wind', 'than-kinh' => 'brain', 'co-xuong-khop' => 'bone', 'suc-khoe-gia-dinh' => 'users',
 	);
 	return $map[ $slug ] ?? 'book-open';

@@ -1120,7 +1120,7 @@ def build():
             "Nhận biết suy giáp và cường giáp, đọc kết quả TSH, FT4, uống levothyroxine đúng cách, khi nào cần điều trị suy giáp nhẹ, các lựa chọn điều trị Basedow và lưu ý khi mang thai."),
         art("benh-than-man-sang-loc-egfr-acr-bao-ve-than",
             "Bệnh thận mạn: ai cần kiểm tra, đọc eGFR và ACR, cách bảo vệ thận theo KDIGO 2024",
-            "noi-tiet", TM,
+            "than-tiet-nieu", TM,
             ["Bệnh thận mạn thường không có triệu chứng; chỉ phát hiện qua xét nghiệm máu (eGFR) và nước tiểu (ACR).",
              "Người đái tháo đường, tăng huyết áp, bệnh tim mạch, gút, từng tổn thương thận cấp nên được kiểm tra thận.",
              "Chẩn đoán khi bất thường kéo dài trên 3 tháng; mức nguy cơ dựa trên cả eGFR và ACR.",

@@ -38,6 +38,7 @@ function fdc_activate() {
 		'gan-mat-tuy'        => 'Gan mật tụy',
 		'tim-mach'           => 'Tim mạch',
 		'noi-tiet'           => 'Nội tiết',
+		'than-tiet-nieu'     => 'Thận – Tiết niệu',
 		'ho-hap'             => 'Hô hấp',
 		'than-kinh'          => 'Thần kinh',
 		'co-xuong-khop'      => 'Cơ xương khớp',

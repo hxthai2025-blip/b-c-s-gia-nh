@@ -7,7 +7,7 @@
   if (!raw) return;
   var DATA = JSON.parse(raw.textContent);
   var G = {}; DATA.groups.forEach(function (g) { G[g.slug] = g; });
-  var COLORS = { "tieu-hoa-gan-mat-tuy": ["#EE7D1A", "#FFF1E3"], "tim-mach": ["#E5484D", "#FFECEE"], "ho-hap": ["#1E90D6", "#E6F3FC"], "noi-tiet-chuyen-hoa": ["#2F9A47", "#E9F7EA"], "co-xuong-khop": ["#8360D6", "#F1ECFD"], "than-kinh": ["#4A64EA", "#ECEFFE"], "da-lieu-benh-ly-khac": ["#D08E00", "#FFF6DC"] };
+  var COLORS = { "tieu-hoa-gan-mat-tuy": ["#EE7D1A", "#FFF1E3"], "tim-mach": ["#E5484D", "#FFECEE"], "ho-hap": ["#1E90D6", "#E6F3FC"], "noi-tiet-chuyen-hoa": ["#2F9A47", "#E9F7EA"], "co-xuong-khop": ["#8360D6", "#F1ECFD"], "than-kinh": ["#4A64EA", "#ECEFFE"], "da-lieu-benh-ly-khac": ["#D08E00", "#FFF6DC"], "than-tiet-nieu": ["#0E8C86", "#E2F6F4"] };
   var $ = function (s, r) { return (r || root).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || root).querySelectorAll(s)); };
   var NS = "http://www.w3.org/2000/svg";

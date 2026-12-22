@@ -9,7 +9,7 @@ $fd_by   = array();
 foreach ( $fd_cats as $c ) {
 	$fd_by[ $c->slug ] = $c;
 }
-$fd_order = array( 'kien-thuc-tieu-hoa', 'gan-mat-tuy', 'tim-mach', 'noi-tiet', 'ho-hap', 'than-kinh', 'co-xuong-khop', 'suc-khoe-gia-dinh' );
+$fd_order = array( 'kien-thuc-tieu-hoa', 'gan-mat-tuy', 'tim-mach', 'noi-tiet', 'than-tiet-nieu', 'ho-hap', 'than-kinh', 'co-xuong-khop', 'suc-khoe-gia-dinh' );
 
 $fd_featured = get_posts(
 	array(

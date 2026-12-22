@@ -206,3 +206,13 @@ Bản sửa chỉ đổi cách đọc dữ liệu, không sửa nội dung trong
 3. Công cụ → Nhập bài mới → **Tạo bản nháp**: bài đã có được bỏ qua, chỉ tạo 4 bản nháp mới. Nếu 4 bài Đợt 2 vẫn là bản nháp cũ (từ 1.3.0), bấm thêm **Cập nhật bản nháp lên phiên bản mới** (xem mục "Viết lại 21/12/2026").
 4. Xóa bộ nhớ đệm LiteSpeed. Mở lại bài Cúm mùa và Viêm quanh khớp vai: phần Câu hỏi thường gặp phải hiện đủ câu trả lời.
 5. Xem trước 4 bài mới, duyệt, rồi đăng.
+
+# Bổ sung 22/12/2026: chuyên mục Thận – Tiết niệu (fd-bai-moi 1.6.0, fd-bodymap 1.0.7, theme 1.1.1)
+
+- Bài Bệnh thận mạn chuyển sang chuyên mục **Thận – Tiết niệu**. Đường dẫn mới: `/than-tiet-nieu/benh-than-man-sang-loc-egfr-acr-bao-ve-than/` (bài chưa đăng nên không có đường dẫn cũ cần chuyển hướng).
+- fd-bai-moi 1.6.0 tự tạo chuyên mục `than-tiet-nieu` khi bấm **Tạo bản nháp** (không đổi chuyên mục đã có).
+- Bản đồ sức khỏe 1.0.7: thêm nhóm thứ 8 "Thận – Tiết niệu" (thận và bàng quang trên hình người). Bệnh lý: Bệnh thận mạn (có bài), Sỏi thận, Nhiễm trùng đường tiết niệu, Phì đại tuyến tiền liệt (Đang biên soạn).
+- Theme familydoctor 1.1.1: thêm ô chuyên mục Thận – Tiết niệu trên trang chủ, biểu tượng quả thận.
+- family-doctor-core: thêm chuyên mục này vào danh sách tạo khi kích hoạt (chỉ ảnh hưởng cài mới).
+
+**Nếu đã nhập bản nháp Bệnh thận mạn từ 1.5.0** (đang ở Nội tiết): sau khi bấm Tạo bản nháp (để tạo chuyên mục), mở bài → khung Chuyên mục: chọn "Thận – Tiết niệu", bỏ chọn "Nội tiết" → Lưu nháp.

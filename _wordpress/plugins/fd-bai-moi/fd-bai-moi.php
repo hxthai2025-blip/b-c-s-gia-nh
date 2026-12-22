@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Family Doctor – Bài viết mới
- * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng, Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn). Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
- * Version: 1.5.0
+ * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng, Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn). Tự tạo chuyên mục Thận – Tiết niệu nếu chưa có. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
+ * Version: 1.6.0
  * Requires PHP: 7.4
  * Author: Family Doctor
  * Text Domain: fd-bai-moi
@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FDBN_VER', '1.5.0' );
+define( 'FDBN_VER', '1.6.0' );
 
 add_action( 'admin_menu', function () {
 	add_management_page( 'Nhập bài mới', 'Nhập bài mới', 'manage_options', 'fd-bai-moi', 'fdbn_page' );
@@ -143,6 +143,21 @@ function fdbn_update_drafts( $data ) {
 	return $rows;
 }
 
+/**
+ * Tạo các chuyên mục mà gói bài cần nhưng website chưa có (không đổi chuyên mục đã có).
+ * Hiện có: Thận – Tiết niệu (than-tiet-nieu).
+ */
+function fdbn_ensure_categories() {
+	$need = array(
+		'than-tiet-nieu' => array( 'Thận – Tiết niệu', 'Bệnh thận và đường tiết niệu: bệnh thận mạn, sỏi thận, nhiễm trùng tiết niệu, tuyến tiền liệt.' ),
+	);
+	foreach ( $need as $slug => $info ) {
+		if ( ! term_exists( $slug, 'category' ) ) {
+			wp_insert_term( $info[0], 'category', array( 'slug' => $slug, 'description' => $info[1] ) );
+		}
+	}
+}
+
 function fdbn_page() {
 	if ( ! current_user_can( 'manage_options' ) ) {
 		return;
@@ -162,6 +177,7 @@ function fdbn_page() {
 			$a['draft_only'] = true; // Luôn tạo bản nháp; bác sĩ duyệt rồi mới đăng.
 		}
 		unset( $a );
+		fdbn_ensure_categories();
 		$result = fdc_run_import( $data, false );
 		fdbn_extra_meta( $data );
 		if ( function_exists( 'fdbm_flush' ) ) {
@@ -193,7 +209,7 @@ function fdbn_page() {
 				?>
 				<tr>
 					<td><b><?php echo esc_html( $a['title'] ); ?></b><br><code>/<?php echo esc_html( $a['category'] . '/' . $a['slug'] ); ?>/</code></td>
-					<td><?php echo $cat ? esc_html( $cat->name ) : '<span style="color:#b32d2e">Chưa có chuyên mục “' . esc_html( $a['category'] ) . '”</span>'; ?></td>
+					<td><?php echo $cat ? esc_html( $cat->name ) : '<span style="color:#b26200">Chuyên mục “' . esc_html( $a['category'] ) . '” sẽ được tạo khi bấm Tạo bản nháp</span>'; ?></td>
 					<td>
 						<?php
 						echo $p ? esc_html( 'publish' === $p->post_status ? 'Đã đăng' : 'Bản nháp' ) : 'Chưa nhập';

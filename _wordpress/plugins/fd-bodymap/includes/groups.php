@@ -1,6 +1,6 @@
 <?php
 /**
- * Cấu hình 7 nhóm chuyên đề và cách lấy dữ liệu thật từ WordPress.
+ * Cấu hình 8 nhóm chuyên đề và cách lấy dữ liệu thật từ WordPress.
  * Không có URL nào được viết tay: mọi liên kết đều lấy từ bài, chuyên mục, chuyên đề đã đăng.
  * Bệnh chưa có bài đã đăng hiển thị "Đang biên soạn" và không có liên kết.
  */
@@ -43,6 +43,16 @@ function fdbm_config() {
 				array( 'Sỏi túi mật', 'soi-tui-mat-nguyen-nhan-trieu-chung-dieu-tri' ),
 				array( 'Viêm đại tràng', '' ),
 			),
+		),
+		'than-tiet-nieu'       => array(
+			'name'     => 'Thận – Tiết niệu',
+			'icon'     => 'thantietnieu',
+			'col'      => 'l',
+			'desc'     => 'Bệnh thận mạn, sỏi thận, nhiễm trùng tiết niệu, tuyến tiền liệt.',
+			'cats'     => array( 'than-tiet-nieu' ),
+			'dest'     => 'than-tiet-nieu',
+			'series'   => array(),
+			'diseases' => array( array( 'Bệnh thận mạn', 'benh-than-man-sang-loc-egfr-acr-bao-ve-than' ), array( 'Sỏi thận', '' ), array( 'Nhiễm trùng đường tiết niệu', '' ), array( 'Phì đại tuyến tiền liệt', '' ) ),
 		),
 		'than-kinh'            => array(
 			'name'     => 'Thần kinh',

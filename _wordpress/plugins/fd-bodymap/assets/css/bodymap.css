@@ -82,6 +82,7 @@
 .bm-card[data-group="co-xuong-khop"]{--c:#8360D6;--bg:#F1ECFD}
 .bm-card[data-group="than-kinh"]{--c:#4A64EA;--bg:#ECEFFE}
 .bm-card[data-group="da-lieu-benh-ly-khac"]{--c:#D08E00;--bg:#FFF6DC}
+.bm-card[data-group="than-tiet-nieu"]{--c:#0E8C86;--bg:#E2F6F4}
 
 /* cột tìm nhanh */
 .bm-side{grid-column:4;display:none;flex-direction:column;gap:14px;position:relative;z-index:2}
