@@ -119,7 +119,7 @@ Mục 1–7, 10–13, 18, 21, 24, 30, 32, 34, 37.
 - Mục 18: chờ bác sĩ đọc và duyệt 8 bài.
 - Mục 21: sửa tay một câu ở trang Miễn trừ trách nhiệm (Trang → Miễn trừ trách nhiệm → mục "Công cụ tra cứu").
 
-**Cài theo thứ tự:** 4 tệp đánh số trong `_wordpress/dist/dot-1/`, làm theo `HUONG_DAN_CAI_DOT_1.md` trong cùng thư mục.
+**Cài theo thứ tự:** 3 tệp đánh số trong `_wordpress/dist/dot-1/`, làm theo `HUONG_DAN_CAI_DOT_1.md` trong cùng thư mục.
 
 ### Đợt 2 – Con đường từ người đọc đến người khám
 Mục 19, 20, 22 và toàn bộ mục 5. Phần này **chờ câu trả lời ở mục 7**. Trước khi có câu trả lời, em chỉ dựng khung trên bản thử và để trống thông tin.
