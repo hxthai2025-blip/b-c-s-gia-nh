@@ -2,7 +2,11 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
-## 22/12/2026 – Công cụ huyết áp chỉ theo AHA/ACC 2025; bộ tệp Đợt 1, chưa cài lên web thật
+## 22/12/2026 – Đợt 1 đã lên web thật
+- Bác sĩ cài core 1.1.0, bodymap 1.1.0, giao diện 1.2.3 và sửa câu ở trang Miễn trừ trách nhiệm.
+- Kiểm tra từ ngoài: 71 trang không lỗi, không neo hỏng, không tràn ngang ở 390 và 320 px, không lỗi JS; tệp công cụ trùng bản đã thử; bài Tăng huyết áp giữ nguyên nội dung.
+
+## 22/12/2026 – Công cụ huyết áp chỉ theo AHA/ACC 2025; bộ tệp Đợt 1
 - theme 1.2.3: bỏ dòng nhắc ESC 2024 trong công cụ. Bài Tăng huyết áp và các hình trong bài **giữ nguyên** (bác sĩ chốt).
 - Bộ tệp `_wordpress/dist/dot-1/`: 3 zip đánh số (core 1.1.0, bodymap 1.1.0, giao diện 1.2.3) và hướng dẫn. Không cần cài lại fd-bai-moi (vẫn 1.6.0).
 
