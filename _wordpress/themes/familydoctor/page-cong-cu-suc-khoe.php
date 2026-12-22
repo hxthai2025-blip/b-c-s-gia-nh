@@ -26,13 +26,18 @@ get_template_part( 'template-parts/page-head', null, array(
 		<h2 id="t-bp">Đọc chỉ số huyết áp</h2>
 		<form id="bpForm" novalidate>
 			<div class="f-row">
-				<label>Số trên: tâm thu (mmHg)<input id="bpSys" type="number" inputmode="numeric" min="60" max="260" value="120"></label>
-				<label>Số dưới: tâm trương (mmHg)<input id="bpDia" type="number" inputmode="numeric" min="30" max="160" value="80"></label>
+				<label>Số trên: tâm thu (mmHg)<input id="bpSys" type="number" inputmode="numeric" min="60" max="260" value="115"></label>
+				<label>Số dưới: tâm trương (mmHg)<input id="bpDia" type="number" inputmode="numeric" min="30" max="160" value="75"></label>
 			</div>
 			<button class="btn" type="submit">Xem kết quả</button>
 		</form>
 		<div class="out" id="bpOut" aria-live="polite"></div>
-		<p class="note-draft">Các ngưỡng trong công cụ này đang chờ bác sĩ duyệt lại (phân loại huyết áp đo tại phòng khám so với đo tại nhà). Kết quả chỉ để tham khảo.</p>
+		<p class="muted" style="margin-top:10px;font-size:.9rem">Ngưỡng theo hướng dẫn AHA/ACC 2025 (Hoa Kỳ): bình thường dưới 120/80; huyết áp tăng khi số trên 120–129 và số dưới còn dưới 80; độ 1 từ 130/80; độ 2 từ 140/90; nặng từ 180/120. Hai số thuộc hai mức khác nhau thì lấy mức cao hơn. Hướng dẫn châu Âu ESC 2024 chẩn đoán từ 140/90, nên kết luận ở nơi bạn khám có thể khác. Trẻ em và phụ nữ mang thai cần được bác sĩ đánh giá riêng.<?php
+			$fd_ha = get_page_by_path( 'tang-huyet-ap-chan-doan-dieu-tri-theo-huong-dan-moi', OBJECT, 'post' );
+			if ( $fd_ha && 'publish' === $fd_ha->post_status ) {
+				echo ' <a href="' . esc_url( get_permalink( $fd_ha ) ) . '">Đọc bài Tăng huyết áp</a>';
+			}
+			?></p>
 	</section>
 </div></div>
 <?php get_footer(); ?>

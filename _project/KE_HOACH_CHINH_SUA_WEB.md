@@ -114,8 +114,8 @@ Mục 1–7, 10–13, 18, 21, 24, 30, 32, 34, 37.
 | Sửa công cụ huyết áp, bản đồ cơ thể, menu, Tra cứu bệnh lý, trang chủ | Chốt ngưỡng huyết áp (mục 2) |
 | 22 ảnh bìa chia sẻ, mô tả trang | Đọc và duyệt 8 bài (mục 18), chia 2 bài mỗi lần |
 
-**Tình trạng 22/12/2026:** phần của em đã xong trên bản thử: mục 1, 3–7, 10–13, 24, 30, 32, 34, 37. Còn lại:
-- Mục 2: chờ bác sĩ chốt ngưỡng 140/90 hay 130/80. Ngưỡng hiện tại giữ nguyên.
+**Tình trạng 22/12/2026:** phần của em đã xong trên bản thử: mục 1–7, 10–13, 24, 30, 32, 34, 37. Còn lại:
+- Mục 2: **bác sĩ đã chốt 130/80 (22/12/2026)**; công cụ dùng phân loại AHA/ACC 2025, khớp bảng trong bài Tăng huyết áp.
 - Mục 18: chờ bác sĩ đọc và duyệt 8 bài.
 - Mục 21: sửa tay một câu ở trang Miễn trừ trách nhiệm (Trang → Miễn trừ trách nhiệm → mục "Công cụ tra cứu").
 
@@ -196,7 +196,7 @@ Google Analytics đang đếm lượt xem nhưng **chưa có lệnh riêng để
 3. Muốn làm dịch vụ nào trước trong 3 hướng ở mục 5?
 4. Bệnh viện có đồng ý để tên bệnh viện trên trang có dịch vụ trả phí không?
 5. Có ảnh chân dung và đoạn giới thiệu ngắn (năm tốt nghiệp, quá trình công tác) để đăng không?
-6. Công cụ huyết áp dùng ngưỡng nào: 140/90 hay 130/80?
+6. Công cụ huyết áp dùng ngưỡng nào: 140/90 hay 130/80? **Đã trả lời: 130/80.**
 
 Đợt 1 chỉ cần câu 6. Các câu còn lại dành cho Đợt 2.
 

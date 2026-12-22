@@ -59,19 +59,22 @@
     var bp = function () {
       var s = parseInt($("#bpSys").value, 10), d = parseInt($("#bpDia").value, 10), o = $("#bpOut");
       if (!(s >= 60 && s <= 260 && d >= 30 && d <= 160 && s > d)) { show(o, "", "<b>Vui lòng nhập số hợp lệ. Số trên phải lớn hơn số dưới.</b>"); return; }
-      var lv = (s >= 180 || d >= 110) ? 5 : (s >= 160 || d >= 100) ? 4 : (s >= 140 || d >= 90) ? 3 : (s >= 130 || d >= 85) ? 2 : (s >= 120 || d >= 80) ? 1 : 0;
-      var R = [["Tối ưu", "Tiếp tục duy trì lối sống lành mạnh và đo lại định kỳ.", "ok"],
-        ["Bình thường", "Giữ thói quen ăn nhạt, vận động đều. Đo lại ít nhất mỗi năm.", "ok"],
-        ["Bình thường cao", "Chưa phải tăng huyết áp nhưng cần chú ý: giảm muối, giảm cân nếu thừa cân, đo lại thường xuyên hơn.", "warn"],
-        ["Mức tăng huyết áp độ 1", "Hãy đo lại vài lần vào những ngày khác nhau và đi khám để được đánh giá.", "warn"],
-        ["Mức tăng huyết áp độ 2", "Nên đi khám sớm trong vài ngày tới để được đánh giá và điều trị.", "bad"],
-        ["Mức tăng huyết áp độ 3", "Ngồi nghỉ 5 phút rồi đo lại. Nếu vẫn cao, đi khám ngay trong ngày. Nếu kèm đau ngực, khó thở, yếu liệt, nhìn mờ hoặc đau đầu dữ dội: gọi 115.", "bad"]][lv];
+      // Phân loại theo AHA/ACC 2025 (mốc 130/80), khớp với bảng trong bài Tăng huyết áp.
+      var name = (s >= 180 || d >= 120) ? "Mức tăng huyết áp nặng" : (s >= 140 || d >= 90) ? "Mức tăng huyết áp độ 2" :
+        (s >= 130 || d >= 80) ? "Mức tăng huyết áp độ 1" : s >= 120 ? "Huyết áp tăng" : "Bình thường";
+      // Lời khuyên theo mức độ cần đi khám.
+      var R = (s >= 180 || d >= 110) ? ["Ngồi nghỉ 5 phút rồi đo lại. Nếu vẫn cao, đi khám ngay trong ngày. Nếu kèm đau ngực, khó thở, yếu liệt, nhìn mờ hoặc đau đầu dữ dội: gọi 115.", "bad"] :
+        (s >= 160 || d >= 100) ? ["Nên đi khám sớm trong vài ngày tới để được đánh giá và điều trị.", "bad"] :
+        (s >= 140 || d >= 90) ? ["Hãy đo lại vài lần vào những ngày khác nhau và đi khám để được đánh giá.", "bad"] :
+        (s >= 130 || d >= 80) ? ["Hãy đo lại vài lần vào những ngày khác nhau. Nếu số trên vẫn từ 130 hoặc số dưới vẫn từ 80, đi khám để được đánh giá. Ăn nhạt, vận động đều, giảm cân nếu thừa cân.", "warn"] :
+        s >= 120 ? ["Cao hơn mức bình thường nhưng chưa phải tăng huyết áp. Hãy ăn nhạt, vận động đều, giảm cân nếu thừa cân và đo lại thường xuyên hơn.", "warn"] :
+        ["Tiếp tục ăn nhạt, vận động đều. Đo lại ít nhất mỗi năm.", "ok"];
       // Chỉ báo huyết áp thấp khi số trên không cao. Số trên cao mà số dưới thấp (ví dụ 185/55) phải xếp theo mức cao.
       var low = s < 90 || (d < 60 && s < 130);
-      show(o, low ? "warn" : R[2],
-        '<span class="muted">Kết quả đo</span><span class="big">' + s + "/" + d + "</span><b>" + (low ? "Huyết áp thấp" : R[0]) + "</b>" +
-        (low ? "<p>Huyết áp ở mức thấp. Nếu kèm chóng mặt, ngất, mệt lả, hãy đi khám.</p>" : "<p>" + R[1] + "</p>") +
-        '<p class="muted" style="font-size:.9rem">Phân loại theo số đo tại phòng khám ở người lớn. Chẩn đoán cần nhiều lần đo và do bác sĩ kết luận.</p>');
+      show(o, low ? "warn" : R[1],
+        '<span class="muted">Kết quả đo</span><span class="big">' + s + "/" + d + "</span><b>" + (low ? "Huyết áp thấp" : name) + "</b>" +
+        (low ? "<p>Huyết áp ở mức thấp. Nếu kèm chóng mặt, ngất, mệt lả, hãy đi khám.</p>" : "<p>" + R[0] + "</p>") +
+        '<p class="muted" style="font-size:.9rem">Phân loại dành cho người lớn. Một lần đo chưa đủ để chẩn đoán; bác sĩ kết luận dựa trên nhiều lần đo.</p>');
     };
     bpForm.addEventListener("submit", function (e) { e.preventDefault(); bp(); }); bp();
   }
