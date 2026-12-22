@@ -216,7 +216,7 @@ S.append({"id": "tieu-chay", "name": "Tiêu chảy, nôn", "icon": "stomach", "a
   C("Viêm dạ dày – ruột do virus, ngộ độc thức ăn", ["an-uong"], "Nôn, tiêu chảy toàn nước, đau quặn bụng, có thể sốt nhẹ.", "nha", "Uống oresol từng ngụm nhỏ, ăn nhẹ. Không tự dùng thuốc cầm tiêu chảy cho trẻ em."),
   C("Lỵ do vi khuẩn", ["mau"], "Đi ngoài nhiều lần, phân có máu, mũi, sốt, mót rặn.", "24h", "Đi khám trong ngày."),
   C("Tiêu chảy liên quan kháng sinh", ["khang-sinh"], "Tiêu chảy khi đang hoặc sau dùng kháng sinh.", "hen", "Báo bác sĩ kê đơn; khám ngay nếu sốt, đau bụng nhiều, phân có máu."),
-  C("Bệnh viêm ruột, kém hấp thu, u đại trực tràng", ["keo-dai"], "Tiêu chảy kéo dài, sụt cân, thiếu máu.", "hen", "Đi khám sớm (trong vòng 2 tuần) để được nội soi nếu cần."),
+  C("Bệnh viêm ruột, kém hấp thu, u đại trực tràng", ["keo-dai"], "Tiêu chảy kéo dài, sụt cân, thiếu máu.", "hen", "Đi khám sớm (trong vòng 2 tuần) để được nội soi nếu cần.", "/kien-thuc-tieu-hoa/ung-thu-dai-trang-dau-hieu-nguyen-nhan-nguy-co/"),
   C("Mất nước nặng", ["mat-nuoc", "non-het", "li-bi"], "Khát nhiều hoặc không uống được, tiểu rất ít, lừ đừ.", "115", "Đến cơ sở y tế ngay để truyền dịch."),
  ],
  "refs": ["cg84", "ng12"]})
@@ -243,7 +243,7 @@ S.append({"id": "di-ngoai-ra-mau", "name": "Đi ngoài ra máu, đau hậu môn"
   C("Nứt kẽ hậu môn", ["dau-rat"], "Đau rát như dao cắt khi đi ngoài, ít máu đỏ tươi.", "hen", "Ăn nhiều chất xơ, ngâm nước ấm; đi khám nếu không đỡ."),
   C("Áp xe hậu môn", ["u-cang"], "Khối sưng nóng đỏ đau, sốt.", "24h", "Đi khám ngoại khoa trong ngày để dẫn lưu."),
   C("Rò hậu môn (mạch lươn)", ["chay-dich"], "Lỗ rò cạnh hậu môn rỉ dịch, mủ tái đi tái lại.", "hen", "Đi khám ngoại khoa.", "/kien-thuc-tieu-hoa/ro-hau-mon-mach-luon/"),
-  C("Polyp, ung thư đại trực tràng", ["thay-doi"], "Máu lẫn phân, thay đổi thói quen đi ngoài, sụt cân, thiếu máu.", "24h", "Đi khám sớm để được nội soi đại tràng."),
+  C("Polyp, ung thư đại trực tràng", ["thay-doi"], "Máu lẫn phân, thay đổi thói quen đi ngoài, sụt cân, thiếu máu.", "24h", "Đi khám sớm để được nội soi đại tràng.", "/kien-thuc-tieu-hoa/ung-thu-dai-trang-dau-hieu-nguyen-nhan-nguy-co/"),
   C("Xuất huyết tiêu hóa", ["nhieu-mau"], "Ra nhiều máu, choáng váng, phân đen như bã cà phê.", "115", "Gọi 115."),
  ],
  "refs": ["ng12", "cg141"]})

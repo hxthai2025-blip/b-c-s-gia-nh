@@ -37,13 +37,15 @@ function fdbm_config() {
 			'desc'     => 'Dạ dày, thực quản, đại tràng, hậu môn, gan, mật, tụy.',
 			'cats'     => array( 'kien-thuc-tieu-hoa', 'gan-mat-tuy' ),
 			'dest'     => 'kien-thuc-tieu-hoa',
-			'series'   => array( 'gerd', 'hau-mon-truc-trang' ),
+			'series'   => array( 'gerd', 'hau-mon-truc-trang', 'ung-thu-dai-trang' ),
 			'symptoms' => array( 'dau-bung', 'o-nong', 'tieu-chay', 'di-ngoai-ra-mau' ),
 			'diseases' => array(
 				array( 'GERD – trào ngược dạ dày thực quản', 'gerd-la-gi-trieu-chung-phan-biet-viem-loet-da-day' ),
 				array( 'Bệnh trĩ', 'benh-tri-la-gi-nguyen-nhan-trieu-chung-dieu-tri' ),
 				array( 'Rò hậu môn (mạch lươn)', 'ro-hau-mon-mach-luon' ),
 				array( 'Sỏi túi mật', 'soi-tui-mat-nguyen-nhan-trieu-chung-dieu-tri' ),
+				array( 'Polyp đại tràng', 'polyp-dai-trang-loai-nguy-co-sau-cat-bao-lau-noi-soi-lai' ),
+				array( 'Ung thư đại tràng', 'ung-thu-dai-trang-dau-hieu-nguyen-nhan-nguy-co' ),
 				array( 'Viêm đại tràng', '' ),
 			),
 		),
@@ -134,6 +136,10 @@ function fdbm_aliases() {
 		'viem-quanh-khop-vai-nguyen-nhan-trieu-chung-chan-doan-dieu-tri' => 'đau vai, đông cứng khớp vai',
 		'thoai-hoa-khop-goi-nguyen-nhan-trieu-chung-chan-doan-dieu-tri' => 'đau đầu gối, khô khớp',
 		'soi-tui-mat-nguyen-nhan-trieu-chung-dieu-tri'        => 'sạn túi mật, sỏi mật',
+		'ung-thu-dai-trang-dau-hieu-nguyen-nhan-nguy-co'      => 'ung thư ruột, ung thư đại trực tràng, u đại tràng, K đại tràng',
+		'tam-soat-ung-thu-dai-trang-xet-nghiem-phan-noi-soi'  => 'nội soi đại tràng, xét nghiệm máu ẩn trong phân, tầm soát ung thư ruột',
+		'polyp-dai-trang-loai-nguy-co-sau-cat-bao-lau-noi-soi-lai' => 'polyp ruột, polyp trực tràng',
+		'sau-mo-ung-thu-dai-trang-an-uong-hau-mon-nhan-tao-theo-doi' => 'hậu môn nhân tạo, ăn gì sau mổ ruột',
 	);
 }
 

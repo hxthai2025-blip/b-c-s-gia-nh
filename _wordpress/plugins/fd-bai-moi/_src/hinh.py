@@ -716,6 +716,270 @@ b += lines(380, 592, ["Tiểu rất ít, khó thở, phù tăng nhanh, lơ mơ: 
 b += t(380, 692, "Theo KDIGO 2024 (quản lý thuốc trong bệnh thận mạn)", 14, 400, SRC, "middle")
 files["tm-ngay-om.svg"] = svg(W, H, b, "Cách xử trí thuốc khi người bệnh thận bị ốm, mất nước")
 
+
+# ======================= ĐỢT 4 (22/12/2026): chuyên đề Ung thư đại tràng =======================
+DRED = "#B42318"
+
+def dots(x, y, arr, c, size=18, gap=42, w=600):
+    s = ""
+    for i, it in enumerate(arr):
+        yy = y + i * gap
+        s += f'<circle cx="{x}" cy="{yy-6}" r="6" fill="{c}"/>' + t(x + 18, yy, it, size, w, INK)
+    return s
+
+def band(y, h, arr, bg="#E6F3FC", fill=NAVY, size=18, gap=28, w=700):
+    y0 = y + h / 2 - (len(arr) - 1) * gap / 2 + size * 0.36
+    return f'<rect x="40" y="{y}" width="680" height="{h}" rx="16" fill="{bg}"/>' + lines(380, y0, arr, size, gap, w, fill, "middle")
+
+def src(h, s):
+    return t(380, h - 22, s, 15, 400, SRC, "middle")
+
+# ---- 42. Dấu hiệu cần đi khám (hình đầu bài 1) ----
+W, H = 760, 830
+b = head(W, "Ung thư đại tràng: khi nào cần đi khám?", "Giai đoạn sớm thường không có triệu chứng", 31)
+b += panel(40, 130, 680, 336, ORG, "#FFF4E5", "ĐI KHÁM SỚM")
+b += dots(70, 226, ["Có máu trong phân, dù chỉ một vài lần", "Thay đổi thói quen đại tiện kéo dài (táo bón, tiêu chảy)", "Thiếu máu thiếu sắt, xanh xao, mệt không rõ lý do",
+                    "Sụt cân không chủ ý", "Đau bụng kéo dài, hoặc sờ thấy khối ở bụng", "Mót rặn, cảm giác đi chưa hết phân"], ORG, 19, 42)
+b += panel(40, 486, 680, 216, RED, "#FFECEE", "ĐI CẤP CỨU NGAY")
+b += dots(70, 580, ["Đi ngoài ra nhiều máu, máu cục, choáng váng hoặc ngất", "Bụng chướng tăng dần, nôn, không trung đại tiện được", "Đau bụng dữ dội, bụng cứng, kèm sốt"], RED, 19, 42)
+b += band(720, 56, ["Các dấu hiệu này không chắc là ung thư, nhưng cần tìm nguyên nhân."], size=17)
+b += src(H, "Tổng hợp theo NICE NG12 và NICE NG151")
+files["utdt-dau-hieu.svg"] = svg(W, H, b, "Dấu hiệu cần đi khám sớm và cần cấp cứu trong ung thư đại tràng")
+
+# ---- 43. Vị trí khối u và triệu chứng ----
+W, H = 760, 1010
+b = head(W, "Vị trí khối u ảnh hưởng đến triệu chứng", "Hình nhìn từ phía trước: bên phải người bệnh ở phía trái hình", 31)
+b += '<rect x="40" y="126" width="680" height="480" rx="22" fill="#fff" stroke="#D7E6F2"/>'
+RC, LC, RT = "#F2994A", "#2D9CDB", "#8E6BD8"
+seg = lambda d, c: (f'<path d="{d}" fill="none" stroke="{c}" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>'
+                    f'<path d="{d}" fill="none" stroke="#fff" stroke-opacity=".34" stroke-width="54" stroke-dasharray="3 25" stroke-linejoin="round"/>')
+b += seg("M385 510 L385 566", RT)
+b += seg("M500 216 C520 280 516 360 508 424 C500 480 470 470 440 462 C404 452 385 470 385 508", LC)
+b += seg("M262 470 C256 400 256 300 268 232 C300 196 340 226 380 230 C424 234 470 196 500 214", RC)
+b += f'<path d="M266 492 q-6 34 14 44" fill="none" stroke="{RC}" stroke-width="13" stroke-linecap="round"/>'
+def tag(x, y, arr, c, anchor):
+    return lines(x, y, arr, 18, 24, 800, c, anchor)
+b += tag(214, 330, ["Đại tràng", "phải"], "#B45309", "end") + tag(548, 330, ["Đại tràng", "trái"], "#1B6FA8", "start")
+b += tag(380, 178, ["Đại tràng ngang"], "#B45309", "middle") + tag(500, 516, ["Đại tràng sigma"], "#1B6FA8", "start") + tag(424, 580, ["Trực tràng"], "#6B4BC2", "start")
+b += t(214, 484, "Manh tràng", 17, 600, MUTED, "end") + t(248, 552, "Ruột thừa", 17, 600, MUTED, "end")
+for x, c, ti, de in [(40, RC, "Bên phải", ["Phân còn lỏng, lòng ruột rộng", "→ ít gây tắc, dễ bị bỏ sót", "Hay gặp: thiếu máu, mệt,", "sụt cân, đau âm ỉ, sờ thấy khối"]),
+                     (390, LC, "Bên trái", ["Phân đặc hơn, lòng ruột hẹp", "→ dễ hẹp và tắc ruột", "Hay gặp: thay đổi đại tiện,", "máu trong phân, đau quặn"])]:
+    b += f'<rect x="{x}" y="626" width="330" height="210" rx="20" fill="#fff" stroke="#D7E6F2"/><rect x="{x}" y="626" width="330" height="10" rx="5" fill="{c}"/>'
+    b += t(x + 24, 676, ti, 24, 800, INK) + lines(x + 24, 712, de, 19, 32, 500, MUTED)
+b += f'<rect x="40" y="854" width="680" height="106" rx="16" fill="#F1ECFB"/>' + lines(64, 892, ["Trực tràng: đi ngoài ra máu, mót rặn, cảm giác đi chưa hết,", "phân nhỏ dẹt. Dễ nhầm với bệnh trĩ."], 20, 32, 600, INK)
+b += src(H, "Hình sơ họa, không theo tỉ lệ")
+files["utdt-vi-tri.svg"] = svg(W, H, b, "Vị trí khối u ở đại tràng phải, đại tràng trái, trực tràng và triệu chứng hay gặp")
+
+# ---- 44. Yếu tố nguy cơ ----
+W, H = 760, 740
+b = head(W, "Yếu tố làm tăng nguy cơ", "Có yếu tố nguy cơ không có nghĩa là chắc chắn mắc bệnh")
+A = [["Tuổi tăng dần, nhất là từ 45"], ["Từng có polyp hoặc ung thư", "đại trực tràng"], ["Cha mẹ, anh chị em ruột, con", "mắc ung thư đại trực tràng"], ["Hội chứng di truyền: Lynch,", "đa polyp gia đình (FAP)"],
+     ["Viêm loét đại tràng, bệnh Crohn", "ở đại tràng nhiều năm"]]
+B = [["Ăn nhiều thịt chế biến sẵn:", "xúc xích, thịt hun khói, lạp xưởng"], ["Ăn nhiều thịt đỏ, ít rau và", "ngũ cốc nguyên hạt"], ["Rượu bia"], ["Hút thuốc lá"], ["Thừa cân, béo bụng"], ["Ít vận động, ngồi nhiều"]]
+b += column(40, 130, 330, 440, NAVY, "#E6F3FC", "KHÔNG THAY ĐỔI ĐƯỢC", A, 18, 26, 26) + column(390, 130, 330, 440, GRN, "#E8F8F0", "CÓ THỂ THAY ĐỔI", B, 18, 26, 26)
+b += band(590, 92, ["Người có yếu tố ở cột trái có thể cần tầm soát sớm hơn", "và nội soi thường xuyên hơn."], size=19, gap=30)
+b += src(H, "Theo ACS 2026, WCRF/AICR và USMSTF 2017")
+files["utdt-nguy-co.svg"] = svg(W, H, b, "Yếu tố nguy cơ ung thư đại tràng thay đổi được và không thay đổi được")
+
+# ---- 45. Bắt đầu tầm soát từ khi nào (hình đầu bài 2) ----
+W, H = 760, 950
+b = head(W, "Tầm soát từ bao nhiêu tuổi?", "Tùy mức nguy cơ của từng người")
+rows = [(GRN, ["45", "tuổi"], "Nguy cơ trung bình", ["Không triệu chứng, không có người thân mắc bệnh.", "Tầm soát đều đến 75 tuổi; 76–85 tuổi hỏi bác sĩ."]),
+        (BLU, ["40", "tuổi"], "Một người thân ruột thịt mắc bệnh từ 60 tuổi", ["Các lựa chọn xét nghiệm và khoảng cách giống", "người nguy cơ trung bình, nhưng bắt đầu sớm hơn."]),
+        (ORG, ["40", "hoặc", "sớm hơn"], "Người thân mắc trước 60 tuổi, hoặc từ 2 người", ["Từ 40 tuổi, hoặc sớm hơn 10 năm so với tuổi người", "thân mắc trẻ nhất. Nội soi mỗi 5 năm."]),
+        (RED, ["Theo", "chuyên", "khoa"], "Nguy cơ rất cao", ["Lynch: nội soi từ 20–25 tuổi, mỗi 1–2 năm.", "Viêm loét đại tràng, Crohn: từ khoảng 8 năm mắc bệnh."])]
+for i, (c, lab, ti, de) in enumerate(rows):
+    y = 130 + i * 158
+    b += f'<rect x="40" y="{y}" width="680" height="142" rx="18" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="132" height="142" rx="18" fill="{c}"/><rect x="154" y="{y}" width="18" height="142" fill="{c}"/>'
+    if lab[0].isdigit():
+        b += t(106, y + (78 if len(lab) == 2 else 60), lab[0], 44, 800, "#fff", "middle") + lines(106, y + (108 if len(lab) == 2 else 90), lab[1:], 19, 24, 700, "#fff", "middle")
+    else:
+        b += lines(106, y + 50, lab, 20, 28, 800, "#fff", "middle")
+    b += t(192, y + 46, ti, 20, 800, INK) + lines(192, y + 82, de, 18, 30, 500, MUTED)
+b += band(772, 116, ["Đã có triệu chứng như đi ngoài ra máu, thiếu máu, sụt cân:", "đi khám ngay ở mọi lứa tuổi, không chờ đến tuổi tầm soát."], "#FFECEE", DRED, 19, 32)
+b += src(H, "Theo ACS 2026, USPSTF 2021, USMSTF 2017 và ACG 2021")
+files["tsdt-bat-dau.svg"] = svg(W, H, b, "Tuổi bắt đầu tầm soát ung thư đại tràng theo mức nguy cơ")
+
+# ---- 46. Các xét nghiệm tầm soát ----
+W, H = 760, 960
+b = head(W, "Các cách tầm soát và khoảng cách", "Xét nghiệm tốt nhất là xét nghiệm bạn thực hiện đều")
+rows = [("Xét nghiệm phân", NAVY, [(BLU, "Tìm máu ẩn (FIT)", "Lấy mẫu tại nhà, không cần làm sạch ruột", "1 năm"),
+                                   (BLU, "DNA hoặc RNA trong phân", "Nhạy hơn FIT nhưng dễ dương tính giả hơn", "3 năm")]),
+        ("Nội soi và hình ảnh", NAVY, [(GRN, "Nội soi đại tràng toàn bộ", "Thấy và cắt được polyp ngay trong lúc soi", "10 năm"),
+                                       (GRN, "Chụp CT đại tràng", "Vẫn cần làm sạch ruột; có tia X", "5 năm"),
+                                       (GRN, "Nội soi đại tràng sigma", "Chỉ xem được phần cuối đại tràng", "5 năm")])]
+y = 130
+for ti, c, its in rows:
+    b += t(40, y + 22, ti, 21, 800, c) + (t(720, y + 22, "Làm lại sau", 17, 700, MUTED, "end") if y == 130 else "")
+    y += 38
+    for cc, n, de, k in its:
+        b += card(40, y, 680, 92, cc) + t(72, y + 40, n, 21, 800, INK) + t(72, y + 70, de, 17, 500, MUTED)
+        b += f'<rect x="586" y="{y+22}" width="114" height="48" rx="24" fill="{cc}"/>' + t(643, y + 53, k, 20, 800, "#fff", "middle")
+        y += 104
+    y += 10
+b += f'<rect x="40" y="{y+4}" width="680" height="84" rx="16" fill="#FFF4E5"/>'
+b += lines(380, y + 38, ["Xét nghiệm máu tìm ung thư: chưa phải lựa chọn ưu tiên,", "chỉ dành cho người từ chối các cách trên."], 18, 28, 700, "#9A4B00", "middle")
+b += band(y + 102, 60, ["Kết quả bất thường: cần nội soi đại tràng, tốt nhất trong 6 tháng."], "#FFECEE", DRED, 18)
+H = y + 102 + 60 + 52
+b += src(H, "Theo Hội Ung thư Hoa Kỳ (ACS) 2026, người nguy cơ trung bình")
+files["tsdt-lua-chon.svg"] = svg(W, H, b, "Các xét nghiệm tầm soát ung thư đại tràng và khoảng cách làm lại")
+
+# ---- 47. Chuẩn bị nội soi đại tràng ----
+W, H = 760, 940
+b = head(W, "Chuẩn bị nội soi đại tràng", "Ruột càng sạch, càng ít bỏ sót polyp")
+b += steps([(PUR, "Trước 1 tuần: báo thuốc đang dùng", ["Thuốc chống đông, thuốc đái tháo đường, viên sắt.", "Không tự ngưng thuốc khi chưa hỏi bác sĩ."]),
+            (GRN, "Ngày trước: ăn ít chất xơ", ["Cháo, cơm trắng, trứng, thịt nạc, cá.", "Tránh rau, trái cây có hạt, các loại hạt, đồ uống màu đỏ."]),
+            (BLU, "Thuốc làm sạch ruột: chia 2 lần", ["Một nửa vào tối hôm trước, một nửa vào ngày soi.", "Uống đủ nước theo hướng dẫn."]),
+            (ORG, "Ngừng uống đúng giờ bệnh viện dặn", ["Liều cuối thường bắt đầu 4–6 giờ trước khi soi", "và xong ít nhất 2 giờ trước khi soi."]),
+            (NAVY, "Sau khi soi", ["Cần người đưa về nếu có tiêm thuốc an thần;", "không lái xe, không ký giấy tờ quan trọng trong ngày."])], y0=130, step=144, h=128, size=18)
+b += band(852, 50, ["Đau bụng tăng, sốt, ra nhiều máu sau soi: đến bệnh viện ngay."], "#FFECEE", DRED, 18)
+b += t(380, 926, "Theo USMSTF 2025. Bệnh viện có thể có hướng dẫn riêng.", 15, 400, SRC, "middle")
+files["tsdt-chuan-bi.svg"] = svg(W, H, b, "Năm bước chuẩn bị nội soi đại tràng")
+
+# ---- 48. Từ polyp đến ung thư (hình đầu bài 3) ----
+W, H = 760, 700
+b = head(W, "Từ polyp đến ung thư: nhiều năm", "Cắt polyp sớm là cách ngăn ung thư hình thành")
+b += '<rect x="40" y="130" width="680" height="292" rx="20" fill="#fff" stroke="#D7E6F2"/>'
+b += '<rect x="40" y="318" width="680" height="34" fill="#F7B7A8"/><rect x="40" y="352" width="680" height="24" fill="#EFA08E"/><rect x="40" y="376" width="680" height="26" fill="#D9826F"/>'
+def poly(cx, rx, ry, stem, c):
+    return f'<rect x="{cx-stem/2}" y="{318-ry*0.6}" width="{stem}" height="{ry*0.6+6}" fill="#F7B7A8"/><ellipse cx="{cx}" cy="{318-ry*1.25}" rx="{rx}" ry="{ry}" fill="{c}"/>'
+b += poly(300, 17, 14, 13, "#F08A75") + poly(465, 38, 32, 24, "#D95F4A")
+b += '<path d="M576 330 C566 270 590 236 622 246 C640 222 688 236 684 276 C704 300 694 330 690 340 C694 372 672 392 640 388 C606 398 584 372 576 330 Z" fill="#8E1F2F"/>'
+b += '<circle cx="616" cy="282" r="9" fill="#B5384A"/><circle cx="652" cy="270" r="12" fill="#B5384A"/><circle cx="650" cy="320" r="10" fill="#B5384A"/>'
+for x, a in [(125, ["Niêm mạc", "bình thường"]), (300, ["Polyp nhỏ", "dưới 10 mm"]), (465, ["Polyp lớn,", "loạn sản nặng"]), (635, ["Ung thư", "xâm lấn"])]:
+    b += lines(x, 166, a, 18, 25, 800, INK, "middle")
+b += f'<path d="M60 466 L690 466" stroke="{NAVY}" stroke-width="6" stroke-linecap="round"/><path d="M684 452 L708 466 L684 480 Z" fill="{NAVY}"/>'
+b += t(380, 510, "Thường mất khoảng 10–20 năm", 24, 800, NAVY, "middle")
+b += band(534, 104, ["Chỉ một phần nhỏ polyp thành ung thư. Polyp càng lớn, nguy cơ càng cao.", "Phần lớn polyp không gây triệu chứng, chỉ thấy khi nội soi."], size=18, gap=34)
+b += src(H, "Hình sơ họa. Mốc thời gian theo Hội Ung thư Hoa Kỳ (ACS)")
+files["polyp-tien-trien.svg"] = svg(W, H, b, "Quá trình từ polyp nhỏ đến ung thư đại tràng kéo dài nhiều năm")
+
+# ---- 49. Lịch nội soi lại sau cắt polyp ----
+W, H = 760, 1010
+b = head(W, "Sau cắt polyp: bao lâu soi lại?", "Khi lần soi trước sạch ruột, soi hết đại tràng, cắt hết polyp")
+b += f'<rect x="40" y="128" width="680" height="54" rx="12" fill="{NAVY}"/>' + t(60, 162, "Kết quả lần này", 18, 800, "#fff") + t(488, 162, "Hoa Kỳ 2020", 18, 800, "#fff", "middle") + t(642, 162, "Châu Âu 2020", 18, 800, "#fff", "middle")
+rows = [(["Không có polyp"], "10 năm", "10 năm*", GRN, GRN),
+        (["1–2 u tuyến ống", "dưới 10 mm"], "7–10 năm", "10 năm*", GRN, GRN),
+        (["3–4 u tuyến ống", "dưới 10 mm"], "3–5 năm", "10 năm*", BLU, GRN),
+        (["5–10 u tuyến dưới 10 mm"], "3 năm", "3 năm", ORG, ORG),
+        (["U tuyến từ 10 mm, hoặc", "loạn sản độ cao"], "3 năm", "3 năm", ORG, ORG),
+        (["Polyp răng cưa từ 10 mm", "hoặc có loạn sản"], "3 năm", "3 năm", ORG, ORG),
+        (["Trên 10 u tuyến"], "1 năm", "3 năm", RED, ORG),
+        (["Polyp từ 20 mm, cắt", "thành nhiều mảnh"], "6 tháng", "3–6 tháng", RED, RED)]
+for i, (n, u, eu, c1, c2) in enumerate(rows):
+    y = 192 + i * 80
+    b += f'<rect x="40" y="{y}" width="680" height="72" rx="14" fill="#fff" stroke="#D7E6F2"/>' + lines(60, y + (42 if len(n) == 1 else 32), n, 19, 25, 700, INK)
+    for cx, v, c in ((488, u, c1), (642, eu, c2)):
+        b += f'<rect x="{cx-66}" y="{y+14}" width="132" height="44" rx="22" fill="{c}"/>' + t(cx, y + 43, v, 19, 800, "#fff", "middle")
+b += lines(40, 860, ["* Không cần lịch theo dõi riêng: quay lại tầm soát như bình thường, hoặc soi", "lại sau 10 năm nếu không có chương trình tầm soát."], 17, 26, 500, MUTED)
+b += band(902, 62, ["Bác sĩ nội soi chọn lịch dựa trên kết quả giải phẫu bệnh."], size=19)
+b += src(H, "Theo USMSTF 2020 (Hoa Kỳ) và ESGE 2020 (châu Âu)")
+files["polyp-theo-doi.svg"] = svg(W, H, b, "Lịch nội soi lại sau cắt polyp đại tràng theo hướng dẫn Hoa Kỳ và châu Âu")
+
+# ---- 50. Các giai đoạn (hình đầu bài 4) ----
+W, H = 760, 900
+b = head(W, "Các giai đoạn ung thư đại tràng", "Dựa trên độ sâu của u, hạch và di căn")
+L = [("Niêm mạc", "#FBD5CB", 46), ("Dưới niêm mạc", "#F7B7A8", 34), ("Lớp cơ", "#E58E7B", 54), ("Thanh mạc", "#C96A58", 20)]
+y = 220
+b += '<rect x="40" y="130" width="680" height="352" rx="20" fill="#fff" stroke="#D7E6F2"/>'
+for n, c, h in L:
+    b += f'<rect x="196" y="{y}" width="508" height="{h}" fill="{c}"/>' + t(184, y + h / 2 + 6, n, 17, 700, MUTED, "end")
+    y += h
+b += t(184, 420, "Hạch", 17, 700, MUTED, "end")
+xs = [246, 348, 450, 552, 654]
+deep = [30, 96, 152, 140, 152]
+for x, d, n in zip(xs, deep, ["0", "I", "II", "III", "IV"]):
+    b += f'<path d="M{x-34} 214 Q{x} {186} {x+34} 214 L{x+26} {220+d*0.7} Q{x} {220+d*1.12} {x-26} {220+d*0.7} Z" fill="#7A1B2C"/>'
+    b += t(x, 172, n, 26, 800, NAVY, "middle")
+    for k in (-20, 14):
+        hot = n in ("III", "IV")
+        b += f'<circle cx="{x+k}" cy="{414 + (8 if k > 0 else 0)}" r="11" fill="{"#7A1B2C" if hot else "#BFE3C8"}" stroke="#fff" stroke-width="2"/>'
+b += f'<path d="M654 436 L654 456" stroke="{RED}" stroke-width="4"/><path d="M645 452 L654 468 L663 452 Z" fill="{RED}"/>'
+b += t(632, 470, "gan, phổi…", 16, 700, DRED, "end")
+rows = [("0", "Tế bào ung thư chỉ ở lớp niêm mạc"), ("I", "Vào lớp dưới niêm mạc hoặc lớp cơ, chưa tới hạch"), ("II", "Vượt qua lớp cơ, có thể qua thanh mạc; chưa tới hạch"),
+        ("III", "Đã lan tới hạch bạch huyết gần khối u"), ("IV", "Đã di căn tới cơ quan xa: gan, phổi, phúc mạc…")]
+for i, (n, de) in enumerate(rows):
+    y = 500 + i * 66
+    c = [GRN, GRN, BLU, ORG, RED][i]
+    b += f'<rect x="40" y="{y}" width="680" height="56" rx="14" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="76" height="56" rx="14" fill="{c}"/>'
+    b += t(78, y + 37, n, 24, 800, "#fff", "middle") + t(136, y + 36, de, 19, 600, INK)
+b += t(380, 864, "Hình sơ họa, theo hệ thống phân giai đoạn TNM", 15, 400, SRC, "middle")
+files["utdt-giai-doan.svg"] = svg(W, H, b, "Các giai đoạn 0, I, II, III, IV của ung thư đại tràng")
+
+# ---- 51. Các bước chẩn đoán ----
+W, H = 760, 930
+b = head(W, "Từ nghi ngờ đến kế hoạch điều trị", "Các bước thường gặp")
+b += steps([(BLU, "Nội soi đại tràng và sinh thiết", ["Nhìn thấy khối u, lấy mẫu nhỏ để xét nghiệm.", "Sinh thiết là bước khẳng định ung thư."]),
+            (PUR, "Xét nghiệm mẫu u: MMR hoặc MSI", ["Làm cho mọi người bệnh: giúp chọn thuốc", "và tìm hội chứng Lynch di truyền."]),
+            (NAVY, "Chụp CT ngực, bụng, chậu", ["Xem khối u, hạch, gan, phổi", "để xác định giai đoạn trước mổ."]),
+            (ORG, "Xét nghiệm máu, gồm CEA", ["CEA làm mốc để theo dõi sau mổ,", "không dùng để chẩn đoán hay tầm soát."]),
+            (GRN, "Hội chẩn đa chuyên khoa", ["Phẫu thuật, ung bướu, nội soi, chẩn đoán hình ảnh,", "giải phẫu bệnh cùng thống nhất kế hoạch."])], y0=130, step=146, h=130, size=18)
+b += src(H, "Theo ESMO 2020, ASCRS 2022 và NICE NG151")
+files["utdt-chan-doan.svg"] = svg(W, H, b, "Năm bước chẩn đoán ung thư đại tràng trước khi điều trị")
+
+# ---- 52. Điều trị theo giai đoạn ----
+W, H = 760, 980
+b = head(W, "Điều trị theo giai đoạn", "Kế hoạch cụ thể do hội chẩn quyết định cho từng người")
+rows = [("0", GRN, "Cắt qua nội soi", ["Thường không cần phẫu thuật nếu đã cắt trọn."]),
+        ("I", GRN, "Phẫu thuật", ["Cắt đoạn ruột có u và hạch vùng. Một số u rất sớm có", "thể cắt qua nội soi. Thường không cần hóa trị."]),
+        ("II", BLU, "Phẫu thuật, có thể thêm hóa trị", ["Hóa trị khi nguy cơ tái phát cao: u T4, thủng, tắc ruột,", "lấy dưới 12 hạch… Theo dõi nếu nguy cơ thấp."]),
+        ("III", ORG, "Phẫu thuật, sau đó hóa trị 3–6 tháng", ["Giảm nguy cơ tái phát. U có thiếu hụt MMR: có thể thêm", "thuốc miễn dịch atezolizumab (NCCN 2026)."]),
+        ("IV", RED, "Thuốc toàn thân theo đặc điểm khối u", ["Hóa trị, thuốc nhắm đích, thuốc miễn dịch. Mổ hoặc đốt", "ổ di căn gan, phổi ở người phù hợp; chăm sóc giảm nhẹ."])]
+y = 130
+for n, c, ti, de in rows:
+    h = 104 if len(de) == 1 else 134
+    b += f'<rect x="40" y="{y}" width="680" height="{h}" rx="18" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="92" height="{h}" rx="18" fill="{c}"/><rect x="114" y="{y}" width="18" height="{h}" fill="{c}"/>'
+    b += t(86, y + h / 2 + 11, n, 32, 800, "#fff", "middle") + t(152, y + 44, ti, 22, 800, INK) + lines(152, y + 78, de, 18, 30, 500, MUTED)
+    y += h + 14
+b += band(y + 6, 92, ["Mọi giai đoạn: vận động phù hợp, dinh dưỡng, bỏ thuốc lá,", "kiểm soát đau và hỗ trợ tâm lý."], size=19, gap=32)
+H = y + 6 + 92 + 50
+b += src(H, "Theo NICE NG151, ASCO 2022, ESMO và NCCN 2026")
+files["utdt-dieu-tri.svg"] = svg(W, H, b, "Điều trị ung thư đại tràng theo giai đoạn 0 đến IV")
+
+# ---- 53. Hồi phục sau mổ (hình đầu bài 5) ----
+W, H = 760, 930
+b = head(W, "Hồi phục sau mổ đại tràng", "Mốc thời gian tham khảo, thay đổi theo từng người")
+st = [(BLU, ["Trong viện", "vài ngày"], "Ngồi dậy, tập đi sớm", ["Uống và ăn nhẹ lại sớm khi bác sĩ cho phép;", "tập thở, tập đi, kiểm soát đau."]),
+      (GRN, ["2–4 tuần", "đầu"], "Ăn mềm, ít chất xơ, chia nhỏ bữa", ["Đi bộ mỗi ngày, tăng dần.", "Đại tiện có thể thất thường trong giai đoạn này."]),
+      (ORG, ["Đến", "6–8 tuần"], "Tránh mang vật nặng", ["Không nhấc vật nặng để phòng thoát vị vết mổ.", "Thêm dần rau và chất xơ."]),
+      (PUR, ["Khoảng", "4–8 tuần"], "Hóa trị (nếu cần)", ["Bác sĩ ung bướu chọn thời điểm khi vết mổ đã lành", "và cơ thể hồi phục đủ."]),
+      (NAVY, ["Những", "năm sau"], "Vận động đều, tái khám đúng hẹn", ["Tập thể dục có kế hoạch giúp giảm tái phát", "ở người giai đoạn III hoặc II nguy cơ cao."])]
+for i, (c, tm, ti, de) in enumerate(st):
+    y = 130 + i * 132
+    b += f'<rect x="40" y="{y}" width="680" height="118" rx="18" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="150" height="118" rx="18" fill="{c}"/><rect x="172" y="{y}" width="18" height="118" fill="{c}"/>'
+    b += lines(115, y + 54, tm, 20, 28, 800, "#fff", "middle") + t(210, y + 38, ti, 21, 800, INK) + lines(210, y + 70, de, 18, 28, 500, MUTED)
+b += band(796, 82, ["Sốt, đau bụng tăng, nôn nhiều, vết mổ chảy mủ:", "liên hệ bệnh viện ngay."], "#FFECEE", DRED, 19, 30)
+b += src(H, "Theo ERAS Society 2025, NICE NG151 và ESMO 2026")
+files["smdt-hoi-phuc.svg"] = svg(W, H, b, "Các mốc hồi phục sau phẫu thuật ung thư đại tràng")
+
+# ---- 54. Hậu môn nhân tạo ----
+W, H = 760, 790
+b = head(W, "Hậu môn nhân tạo: bình thường hay không?", "Quan sát mỗi lần thay túi", 31)
+A = [["Màu hồng hoặc đỏ, ẩm"], ["Hơi sưng trong những tuần đầu,", "nhỏ lại dần"], ["Rớm chút máu khi lau"], ["Không đau khi chạm vào"], ["Da xung quanh lành, không rát"]]
+B = [["Màu tím, xanh hoặc đen"], ["Chảy máu nhiều, không cầm"], ["Không ra phân, không ra hơi", "kèm đau bụng, nôn"], ["Tụt vào trong hoặc sa ra", "nhiều hơn trước"], ["Da quanh đỏ rát, loét, túi hay rò"], ["Phân lỏng rất nhiều, khát, tiểu ít"]]
+b += column(40, 130, 330, 450, GRN, "#E8F8F0", "BÌNH THƯỜNG", A, 18, 26, 28) + column(390, 130, 330, 450, RED, "#FFECEE", "LIÊN HỆ BỆNH VIỆN", B, 18, 26, 28)
+b += band(602, 124, ["Thay túi: thường 1–2 lần mỗi tuần, hoặc ngay khi rò.", "Xả túi khi đầy khoảng 1/3 đến 1/2.", "Khoét lỗ đế vừa sát miệng để phân không chạm da."], size=18, gap=32)
+b += src(H, "Tổng hợp theo ASCRS 2022 và tài liệu cho người bệnh của ACS")
+files["smdt-hau-mon-nhan-tao.svg"] = svg(W, H, b, "Hậu môn nhân tạo bình thường và dấu hiệu cần liên hệ bệnh viện")
+
+# ---- 55. Lịch theo dõi ----
+W, H = 760, 760
+b = head(W, "Lịch theo dõi sau điều trị", "Thường áp dụng cho giai đoạn II và III, trong 5 năm")
+b += f'<rect x="40" y="128" width="680" height="54" rx="12" fill="{NAVY}"/>' + t(60, 162, "Kiểm tra", 18, 800, "#fff") + t(440, 162, "Năm 1–2", 18, 800, "#fff", "middle") + t(620, 162, "Năm 3–5", 18, 800, "#fff", "middle")
+rows = [(["Khám và xét", "nghiệm CEA"], ["Mỗi 3–6", "tháng"], ["Mỗi", "6 tháng"], BLU), (["CT ngực,", "bụng, chậu"], ["Mỗi 6–12", "tháng"], ["Mỗi 6–12", "tháng"], PUR)]
+for i, (n, a1, a2, c) in enumerate(rows):
+    y = 194 + i * 114
+    b += f'<rect x="40" y="{y}" width="680" height="102" rx="16" fill="#fff" stroke="#D7E6F2"/>' + lines(60, y + 46, n, 21, 30, 800, INK)
+    for cx, v in ((440, a1), (620, a2)):
+        b += f'<rect x="{cx-82}" y="{y+14}" width="164" height="74" rx="16" fill="{c}"/>' + lines(cx, y + 45, v, 19, 26, 800, "#fff", "middle")
+b += '<rect x="40" y="422" width="680" height="160" rx="16" fill="#fff" stroke="#D7E6F2"/>' + t(60, 462, "Nội soi đại tràng", 21, 800, INK)
+b += f'<path d="M90 512 L670 512" stroke="#CFE0F0" stroke-width="6" stroke-linecap="round"/>'
+for x, a in ((180, "1 năm"), (380, "3 năm sau đó"), (580, "mỗi 5 năm")):
+    b += f'<circle cx="{x}" cy="512" r="14" fill="{GRN}" stroke="#fff" stroke-width="4"/>' + t(x, 556, a, 19, 800, INK, "middle")
+b += band(600, 96, ["Soi sớm hơn (3–6 tháng) nếu trước mổ chưa soi hết đại tràng.", "Có thể dày hơn khi phát hiện polyp mới."], size=18, gap=32)
+b += src(H, "Theo NCCN và ASCRS; NICE khuyên theo dõi CEA và CT trong 3 năm đầu")
+files["smdt-theo-doi.svg"] = svg(W, H, b, "Lịch theo dõi sau điều trị ung thư đại tràng: khám, CEA, CT và nội soi")
+
 OUT.mkdir(exist_ok=True)
 for k, v in files.items():
     (OUT / k).write_text(v, encoding="utf-8")

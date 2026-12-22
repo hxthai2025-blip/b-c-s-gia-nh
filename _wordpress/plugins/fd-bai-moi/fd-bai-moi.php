@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Family Doctor – Bài viết mới
- * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng, Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn). Tự tạo chuyên mục Thận – Tiết niệu nếu chưa có. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
- * Version: 1.6.0
+ * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng, Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn, chuyên đề Ung thư đại tràng gồm 5 bài). Tự tạo chuyên mục Thận – Tiết niệu nếu chưa có. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
+ * Version: 1.7.0
  * Requires PHP: 7.4
  * Author: Family Doctor
  * Text Domain: fd-bai-moi
@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FDBN_VER', '1.6.0' );
+define( 'FDBN_VER', '1.7.0' );
 
 add_action( 'admin_menu', function () {
 	add_management_page( 'Nhập bài mới', 'Nhập bài mới', 'manage_options', 'fd-bai-moi', 'fdbn_page' );
@@ -158,6 +158,39 @@ function fdbn_ensure_categories() {
 	}
 }
 
+/** Tạo chuyên đề (loạt bài) mà gói bài cần, để có tên hiển thị đúng thay vì tên đường dẫn. */
+function fdbn_ensure_series() {
+	if ( ! taxonomy_exists( 'chuyen_de' ) ) {
+		return;
+	}
+	$need = array(
+		'ung-thu-dai-trang' => array( 'Ung thư đại tràng', 'Loạt bài cho người lớn và gia đình: dấu hiệu, tầm soát, polyp, điều trị và chăm sóc sau mổ ung thư đại tràng.' ),
+	);
+	foreach ( $need as $slug => $info ) {
+		if ( ! term_exists( $slug, 'chuyen_de' ) ) {
+			wp_insert_term( $info[0], 'chuyen_de', array( 'slug' => $slug, 'description' => $info[1] ) );
+		}
+	}
+}
+
+/**
+ * Các bài trong chuyên đề Ung thư đại tràng dẫn sang nhau. Bài đích chưa đăng thì chỉ hiện chữ,
+ * để người đọc không gặp trang lỗi khi bác sĩ đăng từng bài một. Đăng xong là liên kết tự hiện.
+ */
+add_filter( 'the_content', function ( $html ) {
+	if ( ! is_singular( 'post' ) || ! has_term( 'ung-thu-dai-trang', 'chuyen_de' ) ) {
+		return $html;
+	}
+	return preg_replace_callback(
+		'#<a href="/kien-thuc-tieu-hoa/([a-z0-9-]+)/">(.*?)</a>#s',
+		function ( $m ) {
+			$p = get_page_by_path( $m[1], OBJECT, 'post' );
+			return ( $p && 'publish' === $p->post_status ) ? $m[0] : $m[2];
+		},
+		$html
+	);
+}, 20 );
+
 function fdbn_page() {
 	if ( ! current_user_can( 'manage_options' ) ) {
 		return;
@@ -178,6 +211,7 @@ function fdbn_page() {
 		}
 		unset( $a );
 		fdbn_ensure_categories();
+		fdbn_ensure_series();
 		$result = fdc_run_import( $data, false );
 		fdbn_extra_meta( $data );
 		if ( function_exists( 'fdbm_flush' ) ) {

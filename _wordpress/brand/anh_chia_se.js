@@ -1,5 +1,5 @@
 /* Vẽ ảnh chia sẻ (1200×630) cho từng bài, dùng khi gửi liên kết qua Zalo, Facebook.
- * Chạy: node _wordpress/brand/anh_chia_se.js   rồi   python3 _wordpress/brand/nen_anh_chia_se.py
+ * Chạy: node _wordpress/brand/anh_chia_se.js [một-phần-đường-dẫn]   rồi   python3 _wordpress/brand/nen_anh_chia_se.py [một-phần-đường-dẫn]
  * Kết quả: themes/familydoctor/assets/og/{slug}.png
  * Chỉ ghi tên bài, chuyên mục và thương hiệu; không ghi tên bác sĩ, không ghi số liệu.
  */
@@ -33,6 +33,11 @@ const BAI = {
   'dieu-tri-benh-tri-tai-nha-an-uong-sinh-hoat-thuoc': ['Tiêu hóa', 'Điều trị bệnh trĩ tại nhà', 'Ăn uống, sinh hoạt và thuốc', 'leaf'],
   'phuong-phap-dieu-tri-benh-tri-longo-laser-phau-thuat': ['Tiêu hóa', 'Thủ thuật và phẫu thuật điều trị bệnh trĩ', 'Thắt vòng, Longo, laser, cắt trĩ', 'stethoscope'],
   'benh-tri-khi-mang-thai-tri-ngoai-tac-mach': ['Tiêu hóa', 'Bệnh trĩ khi mang thai và trĩ ngoại tắc mạch', '', 'baby'],
+  'ung-thu-dai-trang-dau-hieu-nguyen-nhan-nguy-co': ['Ung thư đại tràng', 'Dấu hiệu ung thư đại tràng', 'Nguyên nhân và ai có nguy cơ cao', 'stethoscope'],
+  'tam-soat-ung-thu-dai-trang-xet-nghiem-phan-noi-soi': ['Ung thư đại tràng', 'Tầm soát ung thư đại tràng', 'Từ mấy tuổi, xét nghiệm phân hay nội soi?', 'calendar'],
+  'polyp-dai-trang-loai-nguy-co-sau-cat-bao-lau-noi-soi-lai': ['Ung thư đại tràng', 'Polyp đại tràng', 'Loại nào dễ thành ung thư, bao lâu soi lại?', 'search'],
+  'ung-thu-dai-trang-chan-doan-giai-doan-dieu-tri': ['Ung thư đại tràng', 'Điều trị ung thư đại tràng', 'Chẩn đoán, các giai đoạn và lựa chọn điều trị', 'list-check'],
+  'sau-mo-ung-thu-dai-trang-an-uong-hau-mon-nhan-tao-theo-doi': ['Ung thư đại tràng', 'Sau mổ ung thư đại tràng', 'Ăn uống, vận động và theo dõi tái phát', 'activity'],
 };
 
 const sprite = fs.readFileSync(path.join(T, 'icons.svg'), 'utf8');
@@ -62,7 +67,8 @@ p{margin:20px 0 0;font-size:35px;line-height:1.35;font-weight:500;color:#CFE5F1;
   const tmp = fs.mkdtempSync(path.join(require('os').tmpdir(), 'og-'));
   const b = await chromium.launch();
   const c = await b.newContext({ viewport: { width: 1200, height: 630 } });
-  const ds = Object.keys(BAI);
+  // Chỉ vẽ ảnh của bài mới: thêm một phần đường dẫn, ví dụ  node anh_chia_se.js dai-trang
+  const ds = Object.keys(BAI).filter((k) => !process.argv[2] || k.includes(process.argv[2]));
   let bad = 0;
   await Promise.all([0, 1, 2, 3].map(async (k) => {
     const p = await c.newPage();

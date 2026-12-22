@@ -2,6 +2,12 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 22/12/2026 – Chuyên đề Ung thư đại tràng: 5 bản nháp, chưa cài lên web thật
+- **fd-bai-moi 1.7.0:** 5 bài cho người lớn và người nhà (dấu hiệu và nguy cơ; tầm soát; polyp; chẩn đoán và điều trị; sau mổ), 14 hình SVG, chuyên đề mới `/chuyen-de/ung-thu-dai-trang/`. Khi nhập, plugin tự tạo chuyên đề; liên kết sang bài chưa đăng hiện thành chữ thường. Theo ACS 2026, NICE NG151 và NG12, NCCN 3.2026, ESMO, USMSTF, ESGE. 17 điểm chờ bác sĩ xác nhận: `_project/PHIEU_NGUON_UNG_THU_DAI_TRANG.md`.
+- **fd-bodymap 1.2.0:** thêm Polyp đại tràng, Ung thư đại tràng và tên thường gọi vào nhóm Tiêu hóa; Tra cứu triệu chứng dẫn tới bài dấu hiệu.
+- **theme 1.2.4:** hình trong thân bài rộng hết khung (trước đây thừa lề 40 px mỗi bên, chữ trong hình quá nhỏ trên điện thoại); bảng 2 cột vừa màn hình điện thoại; 3 chuyên đề xếp một hàng ở trang chủ; 5 ảnh chia sẻ.
+- Bộ tệp: `_wordpress/dist/ung-thu-dai-trang/`.
+
 ## 22/12/2026 – Đợt 1 đã lên web thật
 - Bác sĩ cài core 1.1.0, bodymap 1.1.0, giao diện 1.2.3 và sửa câu ở trang Miễn trừ trách nhiệm.
 - Kiểm tra từ ngoài: 71 trang không lỗi, không neo hỏng, không tràn ngang ở 390 và 320 px, không lỗi JS; tệp công cụ trùng bản đã thử; bài Tăng huyết áp giữ nguyên nội dung.

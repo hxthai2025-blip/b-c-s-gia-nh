@@ -1194,7 +1194,8 @@
      ],
      "desc": "Tiêu chảy kéo dài, sụt cân, thiếu máu.",
      "level": "hen",
-     "advice": "Đi khám sớm (trong vòng 2 tuần) để được nội soi nếu cần."
+     "advice": "Đi khám sớm (trong vòng 2 tuần) để được nội soi nếu cần.",
+     "link": "/kien-thuc-tieu-hoa/ung-thu-dai-trang-dau-hieu-nguyen-nhan-nguy-co/"
     },
     {
      "name": "Mất nước nặng",
@@ -1389,7 +1390,8 @@
      ],
      "desc": "Máu lẫn phân, thay đổi thói quen đi ngoài, sụt cân, thiếu máu.",
      "level": "24h",
-     "advice": "Đi khám sớm để được nội soi đại tràng."
+     "advice": "Đi khám sớm để được nội soi đại tràng.",
+     "link": "/kien-thuc-tieu-hoa/ung-thu-dai-trang-dau-hieu-nguyen-nhan-nguy-co/"
     },
     {
      "name": "Xuất huyết tiêu hóa",
