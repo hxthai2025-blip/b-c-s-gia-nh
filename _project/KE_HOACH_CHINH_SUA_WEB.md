@@ -128,15 +128,17 @@ Mục 19, 20, 22 và toàn bộ mục 5. Phần này **chờ câu trả lời �
 Mục 14–17, 23, 25–29, 31, 33, 35, 36, 8, 9. Thứ tự bài: huyết áp, đái tháo đường, mỡ máu, gút, đột quỵ trước; sau đó tới trào ngược, khớp, sỏi mật.
 
 ### Đợt 4 – Bài mới đúng hướng gia đình
+**Đối tượng (bác sĩ chốt 22/12/2026):** người lớn, người cao tuổi và người nhà chăm sóc. Không viết bài dành cho trẻ em và phụ nữ có thai. Trong bài cho người lớn vẫn giữ câu cảnh báo an toàn thuốc liên quan hai nhóm này.
+
 Lịch 6 tuần trong `KE_HOACH_LEN_BAI.md` hiện gồm các bài ngoại khoa (viêm ruột thừa, thoát vị, viêm tụy, nứt kẽ hậu môn…). Đề nghị đưa các bài đó xuống sau và làm trước:
 
 | Thứ tự | Bài | Vì sao |
 |---|---|---|
-| 1 | Khám sức khỏe định kỳ theo tuổi: nên kiểm tra gì | Bài trụ của y học gia đình, dẫn tự nhiên tới lịch khám |
+| 1 | Khám sức khỏe định kỳ cho người lớn: nên kiểm tra gì theo tuổi | Bài trụ của y học gia đình, dẫn tự nhiên tới lịch khám |
 | 2 | Chuẩn bị gì trước khi đi khám bác sĩ | Người sắp đi khám đọc |
 | 3 | Vắc-xin cho người lớn và người có bệnh mạn tính | Phòng bệnh |
-| 4 | Sốt ở trẻ em: chăm tại nhà và khi nào đi viện | Người nhà hay tìm |
-| 5 | Sốt xuất huyết: theo dõi từng ngày | Người nhà hay tìm |
+| 4 | Đau đầu, chóng mặt ở người lớn: khi nào cần đi khám | Nhánh Thần kinh mới có 1 bài |
+| 5 | Sốt xuất huyết ở người lớn: theo dõi từng ngày | Người nhà hay tìm |
 | 6 | Tủ thuốc gia đình: giảm đau, hạ sốt an toàn | Dùng cho cả nhà |
 | 7 | Đau họng, ho: khi nào cần kháng sinh | Người bệnh hay tự mua thuốc |
 | 8 | Ăn uống cho người tiểu đường và cao huyết áp | Nối với các bài đã có |
