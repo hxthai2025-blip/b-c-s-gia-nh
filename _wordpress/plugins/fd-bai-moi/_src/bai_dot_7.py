@@ -5,7 +5,7 @@
 5. Vắc xin cho người lớn, người cao tuổi     6. Chuẩn bị đi khám
 
 Nguyên tắc: văn bản Bộ Y tế làm khung, sau đó so sánh với quốc tế.
-Đọc trực tiếp: QĐ 1983/QĐ-BYT 2026, Thông tư 25/2026/TT-BYT, Công văn 5008 và 7311/BYT-KCB 2026, Chỉ thị 17/CT-TTg 2026, QĐ 3898/QĐ-BYT 2025 (vú),
+Đọc trực tiếp: QĐ 1983/QĐ-BYT 2026, Thông tư 25/2026/TT-BYT, Công văn 5008 và 7311/BYT-KCB 2026, Chỉ thị 17/CT-TTg 2026, QĐ 3898/QĐ-BYT 2025 (vú), QĐ 3792/QĐ-BYT 2024 (cổ tử cung),
   QĐ 3129/2020 và 1740/2026 (gan), 3087/2020 (tiền đái tháo đường), 2388/2024 (thận), 3192/2010 (huyết áp), 320/2014 (hóa sinh), 3848/2026 (Dengue),
   Thông tư 13/2026/TT-BYT (tiêm chủng), QĐ 1982/2026 (dinh dưỡng), QĐ 3805/2014 và 25/2013 (chuẩn bị nội soi, siêu âm, chụp có thuốc cản quang);
   sách Khuyến cáo lịch tiêm chủng 2026 (Hội Y học dự phòng Việt Nam); USPSTF (kể cả điện tim 2018, thuốc lá 2021);
@@ -182,7 +182,7 @@ B1 = "".join([
         ["<b>Lưu lượng đỉnh</b> (thổi hơi) tìm bệnh phổi tắc nghẽn", "Làm khi khám, cùng với hỏi ho, đờm, khó thở", "USPSTF: không tầm soát ở người không có triệu chứng hô hấp"],
         ["<b>Mỡ máu, nguy cơ tim mạch 10 năm</b>", "Nguy cơ tăng rõ từ 40 tuổi, nên sàng lọc rối loạn mỡ máu; đây là một trong 9 yếu tố nguy cơ tim mạch chính", "Hoa Kỳ: ước tính nguy cơ ở người 40–75 tuổi để quyết định dùng statin"],
         ["<b>Vú</b>", "40–70 tuổi: mỗi năm khám và chụp X-quang vú", "Hoa Kỳ: 40–74 tuổi, mỗi 2 năm"],
-        ["<b>Cổ tử cung</b>", "Tiếp tục đến 65 tuổi; có thể dừng sớm hơn nếu đủ điều kiện", "Hoa Kỳ: dừng ở 65 tuổi nếu các lần trước bình thường"],
+        ["<b>Cổ tử cung</b>", "Tiếp tục đến 65 tuổi. Sau đó có thể dừng nếu 2 lần đúng hẹn liên tiếp trước đó đều âm tính", "Hoa Kỳ: dừng ở 65 tuổi nếu các lần trước bình thường"],
         ["<b>Đại trực tràng</b>", "Hỏi triệu chứng từ 40 tuổi", "Hoa Kỳ: tầm soát từ 45 tuổi"],
         ["<b>Dạ dày</b>", "Nội soi từ 40 tuổi nếu có người thân mắc bệnh; 45–50 tuổi với người khác nếu có điều kiện", "Hàn Quốc: từ 40 tuổi. Nhật Bản: từ 50 tuổi"],
         ["<b>Phổi</b>", "Chưa có tiêu chí tầm soát chung", "Hoa Kỳ: 50–80 tuổi, hút từ 20 gói-năm, chụp CT liều thấp mỗi năm"],
@@ -563,20 +563,35 @@ B3 = "".join([
     ]),
 
     h2(3, "co-tu-cung", "Ung thư cổ tử cung: loại dễ phòng nhất"),
-    "<p>Theo WHO, khoảng 95% ung thư cổ tử cung bắt nguồn từ nhiễm vi rút HPV kéo dài, và thường mất <b>15–20 năm</b> để tế bào bất thường thành ung thư. Trong thời gian đó, tổn thương tiền ung thư có thể được tìm thấy và chữa khỏi. Vậy mà theo Bộ Y tế, chỉ khoảng <b>28%</b> phụ nữ Việt Nam được tầm soát đều đặn.</p>",
+    "<p>Theo WHO, khoảng 95% ung thư cổ tử cung bắt nguồn từ nhiễm vi rút HPV kéo dài, và thường mất <b>15–20 năm</b> để tế bào bất thường thành ung thư. Trong thời gian đó, tổn thương tiền ung thư có thể được tìm thấy và chữa khỏi. Vậy mà theo số liệu Bộ Y tế dẫn từ điều tra 2020–2021, chỉ <b>28%</b> phụ nữ 30–49 tuổi từng được tầm soát ít nhất một lần. Kế hoạch quốc gia 2026–2035 đặt mục tiêu nâng lên <b>70%</b>, bằng xét nghiệm có độ chính xác cao.</p>",
     table(["", "Bộ Y tế (12/2024)", "WHO (2021)", "Hội Ung thư Hoa Kỳ (2020, cập nhật 12/2025)"], [
         ["<b>Bắt đầu</b>", "21 tuổi với tế bào, VIA; 25 tuổi với HPV. Ưu tiên nhóm 30–49 tuổi", "30 tuổi", "25 tuổi"],
         ["<b>Xét nghiệm HPV</b>", "Mỗi 5 năm", "Mỗi 5–10 năm, là lựa chọn ưu tiên", "Mỗi 5 năm, là lựa chọn ưu tiên"],
         ["<b>Tế bào (Pap) hoặc VIA</b>", "Mỗi 3 năm", "Mỗi 3 năm, khi chưa có HPV", "Tế bào mỗi 3 năm"],
         ["<b>Tự lấy mẫu HPV</b>", "Được chấp nhận", "Được chấp nhận", "Được; nếu âm tính, làm lại sau 3 năm"],
-        ["<b>Dừng</b>", "Sau 50 tuổi có thể dừng nếu 2 lần đúng hẹn liên tiếp đều âm tính", "Sau 50 tuổi, cùng điều kiện", "65 tuổi, sau khi xét nghiệm ở tuổi 60 và 65 đều âm tính"],
+        ["<b>Dừng</b>", "Sau 65 tuổi, nếu 2 lần đúng hẹn liên tiếp trước đó đều âm tính", "Sau 50 tuổi, nếu 2 lần đúng hẹn liên tiếp đều âm tính", "65 tuổi, sau khi xét nghiệm ở tuổi 60 và 65 đều âm tính"],
     ]),
     ul([
-        "<b>HPV dương tính không phải là ung thư.</b> Đa số trường hợp, cơ thể tự đào thải được vi rút. Bạn sẽ được làm thêm tế bào hoặc soi cổ tử cung để biết có tổn thương hay không.",
-        "<b>Đã tiêm vắc xin HPV vẫn phải tầm soát</b>, vì vắc xin không phòng được mọi loại HPV. Hoa Kỳ khuyên tầm soát không phụ thuộc việc đã tiêm hay chưa.",
-        "<b>Ngại khám phụ khoa?</b> Hãy hỏi về bộ dụng cụ tự lấy mẫu HPV bằng que tăm bông hoặc bàn chải nhỏ.",
+        "<b>Đã tiêm vắc xin HPV vẫn phải tầm soát</b>, vì vắc xin không phòng được mọi loại HPV. Cả Bộ Y tế và Hoa Kỳ đều khuyên như vậy.",
+        "<b>Ngại khám phụ khoa?</b> Bộ Y tế đã có hướng dẫn tự lấy mẫu HPV bằng que tăm bông hoặc bàn chải nhỏ. Hãy hỏi nơi khám có bộ dụng cụ này không.",
+        "<b>Gói “HPV kèm tế bào”</b> được chấp nhận từ 30 tuổi. Nếu cả hai đều âm tính, 5 năm sau mới cần làm lại, không cần làm mỗi năm.",
+        "<b>Từng điều trị tổn thương tiền ung thư</b> (CIN 2, CIN 3): không dừng ở tuổi 65. Bộ Y tế khuyên theo dõi bằng xét nghiệm HPV mỗi 3 năm, trong ít nhất 25 năm sau điều trị.",
+        "<b>Người có HIV</b> có lịch riêng: từ 21 tuổi, xét nghiệm HPV mỗi 3–5 năm. Hãy hỏi bác sĩ đang điều trị.",
         "<b>Đã cắt tử cung cả cổ tử cung vì bệnh lành tính</b>: Hoa Kỳ khuyên không cần tầm soát nữa, nếu trước đó không có tổn thương tiền ung thư mức độ cao.",
     ]),
+    f"<p>Trước ngày lấy mẫu cần kiêng một vài việc, xem {k(K6, 'phần chuẩn bị tầm soát cổ tử cung', '#tung-viec')}.</p>",
+    h3("ket-qua-hpv", "Phiếu kết quả ghi thế này thì làm gì tiếp?"),
+    "<p><b>HPV dương tính không phải là ung thư.</b> Theo Bộ Y tế, trên 90% trường hợp nhiễm HPV tự hết trong vòng 2 năm, và dưới 5% thành tổn thương tiền ung thư mức độ vừa hoặc nặng trong 3 năm. Việc cần làm là đi đúng bước tiếp theo:</p>",
+    table(["Phiếu ghi", "Bước tiếp theo (Bộ Y tế, 2024)"], [
+        ["HPV <b>âm tính</b>", "Làm lại sau 5 năm"],
+        ["HPV <b>týp 16 hoặc 18</b> dương tính", "Soi cổ tử cung"],
+        ["HPV <b>týp nguy cơ cao khác</b> dương tính", "Làm thêm tế bào. Tế bào bình thường: xét nghiệm lại sau 12 tháng. Tế bào bất thường: soi cổ tử cung"],
+        ["Tế bào <b>bình thường</b> (NILM)", "Làm lại sau 3 năm"],
+        ["Tế bào <b>ASC-US</b> (chưa rõ ý nghĩa)", "Làm HPV ngay, dương tính thì soi cổ tử cung; hoặc làm lại tế bào sau 1 năm"],
+        ["Tế bào <b>LSIL, ASC-H, HSIL, AGC</b>", "Soi cổ tử cung, sinh thiết nếu cần"],
+        ["<b>VIA</b> dương tính", "Khám chuyên khoa để kiểm tra lại, soi cổ tử cung và sinh thiết nếu cần"],
+    ]),
+    "<p>LSIL là tổn thương mức độ thấp, HSIL là mức độ cao. Cả hai <b>chưa phải là chẩn đoán ung thư</b>, nhưng đừng trì hoãn việc soi. Tổn thương mức độ cao có thể chữa khỏi bằng áp nhiệt, áp lạnh hoặc cắt một phần cổ tử cung.</p>",
 
     h2(4, "vu", "Ung thư vú: chụp X-quang vú là chính"),
     "<p>Ung thư vú đứng đầu ở phụ nữ Việt Nam, hay gặp nhất ở tuổi <b>40–50</b>, sớm hơn các nước phương Tây. Hướng dẫn riêng của Bộ Y tế ban hành ngày 18/12/2025:</p>",
@@ -665,7 +680,7 @@ B3 = "".join([
 
     h2(11, "ket-qua", "Kết quả bất thường: đừng hoảng, đừng bỏ"),
     table(["Kết quả", "Bước tiếp theo"], [
-        ["HPV dương tính hoặc VIA dương tính", "Khám chuyên khoa phụ sản để làm thêm tế bào hoặc soi cổ tử cung"],
+        ["HPV, tế bào cổ tử cung hoặc VIA bất thường", "Khám chuyên khoa phụ sản, theo bảng ở phần 3"],
         ["BI-RADS 4, 5", "Sinh thiết"],
         ["FIT dương tính", "Nội soi đại tràng, tốt nhất trong 6 tháng. Không thử lại FIT để “cho chắc”"],
         ["AFP tăng hoặc siêu âm có khối ở gan", "Chụp CT hoặc cộng hưởng từ có tiêm thuốc"],
@@ -692,7 +707,7 @@ F3 = [
     ("Chụp X-quang vú có hại vì tia X không?",
      "Có dùng tia X nhưng liều rất thấp. Với phụ nữ từ 40 tuổi, lợi ích phát hiện sớm lớn hơn nguy cơ này. Khi chụp, vú được ép lại vài giây nên có thể hơi đau; chụp trong tuần đầu sau sạch kinh sẽ dễ chịu hơn."),
     ("Tuổi nào thì ngừng tầm soát?",
-     "Tùy loại: cổ tử cung có thể dừng sau 50 tuổi nếu hai lần liên tiếp đúng hẹn âm tính (Bộ Y tế) hoặc ở 65 tuổi (Hoa Kỳ); vú sau 70 tuổi tùy sức khỏe; đại trực tràng ở 75 tuổi. Nguyên tắc chung là dừng khi việc phát hiện sớm không còn giúp ích cho người đó."),
+     "Tùy loại. Cổ tử cung: sau 65 tuổi, nếu hai lần đúng hẹn liên tiếp trước đó đều âm tính và chưa từng điều trị tổn thương tiền ung thư. Vú: sau 70 tuổi tùy sức khỏe. Đại trực tràng: 75 tuổi. Nguyên tắc chung là dừng khi việc phát hiện sớm không còn giúp ích cho người đó."),
     ("Tôi không hút thuốc nhưng sống cùng người hút, có cần chụp CT phổi không?",
      "Các hướng dẫn lớn chưa khuyên chụp thường quy. Nếu bạn có người thân ruột bị ung thư phổi hoặc hít khói thuốc nhiều năm, hãy hỏi bác sĩ hô hấp. Việc có ích ngay hôm nay là giữ nhà không khói thuốc và giúp người nhà bỏ thuốc."),
     ("Kết quả tầm soát bình thường thì yên tâm bao lâu?",
@@ -925,7 +940,7 @@ B5 = "".join([
     table(["Nguồn", "Dùng cho phần nào"], [
         ["<b>Hội Y học dự phòng Việt Nam</b>: Khuyến cáo lịch tiêm chủng cho mọi lứa tuổi (tái bản lần 3, 2026)", "Khung chính của bài: loại vắc xin và lịch tiêm theo tuổi, theo bệnh nền"],
         ["<b>Bộ Y tế</b>: Thông tư 13 (2026)", "Khám trước khi tiêm, theo dõi sau khi tiêm"],
-        ["<b>Bộ Y tế</b>: Quyết định 1983, 1740, 3848 (2026) và 2388 (2024)", "Vắc xin phòng biến chứng tim mạch và ung thư; viêm gan B; sốt xuất huyết; bệnh thận mạn"],
+        ["<b>Bộ Y tế</b>: Quyết định 1983, 1740, 3848 (2026), 2388 và 3792 (2024)", "Vắc xin phòng biến chứng tim mạch và ung thư; viêm gan B; sốt xuất huyết; bệnh thận mạn; HPV"],
         ["<b>WHO</b>: viêm gan B 2017, cúm và HPV 2022, sốt xuất huyết 2024, zona 2025, COVID-19 2026", "So sánh độ tuổi và nhóm ưu tiên"],
         ["<b>Hoa Kỳ</b>: Viện Hàn lâm Bác sĩ Gia đình (AAFP) 2026–2027; Ủy ban Tư vấn Tiêm chủng (ACIP) 2025", "Cúm, RSV, COVID-19; phế cầu"],
         ["<b>Châu Âu</b>: Hội Tim mạch châu Âu (ESC) 2025", "Vắc xin và bệnh tim mạch"],
@@ -1017,8 +1032,14 @@ B5 = "".join([
         "<b>Tiêm rồi vẫn phải diệt muỗi</b>, lăng quăng và ngủ màn.",
     ]),
     h3("hpv", "HPV: cho cả nam và nữ, đến 45 tuổi"),
-    f"<p>Vắc xin phòng các bệnh do HPV như ung thư cổ tử cung, ung thư hậu môn, mụn cóc sinh dục. Hiệu quả cao nhất khi tiêm trước lần quan hệ tình dục đầu tiên; càng lớn tuổi lợi ích càng giảm. "
-    f"Từ 15 đến 45 tuổi cần 3 mũi (0, 2, 6 tháng). Vắc xin chỉ phòng, không chữa được nhiễm HPV đã có, nên phụ nữ đã tiêm <b>vẫn phải tầm soát ung thư cổ tử cung</b>. Xem bài {k(K3, 'Tầm soát ung thư ở người lớn', '#co-tu-cung')}.</p>",
+    "<p>Vắc xin phòng các bệnh do HPV như ung thư cổ tử cung, ung thư hậu môn, mụn cóc sinh dục. Hiệu quả cao nhất khi tiêm trước lần quan hệ tình dục đầu tiên; càng lớn tuổi lợi ích càng giảm. "
+    "Từ 15 đến 45 tuổi cần 3 mũi (0, 2, 6 tháng).</p>",
+    ul([
+        "<b>Chọn loại nào?</b> Loại 4 týp dùng cho nữ đến 26 tuổi. Loại 9 týp dùng cho cả nam và nữ đến 45 tuổi, phòng được các týp gây trên 90% ung thư cổ tử cung. Bộ Y tế (2024) nhận định các loại phòng ung thư cổ tử cung tốt tương đương nhau.",
+        "<b>Bảo vệ được bao lâu?</b> Loại 4 týp đã được theo dõi 14 năm và vẫn còn hiệu quả.",
+        "<b>Không tiêm khi đang mang thai.</b>",
+        f"<b>Tiêm rồi vẫn phải tầm soát ung thư cổ tử cung</b>, vì vắc xin chỉ phòng, không chữa được nhiễm HPV đã có. Xem bài {k(K3, 'Tầm soát ung thư ở người lớn', '#co-tu-cung')}.",
+    ]),
     h3("covid-19", "COVID-19: tình hình tại Việt Nam"),
     "<p>Theo sách của Hội Y học dự phòng (thông tin đến hết năm 2025), các vắc xin COVID-19 <b>hiện không còn được sử dụng tại Việt Nam</b> vì đã hết thời hạn cấp phép khẩn cấp. "
     "WHO (7/2026) vẫn khuyên nhóm nguy cơ cao nhất, như người từ 75–80 tuổi, người từ 60 tuổi có bệnh nền nặng và người suy giảm miễn dịch, tiêm ít nhất một liều mỗi năm. "
@@ -1048,6 +1069,7 @@ B5 = "".join([
         ["<b>Zona</b>", "Từ 50 tuổi; từ 18 tuổi nếu nguy cơ cao", "Người lớn tuổi, ở những nước mà zona là vấn đề sức khỏe quan trọng", "–"],
         ["<b>RSV</b>", "Từ 60 tuổi; từ 50 tuổi nếu có bệnh nền", "–", "Từ 75 tuổi; 50–74 tuổi nếu có nguy cơ"],
         ["<b>Sốt xuất huyết</b>", "Từ 4 tuổi, không ghi giới hạn tuổi trên", "Trẻ 6–16 tuổi ở vùng dịch nặng; người có bệnh nền đến 60 tuổi", "–"],
+        ["<b>HPV</b>", "Nữ và nam 9–45 tuổi (loại 9 týp)", "Trước hết là trẻ em gái 9–14 tuổi; phụ nữ từ 15 tuổi và nam giới khi có đủ nguồn lực", "–"],
         ["<b>COVID-19</b>", "Không còn sử dụng (thông tin đến hết 2025)", "Nhóm nguy cơ cao nhất: ít nhất 1 liều mỗi năm", "Mọi người từ 19 tuổi, mỗi năm; từ 65 tuổi 2 mũi"],
     ]),
     "<p>Dấu “–” nghĩa là bài chưa dùng nguồn của tổ chức đó cho mục này. Các mốc tuổi khác nhau vì mỗi nơi có loại vắc xin, chi phí và tình hình bệnh khác nhau. Khi ở Việt Nam, hãy theo khuyến cáo trong nước và tư vấn của bác sĩ khám trước tiêm.</p>",
@@ -1155,7 +1177,7 @@ B6 = "".join([
     table(["Nguồn", "Dùng cho phần nào"], [
         ["<b>Bộ Y tế</b>: Quyết định 1983 (7/2026)", "Điền phiếu từ hôm trước, nhịn ăn ít nhất 8 giờ trước khi khám sức khỏe"],
         ["<b>Bộ Y tế</b>: Quyết định 320 và 3805 (2014), 25 (2013)", "Chuẩn bị lấy máu; siêu âm bụng, nội soi; chụp có tiêm thuốc cản quang"],
-        ["<b>Bộ Y tế</b>: Quyết định 3192 (2010), 2388 (2024), 3898 (2025)", "Đo huyết áp; xét nghiệm thận; khám và chụp vú"],
+        ["<b>Bộ Y tế</b>: Quyết định 3192 (2010), 2388 và 3792 (2024), 3898 (2025)", "Đo huyết áp; xét nghiệm thận; lấy mẫu cổ tử cung; khám và chụp vú"],
         ["<b>Bộ Y tế</b>: Thông tư 25 và Công văn 7311 (2026)", "Phiếu khám sức khỏe; dùng lại kết quả còn giá trị"],
         ["<b>Quốc tế</b>: Úc 2025; Croatia 2013 và 2025; châu Âu 2016; Hoa Kỳ (ADA 2027, ACC/AHA 2026)", "Thuốc và thực phẩm chức năng làm sai kết quả; mỡ máu; tuyến giáp; đường huyết"],
         ["<b>WHO</b>: 5 thời điểm an toàn thuốc (2019)", "Câu nên hỏi về thuốc"],
@@ -1224,7 +1246,8 @@ B6 = "".join([
         f"<b>Nước tiểu</b>: rửa sạch, bỏ phần nước tiểu đầu rồi hứng phần giữa dòng. Nên tránh ngày hành kinh. Xem bài {k(K2, 'Đọc kết quả xét nghiệm máu, nước tiểu')}.",
         f"<b>PSA</b> (tuyến tiền liệt): tránh xuất tinh và đạp xe đường dài trong 48 giờ trước; hoãn lại nếu đang nhiễm trùng tiểu. Xem {k(K3, 'phần tuyến tiền liệt', '#tien-liet-tuyen')} trước khi quyết định làm.",
         "<b>Khám và chụp X-quang vú</b>: hẹn trong tuần đầu sau khi sạch kinh, lúc vú bớt căng đau. Tháo vòng cổ, khuyên tai. Báo nếu có đặt túi ngực, đang dùng thuốc nội tiết hoặc có người thân bị ung thư vú; mang theo kết quả lần trước.",
-        f"<b>Tầm soát ung thư cổ tử cung</b>: chọn ngày không hành kinh. Khi đặt lịch, hỏi nơi khám cần kiêng gì trong hai ngày trước. Xem {k(K3, 'phần cổ tử cung', '#co-tu-cung')}.",
+        f"<b>Tầm soát ung thư cổ tử cung</b> (Bộ Y tế, 2024): chọn ngày đã sạch kinh. Trong 24 giờ trước, không quan hệ tình dục, không thụt rửa, không đặt thuốc hay bôi gel vào âm đạo. Đang viêm hoặc đang chữa bệnh phụ khoa thì hẹn lại, sau khi chữa xong ít nhất 7 ngày. "
+        f"Riêng ra máu bất thường thì đi khám ngay, không chờ. Xem {k(K3, 'phần cổ tử cung', '#co-tu-cung')}.",
         "<b>X-quang, chụp cắt lớp (CT)</b>: phụ nữ báo ngay nếu có thể đang mang thai.",
         "<b>Tiêm thuốc cản quang</b>: báo trước nếu có bệnh thận, đái tháo đường (nhất là đang uống metformin), hen, hoặc từng dị ứng với thuốc cản quang. Bác sĩ có thể cần thử creatinin trước.",
         f"<b>Tiêm vắc xin</b>: mang sổ tiêm; hoãn nếu đang sốt. Xem bài {k(K5, 'Vắc xin cho người lớn và người cao tuổi')}.",
@@ -1304,7 +1327,7 @@ B6 = "".join([
     table(["Khi nào", "Việc cần làm"], [
         ["<b>Khi đặt lịch</b>", "Hỏi: cần nhịn ăn, nhịn tiểu không? Thuốc nào chờ lấy máu xong mới uống? Mang giấy tờ gì? Nếu có đái tháo đường, xin giờ sớm nhất"],
         ["<b>Một tuần trước</b>", "Ngưng viên có biotin. Gom kết quả cũ, viết danh sách thuốc. Đổi ngày nếu trùng kỳ kinh (nước tiểu, cổ tử cung, vú)"],
-        ["<b>Hai ngày trước</b>", "Không rượu bia, không tập nặng. Viết ba câu muốn hỏi"],
+        ["<b>Hai ngày trước</b>", "Không rượu bia, không tập nặng. Viết ba câu muốn hỏi. Có lấy mẫu cổ tử cung: 24 giờ trước không quan hệ tình dục, không thụt rửa, không đặt thuốc"],
         ["<b>Tối hôm trước</b>", "Điền phiếu khám. Ăn tối như thường, ghi giờ ăn xong. Xếp sẵn túi thuốc, giấy tờ, kết quả cũ, kẹo và bữa sáng"],
         ["<b>Sáng hôm khám</b>", "Uống nước lọc. Uống thuốc theo lời dặn. Mặc áo dễ xắn tay. Đến sớm để ngồi nghỉ 15 phút"],
         ["<b>Sau khi lấy máu</b>", "Giữ băng ép ít nhất 15 phút. Ăn sáng, rồi dùng thuốc đái tháo đường và các thuốc đã hoãn"],
@@ -1415,7 +1438,7 @@ def build():
              "Suy giảm miễn dịch, đang hóa trị: không tiêm vắc xin sống; hỏi bác sĩ điều trị trước khi tiêm.",
              "Tiêm xong ở lại ít nhất 30 phút, theo dõi tại nhà ít nhất 24 giờ.",
              "Bị chó, mèo cắn: rửa vết thương bằng xà phòng dưới vòi nước ít nhất 15 phút rồi đi tiêm ngay trong ngày."],
-            F5, [R_LICH26, R_HOICUM, R_TT13, R_1983, R_1740, R_3848, R_2388, R_WCUM, R_WPC, R_WZONA, R_WCOVID, R_WSXH, R_WHPV, R_WVGB, R_WDAI, R_AAFP26, R_ACIP25, R_ESC25],
+            F5, [R_LICH26, R_HOICUM, R_TT13, R_1983, R_1740, R_3848, R_2388, R_3792, R_WCUM, R_WPC, R_WZONA, R_WCOVID, R_WSXH, R_WHPV, R_WVGB, R_WDAI, R_AAFP26, R_ACIP25, R_ESC25],
             ("vx-theo-tuoi.svg", "Bảng vắc xin nên tiêm cho người lớn theo ba nhóm tuổi 19–49, 50–59 và từ 60 tuổi", "Vắc xin cho người lớn theo độ tuổi. " + GRAPHIC),
             "Vắc xin cho người lớn, người cao tuổi: tiêm gì, khi nào?",
             "Lịch vắc xin cho người lớn, người cao tuổi, người có bệnh nền: cúm, phế cầu, zona, viêm gan B, uốn ván, RSV, sốt xuất huyết và theo dõi sau tiêm.",
@@ -1428,7 +1451,7 @@ def build():
              "Báo viên uống “đẹp tóc, móng” (biotin), thuốc nam, thực phẩm chức năng vì có thể làm sai kết quả.",
              "Mang tất cả thuốc đang dùng, kết quả cũ, giấy tờ và một người thân.",
              "Viết ba câu muốn hỏi, đưa bác sĩ xem ngay từ đầu buổi khám."],
-            F6, [R_1983, R_320, R_3805, R_25, R_3192, R_2388, R_3898, R_TT25, R_7311, R_AUPR, R_CRO, R_CROTG, R_STONYS, R_CAPHE, R_NHIN4, R_KACK, R_FEEHD, R_EFLM,
+            F6, [R_1983, R_320, R_3805, R_25, R_3192, R_2388, R_3792, R_3898, R_TT25, R_7311, R_AUPR, R_CRO, R_CROTG, R_STONYS, R_CAPHE, R_NHIN4, R_KACK, R_FEEHD, R_EFLM,
                  R_LIPID26, R_ADA, R_BIOTIN, R_ATAX, R_ACSTLT, R_5M, R_CW, R_BROWN, R_TING],
             ("dk-chuan-bi.svg", "Bảng kiểm chuẩn bị đi khám: khi đặt lịch, tối hôm trước, sáng hôm khám và những thứ cần mang theo", "Bảng kiểm trước khi đi khám. " + GRAPHIC),
             "Chuẩn bị đi khám: nhịn ăn, uống thuốc, mang gì và hỏi gì?",

@@ -38,7 +38,9 @@ Nguyên tắc khi viết: Bộ Y tế đứng trước; nơi nào các nước k
 
 | Vấn đề | Bộ Y tế, Việt Nam | Quốc tế | Bài viết |
 |---|---|---|---|
-| Cổ tử cung | QĐ 3792 (2024): xem điểm 1 | WHO 2021: HPV từ 30 tuổi, mỗi 5–10 năm. Hội Ung thư Hoa Kỳ (12/2025): HPV từ 25 tuổi, mỗi 5 năm, dừng ở 65 | Theo Bộ Y tế, kèm bảng so sánh |
+| Cổ tử cung: lịch tầm soát | QĐ 3792 (12/2024): 21–65 tuổi, ưu tiên 30–49. Tế bào hoặc VIA mỗi 3 năm từ 21 tuổi; HPV mỗi 5 năm từ 25 tuổi; được tự lấy mẫu | WHO 2021: HPV từ 30 tuổi, mỗi 5–10 năm. Hội Ung thư Hoa Kỳ (12/2025): HPV từ 25 tuổi, mỗi 5 năm | Theo Bộ Y tế, kèm bảng so sánh |
+| Cổ tử cung: khi nào dừng | QĐ 3792: sau 65 tuổi, nếu 2 lần đúng hẹn liên tiếp trước đó âm tính. Riêng người có HIV: sau 50 tuổi | WHO 2021: sau 50 tuổi, nếu 2 lần âm tính. Hoa Kỳ: 65 tuổi | Theo Bộ Y tế |
+| Cổ tử cung: kết quả bất thường | QĐ 3792, Phụ lục 3 và 4: HPV 16, 18 thì soi; týp khác thì làm tế bào trước; ASC-US thì làm HPV | WHO 2021: cùng hướng | Bảng "Phiếu ghi thế này thì làm gì tiếp?" theo Bộ Y tế |
 | Vú | QĐ 3898 (12/2025): mỗi năm từ 40 đến 70 tuổi, khám và chụp X-quang; siêu âm không thay được | USPSTF 2024: 40–74 tuổi, mỗi 2 năm | Theo Bộ Y tế, nêu Hoa Kỳ |
 | Đại trực tràng | QĐ 1983: hỏi triệu chứng từ 40 tuổi; chưa có lịch tầm soát chung | Hoa Kỳ, châu Á: 45–75 tuổi, FIT mỗi năm hoặc nội soi mỗi 10 năm | Giống bài Tầm soát ung thư đại tràng đã đăng |
 | Dạ dày | QĐ 3127 (2020): từ 40 tuổi nếu có người thân mắc bệnh; 45–50 tuổi với người khác, nếu có điều kiện | Hàn Quốc từ 40, Nhật từ 50, đều 2 năm một lần | Giống bài Tầm soát ung thư dạ dày đã đăng |
@@ -66,6 +68,7 @@ Nguyên tắc khi viết: Bộ Y tế đứng trước; nơi nào các nước k
 | Zona | Từ 50 tuổi; từ 18 tuổi nếu nguy cơ cao | WHO 2025: tùy từng nước | Theo Việt Nam |
 | RSV | Từ 60 tuổi; từ 50 tuổi nếu có bệnh nền | AAFP 2026: từ 75 tuổi; 50–74 tuổi nếu có nguy cơ | Theo Việt Nam, nêu Hoa Kỳ |
 | Sốt xuất huyết | Từ 4 tuổi, không ghi giới hạn trên | WHO 2024: chương trình cho 6–16 tuổi; người có bệnh nền đến 60 tuổi | Từ 60 tuổi: "bàn kỹ với bác sĩ" |
+| HPV | QĐ 3792 và sách 2026: loại 9 týp cho nữ và nam 9–45 tuổi; loại 4 týp cho nữ đến 26 tuổi | WHO 2022: trước hết là trẻ em gái 9–14 tuổi | Theo Việt Nam |
 | COVID-19 | Không còn sử dụng (thông tin đến hết 2025) | WHO 7/2026: nhóm nguy cơ cao nhất, ít nhất 1 liều mỗi năm | Nêu cả hai |
 | Theo dõi sau tiêm | Thông tư 13/2026: ít nhất 30 phút tại chỗ, 24 giờ tại nhà | Cùng hướng | Theo Bộ Y tế |
 
@@ -77,6 +80,7 @@ Nguyên tắc khi viết: Bộ Y tế đứng trước; nơi nào các nước k
 | Mỡ máu | QĐ 320 (2014): nhịn bữa sáng | Châu Âu 2016, Hoa Kỳ 2026: thường không cần nhịn | Thường không cần; nhịn khi triglycerid cao hoặc nơi khám yêu cầu |
 | Siêu âm bụng, nội soi dạ dày | QĐ 3805 (2014): 6 giờ | Không so sánh | Theo Bộ Y tế |
 | Chụp có thuốc cản quang | QĐ 25 (2013): nhịn 4 giờ | Không so sánh | Theo Bộ Y tế |
+| Lấy mẫu cổ tử cung | QĐ 3792: đã sạch kinh; 24 giờ trước không quan hệ tình dục, thụt rửa, đặt thuốc; ngưng chữa phụ khoa ít nhất 7 ngày | Không so sánh | Theo Bộ Y tế |
 | Levothyroxine | Chưa đề cập | Croatia 2025: uống sau khi lấy máu | Theo Croatia |
 | Biotin | Chưa đề cập | Hội Tuyến giáp Hoa Kỳ: ngưng 2–3 ngày. Úc 2025: ít nhất 1 tuần | Một tuần nếu kịp |
 
@@ -84,7 +88,7 @@ Nguyên tắc khi viết: Bộ Y tế đứng trước; nơi nào các nước k
 
 | # | Bài | Câu trong bài | Vì sao cần xác nhận |
 |---|---|---|---|
-| **1** | 1, 3, 6 | Cổ tử cung: từ 21 tuổi với tế bào hoặc VIA (3 năm), từ 25 tuổi với HPV (5 năm); sau 50 tuổi có thể dừng nếu 2 lần liên tiếp âm tính; tự lấy mẫu được chấp nhận | **Em chưa mở được toàn văn QĐ 3792**, mới đối chiếu qua các đoạn trích. Xin bác sĩ xem kỹ phần này |
+| 1 | 3 | Cổ tử cung: xét nghiệm HPV bắt đầu từ 25 tuổi | Đã đọc toàn văn QĐ 3792. Phần chính (trang 12, 13) ghi từ 25 tuổi, nhưng sơ đồ ở Phụ lục 3 ghi từ 21 tuổi. Bài theo phần chính, xin bác sĩ xem chọn vậy đã hợp lý chưa |
 | **2** | 1, 3 | Người viêm gan B, C hoặc xơ gan: siêu âm gan và AFP "thường mỗi 6 tháng" | Hai văn bản Bộ Y tế ghi khác nhau (3–6 tháng năm 2020; 3–6 hoặc 6–12 tháng năm 2026). Khoa đang hẹn thế nào? |
 | **3** | 4 | Huyết áp từ 180/110, không triệu chứng: "Đi khám ngay trong ngày" | QĐ 1983 ghi trạm y tế cho thuốc hạ áp rồi chuyển đến nơi khám, không ghi thời hạn. Chữ "trong ngày" là của em |
 | **4** | 4 | Tổng đài cai thuốc lá miễn phí 1800 6606 (Bệnh viện Bạch Mai) | Mới thấy trên báo, chưa thấy trang của bệnh viện. Bác sĩ gọi thử giúp, hoặc bỏ dòng này |
@@ -128,15 +132,14 @@ Nguyên tắc khi viết: Bộ Y tế đứng trước; nơi nào các nước k
 | 27 | **QĐ 1983** dẫn hướng dẫn ung thư vú là "3989"; số đúng là 3898 |
 | 28 | **Theo dõi tiền đái tháo đường:** QĐ 1983 và QĐ 3087 ghi thử đường huyết mỗi tháng, dày hơn nhiều so với Hoa Kỳ (mỗi năm). Bài chỉ ghi "theo dõi định kỳ". Nếu bác sĩ muốn ghi rõ một lịch, xin cho biết |
 | 29 | **PSA:** cứ 1.000 người tầm soát, sau khoảng 23 năm bớt khoảng 2 ca tử vong, thêm khoảng 36 ca chẩn đoán. Số của Cochrane 5/2026, đọc qua bài phân tích của chính nhóm tác giả |
-| 30 | **28% phụ nữ tầm soát cổ tử cung đều đặn:** lấy từ báo Sức khỏe & Đời sống của Bộ Y tế, bài về kế hoạch quốc gia 2026–2035 |
+| 30 | **28% phụ nữ 30–49 tuổi từng tầm soát cổ tử cung ít nhất một lần:** QĐ 3792 dẫn từ điều tra của Tổng cục Thống kê và UNICEF 2020–2021. Mục tiêu 70% lấy từ báo Sức khỏe & Đời sống, bài về kế hoạch quốc gia 2026–2035 |
 | 31 | **Zona:** giảm khoảng 70% ở người từ 50 tuổi và khoảng 64% ở người suy giảm miễn dịch là số từ nghiên cứu thực tế mà WHO dẫn, không phải thử nghiệm ban đầu |
 | 32 | **Hạ đường huyết khi nhịn ăn đi xét nghiệm:** 59 trên 269 người dùng insulin hoặc thuốc kích thích tiết insulin (21,9%), khảo sát tại Hoa Kỳ |
 | 33 | **64% có ít nhất một dòng bất thường khi làm 20 xét nghiệm:** em tính từ 1 − 0,95²⁰, với giả định các xét nghiệm không liên quan nhau |
 
 ## 6. Nguồn: đọc trực tiếp hay đọc qua tóm tắt
 
-- **Văn bản Việt Nam, đọc bản gốc phần dùng đến:** Chỉ thị 17/CT-TTg; Thông tư 25/2026 và Phụ lục XXIV; Thông tư 13/2026 (Điều 12, bản quét); Công văn 5008 và 7311; các Quyết định của Bộ Y tế 1272, 1982, 1983, 1740, 2812, 3848 (2026), 3898 (2025), 2388, 2855 (2024), 3087, 3127, 3129, 1514 (2020), 320, 3805 (2014), 25 (2013), 3192 (2010); sách Khuyến cáo lịch tiêm chủng cho mọi lứa tuổi 2026.
+- **Văn bản Việt Nam, đọc bản gốc phần dùng đến:** Chỉ thị 17/CT-TTg; Thông tư 25/2026 và Phụ lục XXIV; Thông tư 13/2026 (Điều 12, bản quét); Công văn 5008 và 7311; các Quyết định của Bộ Y tế 1272, 1982, 1983, 1740, 2812, 3848 (2026), 3898 (2025), 3792 (2024, đọc cả 76 trang), 2388, 2855 (2024), 3087, 3127, 3129, 1514 (2020), 320, 3805 (2014), 25 (2013), 3192 (2010); sách Khuyến cáo lịch tiêm chủng cho mọi lứa tuổi 2026.
 - **Quốc tế, đọc toàn văn hoặc nguyên văn phần dùng đến:** WHO về cúm, phế cầu, zona, COVID-19, sốt xuất huyết, HPV, viêm gan B, ICOPE 2024, 5 thời điểm an toàn thuốc; các trang khuyến cáo của USPSTF; NICE NG12 và NG238; BSG 2018; AASLD 2023; Hội Ung thư Hoa Kỳ về cổ tử cung (12/2025) và tuyến tiền liệt (2026); AAFP 2026–2027; ACIP 2025; EAS/EFLM 2016; SCORE2 châu Á – Thái Bình Dương; bảng nguy cơ WHO 2019; Cochrane 2019; BMJ Open 2026; NHS-Galleri 2026; GLOBOCAN 2024; hướng dẫn lấy máu của Croatia (2013, 2025) và Úc (2025); các nghiên cứu tại Việt Nam (STEPS 2021, muối 2015–2021, SCORE2 tại TP.HCM).
 - **Chỉ đọc trang giới thiệu, tóm tắt hoặc qua bài tổng quan:** WHO 2021 về tầm soát cổ tử cung, WHO 2024 về hemoglobin, WHO 2020 về vận động; ADA 2027; ACC/AHA 2026 về mỡ máu (qua bài phân tích trên Life 2026 và bài Rối loạn mỡ máu đã đăng); Cochrane 2026 về PSA; IDSA 2019; Hội Tim mạch châu Âu 2025 về vắc xin.
-- **Chưa đọc được toàn văn:** QĐ 3792/QĐ-BYT 2024 về ung thư cổ tử cung (điểm 1).
-- Ngày 23/12/2026 em đối chiếu 45 mã DOI của loạt bài với Crossref: mã nào cũng có thật và đúng tên bài. 60 liên kết khác đều mở được, trừ liên kết QĐ 3792 em chưa thử được.
+- Ngày 23/12/2026 em đối chiếu 45 mã DOI của loạt bài với Crossref: mã nào cũng có thật và đúng tên bài. 61 liên kết khác đều mở được.

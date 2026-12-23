@@ -19,7 +19,7 @@ Khi WordPress hỏi, chọn **Thay thế bản hiện tại bằng bản đã t�
 
 ## Duyệt và đăng
 
-1. Bấm **Xem trước** từng bài, đối chiếu với `_project/PHIEU_NGUON_KHAM_SUC_KHOE.md`: bảng so sánh Bộ Y tế với các nước và các điểm cần xem. Nên xem trước điểm số 1 đến 5.
+1. Bấm **Xem trước** từng bài, đối chiếu với `_project/PHIEU_NGUON_KHAM_SUC_KHOE.md`: bảng so sánh Bộ Y tế với các nước và các điểm cần xem. Nên xem trước điểm số 2 đến 5 (in đậm).
 2. Sửa nếu cần rồi bấm **Đăng**, theo thứ tự bài 1 đến bài 6. Chỗ nhắc tới bài chưa đăng hiện thành chữ thường; liên kết tự hiện khi bài đó đã đăng.
 3. **LiteSpeed Cache → Công cụ → Xóa tất cả.**
 
