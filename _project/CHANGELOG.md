@@ -2,7 +2,10 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
-## 23/12/2026 – Bác sĩ trả lời 3 điểm của chuyên đề Ung thư dạ dày, chưa cài lên web thật
+## 23/12/2026 – Đã cài và đăng 13 bài ung thư lên web thật
+- Bác sĩ cài theme 1.2.6, fd-bodymap 1.3.1, fd-bai-moi và đăng 5 bài đại tràng, 8 bài dạ dày. Kiểm tra từ ngoài: 80 trang đều mở được, 13 bài khớp từng đoạn với gói 1.10.1, 13 bài cũ trong gói không đổi, đủ trong sơ đồ trang.
+
+## 23/12/2026 – Bác sĩ trả lời 3 điểm của chuyên đề Ung thư dạ dày
 - Đồng ý mốc sốt 38°C (điểm 35); bệnh viện có đủ xét nghiệm viêm gan B (điểm 28); khoa luôn có sẵn thuốc cho cơn đau đột xuất (điểm 32).
 - **fd-bai-moi 1.10.1** (thay 1.10.0): bài 8 ghi rõ người dùng opioid đều đặn nên có thêm thuốc tác dụng nhanh theo đơn. Các bài khác, theme và fd-bodymap không đổi.
 
