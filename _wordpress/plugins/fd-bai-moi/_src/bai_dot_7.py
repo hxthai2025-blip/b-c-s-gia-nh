@@ -7,14 +7,19 @@
 Nguyên tắc: văn bản Bộ Y tế làm khung, sau đó so sánh với quốc tế.
 Đọc trực tiếp: QĐ 1983/QĐ-BYT 2026, Thông tư 25/2026/TT-BYT, Công văn 5008 và 7311/BYT-KCB 2026, Chỉ thị 17/CT-TTg 2026, QĐ 3898/QĐ-BYT 2025 (vú),
   QĐ 3129/2020 và 1740/2026 (gan), 3087/2020 (tiền đái tháo đường), 2388/2024 (thận), 3192/2010 (huyết áp), 320/2014 (hóa sinh), 3848/2026 (Dengue),
-  Thông tư 13/2026/TT-BYT (tiêm chủng); USPSTF; WHO (COVID-19 2026, zona 2025, cúm 2022, Dengue 2024, viêm gan B 2017, uốn ván 2017, thiếu máu 2024,
-  cổ tử cung 2021, vận động 2020, ICOPE 2024, 5 thời điểm an toàn thuốc 2019); AAFP 2026–2027; ACIP 2025; NICE NG12, NG238; ACS 2025, 2026;
-  Cochrane 2019, 2026 và các bài truy cập mở được trích dẫn.
+  Thông tư 13/2026/TT-BYT (tiêm chủng), QĐ 1982/2026 (dinh dưỡng), QĐ 3805/2014 và 25/2013 (chuẩn bị nội soi, siêu âm, chụp có thuốc cản quang);
+  sách Khuyến cáo lịch tiêm chủng 2026 (Hội Y học dự phòng Việt Nam); USPSTF (kể cả điện tim 2018, thuốc lá 2021);
+  WHO (COVID-19 2026, zona 2025, cúm 2022, HPV 2022, phế cầu người lớn tuổi 2021, Dengue 2024, viêm gan B 2017, uốn ván 2017, dại 2026, thiếu máu 2024,
+  cổ tử cung 2021 và 2026, ung thư 2026, viêm gan C 2026, vận động 2020, ICOPE 2024, 5 thời điểm an toàn thuốc 2019); AAFP 2026–2027; ACIP 2025;
+  NICE NG12, NG238; ACS 2025, 2026; Cochrane 2019, 2026; Aust Prescr 2025, Croatia 2013, 2025 (chuẩn bị lấy máu) và các bài truy cập mở được trích dẫn.
 Đọc qua tóm tắt hoặc tổng quan: ACC/AHA 2026 (mỡ máu), IDSA 2019, ESC 2025 (vắc xin và tim mạch), NHS-Galleri.
 Các điểm cần bác sĩ xác nhận nằm trong _project/PHIEU_NGUON_KHAM_SUC_KHOE.md. Mọi DOI đã đối chiếu Crossref.
 """
 from bai_viet import art, fig, ul, h2, table, GRAPHIC
 from bai_dot_3 import box, h3, ref, nice
+from bai_dot_4 import R_ACS26
+from bai_dot_5 import R_AP26, R_BYT as R_3127
+from bai_dot_6 import R_1514
 
 DAY = "2026-12-23"
 SERIES = "kham-suc-khoe-tam-soat"
@@ -79,7 +84,6 @@ R_USTLT = ref("U.S. Preventive Services Task Force. Prostate Cancer: Screening (
 R_USNT = ref("U.S. Preventive Services Task Force. Asymptomatic Bacteriuria in Adults: Screening (2019).", url=USP + "asymptomatic-bacteriuria-in-adults-screening")
 R_USVD = ref("U.S. Preventive Services Task Force. Vitamin D Deficiency in Adults: Screening (2021).", url=USP + "vitamin-d-deficiency-screening")
 R_USASP = ref("U.S. Preventive Services Task Force. Aspirin Use to Prevent Cardiovascular Disease: Preventive Medication (2022).", url=USP + "aspirin-to-prevent-cardiovascular-disease-preventive-medication")
-R_USCTC = ref("U.S. Preventive Services Task Force. Cervical Cancer: Screening, draft recommendation (12/2024, chưa có bản chính thức đến 23/12/2026).", url="https://uspstf.ahrq.gov/uspstf/draft-recommendation/cervical-cancer-screening-adults-adolescents")
 R_COCH = ref("Krogsbøll LT, Jørgensen KJ, Gøtzsche PC. General health checks in adults for reducing morbidity and mortality from disease. Cochrane Database Syst Rev. 2019;(1):CD009009.", doi="10.1002/14651858.CD009009.pub3")
 R_BMJO = ref("Tanner L, Kenny RPW, Inskip A, et al. Which ‘health check’ programmes for the assessment of cardiovascular risk factors and disease could be used to prevent illness and improve health in countries with universal healthcare? A systematic umbrella review. BMJ Open. 2026;16(5):e112719.", doi="10.1136/bmjopen-2025-112719")
 R_STEPS = ref("Van Hoang M, Vu LTH, Bui QTT, et al. Hypertension and its association with behavioral risk factors for non-communicable diseases: insights from the 2021 Vietnam WHO STEPS survey. BMC Res Notes. 2026;19(1):332.", doi="10.1186/s13104-026-07909-0")
@@ -304,6 +308,8 @@ R_WHOHB = ref("World Health Organization. Guideline on haemoglobin cutoffs to de
 R_THAL = ref("Angastiniotis M, Fucharoen S, Paiboonsukwong K, et al. Thalassaemia prevention in Asia: progress, challenges, and future directions. Lancet Reg Health Southeast Asia. 2026;53:100810.", doi="10.1016/j.lansea.2026.100810")
 R_BSGGAN = ref("Newsome PN, Cramb R, Davison SM, et al. Guidelines on the management of abnormal liver blood tests. Gut. 2018;67(1):6–19.", doi="10.1136/gutjnl-2017-314924")
 R_2855 = ref("Bộ Y tế. Hướng dẫn chẩn đoán và điều trị bệnh viêm gan vi rút C, ban hành kèm theo Quyết định số 2855/QĐ-BYT ngày 25/9/2024.", url="https://vnras.com/quyet-dinh-so-2855-qd-byt-ngay-25-thang-9-nam-2024-ve-viec-ban-hanh-huong-dan-chan-doan-va-dieu-tri-benh-viem-gan-vi-rut-c/")
+R_WHCV = ref("World Health Organization. Hepatitis C: Fact sheet, 28/7/2026.", url="https://www.who.int/news-room/fact-sheets/detail/hepatitis-c")
+R_ATAX = ref("American Thyroid Association. Thyroid Function Tests. Patient information.", url="https://www.thyroid.org/thyroid-function-tests/")
 R_IDSA = ref("Nicolle LE, Gupta K, Bradley SF, et al. Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2019;68(10):e83–e110.", doi="10.1093/cid/ciy1121")
 R_ACRG = ref("FitzGerald JD, Dalbeth N, Mikuls T, et al. 2020 American College of Rheumatology Guideline for the Management of Gout. Arthritis Care Res. 2020;72(6):744–760.", doi="10.1002/acr.24180")
 R_DUONGNIEU = ref("Fishman B, Shlomai G, Twig G, et al. Renal glucosuria is associated with lower body weight and lower rates of elevated systolic blood pressure: results of a nationwide cross-sectional study of 2.5 million adolescents. Cardiovasc Diabetol. 2019;18(1):124.", doi="10.1186/s12933-019-0929-7")
@@ -435,7 +441,7 @@ B2 = "".join([
     "Hội Thấp khớp học Hoa Kỳ (2020) khuyên không bắt đầu thuốc hạ acid uric ở người chưa có cơn gút, sỏi thận hay hạt tophi. Việc nên làm là giảm rượu bia, nước ngọt, giảm cân và kiểm tra huyết áp, thận, đường huyết. "
     f"Xem bài {lk(GUT, 'Bệnh gút')}.</p>",
     "<p><b>TSH</b> là xét nghiệm đầu tiên khi nghi bệnh tuyến giáp, mốc bình thường khoảng 0,27–4,2 mIU/L. TSH cao gợi ý suy giáp, TSH thấp gợi ý cường giáp, nhưng cần thêm FT4 và thường phải thử lại. "
-    f"Viên biotin có thể làm sai kết quả, nên ngưng vài ngày trước khi lấy máu. Xem bài {lk(GIAP, 'Bệnh tuyến giáp')}.</p>",
+    f"Viên biotin có thể làm sai kết quả: nên ngưng ít nhất 2–3 ngày, tốt nhất là một tuần, trước khi lấy máu. Xem bài {lk(GIAP, 'Bệnh tuyến giáp')}.</p>",
 
     h2(9, "nuoc-tieu", "Tổng phân tích nước tiểu"),
     table(["Dòng bất thường", "Có thể do", "Nên làm gì?"], [
@@ -808,7 +814,7 @@ B4 = "".join([
 
     h2(6, "duong-huyet", "Đường huyết: chặn từ giai đoạn tiền đái tháo đường"),
     f"<p>Đái tháo đường làm hại mạch máu lớn lẫn nhỏ, nên bảng của Bộ Y tế xếp ngang với có từ 3 yếu tố nguy cơ. Nếu đường huyết lúc đói ở mức 5,6–6,9 mmol/L (tiền đái tháo đường), Bộ Y tế khuyên: giảm <b>3–7% cân nặng</b> nếu thừa cân, đi bộ nhanh ít nhất 30 phút mỗi ngày, 5 ngày mỗi tuần, "
-    f"giữ vòng eo dưới 90 cm ở nam và 80 cm ở nữ. Với người nặng 70 kg, 3–7% là khoảng 2–5 kg. Xem bài {lk(DTD, 'Đái tháo đường týp 2')}.</p>",
+    f"giữ vòng eo dưới 90 cm ở nam và 80 cm ở nữ. Với người nặng 70 kg, 3–7% là khoảng 2–5 kg. Xem bài {lk(DTD, 'Đái tháo đường type 2')}.</p>",
 
     h2(7, "thuoc-la", "Bỏ thuốc lá: lợi ích đến nhanh hơn bạn nghĩ"),
     fig("tm-bo-thuoc.svg", "Các mốc cơ thể hồi phục sau khi bỏ thuốc lá theo WHO, từ 20 phút đến 15 năm", "Cơ thể hồi phục ra sao sau khi bỏ thuốc lá (WHO). " + GRAPHIC),
@@ -890,6 +896,7 @@ HYHDP = "https://hoiyhocduphong.vn/"
 IRIS = "https://iris.who.int/server/api/core/bitstreams/"
 R_LICH26 = ref("Hội Y học dự phòng Việt Nam (chủ biên: Phan Trọng Lân, Trần Đắc Phu). Khuyến cáo lịch tiêm chủng cho mọi lứa tuổi ở Việt Nam, tái bản lần 3 có sửa chữa và bổ sung. Hà Nội: Nhà xuất bản Y học; 2026.", url=HYHDP + "wp-content/uploads/2026/01/Sach-Khuyen-cao-lich-tiem-chung-cho-moi-lua-tuoi-tai-ban-lan-3-2026.pdf")
 R_HOICUM = ref("Hội Y học dự phòng Việt Nam. Lịch tiêm chủng vắc xin cúm.", url=HYHDP + "vac-xin-lich-tiem-chung-vac-xin-cum/")
+R_WPC = ref("World Health Organization. Considerations for pneumococcal vaccination in older adults. Wkly Epidemiol Rec. 2021;96(23):217–228.", url=IRIS + "809bd3ad-0849-4a3e-8871-1c7baa90caa8/content")
 R_WCUM = ref("World Health Organization. Vaccines against influenza: WHO position paper – May 2022. Wkly Epidemiol Rec. 2022;97(19):185–208.", url="https://www.who.int/publications/i/item/who-wer9719")
 R_WZONA = ref("World Health Organization. WHO position paper on herpes zoster vaccines – July 2025. Wkly Epidemiol Rec. 2025;100(27/28):265–284.", url=IRIS + "265193ca-9091-42ec-bed6-b8aeb9c1b37b/content")
 R_WCOVID = ref("World Health Organization. WHO position paper on COVID-19 vaccines – July 2026. Wkly Epidemiol Rec. 2026;101(30):134–151.", url=IRIS + "abc7e160-6cd7-4762-a492-40293d4fa7b1/content")
@@ -1113,3 +1120,334 @@ F5 = [
     ("Bố mẹ tôi trên 80 tuổi, còn nên tiêm không?",
      "Nên, vì tuổi càng cao, cúm, phế cầu và zona càng dễ gây biến chứng. Khuyến cáo trong nước không ghi giới hạn tuổi trên cho vắc xin cúm và phế cầu. Hãy đưa các cụ đến khám trước tiêm khi bệnh nền đang ổn định và theo dõi sát trong 24 giờ đầu."),
 ]
+
+# ================================================================ 6. CHUẨN BỊ ĐI KHÁM
+R_3805 = ref("Bộ Y tế. Hướng dẫn quy trình kỹ thuật Nội khoa, chuyên ngành Tiêu hóa, ban hành kèm theo Quyết định số 3805/QĐ-BYT ngày 25/9/2014.", url=KCB + "20210723//Huong-dan-QTKT-Tieu-Hoa.pdf")
+R_25 = ref("Bộ Y tế. Hướng dẫn quy trình kỹ thuật Chẩn đoán hình ảnh và điện quang can thiệp, ban hành kèm theo Quyết định số 25/QĐ-BYT ngày 3/1/2013.", url=KCB + "20210723//Ch%E1%BA%A9n-%C4%91o%C3%A1n-h%C3%ACnh-%E1%BA%A3nh-v%C3%A0-%C4%91i%E1%BB%87n-quang-can-thi%E1%BB%87p-Radiologyl.pdf")
+R_AUPR = ref("Lee L, Rankin W. Preparation for blood tests: what can go wrong before the sample reaches the lab. Aust Prescr. 2025;48(4):122–127.", doi="10.18773/austprescr.2025.034")
+R_CRO = ref("Nikolac N, Šupak Smolčić V, Šimundić AM, Ćelap I. Croatian Society of Medical Biochemistry and Laboratory Medicine: national recommendations for venous blood sampling. Biochem Med (Zagreb). 2013;23(3):242–254.", doi="10.11613/BM.2013.031")
+R_CROTG = ref("Bokulić A, Zec I, Marijančević D, et al. National recommendations of the Croatian society of medical biochemistry and laboratory medicine: Thyroid function tests from the laboratory point of view. Biochem Med (Zagreb). 2025;35(3):030505.", doi="10.11613/BM.2025.030505")
+R_KACK = ref("Kackov S, Šimundić AM, Gatti-Drnić A. Are patients well informed about the fasting requirements for laboratory blood testing? Biochem Med (Zagreb). 2013;23(3):326–331.", doi="10.11613/BM.2013.040")
+R_STONYS = ref("Stonys R, Vitkus D. Assessing Non-Laboratory Healthcare Professionals’ Attitude towards the Importance of Patient Preparation for Laboratory Tests. Healthcare. 2024;12(10):989.", doi="10.3390/healthcare12100989")
+R_CAPHE = ref("Benozzi SF, Unger G, Campion A, et al. Coffee intake one hour prior to phlebotomy produces no clinically significant changes in routine biochemical test results. Biochem Med (Zagreb). 2023;33(2):020705.", doi="10.11613/BM.2023.020705")
+R_NHIN4 = ref("Solé-Enrech G, Cano-Corres R, Escribano-Tembleque R, et al. Evaluation of the impact of reducing fasting hours on laboratory results in a mediterranean population. Biochem Med (Zagreb). 2025;35(2):020703.", doi="10.11613/BM.2025.020703")
+R_FEEHD = ref("Aldasouqi S, Mora S, Bhalla G, et al. Fasting-Evoked En Route Hypoglycemia in Diabetes (FEEHD): An Overlooked Form of Hypoglycemia in Clinical Practice. Int J Endocrinol. 2018;2018:1528437.", doi="10.1155/2018/1528437")
+R_5M = ref("World Health Organization. 5 moments for medication safety (WHO/HIS/SDS/2019.4). Geneva: WHO; 2019.", url="https://www.who.int/publications/i/item/WHO-HIS-SDS-2019.4")
+R_CW = ref("Muscat DM, Chang EHF, Thompson R, et al. Evaluation of the Choosing Wisely Australia 5 Questions resource and a shared decision-making preparation video: protocol for an online experiment. BMJ Open. 2019;9(11):e033126.", doi="10.1136/bmjopen-2019-033126")
+R_BROWN = ref("Brown RF, Butow PN, Dunn SM, Tattersall MHN. Promoting patient participation and shortening cancer consultations: a randomised trial. Br J Cancer. 2001;85(9):1273–1279.", doi="10.1054/bjoc.2001.2073")
+R_TING = ref("Ting YY, Reid JL, Treloar E, et al. Do you have any questions? An analysis of question asking patterns in surgical outpatient consultations. ANZ J Surg. 2022;92(6):1388–1393.", doi="10.1111/ans.17642")
+
+B6 = "".join([
+    "<p>Nhiều buổi khám phải hẹn lại chỉ vì chuyện nhỏ: lỡ ăn sáng, quên đơn thuốc, không nhớ mình đã mổ năm nào. Trong một khảo sát ở Croatia, chỉ <b>6 trong 10 người</b> đến lấy máu đã chuẩn bị đúng, "
+    "và hơn một nửa cho biết không được dặn phải chuẩn bị thế nào.</p>",
+    "<p>Bài viết hướng dẫn từng việc: nhịn ăn, uống thuốc, giấy tờ, cách kể bệnh và những câu nên hỏi bác sĩ. Nội dung lấy tài liệu của Bộ Y tế làm khung rồi so sánh với quốc tế. "
+    "Mỗi nơi khám có thể quy định khác nhau, nên <b>lời dặn của nơi bạn đặt lịch luôn được ưu tiên</b>.</p>",
+    box("info", "Năm điều cần nhớ",
+        ul([
+            "<b>Nhịn ăn ít nhất 8 giờ</b> trước khi thử đường huyết lúc đói, nhưng <b>vẫn uống nước lọc</b>. Không phải xét nghiệm nào cũng cần nhịn.",
+            "<b>Không tự ngưng thuốc.</b> Khi đặt lịch, hãy đọc tên từng thuốc và hỏi: sáng hôm đó uống như thường hay chờ lấy máu xong?",
+            "<b>Đang tiêm insulin hoặc uống thuốc đái tháo đường</b>: hẹn lấy máu sớm, mang theo kẹo và bữa sáng để phòng hạ đường huyết.",
+            "<b>Mang theo tất cả thuốc đang dùng</b>, kết quả cũ, giấy tờ và một người thân nếu được.",
+            "<b>Viết sẵn ba câu muốn hỏi</b> và đưa bác sĩ xem ngay từ đầu buổi khám.",
+        ])),
+    fig("dk-chuan-bi.svg", "Bảng kiểm chuẩn bị đi khám: khi đặt lịch, tối hôm trước, sáng hôm khám và những thứ cần mang theo", "Bảng kiểm trước khi đi khám. " + GRAPHIC),
+    h3("dua-tren", "Bài viết dựa trên những hướng dẫn nào?"),
+    table(["Nguồn", "Dùng cho phần nào"], [
+        ["<b>Bộ Y tế</b>: Quyết định 1983 (7/2026)", "Điền phiếu từ hôm trước, nhịn ăn ít nhất 8 giờ trước khi khám sức khỏe"],
+        ["<b>Bộ Y tế</b>: Quyết định 320 và 3805 (2014), 25 (2013)", "Chuẩn bị lấy máu; siêu âm bụng, nội soi; chụp có tiêm thuốc cản quang"],
+        ["<b>Bộ Y tế</b>: Quyết định 3192 (2010), 2388 (2024), 3898 (2025)", "Đo huyết áp; xét nghiệm thận; khám và chụp vú"],
+        ["<b>Bộ Y tế</b>: Thông tư 25 và Công văn 7311 (2026)", "Phiếu khám sức khỏe; dùng lại kết quả còn giá trị"],
+        ["<b>Quốc tế</b>: Úc 2025; Croatia 2013 và 2025; châu Âu 2016; Hoa Kỳ (ADA 2027, ACC/AHA 2026)", "Thuốc và thực phẩm chức năng làm sai kết quả; mỡ máu; tuyến giáp; đường huyết"],
+        ["<b>WHO</b>: 5 thời điểm an toàn thuốc (2019)", "Câu nên hỏi về thuốc"],
+    ]),
+
+    h2(1, "nhin-an", "Nhịn ăn: xét nghiệm nào cần, nhịn bao lâu?"),
+    "<p>“Nhịn ăn” nghĩa là không ăn và không uống gì <b>ngoài nước lọc</b>. Cà phê, trà, sữa, nước ngọt, nước trái cây, kẹo và kẹo cao su đều không tính là nhịn. Sáng hôm đó cũng không hút thuốc lá.</p>",
+    table(["Xét nghiệm, thủ thuật", "Có cần nhịn ăn?", "Ghi chú"], [
+        ["<b>Đường huyết lúc đói</b>", "Có, ít nhất 8 giờ", "Ăn vào làm kết quả tăng, dễ báo động nhầm"],
+        ["<b>HbA1c</b> (đường huyết trung bình 2–3 tháng)", "Không", "Bộ Y tế: lúc no hay đói đều được"],
+        ["<b>Mỡ máu</b>", "Thường không", "Cần nhịn 8–12 giờ nếu lần trước triglycerid trên 4,5 mmol/L, hoặc nơi khám yêu cầu"],
+        ["<b>Men gan, acid uric, canxi</b>", "Nên nhịn bữa sáng", "Theo tài liệu hóa sinh của Bộ Y tế (2014)"],
+        ["<b>Công thức máu, creatinin, viêm gan B và C</b>", "Thường không bắt buộc", "Nếu lấy cùng lúc với đường huyết thì nhịn luôn. Trước khi thử creatinin, không ăn nhiều thịt trong 12 giờ"],
+        ["<b>Nước tiểu</b>", "Không", "Tốt nhất là nước tiểu đầu buổi sáng"],
+        ["<b>Siêu âm bụng</b>", "Có, 6 giờ", "Để xem rõ túi mật và đường mật. Có thể phải nhịn tiểu để xem bàng quang, tử cung, tuyến tiền liệt"],
+        ["<b>Nội soi dạ dày</b>", "Có, ít nhất 6 giờ", "Nếu soi có thuốc an thần, theo lời dặn riêng của nơi soi"],
+        ["<b>Nội soi đại tràng</b>", "Phải làm sạch ruột", f"Xem bài {lk(DTRANG, 'Tầm soát ung thư đại tràng')}"],
+        ["<b>Chụp có tiêm thuốc cản quang</b>", "Có, thường 4 giờ", "Báo trước nếu có bệnh thận hoặc từng dị ứng (phần 4)"],
+    ]),
+    h3("nhin-dung", "Nhịn ăn sao cho đúng?"),
+    ul([
+        "<b>Tính giờ ngược lại.</b> Nếu lấy máu lúc 7 giờ sáng, chỉ cần ăn xong trước 22–23 giờ tối hôm trước. Bữa tối ăn như thường ngày, không cần kiêng khem đặc biệt.",
+        "<b>Đừng nhịn quá 16 giờ.</b> Nhịn lâu không làm kết quả chính xác hơn mà còn có thể sai lệch.",
+        "<b>Uống nước lọc đều.</b> Nhịn cả nước làm urê trong máu tăng, đồng thời khiến người lớn tuổi dễ tụt huyết áp và té ngã khi đứng dậy.",
+        "<b>Không uống rượu bia</b> trong 24 giờ trước. Nếu thử mỡ máu, nên tránh rượu bia và tập nặng trong 48 giờ.",
+        "<b>Đến sớm và ngồi nghỉ 15 phút</b> trước khi lấy máu.",
+    ]),
+    "<p><b>Lỡ ăn hoặc uống cà phê thì sao?</b> Hãy nói thật với nhân viên, đừng giấu. Nhiều xét nghiệm vẫn làm được, chỉ những mục cần đói mới phải hẹn lại. "
+    "Một nghiên cứu nhỏ trên 27 người khỏe cho thấy một tách cà phê đen không đường uống trước đó 1 giờ gần như không làm đổi các xét nghiệm thường quy, nhưng các hướng dẫn vẫn khuyên không uống.</p>",
+
+    h2(2, "thuoc-dang-uong", "Thuốc đang uống: uống như thường hay chờ?"),
+    "<p>Đây là phần dễ sai nhất. Nguyên tắc chung: <b>không tự ngưng thuốc</b>, chỉ hỏi xem sáng hôm đó nên uống trước hay sau khi lấy máu.</p>",
+    fig("dk-thuoc-sang.svg", "Nhóm thuốc thường chờ lấy máu xong mới uống và nhóm thuốc thường uống như mọi ngày, cần hỏi lại nơi khám", "Thuốc buổi sáng hôm lấy máu. " + GRAPHIC),
+    table(["Thuốc", "Sáng hôm lấy máu", "Vì sao?"], [
+        ["<b>Thuốc huyết áp, thuốc tim</b>", "Thường vẫn uống đúng giờ với nước lọc. Hãy xác nhận khi đặt lịch", "Bỏ liều có thể làm huyết áp tăng trở lại"],
+        ["<b>Thuốc đái tháo đường</b> (viên uống, insulin tiêm trước bữa ăn)", "Chờ lấy máu xong, ăn sáng rồi mới dùng. Hỏi bác sĩ về liều insulin tối hôm trước", "Dùng thuốc mà không ăn dễ gây hạ đường huyết. Người đang tiêm insulin không tự bỏ mũi"],
+        ["<b>Warfarin, acenocoumarol</b>, khi thử INR", "Lấy máu trước, uống liều trong ngày sau", "Để kết quả phản ánh đúng liều đang dùng"],
+        ["<b>Levothyroxine</b>, khi thử tuyến giáp", "Lấy máu trước, uống sau", "Vừa uống xong, hormon trong máu cao tạm thời"],
+        ["<b>Thuốc cần đo nồng độ trong máu</b> (một số thuốc động kinh, thuốc tim, thuốc chống thải ghép)", "Lấy máu ngay trước liều kế tiếp. Ghi rõ giờ uống liều gần nhất", "Kết quả chỉ có nghĩa khi biết giờ uống"],
+        ["<b>Viên sắt</b>, khi thử sắt trong máu", "Báo nếu đã uống trong 10 ngày qua", "Sắt trong máu tăng giả"],
+    ]),
+    h3("biotin", "Viên “đẹp tóc, móng” và thuốc bổ"),
+    f"<p><b>Biotin</b> (vitamin B7) có trong nhiều viên uống cho tóc, móng và có thể làm sai xét nghiệm tuyến giáp, troponin (dùng để tìm nhồi máu cơ tim) cùng một số xét nghiệm khác. "
+    f"Hội Tuyến giáp Hoa Kỳ khuyên ngưng 2–3 ngày trước khi lấy máu; một tài liệu của Úc (2025) khuyên ít nhất một tuần. Cách an toàn là ngưng một tuần nếu kịp, còn nếu phải cấp cứu thì báo ngay cho nhân viên y tế. Xem thêm bài {lk(GIAP, 'Bệnh tuyến giáp')}.</p>",
+    h3("thuoc-nam", "Thuốc nam, thuốc bắc, thực phẩm chức năng"),
+    "<p>Nhiều người không kể vì ngại bị rầy, hoặc nghĩ đó không phải là thuốc. Hãy mang cả gói hoặc hộp theo. Một số sản phẩm bị trộn lén corticoid hoặc thuốc kháng viêm giảm đau mà không ghi trên nhãn, "
+    "vừa có hại vừa làm sai kết quả. Bác sĩ cần biết để chẩn đoán đúng, không phải để trách bạn.</p>",
+    h3("thuoc-truoc-thu-thuat", "Trước nội soi, sinh thiết, nhổ răng"),
+    "<p>Nếu đang uống <b>thuốc chống đông hoặc thuốc chống kết tập tiểu cầu</b> (như aspirin, clopidogrel), hãy báo từ lúc đặt lịch. Chỉ bác sĩ điều trị mới quyết định có tạm ngưng hay không, vì tự ngưng có thể gây đột quỵ hoặc tắc stent.</p>",
+
+    h2(3, "ha-duong-huyet", "Người đái tháo đường: đề phòng hạ đường huyết khi nhịn ăn"),
+    "<p>Trong một khảo sát tại Hoa Kỳ, trong 12 tháng có <b>khoảng 1 trong 5 người</b> đang dùng insulin hoặc thuốc kích thích tụy tiết insulin từng bị hạ đường huyết trong lúc nhịn ăn để đi xét nghiệm. "
+    "Nguy hiểm nhất là khi việc này xảy ra lúc đang chạy xe đến nơi khám. Bạn có thể tránh được:</p>",
+    ul([
+        "<b>Hỏi xem có thật sự cần nhịn không.</b> HbA1c không cần nhịn, mỡ máu thường cũng không.",
+        "<b>Hẹn giờ lấy máu sớm nhất</b> trong buổi sáng và hỏi trước về liều thuốc tối hôm trước, sáng hôm sau.",
+        "<b>Mang theo</b> máy đo đường huyết, kẹo hoặc nước đường, bữa sáng và thuốc. Ăn ngay khi lấy máu xong.",
+        "<b>Nhờ người chở</b>, nhất là khi bạn từng bị hạ đường huyết.",
+        "<b>Nếu run tay, vã mồ hôi, đói cồn cào, chóng mặt hoặc đo dưới 3,9 mmol/L (70 mg/dL)</b>: dừng nhịn ngay, ăn hoặc uống 15–20 g đường, ví dụ nửa ly nước ngọt có đường. Đo lại sau 15 phút. Xét nghiệm lúc đói có thể hẹn hôm khác.",
+    ]),
+    f"<p>Cách xử trí đầy đủ có trong bài {lk(DTD, 'Đái tháo đường type 2')}.</p>",
+
+    h2(4, "tung-viec", "Chuẩn bị theo từng loại kiểm tra"),
+    ul([
+        "<b>Đo huyết áp</b>: trong 2 giờ trước không uống cà phê, rượu bia, không hút thuốc. Đi vệ sinh, ngồi nghỉ 5–10 phút, mặc áo có tay áo rộng, dễ xắn lên.",
+        f"<b>Nước tiểu</b>: rửa sạch, bỏ phần nước tiểu đầu rồi hứng phần giữa dòng. Nên tránh ngày hành kinh. Xem bài {k(K2, 'Đọc kết quả xét nghiệm máu, nước tiểu')}.",
+        f"<b>PSA</b> (tuyến tiền liệt): tránh xuất tinh và đạp xe đường dài trong 48 giờ trước; hoãn lại nếu đang nhiễm trùng tiểu. Xem {k(K3, 'phần tuyến tiền liệt', '#tien-liet-tuyen')} trước khi quyết định làm.",
+        "<b>Khám và chụp X-quang vú</b>: hẹn trong tuần đầu sau khi sạch kinh, lúc vú bớt căng đau. Tháo vòng cổ, khuyên tai. Báo nếu có đặt túi ngực, đang dùng thuốc nội tiết hoặc có người thân bị ung thư vú; mang theo kết quả lần trước.",
+        f"<b>Tầm soát ung thư cổ tử cung</b>: chọn ngày không hành kinh. Khi đặt lịch, hỏi nơi khám cần kiêng gì trong hai ngày trước. Xem {k(K3, 'phần cổ tử cung', '#co-tu-cung')}.",
+        "<b>X-quang, chụp cắt lớp (CT)</b>: phụ nữ báo ngay nếu có thể đang mang thai.",
+        "<b>Tiêm thuốc cản quang</b>: báo trước nếu có bệnh thận, đái tháo đường (nhất là đang uống metformin), hen, hoặc từng dị ứng với thuốc cản quang. Bác sĩ có thể cần thử creatinin trước.",
+        f"<b>Tiêm vắc xin</b>: mang sổ tiêm; hoãn nếu đang sốt. Xem bài {k(K5, 'Vắc xin cho người lớn và người cao tuổi')}.",
+        "<b>Từng ngất hoặc sợ kim</b>: nói với nhân viên trước khi lấy máu để được nằm. Lấy xong, giữ băng ép ít nhất 15 phút.",
+    ]),
+
+    h2(5, "mang-theo", "Mang theo những gì?"),
+    ul([
+        "<b>Giấy tờ</b>: căn cước hoặc VNeID, thẻ bảo hiểm y tế, giấy hẹn hoặc giấy chuyển tuyến.",
+        "<b>Kết quả cũ</b>: giấy ra viện, xét nghiệm, phim và đĩa. Theo Bộ Y tế, kết quả còn giá trị thì không phải làm lại, nên mang theo vừa đỡ tốn tiền vừa giúp bác sĩ so sánh.",
+        "<b>Tất cả thuốc đang dùng, bỏ chung vào một túi</b>: thuốc kê đơn, thuốc tự mua, thuốc xịt, thuốc nhỏ mắt, thuốc nam, thực phẩm chức năng. Mang cả vỏ hộp để bác sĩ thấy tên và hàm lượng.",
+        "<b>Sổ ghi huyết áp, đường huyết</b> đo ở nhà, và sổ tiêm chủng.",
+        "<b>Kính, máy trợ thính</b> nếu thường dùng, nhất là với ông bà.",
+        "<b>Một người thân.</b> Một nghiên cứu tại Úc quay phim 182 buổi khám ngoại khoa cho thấy: khi có người đi cùng, người bệnh ung thư hỏi được nhiều câu hơn. Người thân còn giúp kể thêm và nhớ lời dặn.",
+    ]),
+    h3("phieu-mot-trang", "Phiếu tóm tắt một trang"),
+    "<p>Hãy chép lại bảng này vào giấy hoặc điện thoại và cập nhật mỗi khi có thay đổi. Phiếu khám sức khỏe của Bộ Y tế cũng hỏi những điều này.</p>",
+    table(["Mục", "Ví dụ cách ghi"], [
+        ["<b>Bệnh đang có</b>", "Tăng huyết áp từ 2018, đái tháo đường từ 2022"],
+        ["<b>Thuốc đang dùng</b>", "Chép tên và hàm lượng ghi trên hộp; uống mấy viên, vào giờ nào; bắt đầu từ khi nào"],
+        ["<b>Dị ứng</b>", "Nổi mề đay khi uống kháng sinh (ghi rõ tên thuốc, năm xảy ra)"],
+        ["<b>Đã mổ, đã nằm viện</b>", "Mổ ruột thừa 1998; nằm viện vì viêm phổi 2024"],
+        ["<b>Người thân ruột</b>", "Cha bị nhồi máu cơ tim lúc 52 tuổi; chị gái bị ung thư vú lúc 45 tuổi"],
+        ["<b>Thói quen</b>", "Hút 10 điếu mỗi ngày, 20 năm; uống bia 2 lần mỗi tuần"],
+        ["<b>Số đo ở nhà</b>", "Huyết áp 7 ngày gần nhất, sáng và tối"],
+        ["<b>Điều lo nhất</b>", "Viết một câu"],
+    ]),
+    "<p>Tuổi mắc bệnh của người thân rất quan trọng: cha hoặc anh em trai bị nhồi máu cơ tim trước 55 tuổi, mẹ hoặc chị em gái trước 65 tuổi có thể khiến bạn cần kiểm tra sớm hơn.</p>",
+
+    h2(6, "ke-benh", "Kể bệnh trong một phút"),
+    "<p>Nói điều khiến bạn đi khám ngay ở câu đầu tiên, rồi trả lời lần lượt:</p>",
+    table(["Câu hỏi", "Gợi ý"], [
+        ["<b>Từ khi nào?</b>", "Bắt đầu đột ngột hay từ từ; liên tục hay từng cơn; đang nặng lên hay giảm"],
+        ["<b>Ở đâu?</b>", "Chỉ tay vào chỗ đó; có lan đi đâu không"],
+        ["<b>Kiểu gì, mức nào?</b>", "Nhói, tức, rát, âm ỉ; từ 0 đến 10 thì mấy điểm; có làm mất ngủ hoặc phải nghỉ việc không"],
+        ["<b>Khi nào nặng hơn, khi nào đỡ?</b>", "Sau ăn, khi leo cầu thang, khi nằm, khi hít sâu"],
+        ["<b>Có gì đi kèm?</b>", "Sốt, sụt cân, nôn, ra máu, khó thở, tê yếu"],
+        ["<b>Đã làm gì?</b>", "Thuốc đã uống, đỡ hay không; đã khám ở đâu, kết luận thế nào"],
+    ]),
+    "<p><b>Ví dụ:</b> “Tôi đau vùng trên rốn 3 tuần nay, âm ỉ, thường sau bữa ăn khoảng một giờ, đêm có khi thức giấc. Tôi không nôn, phân bình thường, nhưng sụt 2 kg. "
+    "Tôi tự mua thuốc giảm acid uống 5 ngày, đỡ ít. Cha tôi từng bị ung thư dạ dày. Tôi lo nhất là mình cũng bị như vậy.”</p>",
+    "<p>Hãy nói thật, kể cả những điều khó nói: rượu, thuốc lá, bỏ thuốc giữa chừng, chuyện tình dục, tiểu són, buồn chán. Bác sĩ có trách nhiệm giữ kín. "
+    "Nếu triệu chứng lúc có lúc không, như nổi ban hoặc co giật, hãy chụp ảnh hoặc quay video.</p>",
+
+    h2(7, "nen-hoi-gi", "Nên hỏi bác sĩ những gì?"),
+    "<p>Trong một thử nghiệm với 318 người bệnh ung thư, người được phát sẵn danh sách câu hỏi đã hỏi nhiều hơn về diễn biến của bệnh. Khi bác sĩ cùng xem danh sách đó, buổi khám lại <b>ngắn hơn</b>, người bệnh <b>bớt lo và nhớ tốt hơn</b>. "
+    "Vì vậy hãy đưa tờ giấy ra ngay từ đầu, đừng đợi đến lúc đứng dậy.</p>",
+    h3("hoi-ve-benh", "Về bệnh"),
+    ul([
+        "Bác sĩ nghĩ tôi bị gì? Còn khả năng nào khác không?",
+        "Bệnh này thường diễn biến ra sao? Dấu hiệu nào thì tôi phải quay lại ngay?",
+        "Tôi nên ăn uống, vận động, làm việc thế nào? Người nhà có cần đi kiểm tra không?",
+    ]),
+    h3("hoi-ve-xet-nghiem", "Về xét nghiệm, thủ thuật: năm câu của chương trình “Lựa chọn khôn ngoan”"),
+    "<ol><li>Tôi có thật sự cần làm việc này không?</li><li>Có những nguy cơ gì?</li><li>Có cách nào đơn giản hơn, an toàn hơn không?</li>"
+    "<li>Nếu không làm gì thì sao?</li><li>Chi phí bao nhiêu, bảo hiểm trả phần nào?</li></ol>",
+    h3("hoi-ve-thuoc", "Về thuốc: theo năm thời điểm của WHO"),
+    table(["Khi", "Câu nên hỏi"], [
+        ["<b>Bắt đầu thuốc mới</b>", "Thuốc này tên gì, để làm gì? Có tác dụng phụ nào cần chú ý? Có cách điều trị nào khác không?"],
+        ["<b>Uống hằng ngày</b>", "Uống lúc nào, trước hay sau ăn? Kiêng gì? Quên một liều thì làm sao?"],
+        ["<b>Thêm một thuốc nữa</b>", "Có thật sự cần thêm không? Có tương tác với những thuốc tôi đang dùng không?"],
+        ["<b>Rà soát định kỳ</b>", "Thuốc nào không còn cần nữa? Bao lâu thì xem lại toa một lần?"],
+        ["<b>Dừng thuốc</b>", "Khi nào thì dừng? Thuốc nào không được ngưng đột ngột? Thuốc thừa hoặc hết hạn thì xử lý thế nào?"],
+    ]),
+
+    h2(8, "sau-khi-kham", "Trước khi ra về và những ngày sau"),
+    ul([
+        "<b>Nhắc lại bằng lời của mình</b>: “Tôi hiểu là cần uống thuốc này buổi sáng, hai tuần sau thử máu lại, đúng không ạ?”. Nếu sai, bác sĩ sẽ chỉnh ngay.",
+        "<b>Hỏi rõ ai báo kết quả, bao lâu, bằng cách nào.</b> Không nhận được tin không có nghĩa là kết quả bình thường.",
+        "<b>Xin bản in kết quả, đơn thuốc</b> và xem đã có trên Sổ sức khỏe điện tử (VNeID) chưa. Cất chung vào một túi hồ sơ.",
+        "<b>Cập nhật danh sách thuốc</b>: gạch bỏ thuốc đã ngưng để tránh uống trùng.",
+        "<b>Ghi lịch tái khám</b> vào điện thoại. Nếu thuốc gây khó chịu, hãy gọi hỏi, đừng tự bỏ.",
+        f"<b>Có kết quả lạ?</b> Xem bài {k(K2, 'Đọc kết quả xét nghiệm máu, nước tiểu')} để biết chỉ số nào có thể chờ, chỉ số nào cần khám sớm.",
+    ]),
+
+    h2(9, "bang-kiem", "Bảng kiểm theo thời gian"),
+    table(["Khi nào", "Việc cần làm"], [
+        ["<b>Khi đặt lịch</b>", "Hỏi: cần nhịn ăn, nhịn tiểu không? Thuốc nào chờ lấy máu xong mới uống? Mang giấy tờ gì? Nếu có đái tháo đường, xin giờ sớm nhất"],
+        ["<b>Một tuần trước</b>", "Ngưng viên có biotin. Gom kết quả cũ, viết danh sách thuốc. Đổi ngày nếu trùng kỳ kinh (nước tiểu, cổ tử cung, vú)"],
+        ["<b>Hai ngày trước</b>", "Không rượu bia, không tập nặng. Viết ba câu muốn hỏi"],
+        ["<b>Tối hôm trước</b>", "Điền phiếu khám. Ăn tối như thường, ghi giờ ăn xong. Xếp sẵn túi thuốc, giấy tờ, kết quả cũ, kẹo và bữa sáng"],
+        ["<b>Sáng hôm khám</b>", "Uống nước lọc. Uống thuốc theo lời dặn. Mặc áo dễ xắn tay. Đến sớm để ngồi nghỉ 15 phút"],
+        ["<b>Sau khi lấy máu</b>", "Giữ băng ép ít nhất 15 phút. Ăn sáng, rồi dùng thuốc đái tháo đường và các thuốc đã hoãn"],
+        ["<b>Trước khi ra về</b>", "Nhắc lại lời dặn, hỏi ngày có kết quả, ngày tái khám và dấu hiệu phải quay lại ngay"],
+    ]),
+
+    h2(10, "so-sanh", "Bộ Y tế và quốc tế khác nhau ở đâu?"),
+    table(["Câu hỏi", "Bộ Y tế Việt Nam", "Quốc tế"], [
+        ["<b>Nhịn ăn bao lâu?</b>", "Ít nhất 8 giờ trước buổi khám sức khỏe (2026). Một số xét nghiệm 10–12 giờ (2014)", "Hoa Kỳ (ADA): ít nhất 8 giờ cho đường huyết. Úc (2025): 10–12 giờ, không quá 16 giờ"],
+        ["<b>Mỡ máu có phải nhịn?</b>", "Tài liệu 2014: nhịn bữa sáng, vì ăn vào làm triglycerid tăng", "Châu Âu (2016), Hoa Kỳ (2026): thường không cần, chỉ làm lại lúc đói khi triglycerid cao"],
+        ["<b>Thuốc tuyến giáp</b>", "Chưa thấy quy định riêng", "Croatia (2025): uống sau khi lấy máu"],
+        ["<b>Biotin</b>", "Chưa thấy quy định riêng", "Hội Tuyến giáp Hoa Kỳ: ngưng 2–3 ngày. Úc (2025): ít nhất 1 tuần"],
+    ]),
+    "<p>Một nghiên cứu nhỏ tại Tây Ban Nha (2025) trên 30 người tình nguyện cho thấy nhịn 4–6 giờ cũng cho kết quả đủ tin cậy với nhiều xét nghiệm. Số người còn ít, nên trước mắt hãy theo mốc 8 giờ của Bộ Y tế.</p>",
+
+    box("danger", "Đừng nhịn ăn chờ xét nghiệm, đừng đợi đến lịch hẹn nếu có các dấu hiệu này",
+        "<p><strong>Gọi 115 ngay:</strong></p>"
+        + ul([
+            "Đau ngực, khó thở; méo miệng, yếu liệt tay chân, nói khó; co giật, ngất.",
+            "Đang dùng insulin hoặc thuốc đái tháo đường mà lơ mơ, gọi không tỉnh. <b>Không đổ nước đường vào miệng</b> người không tỉnh, vì dễ sặc.",
+            "Nôn ra máu, đi ngoài phân đen kèm choáng váng.",
+        ])
+        + "<p><strong>Đi khám trong ngày:</strong> sốt cao kèm rét run, đau bụng tăng dần, đau đầu dữ dội khác mọi lần, đột ngột nhìn mờ.</p>"
+        + f"<p>Xem thêm {NGUYHIEM}.</p>"),
+])
+F6 = [
+    ("Nhịn ăn để thử máu thì có được uống nước không?",
+     "Có. Nước lọc không làm sai kết quả, và bạn nên uống như bình thường. Nhịn cả nước có thể làm urê tăng, khó lấy máu và dễ choáng. Chỉ tránh cà phê, trà, sữa, nước ngọt và rượu bia."),
+    ("Sáng đi thử máu có uống thuốc huyết áp không?",
+     "Thường là có, uống đúng giờ với nước lọc, trừ khi bác sĩ dặn khác. Hãy hỏi khi đặt lịch. Riêng thuốc đái tháo đường thường chờ lấy máu và ăn sáng xong mới dùng, để tránh hạ đường huyết."),
+    ("Lỡ ăn sáng rồi thì có phải về không?",
+     "Chưa chắc. Hãy báo giờ ăn và món đã ăn. HbA1c, công thức máu, viêm gan B và C, nước tiểu và phần lớn các xét nghiệm mỡ máu vẫn làm được. Đường huyết lúc đói và siêu âm túi mật có thể phải hẹn lại."),
+    ("Đang có kinh nguyệt có nên đi khám sức khỏe không?",
+     "Vẫn đi được, nhưng nên báo trước. Nước tiểu có thể lẫn máu, xét nghiệm cổ tử cung nên dời sang ngày khác, còn khám và chụp vú tốt nhất là trong tuần đầu sau khi sạch kinh."),
+    ("Đang cảm sốt có nên đi khám định kỳ không?",
+     "Nếu chỉ là khám định kỳ thì nên dời lại đến khi khỏe, vì bệnh cấp tính làm nhiều chỉ số thay đổi. Nếu sốt cao, khó thở hoặc mệt nhiều thì hãy đi khám bệnh ngay, đừng chờ."),
+    ("Tôi có kết quả ở bệnh viện khác, có phải làm lại không?",
+     "Bộ Y tế hướng dẫn: nếu kết quả còn giá trị cho việc chẩn đoán thì không chỉ định làm lại. Bác sĩ sẽ xem ngày làm và tình trạng của bạn. Vì vậy hãy mang theo cả giấy, phim và mở sẵn Sổ sức khỏe điện tử trên VNeID."),
+    ("Bác sĩ khám nhanh quá, tôi chưa kịp hỏi thì làm sao?",
+     "Đưa tờ giấy ghi ba câu quan trọng nhất ngay khi vừa ngồi xuống. Nếu vẫn chưa hiểu, hãy nói: “Xin bác sĩ giải thích lại giúp tôi”. Bạn cũng có thể hỏi điều dưỡng, dược sĩ, hoặc hẹn thêm một buổi tư vấn với bác sĩ gia đình."),
+]
+
+
+# ================================================================ KHAI BÁO 6 BÀI
+def build():
+    out = [
+        art(K1, "Khám sức khỏe định kỳ: nên kiểm tra gì theo từng độ tuổi?", CAT, B1,
+            ["Từ năm 2026, mỗi người dân được khám sức khỏe định kỳ hoặc khám sàng lọc miễn phí ít nhất một lần mỗi năm.",
+             "Việc đáng làm nhất ở mọi tuổi: đo huyết áp, cân nặng, vòng eo và hỏi thuốc lá, rượu bia.",
+             "Từ 40 tuổi thêm thử đường huyết, thổi hơi, điện tim; từ 60 tuổi thêm thử đạm trong nước tiểu (Bộ Y tế, 7/2026).",
+             "Phụ nữ: tầm soát cổ tử cung từ 21–25 tuổi; khám và chụp X-quang vú mỗi năm từ 40 tuổi.",
+             "Mọi người đang sống tại Việt Nam nên thử viêm gan B, nhất là người sinh trước năm 2003.",
+             "Siêu âm tuyến giáp, dấu ấn ung thư, gói “một ống máu” chưa cần làm khi bạn đang khỏe.",
+             "Kết quả bất thường phải được theo dõi đến cùng."],
+            F1, [R_1983, R_1982, R_CT17, R_TT25, R_5008, R_7311, R_3087, R_3792, R_3898, R_1740, R_3127, R_USP, R_ADA, R_ACSCX, R_WHOCX, R_ACS26, R_AP26,
+                 R_AHA25, R_ICOPE, R_COCH, R_BMJO, R_STEPS, R_USGIAP, R_KR, R_USBT, R_USTUY, R_USVD, R_USNT, R_GALL, R_GALLB],
+            ("ksk-theo-tuoi.svg", "Bảng các việc nên kiểm tra khi khám sức khỏe định kỳ theo ba nhóm tuổi: 18–39, 40–59 và từ 60 tuổi", "Nên kiểm tra gì theo từng độ tuổi. " + GRAPHIC),
+            "Khám sức khỏe định kỳ: nên kiểm tra gì theo từng độ tuổi?",
+            "Khám sức khỏe định kỳ ở tuổi 18–39, 40–59 và từ 60 cần kiểm tra gì theo Bộ Y tế 2026, quyền được khám miễn phí và xét nghiệm nào chưa cần làm.",
+            "Ở tuổi của bạn nên kiểm tra những gì, xét nghiệm nào chưa cần làm và nhận kết quả rồi phải làm gì tiếp, theo các văn bản năm 2026 của Bộ Y tế."),
+        art(K2, "Đọc kết quả xét nghiệm máu, nước tiểu: chỉ số nào đáng lo?", CAT, B2,
+            ["Nằm ngoài khoảng tham chiếu chưa phải là bệnh: khoảng 5% người khỏe cũng nằm ngoài khoảng này.",
+             "Đường huyết lúc đói từ 7,0 mmol/L hoặc HbA1c từ 6,5% là mốc đái tháo đường, thường cần thử lại để chẩn đoán.",
+             "Hồng cầu nhỏ chưa chắc thiếu sắt: có thể do mang gen thalassemia. Đừng vội uống viên sắt.",
+             "Men gan tăng thì tìm nguyên nhân ngay, không chỉ thử lại hay uống “bổ gan”.",
+             "HBsAg dương tính là đang nhiễm viêm gan B: cần khám chuyên khoa gan và theo dõi suốt đời.",
+             "Mức lọc cầu thận dưới 60 lần đầu: thử lại trong vòng 2 tuần.",
+             "Tiểu ra máu nhìn thấy bằng mắt, dù một lần và không đau, vẫn phải đi khám."],
+            F2, [R_320, R_3087, R_2388, R_1740, R_2855, R_3898, R_WHOHB, R_WHCV, R_ADA, R_LIPID26, R_BSGGAN, R_NG12, R_ACRG, R_IDSA, R_USNT, R_USBT,
+                 R_RI, R_CTM, R_CTM05, R_THAL, R_DUONGNIEU, R_BIOTIN, R_ATAX],
+            ("xn-mot-dong.svg", "Cách đọc một dòng trên phiếu xét nghiệm: tên xét nghiệm, kết quả, dấu H hoặc L, khoảng tham chiếu và đơn vị", "Đọc một dòng trên phiếu xét nghiệm. " + GRAPHIC),
+            "Đọc kết quả xét nghiệm máu, nước tiểu: chỉ số nào đáng lo?",
+            "Cách đọc kết quả xét nghiệm máu và nước tiểu theo Bộ Y tế: công thức máu, đường huyết, men gan, viêm gan B, thận; số nào chờ được, số nào cần khám sớm.",
+            "Phiếu xét nghiệm có dòng in đậm thì có đáng lo không? Cách đọc từng chỉ số, điều gì hay làm sai kết quả và khi nào cần gặp bác sĩ ngay."),
+        art(K3, "Tầm soát ung thư ở người lớn: loại nào nên làm, loại nào chưa cần?", CAT, B3,
+            ["Nên làm đúng tuổi: cổ tử cung, vú, đại trực tràng; dạ dày nếu có điều kiện.",
+             "Nên làm khi có nguy cơ: gan (viêm gan B, C, xơ gan) và phổi (hút thuốc nhiều năm).",
+             "Chụp X-quang vú mỗi năm từ 40 đến 70 tuổi (Bộ Y tế, 12/2025); siêu âm không thay được.",
+             "PSA tìm ung thư tuyến tiền liệt: bàn với bác sĩ về lợi và hại trước khi làm.",
+             "Chưa nên làm khi đang khỏe: tuyến giáp, buồng trứng, tụy và gói “một ống máu tìm nhiều loại ung thư”.",
+             "Có người thân ruột mắc ung thư vú hoặc đại trực tràng: thường bắt đầu sớm hơn 10 năm so với tuổi người đó mắc bệnh.",
+             "Kết quả bất thường phải kiểm tra đến cùng; đã có triệu chứng thì đi khám, không chờ tầm soát."],
+            F3, [R_3792, R_3898, R_3129, R_1740, R_3127, R_1514, R_1983, R_2812, R_KHVU, R_GLOBO, R_WHOUT, R_WHOCX, R_WHOCTC, R_ACSCX, R_USCX, R_USVU, R_ACS26,
+                 R_AASLD, R_HCCSS, R_USPHOI, R_LDCT, R_LDCTA, R_WHOTL, R_ACSTLT, R_USTLT, R_COPSA, R_PSABL, R_USGIAP, R_KR, R_USBT, R_USTUY, R_GALL, R_GALLB],
+            ("tsut-ba-nhom.svg", "Ba nhóm tầm soát ung thư: nên làm đúng tuổi hoặc khi có nguy cơ, cần bàn với bác sĩ, chưa cần làm ở người khỏe", "Ba nhóm tầm soát ung thư. " + GRAPHIC),
+            "Tầm soát ung thư: loại nào nên làm, loại nào chưa cần?",
+            "Tầm soát ung thư cổ tử cung, vú, đại trực tràng, gan, phổi, tuyến tiền liệt: ai nên làm, từ mấy tuổi, bao lâu một lần theo Bộ Y tế, WHO và Hoa Kỳ.",
+            "Loại ung thư nào nên tầm soát, từ mấy tuổi, bằng cách nào, và những gói xét nghiệm nào chưa cần làm khi bạn đang khỏe."),
+        art(K4, "Tính nguy cơ tim mạch theo Bộ Y tế 2026 và cách giảm nguy cơ", CAT, B4,
+            ["Đếm 9 yếu tố nguy cơ rồi đối chiếu với huyết áp để biết mình ở mức thấp, trung bình, cao hay rất cao.",
+             "Từ 3 yếu tố trở lên, hoặc có đái tháo đường: nên đi khám dù huyết áp chỉ hơi cao.",
+             "Đã nhồi máu cơ tim, đột quỵ, bệnh mạch vành: nguy cơ rất cao, cần điều trị đều.",
+             "Bỏ thuốc lá: sau 1 năm, nguy cơ bệnh mạch vành còn khoảng một nửa so với người vẫn hút.",
+             "Muối dưới 5 g mỗi ngày, vận động ít nhất 150 phút mỗi tuần, giữ vòng eo dưới 90 cm (nam), 80 cm (nữ).",
+             "Từ 60 tuổi, chưa có bệnh tim mạch: không tự uống aspirin để phòng bệnh.",
+             "Đau ngực, méo miệng, yếu tay chân, nói khó: gọi 115 ngay."],
+            F4, [R_1983, R_1982, R_3192, R_3087, R_STEPS, R_MUOI, R_CHORAY, R_WHORISK, R_SCOREAP, R_LIPID26, R_LIFE26, R_NG238, R_AHA25, R_USASP, R_USECG,
+                 R_USTL, R_WHOTL, R_WHOVD],
+            ("tm-chin-yeu-to.svg", "Chín yếu tố nguy cơ tim mạch chính theo Bộ Y tế, mỗi yếu tố tính 1 điểm", "Chín yếu tố nguy cơ tim mạch theo Bộ Y tế 2026. " + GRAPHIC),
+            "Tính nguy cơ tim mạch theo Bộ Y tế 2026 và cách giảm",
+            "Tự tính nguy cơ tim mạch theo bảng của Bộ Y tế 2026: 9 yếu tố nguy cơ, huyết áp, mỡ máu, đường huyết, bỏ thuốc lá và kế hoạch 3 tháng để giảm nguy cơ.",
+            "Tự tính nguy cơ nhồi máu cơ tim, đột quỵ trong vài phút theo bảng mới của Bộ Y tế, rồi chọn việc nào giúp giảm nguy cơ nhiều nhất."),
+        art(K5, "Vắc xin cho người lớn và người cao tuổi: nên tiêm gì, khi nào?", CAT, B5,
+            ["Cúm: mọi người lớn nên tiêm mỗi năm một mũi, tốt nhất khoảng tháng 9–10.",
+             "Từ 50 tuổi: hỏi về vắc xin zona (2 mũi). Từ 60 tuổi hoặc có bệnh nền: thêm phế cầu và RSV.",
+             "Viêm gan B: thử máu trước; chưa nhiễm và chưa có miễn dịch thì tiêm 3 mũi.",
+             "Uốn ván, bạch hầu, ho gà: nhắc lại mỗi 10 năm.",
+             "Suy giảm miễn dịch, đang hóa trị: không tiêm vắc xin sống; hỏi bác sĩ điều trị trước khi tiêm.",
+             "Tiêm xong ở lại ít nhất 30 phút, theo dõi tại nhà ít nhất 24 giờ.",
+             "Bị chó, mèo cắn: rửa vết thương bằng xà phòng dưới vòi nước ít nhất 15 phút rồi đi tiêm ngay trong ngày."],
+            F5, [R_LICH26, R_HOICUM, R_TT13, R_1983, R_1740, R_3848, R_2388, R_WCUM, R_WPC, R_WZONA, R_WCOVID, R_WSXH, R_WHPV, R_WVGB, R_WDAI, R_AAFP26, R_ACIP25, R_ESC25],
+            ("vx-theo-tuoi.svg", "Bảng vắc xin nên tiêm cho người lớn theo ba nhóm tuổi 19–49, 50–59 và từ 60 tuổi", "Vắc xin cho người lớn theo độ tuổi. " + GRAPHIC),
+            "Vắc xin cho người lớn, người cao tuổi: tiêm gì, khi nào?",
+            "Lịch vắc xin cho người lớn, người cao tuổi, người có bệnh nền: cúm, phế cầu, zona, viêm gan B, uốn ván, RSV, sốt xuất huyết và theo dõi sau tiêm.",
+            "Người lớn nên tiêm vắc xin nào ở tuổi 19–49, 50–59 và từ 60, có bệnh nền thì ưu tiên gì và theo dõi ra sao sau khi tiêm."),
+        art(K6, "Chuẩn bị đi khám: nhịn ăn, uống thuốc, mang gì và hỏi gì?", CAT, B6,
+            ["Nhịn ăn ít nhất 8 giờ trước khi thử đường huyết lúc đói, nhưng vẫn uống nước lọc. Không phải xét nghiệm nào cũng cần nhịn.",
+             "Siêu âm bụng: nhịn ăn 6 giờ (Bộ Y tế).",
+             "Không tự ngưng thuốc: khi đặt lịch, hỏi thuốc nào uống như thường, thuốc nào chờ lấy máu xong.",
+             "Người đái tháo đường: hẹn lấy máu sớm, mang theo kẹo và bữa sáng để phòng hạ đường huyết.",
+             "Báo viên uống “đẹp tóc, móng” (biotin), thuốc nam, thực phẩm chức năng vì có thể làm sai kết quả.",
+             "Mang tất cả thuốc đang dùng, kết quả cũ, giấy tờ và một người thân.",
+             "Viết ba câu muốn hỏi, đưa bác sĩ xem ngay từ đầu buổi khám."],
+            F6, [R_1983, R_320, R_3805, R_25, R_3192, R_2388, R_3898, R_TT25, R_7311, R_AUPR, R_CRO, R_CROTG, R_STONYS, R_CAPHE, R_NHIN4, R_KACK, R_FEEHD, R_EFLM,
+                 R_LIPID26, R_ADA, R_BIOTIN, R_ATAX, R_ACSTLT, R_5M, R_CW, R_BROWN, R_TING],
+            ("dk-chuan-bi.svg", "Bảng kiểm chuẩn bị đi khám: khi đặt lịch, tối hôm trước, sáng hôm khám và những thứ cần mang theo", "Bảng kiểm trước khi đi khám. " + GRAPHIC),
+            "Chuẩn bị đi khám: nhịn ăn, uống thuốc, mang gì và hỏi gì?",
+            "Chuẩn bị đi khám: xét nghiệm nào cần nhịn ăn, bao lâu, thuốc huyết áp và đái tháo đường uống lúc nào, giấy tờ cần mang và những câu nên hỏi bác sĩ.",
+            "Nhịn ăn mấy giờ, sáng hôm đó có uống thuốc không, mang theo gì và hỏi bác sĩ câu nào: bảng kiểm từng bước cho bạn và người nhà."),
+    ]
+    extra = [
+        (["Khám sức khỏe định kỳ", "Tầm soát", "Y học gia đình", "Người cao tuổi"], "khám sức khỏe định kỳ", 1),
+        (["Xét nghiệm máu", "Xét nghiệm nước tiểu", "Viêm gan B", "Khám sức khỏe định kỳ"], "đọc kết quả xét nghiệm máu", 2),
+        (["Tầm soát ung thư", "Ung thư cổ tử cung", "Ung thư vú", "Ung thư gan", "Ung thư phổi"], "tầm soát ung thư", 3),
+        (["Nguy cơ tim mạch", "Tăng huyết áp", "Rối loạn mỡ máu", "Bỏ thuốc lá"], "nguy cơ tim mạch", 4),
+        (["Vắc xin", "Người cao tuổi", "Cúm mùa", "Phế cầu", "Zona"], "vắc xin cho người lớn", 5),
+        (["Chuẩn bị đi khám", "Xét nghiệm máu", "An toàn thuốc", "Y học gia đình"], "chuẩn bị đi khám", 6),
+    ]
+    for x, (tags, kw, i) in zip(out, extra):
+        x["published"] = DAY
+        x["modified"] = DAY
+        x["tags"] = tags
+        x["focus_keyword"] = kw
+        x["series"] = SERIES
+        x["series_order"] = i
+    return out
