@@ -2,6 +2,14 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 23/12/2026 – Video giới thiệu mở đầu trang chủ, chưa cài lên web thật
+- **theme 1.2.9** (thay 1.2.8): video 30 giây ở đầu trang chủ, hai bản dựng riêng cho điện thoại (4:5) và màn hình rộng (16:9). Fd-bodymap và fd-bai-moi không đổi.
+  - Tự phát không tiếng ở lần vào đầu tiên; đã xem từ 10 giây hoặc bấm Đóng thì những lần sau thu gọn thành nút "Xem video giới thiệu (30 giây)". Có nút Tạm dừng, Bật nhạc, Đóng. Cuộn khỏi khung thì tự dừng.
+  - Không tự phát khi máy đặt giảm chuyển động hoặc tiết kiệm dữ liệu. Bài viết và các trang khác không có video.
+  - Chọn cách hiện hoặc tắt tại **Giao diện → Tùy biến → Video mở đầu trang chủ**. Trạng thái "đã xem" chỉ là một dấu trong trình duyệt của người xem (`localStorage`), không gửi đi đâu.
+- Nội dung phim lấy từ những gì web đang có: Bản đồ sức khỏe, công cụ huyết áp AHA/ACC 2025, Tra cứu triệu chứng, kho bài viết. Không nêu tên bệnh viện, không quảng cáo dịch vụ khám. Nhạc nền tự soạn.
+- Nguồn dựng phim: `_wordpress/video/` (`xuat.sh` kết xuất lại toàn bộ). Khi thay phim mới, tăng `FD_VIDEO_VER` trong `functions.php` để người đã xem được thấy bản mới.
+
 ## 23/12/2026 – Bác sĩ trả lời 4 điểm của chuyên đề Khám sức khỏe và tầm soát
 - Giữ mốc siêu âm gan và AFP 6 tháng (điểm 2); giữ "đi khám ngay trong ngày" khi huyết áp từ 180/110 không triệu chứng (điểm 3); bỏ dòng tổng đài cai thuốc lá (điểm 4); sáng hôm lấy máu vẫn uống thuốc huyết áp (điểm 5).
 - **fd-bai-moi 1.11.1** (thay 1.11.0): chỉ bài 4 và bài 6 đổi. Bản nháp chưa sửa được thay bằng nút **Cập nhật bản nháp**. Theme và fd-bodymap không đổi.

@@ -1,14 +1,23 @@
-# Cài chuyên đề Khám sức khỏe và tầm soát (6 bài) lên bacsi115.com
+# Cài video mở đầu trang chủ và chuyên đề Khám sức khỏe và tầm soát (6 bài)
 
 Bản 23/12/2026. Bộ này gồm cả các bài đã có trên web nên dùng thay các bộ trước. Dùng đúng 3 tệp trong thư mục này.
 
 | Thứ tự | Tệp | Cài ở đâu | Phiên bản sau khi cài |
 |---|---|---|---|
-| 1 | `1-familydoctor-giao-dien.zip` | Giao diện → Thêm mới → Tải giao diện lên | 1.2.8 |
+| 1 | `1-familydoctor-giao-dien.zip` | Giao diện → Thêm mới → Tải giao diện lên | 1.2.9 |
 | 2 | `2-fd-bodymap.zip` | Plugin → Cài mới → Tải plugin lên | 1.3.3 |
 | 3 | `3-fd-bai-moi.zip` | Plugin → Cài mới → Tải plugin lên | 1.11.1 |
 
 Khi WordPress hỏi, chọn **Thay thế bản hiện tại bằng bản đã tải lên**. Không xóa plugin hoặc giao diện cũ trước.
+
+Video chỉ nằm trong tệp số 1. Muốn đưa video lên trước thì cài riêng tệp này cũng được, rồi vào **LiteSpeed Cache → Công cụ → Xóa tất cả**.
+
+## Video mở đầu trang chủ
+
+- Hiện ở đầu trang chủ, tự phát không tiếng ở lần vào đầu tiên. Người đã xem thì lần sau chỉ thấy nút "Xem video giới thiệu (30 giây)".
+- Đổi cách hiện hoặc tắt: **Giao diện → Tùy biến → Video mở đầu trang chủ**, chọn xong bấm **Đăng**, rồi xóa bộ nhớ đệm LiteSpeed.
+- Muốn xem lại như người mới vào: mở trang chủ bằng cửa sổ ẩn danh.
+- Nên thêm vào trang Chính sách bảo mật một câu: "Trang chủ ghi một dấu nhỏ trong trình duyệt của bạn để không tự phát lại video giới thiệu. Dấu này không được gửi về máy chủ."
 
 ## Tạo bản nháp
 

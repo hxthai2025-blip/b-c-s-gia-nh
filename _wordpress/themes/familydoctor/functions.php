@@ -7,7 +7,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FD_VERSION', '1.2.8' );
+define( 'FD_VERSION', '1.2.9' );
+define( 'FD_VIDEO_VER', '1' ); // Tăng số này khi thay phim mới để người đã xem bản cũ được thấy bản mới.
 
 add_action( 'after_setup_theme', 'fd_setup' );
 function fd_setup() {
@@ -60,6 +61,31 @@ function fd_head_extras() {
 	foreach ( array( 'be-vietnam-pro-400-vietnamese.woff2', 'be-vietnam-pro-400-latin.woff2' ) as $f ) {
 		echo '<link rel="preload" href="' . esc_url( $uri . '/assets/fonts/' . $f ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
 	}
+}
+
+/* ───────────── Video mở đầu trang chủ ───────────── */
+/** Cách hiện: 'first' tự phát ở lần vào đầu tiên rồi thu gọn, 'always' tự phát mỗi lần, 'off' tắt. */
+function fd_video_mode( $m = null ) {
+	$m = null === $m ? get_theme_mod( 'fd_video_mode', 'first' ) : $m;
+	return in_array( $m, array( 'first', 'always', 'off' ), true ) ? $m : 'first';
+}
+
+add_action( 'customize_register', 'fd_customize_video' );
+function fd_customize_video( $c ) {
+	$c->add_section( 'fd_video', array( 'title' => 'Video mở đầu trang chủ', 'priority' => 25, 'description' => 'Video 30 giây ở đầu trang chủ. Lúc đầu không có tiếng; người xem bấm “Bật nhạc” nếu muốn nghe. Bài viết và các trang khác không có video.' ) );
+	$c->add_setting( 'fd_video_mode', array( 'default' => 'first', 'sanitize_callback' => static function ( $m ) {
+		return fd_video_mode( $m );
+	} ) );
+	$c->add_control( 'fd_video_mode', array(
+		'type'    => 'radio',
+		'section' => 'fd_video',
+		'label'   => 'Cách hiện video',
+		'choices' => array(
+			'first'  => 'Tự phát ở lần vào đầu tiên, các lần sau thu gọn thành một nút',
+			'always' => 'Tự phát mỗi lần vào trang chủ',
+			'off'    => 'Tắt video',
+		),
+	) );
 }
 
 // Bỏ emoji và các script không cần cho người đọc.

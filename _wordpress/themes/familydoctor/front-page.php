@@ -1,6 +1,6 @@
 <?php
 /**
- * Trang chủ – 11 khối theo đặc tả (mục 6.1).
+ * Trang chủ – 11 khối theo đặc tả (mục 6.1), mở đầu bằng video giới thiệu (tắt được trong Tùy biến).
  */
 get_header();
 
@@ -20,8 +20,8 @@ if ( ! $fd_uid ) {
 if ( $fd_uid && function_exists( 'fdc_person' ) ) {
 	$fd_team = fdc_person( $fd_uid );
 }
-?>
-<?php
+get_template_part( 'template-parts/video' );
+
 /* Plugin "Bản đồ sức khỏe" (fd-bodymap) có thể thay khối hero bằng bản đồ tương tác. */
 if ( apply_filters( 'fd_front_hero_on', false ) ) :
 	do_action( 'fd_front_hero' );
