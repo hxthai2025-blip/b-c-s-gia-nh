@@ -93,7 +93,7 @@ R_GALL = ref("Neal RD, Dolly S, Johnson P, et al. Performance of a multi-cancer 
 R_GALLB = ref("McCartney M. Galleri: Trial results show why the NHS must not follow the US FDA in approving the multicancer test. BMJ. 2026;395:e101063.", doi="10.1136/bmj-2026-101063")
 R_NG12 = nice("ng12", "Suspected cancer: recognition and referral")
 R_LIPID26 = ref("Blumenthal RS, Morris PB, Gaudino M, et al. 2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia. J Am Coll Cardiol. 2026;87(19):2624–2757.", doi="10.1016/j.jacc.2025.11.016")
-R_EFLM = ref("Nordestgaard BG, Langsted A, Mora S, et al. Fasting is not routinely required for determination of a lipid profile: a joint consensus statement from the European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine. Eur Heart J. 2016;37(25):1944–1958.", doi="10.1093/eurheartj/ehw152")
+R_EFLM = ref("Nordestgaard BG, Langsted A, Mora S, et al. Fasting is not routinely required for determination of a lipid profile: clinical and laboratory implications including flagging at desirable concentration cut-points—a joint consensus statement from the European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine. Eur Heart J. 2016;37(25):1944–1958.", doi="10.1093/eurheartj/ehw152")
 R_BIOTIN = ref("U.S. Food and Drug Administration. Biotin Interference with Troponin Lab Tests.", url="https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference")
 R_KR = ref("Oh CM, Lim J, Jung YS, et al. Decreasing trends in thyroid cancer incidence in South Korea: What happened in South Korea? Cancer Med. 2021;10(12):4087–4096.", doi="10.1002/cam4.3926")
 
@@ -164,7 +164,7 @@ B1 = "".join([
         ["<b>Thuốc lá, rượu bia, ăn uống, vận động</b>", "Có trong phiếu tự điền trước khi khám", "Hỏi mọi người lớn và giúp bỏ thuốc lá, giảm rượu bia"],
         ["<b>Tâm trạng</b>", "Hỏi dấu hiệu trầm cảm, lo âu", "Tầm soát trầm cảm cho mọi người lớn; lo âu đến 64 tuổi"],
         ["<b>Viêm gan B</b>", "Mọi người đang sống tại Việt Nam nên xét nghiệm, nhất là người sinh trước năm 2003", "Người có nguy cơ cao"],
-        ["<b>Viêm gan C, HIV</b>", "Khi có nguy cơ, theo chỉ định của bác sĩ", "Viêm gan C: một lần, 18–79 tuổi. HIV: ít nhất một lần, 15–65 tuổi"],
+        ["<b>Viêm gan C, HIV</b>", "Viêm gan C: cần tăng cường sàng lọc, chưa nêu mốc tuổi (2024). HIV: hỏi bác sĩ khi có nguy cơ", "Viêm gan C: một lần, 18–79 tuổi. HIV: ít nhất một lần, 15–65 tuổi"],
     ]),
     "<p>Xét nghiệm viêm gan B là việc nhiều người bỏ quên: khoảng 9,4% người từ 18 tuổi ở nước ta đang nhiễm vi rút, phần lớn không biết. "
     f"Cách đọc bộ ba xét nghiệm này có trong bài {k(K2, 'Đọc kết quả xét nghiệm máu, nước tiểu', '#viem-gan')}.</p>",
@@ -497,7 +497,7 @@ F2 = [
 ]
 
 # ================================================================ 3. TẦM SOÁT UNG THƯ
-from bai_dot_4 import R_ACS26, R_USPSTF as R_USDT
+from bai_dot_4 import R_ACS26
 from bai_dot_5 import R_BYT as R_3127
 from bai_dot_6 import R_1514
 R_WHOCX = ref("World Health Organization. WHO guideline for screening and treatment of cervical pre-cancer lesions for cervical cancer prevention, 2nd ed. Geneva: WHO; 2021 (ISBN 978-92-4-003082-4).", url="https://www.who.int/publications/i/item/9789240030824")
@@ -510,7 +510,7 @@ R_2812 = ref("Bộ Y tế. Kế hoạch triển khai Chương trình Sức khỏ
 R_AASLD = ref("Singal AG, Llovet JM, Yarchoan M, et al. AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma. Hepatology. 2023;78(6):1922–1965.", doi="10.1097/HEP.0000000000000466")
 R_HCCSS = ref("Decraecker M, Ningarhari M, Brusset B, et al. Hepatocellular Carcinoma Guidelines: Convergence, Divergence and Clinical Implications. Liver Int. 2027;47(1):e70989.", doi="10.1111/liv.70989")
 R_LDCTA = ref("Xu X, Chen H, Xu W. LDCT screening for lung cancer in East Asian never-smokers: balancing benefits and overdiagnosis-related harms. Lancet Reg Health West Pac. 2026;70:101877.", doi="10.1016/j.lanwpc.2026.101877")
-R_LDCT = ref("Stone E, Marshall H, Yang P, et al. Lessons Learned From International Lung Cancer Screening Trials; People at Risk Deserve Screening. Respirology. 2025;30(9):802–816.", doi="10.1111/resp.70097")
+R_LDCT = ref("Stone E, Marshall H, Yang P, et al. Lessons Learned From International Lung Cancer Screening Trials; People at Risk Deserve Screening for Early Detection. Respirology. 2025;30(9):802–816.", doi="10.1111/resp.70097")
 R_ACSTLT = ref("Hoffman RM, Wolf AMD, Etzioni RD, et al. American Cancer Society guideline for the early detection of prostate cancer, 2026. CA Cancer J Clin. 2026;76(6):e70112.", doi="10.3322/caac.70112")
 R_COPSA = ref("Franco JV, Hwang EC, Jung JH, et al. Prostate-specific antigen (PSA) test for prostate cancer screening. Cochrane Database Syst Rev. 2026;(5):CD004720.", doi="10.1002/14651858.CD004720.pub4")
 R_PSABL = ref("Hwang EC, Franco JVA, Jung JH, et al. A turning point in the prostate-specific antigen screening debate: Insights from the 2026 Cochrane update and implications for clinical guidelines. Investig Clin Urol. 2026;67(6):503.", doi="10.4111/icu.20260392")
@@ -1359,7 +1359,7 @@ def build():
              "Mọi người đang sống tại Việt Nam nên thử viêm gan B, nhất là người sinh trước năm 2003.",
              "Siêu âm tuyến giáp, dấu ấn ung thư, gói “một ống máu” chưa cần làm khi bạn đang khỏe.",
              "Kết quả bất thường phải được theo dõi đến cùng."],
-            F1, [R_1983, R_1982, R_CT17, R_TT25, R_5008, R_7311, R_3087, R_3792, R_3898, R_1740, R_3127, R_USP, R_ADA, R_ACSCX, R_WHOCX, R_ACS26, R_AP26,
+            F1, [R_1983, R_1982, R_CT17, R_TT25, R_5008, R_7311, R_3087, R_3792, R_3898, R_1740, R_2855, R_3127, R_USP, R_ADA, R_ACSCX, R_WHOCX, R_ACS26, R_AP26,
                  R_AHA25, R_ICOPE, R_COCH, R_BMJO, R_STEPS, R_USGIAP, R_KR, R_USBT, R_USTUY, R_USVD, R_USNT, R_GALL, R_GALLB],
             ("ksk-theo-tuoi.svg", "Bảng các việc nên kiểm tra khi khám sức khỏe định kỳ theo ba nhóm tuổi: 18–39, 40–59 và từ 60 tuổi", "Nên kiểm tra gì theo từng độ tuổi. " + GRAPHIC),
             "Khám sức khỏe định kỳ: nên kiểm tra gì theo từng độ tuổi?",
