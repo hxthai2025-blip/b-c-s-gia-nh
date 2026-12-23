@@ -2,6 +2,12 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 23/12/2026 – Sửa hình đè chữ trên Safari, số liệu và mốc tuổi, chưa cài lên web thật
+- **theme 1.2.7**: thẻ bài viết có khung hình 4:3 cố định. Trước đây khung giãn theo ảnh và Safari (iPhone, iPad) đẩy ảnh lệch, đè lên chữ. Hình dọc hiện từ đầu hình, ảnh ngang hiện trọn vẹn. Sửa thêm lỗi tràn ngang ở danh sách tài liệu bài Tăng huyết áp trên Safari.
+- **fd-bodymap 1.3.2**: mục "Ợ nóng, khó tiêu" đổi mốc nội soi từ "trên 55 tuổi" sang nữ từ 35, nam từ 40 khi khó tiêu (VNAGE 2022).
+- **fd-bai-moi 1.10.2**: số liệu ung thư đại tràng tại Việt Nam theo GLOBOCAN 2024 (22.584 ca mắc, 10.990 ca tử vong). Nút **Áp dụng đính chính** chỉ thay đúng câu sai trong bài đã đăng.
+- Từ nay thử giao diện trên cả Chrome và WebKitGTK (nhân Safari). Lần này quét 80 trang, không còn lỗi.
+
 ## 23/12/2026 – Đã cài và đăng 13 bài ung thư lên web thật
 - Bác sĩ cài theme 1.2.6, fd-bodymap 1.3.1, fd-bai-moi và đăng 5 bài đại tràng, 8 bài dạ dày. Kiểm tra từ ngoài: 80 trang đều mở được, 13 bài khớp từng đoạn với gói 1.10.1, 13 bài cũ trong gói không đổi, đủ trong sơ đồ trang.
 

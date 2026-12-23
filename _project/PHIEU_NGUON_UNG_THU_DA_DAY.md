@@ -103,7 +103,7 @@ Nguyên tắc khi viết: Bộ Y tế đứng trước; nơi nào các nước �
 
 | # | Bài | Nội dung | Khác biệt |
 |---|---|---|---|
-| 10 | 1 | Tuổi cần nội soi khi khó tiêu | VNAGE 35 và 40; NICE 55. **Công cụ Tra cứu triệu chứng đang chạy trên web ghi "Người trên 55 tuổi hoặc có dấu hiệu báo động cần nội soi"**, khác bài mới. Em chưa sửa. Bác sĩ có muốn đổi theo VNAGE không? |
+| 10 | 1 | Tuổi cần nội soi khi khó tiêu | VNAGE 35 và 40; NICE 55. **Công cụ Tra cứu triệu chứng đang chạy trên web ghi "Người trên 55 tuổi hoặc có dấu hiệu báo động cần nội soi"**, khác bài mới. **Bác sĩ đồng ý 23/12/2026: đã đổi theo VNAGE (fd-bodymap 1.3.2)** |
 | 11 | 3 | Người gốc Đông Á | ACG 2025 xếp vào nhóm nguy cơ cao hơn, có thể soi 3 năm một lần. VNAGE và MAPS III không yêu cầu nếu tổn thương nhẹ, khu trú. Bài theo VNAGE |
 | 12 | 3 | Aspirin để ngừa ung thư dạ dày | ACG 2025: không dùng. MAPS III: có thể xem xét ở người nguy cơ tim mạch cao. Bài theo ACG: không tự uống |
 | 13 | 5 | MSI-H | QĐ 3127: miễn dịch sau bước 1. ASCO 2026, Nhật, Hàn: có thể ngay từ bước 1 |
@@ -135,7 +135,7 @@ Nguyên tắc khi viết: Bộ Y tế đứng trước; nơi nào các nước �
 | # | Nội dung |
 |---|---|
 | 22 | **Số ca tại Việt Nam:** bài dùng GLOBOCAN 2024 (12.370 ca mới, 10.280 ca tử vong). QĐ 3127 dùng GLOBOCAN 2018. Các kỳ tính khác nhau nên không so trực tiếp |
-| 23 | **Bài Ung thư đại tràng đang dùng số cũ:** 16.800 ca mới và 8.500 ca tử vong. Đường dẫn GLOBOCAN trong bài nay đã chuyển sang bản 2024 với 22.584 và 10.990. Em chưa sửa vì bản nháp đó đang chờ bác sĩ duyệt. Bác sĩ có muốn em cập nhật không? |
+| 23 | **Bài Ung thư đại tràng đang dùng số cũ:** 16.800 ca mới và 8.500 ca tử vong. Đường dẫn GLOBOCAN trong bài nay đã chuyển sang bản 2024 với 22.584 và 10.990. **Bác sĩ đồng ý 23/12/2026: đã sửa theo bản 2024 (fd-bai-moi 1.10.2, nút Áp dụng đính chính)** |
 | 24 | **Nguy cơ của chuyển sản ruột:** ACG 2025 in "0,16% sau 10 năm", còn nguồn gốc AGA 2020 là 0,16% **mỗi năm**, 1,6% sau 10 năm. Bài dùng số của AGA |
 | 25 | **Sống 5 năm:** QĐ 3127 ghi 20–25%, Hàn Quốc 77,5% (2015–2019). Khác chủ yếu do phát hiện sớm; bài có giải thích |
 | 26 | **Thiếu sắt và B12 sau cắt dạ dày:** số liệu từ nghiên cứu Hàn Quốc, dẫn trong hướng dẫn 2024 |

@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FD_VERSION', '1.2.4' );
+define( 'FD_VERSION', '1.2.7' );
 
 add_action( 'after_setup_theme', 'fd_setup' );
 function fd_setup() {

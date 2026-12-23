@@ -49,7 +49,7 @@ R_NG151 = nice("ng151", "Colorectal cancer")
 R_ACS26 = ref("Wolf AMD, Hoffman RM, Walter LC, et al. Colorectal cancer screening: An update to the American Cancer Society guideline, 2026. CA Cancer J Clin. 2026;76(3):e70083.", doi="10.3322/caac.70083")
 R_STAT26 = ref("Siegel RL, Wagle NS, Star J, et al. Colorectal cancer statistics, 2026. CA Cancer J Clin. 2026;76(2):e70067.", doi="10.3322/caac.70067")
 R_GLOBO = ref("Sung H, Filho AM, Laversanne M, et al. Global cancer statistics 2024: GLOBOCAN estimates of incidence and mortality worldwide for 34 cancers in 186 countries. CA Cancer J Clin. 2026;76(4):e70090.", doi="10.3322/caac.70090")
-R_VN = ref("International Agency for Research on Cancer. GLOBOCAN 2022: Viet Nam fact sheet.", url="https://gco.iarc.who.int/media/globocan/factsheets/populations/704-viet-nam-fact-sheet.pdf")
+R_VN = ref("International Agency for Research on Cancer. GLOBOCAN 2024: Viet Nam fact sheet.", url="https://gco.iarc.who.int/media/globocan/factsheets/populations/704-viet-nam-fact-sheet.pdf")
 R_FRITZ = ref("Fritz CDL, Otegbeye EE, Zong X, et al. Red-flag signs and symptoms for earlier diagnosis of early-onset colorectal cancer. J Natl Cancer Inst. 2023;115(8):909–916.", doi="10.1093/jnci/djad068")
 R_WCRF = ref("World Cancer Research Fund/American Institute for Cancer Research. Diet, nutrition, physical activity and colorectal cancer. Continuous Update Project, 2018.", url="https://www.wcrf.org/sites/default/files/Colorectal-cancer-report.pdf")
 R_USPSTF = ref("US Preventive Services Task Force. Screening for Colorectal Cancer: Recommendation Statement. JAMA. 2021;325(19):1965–1977.", doi="10.1001/jama.2021.6238")
@@ -117,7 +117,7 @@ CAPCUU = ul([
 B1 = "".join([
     "<p>Ung thư đại trực tràng là một trong những ung thư thường gặp nhất. Theo thống kê toàn cầu GLOBOCAN 2024 (công bố 7/2026), "
     "bệnh đứng <b>thứ ba về số ca mắc mới</b> và <b>thứ hai về số ca tử vong</b> trong các loại ung thư. "
-    "Tại Việt Nam, GLOBOCAN 2022 ước tính có khoảng <b>16.800 ca mắc mới</b> và khoảng 8.500 ca tử vong trong một năm. "
+    "Tại Việt Nam, GLOBOCAN 2024 ước tính có <b>22.584 ca mắc mới</b> và 10.990 ca tử vong trong một năm. "
     "Riêng tại TP.HCM, tỉ lệ mắc đã tăng từ 10,5 lên 17,9 trên 100.000 dân trong giai đoạn 1996–2015, nhanh nhất ở nhóm 50–64 tuổi.</p>",
     "<p>Điều đáng nói là đây cũng là một trong số ít ung thư <b>có thể ngăn ngừa</b>: phần lớn khối u phát triển chậm từ polyp, "
     "và polyp có thể được phát hiện, cắt bỏ trước khi thành ung thư. Nếu đã thành ung thư mà còn khu trú ở thành ruột, "

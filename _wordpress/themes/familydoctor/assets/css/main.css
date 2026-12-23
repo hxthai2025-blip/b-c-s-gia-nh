@@ -98,8 +98,8 @@ a.cat-card:hover{border-color:var(--navy)}
 @media (min-width:1100px){.cond-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .cond-card{display:grid;grid-template-columns:88px 1fr;gap:14px;align-items:center;padding:12px;border:1px solid var(--border);border-radius:var(--r);background:#fff;text-decoration:none;color:var(--text)}
 .cond-card:hover{border-color:var(--navy)}
-.cond-card .thumb{aspect-ratio:1;border-radius:var(--r-sm);overflow:hidden;background:var(--blue-50);display:grid;place-items:center;color:var(--navy)}
-.cond-card .thumb img{width:100%;height:100%;object-fit:contain}
+.cond-card .thumb{position:relative;aspect-ratio:1;border-radius:var(--r-sm);overflow:hidden;background:var(--blue-50);display:grid;place-items:center;color:var(--navy)}
+.cond-card .thumb img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain}
 .cond-card.ic{grid-template-columns:48px 1fr;align-items:start;padding:16px}
 .cond-card.ic .thumb{width:48px}
 .cond-card.ic .thumb .i{width:24px;height:24px}
@@ -110,8 +110,10 @@ a.cat-card:hover{border-color:var(--navy)}
 @media (min-width:1024px){.art-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .art-card{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:var(--r);background:#fff;overflow:hidden;text-decoration:none;color:var(--text)}
 .art-card:hover{border-color:var(--navy)}
-.art-card .thumb{aspect-ratio:16/9;background:var(--blue-50);display:grid;place-items:center;color:var(--navy);border-bottom:1px solid var(--border)}
-.art-card .thumb img{width:100%;height:100%;object-fit:contain;background:#fff}
+/* Ảnh đặt tuyệt đối để không kéo giãn khung: Safari tính height:100% trong khung aspect-ratio khác Chrome, ảnh từng tràn và đè lên chữ. */
+.art-card .thumb{position:relative;flex:none;aspect-ratio:4/3;overflow:hidden;background:var(--blue-50);display:grid;place-items:center;color:var(--navy);border-bottom:1px solid var(--border)}
+/* Hình dọc: hiện từ đầu hình, phần dưới được cắt gọn. Ảnh ngang: hiện trọn vẹn, nằm giữa khung. */
+.art-card .thumb img{position:absolute;top:0;left:0;width:100%;height:auto;min-height:100%;object-fit:contain;background:#fff}
 .art-card .txt{display:flex;flex-direction:column;gap:8px;padding:14px 16px 16px;flex:1}
 .art-card h3{font-size:1.05rem;line-height:1.4}
 .art-card p{font-size:.9rem;color:var(--muted)}
@@ -252,6 +254,9 @@ a.cat-card:hover{border-color:var(--navy)}
 .faq details p{margin-top:8px}
 .refs{font-size:.92rem;color:var(--muted);line-height:1.6;padding-left:22px;display:grid;gap:6px}
 .refs a{word-break:break-word}
+/* Safari không ngắt cụm dài nối bằng dấu "/" nên trang từng bị tràn ngang */
+.refs li{min-width:0;overflow-wrap:anywhere}
+.article{overflow-wrap:break-word}
 .author-box{display:flex;gap:16px;align-items:flex-start;border:1px solid var(--border);border-radius:var(--r-lg);padding:20px;background:var(--bg-soft)}
 .author-box h2{margin:0 0 4px;font-size:1.1rem}
 .author-box p{font-size:.95rem;margin-top:4px}

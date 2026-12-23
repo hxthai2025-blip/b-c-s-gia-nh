@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Family Doctor – Bài viết mới
- * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng, Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn, chuyên đề Ung thư đại tràng gồm 5 bài, chuyên đề Ung thư dạ dày gồm 6 bài). Tự tạo chuyên mục Thận – Tiết niệu nếu chưa có. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
- * Version: 1.10.1
+ * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng, Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn, chuyên đề Ung thư đại tràng gồm 5 bài, chuyên đề Ung thư dạ dày gồm 8 bài). Tự tạo chuyên mục Thận – Tiết niệu nếu chưa có. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
+ * Version: 1.10.2
  * Requires PHP: 7.4
  * Author: Family Doctor
  * Text Domain: fd-bai-moi
@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FDBN_VER', '1.10.1' );
+define( 'FDBN_VER', '1.10.2' );
 
 add_action( 'admin_menu', function () {
 	add_management_page( 'Nhập bài mới', 'Nhập bài mới', 'manage_options', 'fd-bai-moi', 'fdbn_page' );
@@ -229,6 +229,58 @@ add_filter( 'the_content', function ( $html ) {
 	);
 }, 20 );
 
+/**
+ * Đính chính cho bài ĐÃ ĐĂNG: chỉ thay đúng nguyên văn câu sai, mọi chữ khác (kể cả phần bác sĩ sửa tay) giữ nguyên.
+ * Không tìm thấy nguyên văn đúng một lần thì không làm gì. Chỉ chạy khi người quản trị bấm nút.
+ */
+function fdbn_corrections() {
+	return array(
+		array(
+			'slug' => 'ung-thu-dai-trang-dau-hieu-nguyen-nhan-nguy-co',
+			'note' => 'Số ca tại Việt Nam theo GLOBOCAN 2024',
+			'content' => array(
+				'GLOBOCAN 2022 ước tính có khoảng <b>16.800 ca mắc mới</b> và khoảng 8.500 ca tử vong',
+				'GLOBOCAN 2024 ước tính có <b>22.584 ca mắc mới</b> và 10.990 ca tử vong',
+			),
+			'fdc_references' => array( 'GLOBOCAN 2022: Viet Nam fact sheet.', 'GLOBOCAN 2024: Viet Nam fact sheet.' ),
+		),
+	);
+}
+
+/** Các đính chính còn phải làm (câu cũ còn nguyên văn trong bài). */
+function fdbn_corrections_pending() {
+	$out = array();
+	foreach ( fdbn_corrections() as $c ) {
+		$p = fdbn_find( $c['slug'] );
+		if ( $p && 1 === substr_count( $p->post_content, $c['content'][0] ) ) {
+			$c['post'] = $p;
+			$out[]     = $c;
+		}
+	}
+	return $out;
+}
+
+function fdbn_apply_corrections() {
+	$done = array();
+	foreach ( fdbn_corrections_pending() as $c ) {
+		$p    = $c['post'];
+		$refs = (string) get_post_meta( $p->ID, 'fdc_references', true );
+		if ( function_exists( 'wp_revisions_enabled' ) && wp_revisions_enabled( $p ) ) {
+			_wp_put_post_revision( $p );
+		}
+		add_post_meta( $p->ID, '_fdbn_ban_cu', wp_slash( array( 'title' => $p->post_title, 'content' => $p->post_content, 'references' => $refs, 'modified' => $p->post_modified_gmt ) ) );
+		$r = wp_update_post( wp_slash( array( 'ID' => $p->ID, 'post_content' => str_replace( $c['content'][0], $c['content'][1], $p->post_content ) ) ), true );
+		if ( is_wp_error( $r ) ) {
+			continue;
+		}
+		if ( 1 === substr_count( $refs, $c['fdc_references'][0] ) ) {
+			update_post_meta( $p->ID, 'fdc_references', wp_slash( str_replace( $c['fdc_references'][0], $c['fdc_references'][1], $refs ) ) );
+		}
+		$done[] = esc_html( $p->post_title );
+	}
+	return $done;
+}
+
 function fdbn_page() {
 	if ( ! current_user_can( 'manage_options' ) ) {
 		return;
@@ -237,6 +289,11 @@ function fdbn_page() {
 	$core   = function_exists( 'fdc_run_import' );
 	$result = null;
 	$updated = null;
+	$fixed   = null;
+	if ( isset( $_POST['fdbn_fix_nonce'] ) && wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['fdbn_fix_nonce'] ) ), 'fdbn_fix' ) ) {
+		$fixed = fdbn_apply_corrections();
+	}
+	$pending = fdbn_corrections_pending();
 	if ( $core && isset( $_POST['fdbn_upd_nonce'] ) && wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['fdbn_upd_nonce'] ) ), 'fdbn_update' ) ) {
 		$updated = fdbn_update_drafts( $data );
 		if ( function_exists( 'fdbm_flush' ) ) {
@@ -265,6 +322,21 @@ function fdbn_page() {
 		<?php endif; ?>
 		<?php if ( $result ) : ?>
 			<div class="notice notice-success"><p>Đã tạo <?php echo (int) $result['created']; ?> bản nháp, bỏ qua <?php echo (int) $result['skipped']; ?> bài đã có.</p></div>
+		<?php endif; ?>
+		<?php if ( null !== $fixed ) : ?>
+			<div class="notice notice-success"><p>Đã đính chính <?php echo count( $fixed ); ?> bài<?php echo $fixed ? ': ' . implode( '; ', $fixed ) : ''; // phpcs:ignore -- đã esc_html ở trên ?>. Bản cũ được giữ trong mục <b>Bản sửa đổi</b>.</p></div>
+		<?php endif; ?>
+		<?php if ( $pending ) : ?>
+			<form method="post" style="margin:12px 0;max-width:980px;padding:12px 16px;background:#e8f3fa;border-left:4px solid #133C67">
+				<?php wp_nonce_field( 'fdbn_fix', 'fdbn_fix_nonce' ); ?>
+				<p style="margin-top:0"><b>Đính chính số liệu trong bài đã có.</b> Chỉ câu dưới đây được thay, phần còn lại của bài giữ nguyên:</p>
+				<?php foreach ( $pending as $c ) : ?>
+					<p><b><?php echo esc_html( $c['post']->post_title ); ?></b> (<?php echo esc_html( $c['note'] ); ?>)<br>
+					Cũ: “<?php echo esc_html( wp_strip_all_tags( $c['content'][0] ) ); ?>”<br>
+					Mới: “<?php echo esc_html( wp_strip_all_tags( $c['content'][1] ) ); ?>”</p>
+				<?php endforeach; ?>
+				<?php submit_button( 'Áp dụng đính chính', 'primary', 'submit_fix', false ); ?>
+			</form>
 		<?php endif; ?>
 		<table class="widefat striped" style="max-width:980px">
 			<thead><tr><th>Bài viết</th><th>Chuyên mục</th><th>Trạng thái</th><th></th></tr></thead>

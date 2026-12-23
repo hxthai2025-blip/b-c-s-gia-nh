@@ -21,6 +21,7 @@ REFS = {
  "cg184": ("NICE CG184 – Gastro-oesophageal reflux disease and dyspepsia in adults", "https://www.nice.org.uk/guidance/cg184"),
  "cg61":  ("NICE CG61 – Irritable bowel syndrome in adults", "https://www.nice.org.uk/guidance/cg61"),
  "cg141": ("NICE CG141 – Acute upper gastrointestinal bleeding in over 16s", "https://www.nice.org.uk/guidance/cg141"),
+ "vnage": ("Đồng thuận Hội Khoa học Tiêu hóa Việt Nam (VNAGE) 2022 về xử trí nhiễm Helicobacter pylori – Front Med 2023;9:1065045", "https://doi.org/10.3389/fmed.2022.1065045"),
  "ng12":  ("NICE NG12 – Suspected cancer: recognition and referral", "https://www.nice.org.uk/guidance/ng12"),
  "cg84":  ("NICE CG84 – Diarrhoea and vomiting caused by gastroenteritis in under 5s", "https://www.nice.org.uk/guidance/cg84"),
  "ng126": ("NICE NG126 – Ectopic pregnancy and miscarriage", "https://www.nice.org.uk/guidance/ng126"),
@@ -222,7 +223,7 @@ S.append({"id": "tieu-chay", "name": "Tiêu chảy, nôn", "icon": "stomach", "a
  "refs": ["cg84", "ng12"]})
 
 S.append({"id": "o-nong", "name": "Ợ nóng, khó tiêu", "icon": "stomach", "area": "Tiêu hóa",
- "intro": "Ợ nóng, ợ chua thường gặp và đa số đáp ứng với thay đổi lối sống và thuốc. Người trên 55 tuổi hoặc có dấu hiệu báo động cần nội soi.",
+ "intro": "Ợ nóng, ợ chua thường gặp và đa số đáp ứng với thay đổi lối sống và thuốc. Nên đi khám để được nội soi nếu bạn bị khó tiêu và là nữ từ 35 tuổi, nam từ 40 tuổi (đồng thuận VNAGE của Việt Nam), hoặc có dấu hiệu báo động ở bất kỳ tuổi nào.",
  "features": [F("sau-an", "Nóng rát sau xương ức, ợ chua sau ăn hoặc khi nằm"), F("day-bung", "Đầy bụng, no sớm, đau thượng vị"), F("thuoc", "Dùng thuốc giảm đau chống viêm (NSAID), aspirin"),
   F("ko-do", "Đã dùng thuốc 8 tuần không đỡ"), F("nuot-nghen", "Nuốt nghẹn, nuốt đau", True), F("sut-can", "Sụt cân không chủ ý, thiếu máu", True), F("non-mau", "Nôn ra máu, phân đen", True)],
  "conditions": [
@@ -232,7 +233,7 @@ S.append({"id": "o-nong", "name": "Ợ nóng, khó tiêu", "icon": "stomach", "a
   C("GERD kháng trị", ["ko-do"], "Triệu chứng còn dù đã dùng thuốc đúng cách.", "hen", "Đi khám chuyên khoa tiêu hóa.", "/kien-thuc-tieu-hoa/gerd-khang-tri-uong-thuoc-trao-nguoc-khong-khoi/"),
   C("Cần nội soi sớm (loại trừ ung thư, hẹp, chảy máu)", ["nuot-nghen", "sut-can", "non-mau"], "Nuốt nghẹn, sụt cân, thiếu máu, nôn ra máu là dấu hiệu báo động.", "24h", "Đi khám sớm; nôn ra máu hoặc phân đen: gọi 115.", "/kien-thuc-tieu-hoa/ung-thu-da-day-dau-hieu-nguyen-nhan-nguy-co/"),
  ],
- "refs": ["cg184", "ng12", "cg141"]})
+ "refs": ["vnage", "cg184", "ng12", "cg141"]})
 
 S.append({"id": "di-ngoai-ra-mau", "name": "Đi ngoài ra máu, đau hậu môn", "icon": "stomach", "area": "Hậu môn – trực tràng",
  "intro": "Máu đỏ tươi dính giấy hoặc nhỏ giọt sau đi ngoài thường do trĩ hoặc nứt kẽ hậu môn, nhưng người trên 40–50 tuổi cần được khám để loại trừ ung thư đại trực tràng.",

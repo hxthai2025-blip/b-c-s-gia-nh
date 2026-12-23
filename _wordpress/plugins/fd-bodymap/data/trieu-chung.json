@@ -75,6 +75,10 @@
    "title": "NICE CG141 – Acute upper gastrointestinal bleeding in over 16s",
    "url": "https://www.nice.org.uk/guidance/cg141"
   },
+  "vnage": {
+   "title": "Đồng thuận Hội Khoa học Tiêu hóa Việt Nam (VNAGE) 2022 về xử trí nhiễm Helicobacter pylori – Front Med 2023;9:1065045",
+   "url": "https://doi.org/10.3389/fmed.2022.1065045"
+  },
   "ng12": {
    "title": "NICE NG12 – Suspected cancer: recognition and referral",
    "url": "https://www.nice.org.uk/guidance/ng12"
@@ -1219,7 +1223,7 @@
    "name": "Ợ nóng, khó tiêu",
    "icon": "stomach",
    "area": "Tiêu hóa",
-   "intro": "Ợ nóng, ợ chua thường gặp và đa số đáp ứng với thay đổi lối sống và thuốc. Người trên 55 tuổi hoặc có dấu hiệu báo động cần nội soi.",
+   "intro": "Ợ nóng, ợ chua thường gặp và đa số đáp ứng với thay đổi lối sống và thuốc. Nên đi khám để được nội soi nếu bạn bị khó tiêu và là nữ từ 35 tuổi, nam từ 40 tuổi (đồng thuận VNAGE của Việt Nam), hoặc có dấu hiệu báo động ở bất kỳ tuổi nào.",
    "features": [
     {
      "id": "sau-an",
@@ -1308,6 +1312,7 @@
     }
    ],
    "refs": [
+    "vnage",
     "cg184",
     "ng12",
     "cg141"
