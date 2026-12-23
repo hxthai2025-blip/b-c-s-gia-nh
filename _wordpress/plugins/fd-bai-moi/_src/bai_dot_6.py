@@ -349,7 +349,7 @@ B8 = "".join([
     ]),
     ul([
         "<b>Uống nếu còn uống được</b>, và uống <b>đúng giờ</b>, không đợi đau mới uống (Bộ Y tế, WHO).",
-        "<b>Hỏi trước cách xử lý cơn đau đột ngột</b>: thuốc nào, cách bao lâu được dùng lại, khi nào phải gọi.",
+        "<b>Có sẵn thuốc cho cơn đau đột ngột</b>: người dùng opioid đều đặn nên có thêm thuốc tác dụng nhanh theo đơn (WHO, NICE). Hỏi bác sĩ dùng thuốc nào, cách bao lâu được dùng lại, khi nào phải gọi.",
         "<b>Kiểm tra thuốc cảm</b> trong nhà: nhiều loại có sẵn paracetamol, uống chung dễ quá liều và hại gan.",
         "<b>Không tự mua thuốc giảm đau kháng viêm</b> (ibuprofen, diclofenac, naproxen, meloxicam…). Bộ Y tế lưu ý nhóm này gây viêm loét dạ dày, đặc biệt nguy hiểm khi có khối u ở dạ dày.",
     ]),
@@ -531,4 +531,7 @@ def build():
         x["focus_keyword"] = kw
         x["series"] = SERIES
         x["series_order"] = i
+        if x["slug"] == S8:   # gói 1.10.0 (giao đầu giờ chiều 23/12) có bản trước của bài 8
+            x["modified"] = "2026-12-23 15:00"
+            x["replaces_modified"] = [DAY]
     return out

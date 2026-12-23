@@ -2,6 +2,10 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 23/12/2026 – Bác sĩ trả lời 3 điểm của chuyên đề Ung thư dạ dày, chưa cài lên web thật
+- Đồng ý mốc sốt 38°C (điểm 35); bệnh viện có đủ xét nghiệm viêm gan B (điểm 28); khoa luôn có sẵn thuốc cho cơn đau đột xuất (điểm 32).
+- **fd-bai-moi 1.10.1** (thay 1.10.0): bài 8 ghi rõ người dùng opioid đều đặn nên có thêm thuốc tác dụng nhanh theo đơn. Các bài khác, theme và fd-bodymap không đổi.
+
 ## 23/12/2026 – Ung thư dạ dày: thêm bài 7 và 8, cập nhật bài 2, 5, 6, chưa cài lên web thật
 - **fd-bai-moi 1.10.0** (thay 1.9.0), nay có 26 bài:
   - Bài 7 "Hóa trị: tác dụng phụ, ăn uống và chăm sóc tại nhà" và bài 8 "Giai đoạn cuối: giảm đau, ăn uống và chăm sóc tại nhà", 9 hình SVG. Khung chính theo Bộ Y tế: QĐ 1514/2020, QĐ 1740/2026 (viêm gan B trước hóa trị), QĐ 1768/2026, Thông tư 26/2025; so sánh với WHO 2018, NICE, ESMO, MASCC, SITC, ASCO, FDA.

@@ -91,11 +91,11 @@ Nguyên tắc khi viết: Bộ Y tế đứng trước; nơi nào các nước �
 | 7 | 6 | Sữa khoảng 500 ml mỗi ngày | Theo QĐ 3127; bài có thêm cảnh báo cho người đầy bụng, tiêu chảy khi uống sữa |
 | 8 | 5 | Người hẹp môn vị phải nhịn lâu hơn trước gây mê | Kiến thức chung; nguyên tắc 6 giờ và 2 giờ lấy từ QĐ 1768 |
 | 9 | 4 | Bảo hiểm y tế và tầm soát | Dự thảo nghị định 2026 có dạ dày trong 7 ung thư được chi trả sàng lọc, chưa thấy ban hành. Nếu đã có văn bản chính thức, xin số hiệu để sửa |
-| 28 | 7 | Người chuẩn bị hóa trị phải xét nghiệm HBsAg, anti-HBc và HBV DNA | Đúng QĐ 1740 (16/6/2026). Bệnh viện đã làm đủ cả ba xét nghiệm chưa? |
+| 28 | 7 | Người chuẩn bị hóa trị phải xét nghiệm HBsAg, anti-HBc và HBV DNA | Đúng QĐ 1740 (16/6/2026). **Bác sĩ xác nhận 23/12/2026: bệnh viện có đủ các xét nghiệm này** |
 | 29 | 7 | Hỏi bác sĩ nơi có thể xét nghiệm gen DPYD | Trang của Bệnh viện Bạch Mai có bài về xét nghiệm này (em chỉ thấy qua kết quả tìm kiếm). Tại TP.HCM nơi nào làm được? |
 | 30 | 7 | Siêu âm tim trước và mỗi 3 tháng trong năm đầu khi dùng trastuzumab | Theo Hội Tim mạch châu Âu, dẫn qua một bài tổng quan 2023. Lịch của bệnh viện có giống không? |
 | 31 | 7 | T-DXd, zolbetuximab, ramucirumab, thuốc miễn dịch | Như điểm 3: chưa có nguồn chắc về thuốc nào đã dùng được và được bảo hiểm chi trả tại Việt Nam |
-| 32 | 8 | Cơn đau đột xuất | QĐ 1514 ghi morphin và fentanyl "không cho liều đột xuất", nhưng lại cho oxycodone khi đau đột xuất và ghi miếng dán "có thể cần dùng thêm thuốc giảm đau tác động ngắn". Bài khuyên người bệnh hỏi trước cách xử lý. Xin xem cách viết có hợp với khoa không |
+| 32 | 8 | Cơn đau đột xuất | QĐ 1514 ghi morphin và fentanyl "không cho liều đột xuất", nhưng lại cho oxycodone khi đau đột xuất và ghi miếng dán "có thể cần dùng thêm thuốc giảm đau tác động ngắn". **Bác sĩ xác nhận 23/12/2026: khoa luôn có sẵn thuốc để dùng.** Bài nay ghi người dùng opioid đều đặn nên có thêm thuốc tác dụng nhanh theo đơn, vẫn nêu khác biệt giữa QĐ 1514 và WHO, NICE |
 | 33 | 8 | Lĩnh thuốc trong 5 ngày kể từ ngày kê; "hỏi rõ ngày nhận đợt 2 và đợt 3" | Thông tư 26 không ghi ngày lĩnh của đợt 2, 3. Xin đối chiếu với khoa dược |
 | 34 | 8 | Bảo hiểm y tế và chăm sóc tại nhà | Mới thấy dự thảo thông tư (8/2026, dự kiến áp dụng từ 1/1/2027). Bài chỉ khuyên hỏi phòng bảo hiểm y tế, không nêu mức chi trả |
 
@@ -108,7 +108,7 @@ Nguyên tắc khi viết: Bộ Y tế đứng trước; nơi nào các nước �
 | 12 | 3 | Aspirin để ngừa ung thư dạ dày | ACG 2025: không dùng. MAPS III: có thể xem xét ở người nguy cơ tim mạch cao. Bài theo ACG: không tự uống |
 | 13 | 5 | MSI-H | QĐ 3127: miễn dịch sau bước 1. ASCO 2026, Nhật, Hàn: có thể ngay từ bước 1 |
 | 14 | 6 | Lịch tái khám Hàn Quốc | Là khảo sát 71 bệnh viện, không phải khuyến cáo. Bài đã ghi rõ |
-| 35 | 7 | Ngưỡng sốt phải đi viện | Bộ Y tế 38,3°C (hoặc 38°C trên 1 giờ), NICE 38°C. Bài chọn 38°C cho an toàn vì người bệnh đang ở nhà |
+| 35 | 7 | Ngưỡng sốt phải đi viện | Bộ Y tế 38,3°C (hoặc 38°C trên 1 giờ), NICE 38°C. Bài chọn 38°C cho an toàn vì người bệnh đang ở nhà. **Bác sĩ xác nhận 23/12/2026: đồng ý** |
 | 36 | 2 | Xét nghiệm HP cho cả nhà | ACG 2024 khuyên làm, tài liệu Việt Nam chưa nêu. Bài ghi "không bắt buộc" và xếp thứ tự ưu tiên |
 | 37 | 8 | Olanzapine liều thấp để tăng thèm ăn | ASCO 2023 cho phép dùng; Bộ Y tế nêu megestrol và corticoid. Bài ghi "hỏi bác sĩ có phù hợp không" |
 
