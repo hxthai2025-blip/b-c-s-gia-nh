@@ -28,7 +28,7 @@ function fdbm_config() {
 			'dest'     => 'tim-mach',
 			'series'   => array(),
 			'symptoms' => array( 'dau-nguc', 'kho-tho' ),
-			'diseases' => array( array( 'Tăng huyết áp', 'tang-huyet-ap-chan-doan-dieu-tri-theo-huong-dan-moi' ), array( 'Rối loạn mỡ máu', 'roi-loan-mo-mau-chi-so-muc-tieu-ldl-dieu-tri' ), array( 'Bệnh mạch vành', '' ), array( 'Suy tim', '' ) ),
+			'diseases' => array( array( 'Tăng huyết áp', 'tang-huyet-ap-chan-doan-dieu-tri-theo-huong-dan-moi' ), array( 'Rối loạn mỡ máu', 'roi-loan-mo-mau-chi-so-muc-tieu-ldl-dieu-tri' ), array( 'Nguy cơ nhồi máu cơ tim, đột quỵ', 'tinh-nguy-co-tim-mach-cach-giam' ), array( 'Bệnh mạch vành', '' ), array( 'Suy tim', '' ) ),
 		),
 		'tieu-hoa-gan-mat-tuy' => array(
 			'name'     => 'Tiêu hóa – Gan mật tụy',
@@ -150,6 +150,12 @@ function fdbm_aliases() {
 		'sau-cat-da-day-an-uong-dumping-vitamin-b12-theo-doi' => 'mổ dạ dày ăn gì, cắt bao tử, hội chứng dumping',
 		'hoa-tri-ung-thu-da-day-tac-dung-phu-cham-soc-tai-nha' => 'vô hóa chất, truyền hóa chất, tác dụng phụ hóa trị, sốt khi hóa trị, thuốc miễn dịch, rụng tóc',
 		'ung-thu-da-day-giai-doan-cuoi-giam-dau-cham-soc-tai-nha' => 'giảm đau ung thư, morphin, chăm sóc giảm nhẹ, chăm sóc cuối đời, ung thư di căn',
+		'kham-suc-khoe-dinh-ky-nguoi-lon-theo-do-tuoi'        => 'khám tổng quát, khám định kỳ, kiểm tra sức khỏe, gói khám sức khỏe, khám sức khỏe miễn phí',
+		'doc-ket-qua-xet-nghiem-mau-nuoc-tieu'                => 'thử máu, công thức máu, thiếu máu, men gan cao, viêm gan B, HBsAg, viêm gan C, tổng phân tích nước tiểu, tiểu ra máu',
+		'tam-soat-ung-thu-nguoi-lon-nen-lam-chua-can'         => 'ung thư vú, ung thư cổ tử cung, ung thư gan, ung thư phổi, ung thư tuyến tiền liệt, HPV, PSA, chụp nhũ ảnh, X-quang vú',
+		'tinh-nguy-co-tim-mach-cach-giam'                     => 'nhồi máu cơ tim, bệnh mạch vành, bỏ thuốc lá, cai thuốc lá, aspirin phòng bệnh',
+		'tiem-vac-xin-nguoi-lon-nguoi-cao-tuoi'               => 'chích ngừa, tiêm ngừa, tiêm phòng, tiêm chủng, vắc xin cúm, phế cầu, zona, giời leo, uốn ván, RSV, viêm gan B, bệnh dại',
+		'chuan-bi-di-kham-nhin-an-thuoc-ho-so-cau-hoi'        => 'đi khám bệnh, nhịn ăn xét nghiệm, nhịn ăn thử máu, mang gì khi đi khám, câu hỏi cho bác sĩ',
 	);
 }
 

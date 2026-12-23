@@ -1188,7 +1188,7 @@ B6 = "".join([
 
     h2(2, "thuoc-dang-uong", "Thuốc đang uống: uống như thường hay chờ?"),
     "<p>Đây là phần dễ sai nhất. Nguyên tắc chung: <b>không tự ngưng thuốc</b>, chỉ hỏi xem sáng hôm đó nên uống trước hay sau khi lấy máu.</p>",
-    fig("dk-thuoc-sang.svg", "Nhóm thuốc thường chờ lấy máu xong mới uống và nhóm thuốc thường uống như mọi ngày, cần hỏi lại nơi khám", "Thuốc buổi sáng hôm lấy máu. " + GRAPHIC),
+    fig("dk-thuoc-sang.svg", "Ba nhóm thuốc sáng hôm lấy máu: thường uống như mọi ngày, thường chờ lấy máu xong và cần báo trước; hỏi lại nơi khám", "Thuốc buổi sáng hôm lấy máu. " + GRAPHIC),
     table(["Thuốc", "Sáng hôm lấy máu", "Vì sao?"], [
         ["<b>Thuốc huyết áp, thuốc tim</b>", "Thường vẫn uống đúng giờ với nước lọc. Hãy xác nhận khi đặt lịch", "Bỏ liều có thể làm huyết áp tăng trở lại"],
         ["<b>Thuốc đái tháo đường</b> (viên uống, insulin tiêm trước bữa ăn)", "Chờ lấy máu xong, ăn sáng rồi mới dùng. Hỏi bác sĩ về liều insulin tối hôm trước", "Dùng thuốc mà không ăn dễ gây hạ đường huyết. Người đang tiêm insulin không tự bỏ mũi"],

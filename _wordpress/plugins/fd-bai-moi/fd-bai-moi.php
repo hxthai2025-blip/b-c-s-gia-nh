@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Family Doctor – Bài viết mới
- * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng, Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn, chuyên đề Ung thư đại tràng gồm 5 bài, chuyên đề Ung thư dạ dày gồm 8 bài). Tự tạo chuyên mục Thận – Tiết niệu nếu chưa có. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
- * Version: 1.10.2
+ * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng, Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn, chuyên đề Ung thư đại tràng gồm 5 bài, chuyên đề Ung thư dạ dày gồm 8 bài, chuyên đề Khám sức khỏe và tầm soát gồm 6 bài). Tự tạo chuyên mục Thận – Tiết niệu nếu chưa có. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
+ * Version: 1.11.0
  * Requires PHP: 7.4
  * Author: Family Doctor
  * Text Domain: fd-bai-moi
@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FDBN_VER', '1.10.2' );
+define( 'FDBN_VER', '1.11.0' );
 
 add_action( 'admin_menu', function () {
 	add_management_page( 'Nhập bài mới', 'Nhập bài mới', 'manage_options', 'fd-bai-moi', 'fdbn_page' );
@@ -200,6 +200,7 @@ function fdbn_ensure_series() {
 			// Mô tả do gói 1.9.0 tạo ra; còn nguyên văn thì thay bằng mô tả mới, đã sửa tay thì giữ.
 			'Loạt bài cho người lớn và gia đình: dấu hiệu, vi khuẩn HP, viêm teo và chuyển sản ruột, tầm soát, điều trị và chăm sóc sau cắt dạ dày.',
 		),
+		'kham-suc-khoe-tam-soat' => array( 'Khám sức khỏe và tầm soát', 'Loạt bài cho người lớn và gia đình: khám gì theo độ tuổi, đọc kết quả xét nghiệm, tầm soát ung thư, tính nguy cơ tim mạch, vắc xin và cách chuẩn bị đi khám.' ),
 	);
 	foreach ( $need as $slug => $info ) {
 		$t = get_term_by( 'slug', $slug, 'chuyen_de' );
@@ -212,15 +213,16 @@ function fdbn_ensure_series() {
 }
 
 /**
- * Các bài trong chuyên đề Ung thư đại tràng và Ung thư dạ dày dẫn sang nhau. Bài đích chưa đăng thì chỉ hiện chữ,
- * để người đọc không gặp trang lỗi khi bác sĩ đăng từng bài một. Đăng xong là liên kết tự hiện.
+ * Các bài trong ba chuyên đề (Ung thư đại tràng, Ung thư dạ dày, Khám sức khỏe và tầm soát) dẫn sang nhau.
+ * Bài đích chưa đăng thì chỉ hiện chữ, để người đọc không gặp trang lỗi khi bác sĩ đăng từng bài một.
+ * Đăng xong là liên kết tự hiện. Liên kết có thể kèm vị trí trong bài, ví dụ …/ten-bai/#viem-gan.
  */
 add_filter( 'the_content', function ( $html ) {
-	if ( ! is_singular( 'post' ) || ! has_term( array( 'ung-thu-dai-trang', 'ung-thu-da-day' ), 'chuyen_de' ) ) {
+	if ( ! is_singular( 'post' ) || ! has_term( array( 'ung-thu-dai-trang', 'ung-thu-da-day', 'kham-suc-khoe-tam-soat' ), 'chuyen_de' ) ) {
 		return $html;
 	}
 	return preg_replace_callback(
-		'#<a href="/kien-thuc-tieu-hoa/([a-z0-9-]+)/">(.*?)</a>#s',
+		'~<a href="/(?:kien-thuc-tieu-hoa|suc-khoe-gia-dinh)/([a-z0-9-]+)/(?:#[a-z0-9-]+)?">(.*?)</a>~s',
 		function ( $m ) {
 			$p = get_page_by_path( $m[1], OBJECT, 'post' );
 			return ( $p && 'publish' === $p->post_status ) ? $m[0] : $m[2];

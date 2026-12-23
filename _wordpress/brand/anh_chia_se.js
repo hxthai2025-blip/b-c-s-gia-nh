@@ -46,12 +46,18 @@ const BAI = {
   'sau-cat-da-day-an-uong-dumping-vitamin-b12-theo-doi': ['Ung thư dạ dày', 'Sau cắt dạ dày', 'Ăn uống, hội chứng dumping, vitamin B12 và theo dõi', 'activity'],
   'hoa-tri-ung-thu-da-day-tac-dung-phu-cham-soc-tai-nha': ['Ung thư dạ dày', 'Đang hóa trị ung thư dạ dày', 'Tác dụng phụ, ăn uống, khi nào phải đi viện ngay', 'thermometer'],
   'ung-thu-da-day-giai-doan-cuoi-giam-dau-cham-soc-tai-nha': ['Ung thư dạ dày', 'Giảm đau và chăm sóc tại nhà', 'Khi ung thư dạ dày ở giai đoạn cuối', 'heart'],
+  'kham-suc-khoe-dinh-ky-nguoi-lon-theo-do-tuoi': ['Khám sức khỏe và tầm soát', 'Khám sức khỏe định kỳ', 'Nên kiểm tra gì theo từng độ tuổi?', 'calendar'],
+  'doc-ket-qua-xet-nghiem-mau-nuoc-tieu': ['Khám sức khỏe và tầm soát', 'Đọc kết quả xét nghiệm máu, nước tiểu', 'Chỉ số nào đáng lo, chỉ số nào có thể chờ?', 'flask'],
+  'tam-soat-ung-thu-nguoi-lon-nen-lam-chua-can': ['Khám sức khỏe và tầm soát', 'Tầm soát ung thư ở người lớn', 'Loại nào nên làm, loại nào chưa cần?', 'search'],
+  'tinh-nguy-co-tim-mach-cach-giam': ['Khám sức khỏe và tầm soát', 'Tính nguy cơ tim mạch', 'Tự tính theo bảng của Bộ Y tế và cách giảm', 'heart-pulse'],
+  'tiem-vac-xin-nguoi-lon-nguoi-cao-tuoi': ['Khám sức khỏe và tầm soát', 'Vắc xin cho người lớn', 'Nên tiêm gì, khi nào, ai cần ưu tiên?', 'shield-check'],
+  'chuan-bi-di-kham-nhin-an-thuoc-ho-so-cau-hoi': ['Khám sức khỏe và tầm soát', 'Chuẩn bị đi khám', 'Nhịn ăn, uống thuốc, mang gì và hỏi gì?', 'list-check'],
 };
 
 const sprite = fs.readFileSync(path.join(T, 'icons.svg'), 'utf8');
 const base = url.pathToFileURL(T).href;
 // Giữ từ ghép trên cùng một dòng
-const GHEP = ['bệnh trĩ', 'trĩ nội', 'trĩ ngoại', 'trĩ hỗn hợp', 'dạ dày', 'phẫu thuật', 'thủ thuật', 'tai biến', 'mắc phải', 'hành động', 'phân biệt', 'thực quản', 'tại nhà', 'mang thai', 'tắc mạch', 'hen suyễn', 'người lớn', 'điều trị', 'cấp cứu', 'xét nghiệm', 'cần làm', 'mạch máu não', 'tiểu đường', 'ung thư', 'vi khuẩn', 'viêm teo', 'chuyển sản ruột', 'loạn sản', 'vitamin B12', 'hội chứng dumping', 'soi lại', 'mấy tuổi', 'giai đoạn', 'hóa trị', 'tác dụng phụ', 'giảm đau', 'chăm sóc', 'đi viện ngay'];
+const GHEP = ['bệnh trĩ', 'trĩ nội', 'trĩ ngoại', 'trĩ hỗn hợp', 'dạ dày', 'phẫu thuật', 'thủ thuật', 'tai biến', 'mắc phải', 'hành động', 'phân biệt', 'thực quản', 'tại nhà', 'mang thai', 'tắc mạch', 'hen suyễn', 'người lớn', 'điều trị', 'cấp cứu', 'xét nghiệm', 'cần làm', 'mạch máu não', 'tiểu đường', 'ung thư', 'vi khuẩn', 'viêm teo', 'chuyển sản ruột', 'loạn sản', 'vitamin B12', 'hội chứng dumping', 'soi lại', 'mấy tuổi', 'giai đoạn', 'hóa trị', 'tác dụng phụ', 'giảm đau', 'chăm sóc', 'đi viện ngay', 'sức khỏe', 'định kỳ', 'độ tuổi', 'nước tiểu', 'tầm soát', 'nguy cơ', 'tim mạch', 'vắc xin', 'cao tuổi', 'bệnh nền', 'Bộ Y tế', 'đi khám', 'nhịn ăn', 'uống thuốc', 'có thể chờ', 'chưa cần', 'đáng lo'];
 const dinh = (s) => GHEP.reduce((x, g) => x.replace(new RegExp(g, 'gi'), (m) => m.replace(/ /g, '\u00a0')), s);
 const html = ([cat, title0, sub0, icon]) => {
   const title = dinh(title0), sub = dinh(sub0);

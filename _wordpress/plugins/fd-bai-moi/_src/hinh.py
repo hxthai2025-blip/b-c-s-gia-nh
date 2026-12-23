@@ -1538,6 +1538,289 @@ b += band(642, 100, ["Ngủ nhiều, ít nói, tay chân lạnh, thở không đ
 b += src(H, "Theo Bộ Y tế (QĐ 1768/2026), ESMO 2021 và NICE NG31, CG179")
 files["gndd-ngay-cuoi.svg"] = svg(W, H, b, "Nên và không nên làm trong những ngày cuối của người bệnh ung thư")
 
+# ======================= CHUYÊN ĐỀ KHÁM SỨC KHỎE VÀ TẦM SOÁT =======================
+def nhom_tuoi(y, h, c, a, a2, items, size=19, gap=35):
+    """Thẻ có cột màu bên trái ghi nhóm tuổi, bên phải là các việc cần làm."""
+    s = f'<rect x="40" y="{y}" width="680" height="{h}" rx="20" fill="#fff" stroke="#D7E6F2"/>'
+    s += f'<path d="M60 {y} H176 V{y+h} H60 a20 20 0 0 1 -20 -20 V{y+20} a20 20 0 0 1 20 -20 Z" fill="{c}"/>'
+    s += t(108, y + h / 2 + (0 if a2 else 9), a, 28 if len(a) < 6 else 25, 800, "#fff", "middle") + (t(108, y + h / 2 + 29, a2, 19, 700, "#fff", "middle") if a2 else "")
+    return s + dots(202, y + (h - (len(items) - 1) * gap) / 2 + 6, items, c, size, gap, 600)
+
+# ---- 86. Khám gì theo độ tuổi (hình đầu bài 1) ----
+W, H = 760, 1010
+b = head(W, "Khám định kỳ: nên kiểm tra gì?", "Người lớn chưa có triệu chứng, theo từng độ tuổi", 33)
+b += nhom_tuoi(128, 156, "#0E7C66", "Mọi", "tuổi", ["Huyết áp, cân nặng, BMI, vòng eo", "Thuốc lá, rượu bia, ăn uống, vận động, tâm trạng", "Viêm gan B: thử máu nếu chưa từng thử"])
+b += nhom_tuoi(300, 156, "#3A8FCB", "18–39", "tuổi", ["Đường huyết: khi thừa cân kèm yếu tố nguy cơ", "Nữ: tầm soát cổ tử cung từ 21–25 tuổi", "Nữ: tự khám vú mỗi tháng từ 25 tuổi"])
+b += nhom_tuoi(472, 192, "#2270AB", "40–59", "tuổi", ["Đường huyết, thổi hơi đo phổi, điện tim", "Mỡ máu và nguy cơ tim mạch", "Nữ: khám và chụp X-quang vú mỗi năm", "Đại trực tràng từ 45 tuổi; dạ dày nếu có điều kiện"])
+b += nhom_tuoi(680, 192, "#154A7C", "Từ 60", "tuổi", ["Như tuổi 40–59, thêm thử đạm trong nước tiểu", "Trí nhớ, đi lại, ăn uống, nhìn, nghe", "Té ngã, loãng xương, thuốc đang uống", "Vắc xin cúm, phế cầu, zona"])
+b += band(888, 72, ["Có triệu chứng thì đi khám ngay,", "không chờ đến kỳ khám định kỳ."], "#FFECEE", "#9F1239", 19, 27)
+b += src(H, "Theo Bộ Y tế 2020–2026, USPSTF và WHO")
+files["ksk-theo-tuoi.svg"] = svg(W, H, b, "Các việc nên kiểm tra khi khám sức khỏe định kỳ theo nhóm tuổi 18–39, 40–59 và từ 60 tuổi")
+
+# ---- 87. Sáu bước của buổi khám ----
+W, H = 760, 1116
+b = head(W, "Một buổi khám gồm sáu bước", "Khám phát hiện sớm tại cộng đồng, từ 18 tuổi trở lên", 33)
+b += steps([(BLU, "Điền phiếu từ hôm trước", ["Bệnh cũ, thói quen, triệu chứng. Nhịn ăn ít nhất", "8 giờ trước khi khám, vẫn uống nước lọc."]),
+            (BLU, "Nhân viên y tế rà soát phiếu", ["Từ 40 tuổi: hỏi thêm dấu hiệu bệnh phổi,", "bệnh thận và một số ung thư."]),
+            (BLU, "Đo các chỉ số", ["Chiều cao, cân nặng, vòng eo, huyết áp;", "tính BMI."]),
+            (BLU, "Bác sĩ khám", ["Tim, phổi, bụng, phù. Phụ nữ: khám phụ khoa", "(21–65 tuổi), khám vú (40–59 tuổi)."]),
+            (BLU, "Xét nghiệm nhanh theo tuổi", ["Từ 40 tuổi: đường huyết, thổi hơi, điện tim.", "Từ 60 tuổi: thêm đạm trong nước tiểu."]),
+            (GRN, "Kết luận, tư vấn", ["Chuyển tuyến nếu cần. Kết quả được ghi vào", "hồ sơ sức khỏe điện tử để theo dõi."])], 126, 146, 132, 23, 18.5)
+b += band(1006, 62, ["Bạn chuẩn bị bước 1 ở nhà, các bước còn lại do cơ sở y tế làm."], size=18.5)
+b += src(H, "Theo Bộ Y tế (Quyết định 1983, 7/2026)")
+files["ksk-sau-buoc.svg"] = svg(W, H, b, "Sáu bước khám phát hiện sớm bệnh không lây nhiễm: điền phiếu, rà soát phiếu, đo chỉ số, khám, xét nghiệm nhanh, kết luận")
+
+# ---- 88. Đọc một dòng trên phiếu (hình đầu bài 2) ----
+W, H = 760, 1024
+b = head(W, "Đọc một dòng trên phiếu xét nghiệm", "Ví dụ ở nam giới; mốc trên phiếu của bạn có thể khác", 32)
+b += f'<rect x="40" y="130" width="680" height="150" rx="18" fill="#fff" stroke="#D7E6F2"/><path d="M58 130 H702 a18 18 0 0 1 18 18 V178 H40 V148 a18 18 0 0 1 18 -18 Z" fill="{NAVY}"/>'
+cot = [(132, "Xét nghiệm", "Creatinin"), (292, "Kết quả", "112"), (470, "Khoảng tham chiếu", "62–106"), (642, "Đơn vị", "µmol/L")]
+for i, (x, a, v) in enumerate(cot):
+    b += t(x, 161, a, 18, 700, "#fff", "middle") + t(x - (22 if i == 1 else 0), 238, v, 27, 800 if i == 1 else 600, INK, "middle")
+b += f'<rect x="306" y="212" width="38" height="36" rx="9" fill="#C2410C"/>' + t(325, 239, "H", 23, 800, "#fff", "middle")
+for i, (x, a, v) in enumerate(cot):
+    b += f'<path d="M{x} 262 V300" stroke="#9DB7CE" stroke-width="2"/>' + num(x, 316, i + 1, BLU, 19, 21)
+gt = [("Tên xét nghiệm", "Hỏi bác sĩ: nó cho biết điều gì về cơ thể?"),
+      ("Kết quả của bạn", "H là cao hơn, L là thấp hơn khoảng tham chiếu."),
+      ("Khoảng của chính phòng xét nghiệm này", "Máy và hóa chất mỗi nơi một khác."),
+      ("Đơn vị", "Chỉ so hai kết quả khi cùng đơn vị.")]
+b += f'<rect x="40" y="352" width="680" height="268" rx="18" fill="#fff" stroke="#D7E6F2"/>'
+for i, (a, d) in enumerate(gt):
+    y = 372 + i * 62
+    b += num(78, y + 22, i + 1, BLU, 19, 21) + t(114, y + 17, a, 20, 800, INK) + t(114, y + 43, d, 18, 400, MUTED)
+# đường cong minh họa: phần giữa 95%, hai đuôi 2,5%
+import math
+def duong(z0, z1, n=40):
+    return " L".join(f"{380 + 78 * z:.1f} {846 - 150 * math.exp(-z * z / 2):.1f}" for z in [z0 + (z1 - z0) * k / n for k in range(n + 1)])
+b += f'<rect x="40" y="636" width="680" height="256" rx="18" fill="#fff" stroke="#D7E6F2"/>' + t(380, 672, "Khoảng tham chiếu được tính từ người khỏe", 21, 800, INK, "middle")
+b += f'<path d="M{380-78*1.96:.1f} 846 L{duong(-1.96, 1.96)} L{380+78*1.96:.1f} 846 Z" fill="#BFE3D3"/>'
+b += f'<path d="M{380-78*3.4:.1f} 846 L{duong(-3.4, -1.96, 16)} L{380-78*1.96:.1f} 846 Z" fill="#F2A65A"/><path d="M{380+78*1.96:.1f} 846 L{duong(1.96, 3.4, 16)} L{380+78*3.4:.1f} 846 Z" fill="#F2A65A"/>'
+b += f'<path d="M96 846 H664" stroke="#9DB7CE" stroke-width="2"/>'
+b += t(380, 800, "95%", 34, 800, INK, "middle") + t(380, 828, "nằm trong khoảng", 18, 600, INK, "middle")
+b += t(130, 806, "2,5%", 22, 800, INK, "middle") + t(130, 830, "thấp hơn", 17, 600, MUTED, "middle") + t(630, 806, "2,5%", 22, 800, INK, "middle") + t(630, 830, "cao hơn", 17, 600, MUTED, "middle")
+b += t(380, 876, "Hình minh họa", 15, 400, SRC, "middle")
+b += band(908, 66, ["Cứ 20 người khỏe có khoảng 1 người nằm ngoài khoảng này.", "Lệch nhẹ chưa phải là bệnh: hãy xem xu hướng."], size=18.5, gap=27)
+b += src(H, "Mốc creatinin ở nam theo Bộ Y tế (Quyết định 320, 2014)")
+files["xn-mot-dong.svg"] = svg(W, H, b, "Cách đọc một dòng trên phiếu xét nghiệm và ý nghĩa của khoảng tham chiếu")
+
+# ---- 89. Bộ ba xét nghiệm viêm gan B ----
+W, H = 760, 914
+b = head(W, "Viêm gan B: đọc bộ ba xét nghiệm", "HBsAg, anti-HBc và anti-HBs (mIU/mL)", 33)
+b += f'<rect x="40" y="128" width="680" height="56" rx="14" fill="{NAVY}"/>'
+for x, s in ((100, "HBsAg"), (212, "Anti-HBc"), (326, "Anti-HBs")):
+    b += t(x, 163, s, 19, 800, "#fff", "middle")
+b += t(396, 163, "Nghĩa là gì, làm gì tiếp?", 19, 800, "#fff")
+XAM, CAM, DO, LUC = "#5B7083", "#B45309", "#C62F35", "#0B7A4B"
+hang = [("Dương", DO, "Dương", CAM, "Bất kỳ", XAM, "Đang nhiễm viêm gan B", ["Khám chuyên khoa gan,", "theo dõi suốt đời"], "#FFF1F2"),
+        ("Âm", XAM, "Dương", CAM, "Từ 10", LUC, "Đã nhiễm, đã hồi phục", ["Không cần tiêm. Báo bác sĩ", "trước khi hóa trị"], "#fff"),
+        ("Âm", XAM, "Dương", CAM, "Dưới 10", XAM, "Có thể đã nhiễm", ["Hỏi bác sĩ, có thể cần", "thử thêm HBV DNA"], "#fff"),
+        ("Âm", XAM, "Âm", XAM, "Từ 10", LUC, "Có miễn dịch nhờ vắc xin", ["Tiêm nốt nếu chưa đủ mũi"], "#fff"),
+        ("Âm", XAM, "Âm", XAM, "Dưới 10", XAM, "Chưa nhiễm, chưa miễn dịch", ["Nên tiêm đủ liều vắc xin"], "#EFFAF4")]
+for i, (a, ca, c2, cc, d, cd, ti, de, bg) in enumerate(hang):
+    y = 196 + i * 122
+    b += f'<rect x="40" y="{y}" width="680" height="110" rx="16" fill="{bg}" stroke="#D7E6F2"/>'
+    for x, s, c in ((100, a, ca), (212, c2, cc), (326, d, cd)):
+        b += pill(x, y + 55, s, c, 102, 42, 18.5)
+    b += t(396, y + (36 if len(de) == 2 else 48), ti, 20.5, 800, INK) + lines(396, y + (65 if len(de) == 2 else 78), de, 18.5, 26, 500, MUTED)
+b += band(812, 48, ["Nếu chỉ làm được một xét nghiệm, tối thiểu phải có HBsAg."], size=18.5)
+b += src(H, "Theo Bộ Y tế (Quyết định 1740, 6/2026)")
+files["xn-viem-gan-b.svg"] = svg(W, H, b, "Bảng đọc kết quả viêm gan B theo HBsAg, anti-HBc và anti-HBs")
+
+# ---- 90. Năm bước khi kết quả lệch ----
+W, H = 760, 986
+b = head(W, "Kết quả lệch: đi theo năm bước", "Trước khi lo, và trước khi mua thuốc", 33)
+b += steps([(RED, "Tôi có triệu chứng không?", ["Có (sốt, sụt cân, vàng da, tiểu ra máu…):", "đi khám ngay, không chờ thử lại."]),
+            (BLU, "So với lần trước", ["Lệch nhẹ và giống năm ngoái thường", "ít đáng lo hơn thay đổi mới."]),
+            (BLU, "Có gì làm sai kết quả không?", ["Ăn sáng, tập nặng, đang ốm, hành kinh,", "thuốc, viên có biotin."]),
+            (BLU, "Thử lại đúng cách", ["Theo hẹn của bác sĩ, tốt nhất", "cùng một phòng xét nghiệm."]),
+            (GRN, "Khám với một bác sĩ theo dõi lâu dài", ["Mang theo mọi kết quả cũ để tránh", "xét nghiệm lặp và thuốc thừa."])], 126, 146, 132, 23, 19)
+b += band(862, 76, ["Đừng tự mua thuốc “hạ men gan”, viên sắt hay", "kháng sinh chỉ vì một dòng in đậm."], "#FFF4E5", "#9A4B00", 19, 28)
+b += src(H, "Tổng hợp từ các hướng dẫn trong bài")
+files["xn-nam-buoc.svg"] = svg(W, H, b, "Năm bước xử trí khi kết quả xét nghiệm lệch khỏi khoảng tham chiếu")
+
+# ---- 91. Ba nhóm tầm soát ung thư (hình đầu bài 3) ----
+def nhom(y, h, c, bg, title, items, size=19, gap=38, them=()):
+    """Khung có tiêu đề màu; mỗi dòng gồm tên (đậm) và phần giải thích."""
+    s = f'<rect x="40" y="{y}" width="680" height="{h}" rx="20" fill="{bg}"/><path d="M60 {y} H700 a20 20 0 0 1 20 20 V{y+54} H40 V{y+20} a20 20 0 0 1 20 -20 Z" fill="{c}"/>'
+    s += t(66, y + 36, title, 21, 800, "#fff")
+    for i, (a, d) in enumerate(items):
+        yy = y + 94 + i * gap
+        s += f'<circle cx="72" cy="{yy-6}" r="6" fill="{c}"/>' + t(90, yy, a, size, 800, INK) + (t(272, yy, d, size, 500, INK) if d else "")
+    return s + lines(66, y + 94 + len(items) * gap + 2, them, 18, 26, 600, MUTED)
+W, H = 760, 1072
+b = head(W, "Tầm soát ung thư: ba nhóm", "Dành cho người lớn chưa có triệu chứng", 34)
+b += nhom(126, 298, "#0E7C66", "#EAF7F1", "NÊN LÀM, ĐÚNG TUỔI", [("Cổ tử cung", "Phụ nữ 21–65 tuổi"), ("Vú", "Phụ nữ 40–70 tuổi, mỗi năm"), ("Đại trực tràng", "Nam và nữ 45–75 tuổi"), ("Dạ dày", "Từ 45–50 tuổi, nếu có điều kiện")],
+          them=["Bắt đầu sớm hơn nếu có người thân ruột mắc ung thư vú,", "đại trực tràng hoặc dạ dày."])
+b += nhom(440, 162, "#1F7FB8", "#E8F4FC", "NÊN LÀM KHI CÓ NGUY CƠ", [("Gan", "Viêm gan B, C mạn, xơ gan"), ("Phổi", "50–80 tuổi, hút từ 20 gói-năm")])
+b += nhom(618, 124, "#B45309", "#FFF4E5", "BÀN VỚI BÁC SĨ TRƯỚC KHI LÀM", [("Tuyến tiền liệt", "Nam từ 50 tuổi, thử PSA")])
+b += nhom(758, 198, "#5B7083", "#EEF2F6", "CHƯA CẦN KHI ĐANG KHỎE", [("Tuyến giáp", "Siêu âm tìm ung thư"), ("Buồng trứng, tuyến tụy", ""), ("Gói “một ống máu tìm nhiều loại ung thư”", "")])
+b += band(972, 58, ["Đã có triệu chứng: đi khám ngay, không chờ tầm soát."], "#FFECEE", "#9F1239", 19)
+b += src(H, "Theo Bộ Y tế 2020–2026, WHO, USPSTF và Hội Ung thư Hoa Kỳ")
+files["tsut-ba-nhom.svg"] = svg(W, H, b, "Ba nhóm tầm soát ung thư: nên làm đúng tuổi hoặc khi có nguy cơ, cần bàn với bác sĩ, chưa cần làm ở người khỏe")
+
+# ---- 92. Ung thư tại Việt Nam 2024: mắc mới và tử vong ----
+W, H = 760, 912
+b = head(W, "Ung thư tại Việt Nam năm 2024", "Số ca mắc mới và số ca tử vong ước tính trong một năm", 33)
+b += f'<rect x="40" y="126" width="680" height="650" rx="20" fill="#fff" stroke="#D7E6F2"/>'
+b += f'<path d="M64 150 h20 v20 h-20 Z" fill="{C1}"/>' + t(94, 167, "Mắc mới", 19, 700, INK) + f'<path d="M212 150 h20 v20 h-20 Z" fill="{C2}"/>' + t(242, 167, "Tử vong", 19, 700, INK)
+def cot_ngang(x, y, v, c, cao=20, dai=400, tran=26000):
+    w = max(8, round(dai * v / tran, 1))
+    return f'<path d="M{x} {y} H{x+w-4:.1f} a4 4 0 0 1 4 4 V{y+cao-4} a4 4 0 0 1 -4 4 H{x} Z" fill="{c}"/>' + t(x + w + 10, y + cao - 3, f"{v:,}".replace(",", "."), 18, 700, INK)
+so = [(["Vú"], 25711, 10609), (["Phổi"], 23085, 21340), (["Đại trực tràng"], 22584, 10990), (["Gan"], 14591, 13664), (["Dạ dày"], 12373, 10280),
+      (["Tuyến giáp"], 12223, 743), (["Cổ tử cung"], 8274, 4110), (["Tuyến", "tiền liệt"], 2045, 924)]
+b += f'<path d="M220 192 V756" stroke="#C9D8E6" stroke-width="2"/>'
+for i, (ten, m, c_) in enumerate(so):
+    y = 200 + i * 70
+    b += lines(204, y + (29 if len(ten) == 1 else 17), ten, 19, 24, 700, INK, "end") + cot_ngang(222, y, m, C1) + cot_ngang(222, y + 22, c_, C2)
+b += band(792, 74, ["Phổi, gan: số tử vong gần bằng số mắc mới.", "Tuyến giáp: mắc nhiều nhưng ít tử vong."], size=19, gap=28)
+b += src(H, "GLOBOCAN 2024, Cơ quan Nghiên cứu Ung thư Quốc tế (IARC)")
+files["tsut-viet-nam.svg"] = svg(W, H, b, "Biểu đồ số ca mắc mới và tử vong của tám loại ung thư tại Việt Nam năm 2024")
+
+# ---- 93. Chín yếu tố nguy cơ tim mạch (hình đầu bài 4) ----
+def bieu_tuong(k, cx, cy, c):
+    """Biểu tượng nét đơn giản, khung khoảng 48×48, tâm (cx, cy)."""
+    g = f'<g transform="translate({cx-24} {cy-24})" fill="none" stroke="{c}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">'
+    P = {
+        "tuoi": '<rect x="6" y="9" width="36" height="33" rx="6"/><path d="M6 19 H42 M15 4 V12 M33 4 V12"/><path d="M15 27 h.1 M24 27 h.1 M33 27 h.1 M15 34 h.1 M24 34 h.1" stroke-width="5"/>',
+        "thuoc": '<rect x="3" y="28" width="42" height="10" rx="2"/><path d="M34 28 V38"/><path d="M38 21 c5 -5 -4 -8 1 -14 M29 21 c5 -5 -4 -8 1 -14"/>',
+        "ruou": '<path d="M10 17 V39 a4 4 0 0 0 4 4 H28 a4 4 0 0 0 4 -4 V17 Z"/><path d="M32 22 H37 a5 5 0 0 1 5 5 V31 a5 5 0 0 1 -5 5 H32"/><path d="M17 24 V36 M25 24 V36"/><path d="M9 17 a6 6 0 0 1 6 -8 a8 8 0 0 1 13 1 a5 5 0 0 1 5 7"/>',
+        "ngoi": '<circle cx="19" cy="8" r="5"/><path d="M19 17 V30 H31 V43"/><path d="M19 22 H29"/><path d="M10 15 V37 H25 M12 37 V43 M23 37 V43"/>',
+        "muoi": '<path d="M14 17 L10 42 H38 L34 17 Z"/><path d="M14 17 a10 11 0 0 1 20 0"/><path d="M20 11 h.1 M24 9 h.1 M28 11 h.1" stroke-width="4"/><path d="M19 27 H29 L19 35 H29" stroke-width="3"/>',
+        "eo": '<path d="M16 4 C16 14 6 18 6 28 C6 36 11 40 12 44 M32 4 C32 14 42 18 42 28 C42 36 37 40 36 44"/><path d="M7 26 C16 32 32 32 41 26 M7 33 C16 39 32 39 41 33"/><path d="M18 31 V35 M24 32 V37 M30 31 V35" stroke-width="2.4"/>',
+        "duong": '<path d="M24 5 C24 5 9 21 9 30 a15 15 0 0 0 30 0 C39 21 24 5 24 5 Z"/><path d="M17 31 a7 7 0 0 0 7 7"/>',
+        "mo": '<circle cx="24" cy="24" r="19"/><path d="M9.5 36 C12 26 22 32 25 25 C27 19 37 22 42 18"/><path d="M17 17 h.1 M27 13 h.1 M22 22 h.1" stroke-width="5"/>',
+        "nha": '<circle cx="16" cy="13" r="6"/><circle cx="33" cy="15" r="5"/><path d="M5 40 V32 a11 9 0 0 1 22 0 V40 M27 30 a8.500 8 0 0 1 16 3 V40"/>',
+    }
+    return g + P[k] + '</g>'
+W, H = 760, 1020
+b = head(W, "Đếm 9 yếu tố nguy cơ tim mạch", "Mỗi ô đúng với bạn tính 1 điểm", 33)
+o = [("tuoi", "Tuổi", ["Nam trên 55,", "nữ trên 65"], 0), ("thuoc", "Thuốc lá", ["Đang hút, kể cả", "thuốc lào"], 1), ("ruou", "Rượu bia", ["Nam trên 2, nữ trên", "1 đơn vị mỗi ngày"], 1),
+     ("ngoi", "Ít vận động", ["Dưới 30 phút", "mỗi ngày"], 1), ("muoi", "Ăn mặn, ít rau", ["Rau, trái cây dưới", "400 g mỗi ngày"], 1), ("eo", "Béo bụng, thừa cân", ["Eo nam trên 90 cm,", "nữ trên 80 cm"], 1),
+     ("duong", "Đái tháo đường", ["Đường huyết đói", "trên 7,0 mmol/L"], 1), ("mo", "Rối loạn mỡ máu", ["Đã chẩn đoán hoặc", "đang điều trị"], 1), ("nha", "Gia đình", ["Cha, anh em trai trước", "55 tuổi; mẹ, chị em gái", "trước 65 tuổi"], 0)]
+TIM, XANH = "#5B7083", "#1F7FB8"
+for i, (k, ti, de, doi) in enumerate(o):
+    x, y = 40 + (i % 3) * 232, 126 + (i // 3) * 240
+    c = XANH if doi else TIM
+    b += f'<rect x="{x}" y="{y}" width="216" height="228" rx="20" fill="#fff" stroke="#D7E6F2"/>'
+    b += f'<circle cx="{x+108}" cy="{y+58}" r="40" fill="{"#E8F4FC" if doi else "#EEF2F6"}"/>' + bieu_tuong(k, x + 108, y + 58, c) + num(x + 28, y + 28, i + 1, c, 17, 19)
+    b += t(x + 108, y + 134, ti, 20 if len(ti) < 17 else 18.5, 800, INK, "middle") + lines(x + 108, y + 163, de, 18, 25, 500, MUTED, "middle")
+b += f'<circle cx="60" cy="866" r="10" fill="{XANH}"/>' + t(80, 873, "Có thể thay đổi hoặc điều trị được", 19, 700, INK) + f'<circle cx="430" cy="866" r="10" fill="{TIM}"/>' + t(450, 873, "Không thay đổi được", 19, 700, INK)
+b += band(892, 82, ["Từ 3 yếu tố trở lên, hoặc có đái tháo đường:", "nên đi khám dù huyết áp chỉ hơi cao."], "#FFF4E5", "#9A4B00", 20, 29)
+b += src(H, "Theo Bộ Y tế (Quyết định 1983, 7/2026). BMI trên 23 cũng tính là thừa cân.")
+files["tm-chin-yeu-to.svg"] = svg(W, H, b, "Chín yếu tố nguy cơ tim mạch chính theo Bộ Y tế, mỗi yếu tố tính 1 điểm")
+
+# ---- 94. Bảng nguy cơ tim mạch của Bộ Y tế ----
+W, H = 760, 868
+b = head(W, "Tra bảng nguy cơ tim mạch", "Chọn hàng theo số yếu tố, chọn cột theo huyết áp (mmHg)", 34)
+MUC = {"T": ("#CDEFDD", INK, ["Thấp"]), "B": ("#FFE59A", INK, ["Trung", "bình"]), "C": ("#FFB46B", INK, ["Cao"]), "R": ("#C62F35", "#fff", ["Rất", "cao"]), "-": ("#EEF2F6", MUTED, ["–"])}
+hc = [("120–129", "80–84"), ("130–139", "85–89"), ("140–159", "90–99"), ("160–179", "100–109"), ("Từ 180", "từ 110")]
+b += f'<rect x="40" y="126" width="680" height="82" rx="16" fill="{NAVY}"/>' + lines(56, 161, ["Bạn có bao", "nhiêu yếu tố?"], 18, 25, 700, "#fff")
+for j, (a, d) in enumerate(hc):
+    b += t(248 + j * 105.5, 161, a, 19, 800, "#fff", "middle") + t(248 + j * 105.5, 188, d, 18, 600, "#D6E6F4", "middle")
+hg = [(["Không có", "yếu tố nào"], "--TBC"), (["1–2 yếu tố"], "TTBBR"), (["Từ 3 yếu tố,", "hoặc đái", "tháo đường"], "BCCCR"), (["Đã có bệnh", "tim mạch"], "RRRRR")]
+for i, (ten, m) in enumerate(hg):
+    y = 218 + i * 112
+    b += f'<rect x="40" y="{y}" width="150" height="104" rx="14" fill="#fff" stroke="#D7E6F2"/>' + lines(54, y + 58 - (len(ten) - 1) * 13, ten, 18, 26, 700, INK)
+    for j, k in enumerate(m):
+        f, tx, ch = MUC[k]
+        x = 198 + j * 105.5
+        b += f'<rect x="{x}" y="{y}" width="100" height="104" rx="12" fill="{f}"/>' + lines(x + 50, y + (59 if len(ch) == 1 else 46), ch, 20, 26, 800, tx, "middle")
+b += f'<rect x="305.500" y="444" width="96" height="100" rx="11" fill="none" stroke="{NAVY}" stroke-width="5"/>'
+b += f'<rect x="40" y="672" width="680" height="82" rx="16" fill="#fff" stroke="#D7E6F2"/><rect x="58" y="696" width="34" height="34" rx="8" fill="#FFB46B" stroke="{NAVY}" stroke-width="4"/>'
+b += lines(110, 706, ["Ví dụ: nam 58 tuổi, hút thuốc, béo bụng (3 yếu tố),", "huyết áp 134/86: nguy cơ cao."], 19, 28, 600, INK)
+b += band(768, 58, ["Hai số huyết áp ở hai cột khác nhau: lấy cột cao hơn."], size=19)
+b += src(H, "Theo Bộ Y tế (Quyết định 1983, 7/2026)")
+files["tm-bang-nguy-co.svg"] = svg(W, H, b, "Bảng nguy cơ tim mạch của Bộ Y tế theo số yếu tố nguy cơ và mức huyết áp")
+
+# ---- 95. Cơ thể hồi phục sau khi bỏ thuốc lá ----
+W, H = 760, 960
+b = head(W, "Bỏ thuốc lá: cơ thể hồi phục", "Tính từ điếu thuốc cuối cùng", 34)
+moc = [("20 phút", ["Nhịp tim và huyết áp giảm"]), ("12 giờ", ["Khí độc CO trong máu về bình thường"]), ("2–12 tuần", ["Tuần hoàn và chức năng phổi tốt lên"]), ("1–9 tháng", ["Bớt ho, bớt khó thở"]),
+       ("1 năm", ["Nguy cơ bệnh mạch vành còn khoảng một nửa"]), ("5–15 năm", ["Nguy cơ đột quỵ về như người không hút"]), ("10 năm", ["Nguy cơ ung thư phổi còn khoảng một nửa"]), ("15 năm", ["Nguy cơ bệnh mạch vành về như", "người không hút"])]
+b += f'<path d="M206 163 V765" stroke="#BFD3E4" stroke-width="5"/>'
+MOC = ["#7FB8DE", "#6AABD7", "#559ED0", "#4191C8", "#2D7FC1", "#256CA8", "#1D5A8F", "#154976"]
+for i, (a, d) in enumerate(moc):
+    y = 126 + i * 86
+    b += t(178, y + 45, a, 21, 800, INK, "end") + f'<circle cx="206" cy="{y+37}" r="15" fill="{MOC[i]}" stroke="#F5F9FD" stroke-width="4"/>'
+    b += f'<rect x="238" y="{y}" width="482" height="74" rx="16" fill="#fff" stroke="#D7E6F2"/>' + lines(258, y + (44 if len(d) == 1 else 31), d, 19.5, 27, 600, INK)
+b += band(826, 82, ["“Một nửa” là so với người vẫn tiếp tục hút.", "Bỏ thuốc ở tuổi nào cũng có lợi."], size=20, gap=29)
+b += src(H, "Theo Tổ chức Y tế Thế giới (WHO)")
+files["tm-bo-thuoc.svg"] = svg(W, H, b, "Các mốc cơ thể hồi phục sau khi bỏ thuốc lá, từ 20 phút đến 15 năm")
+
+# ---- 96. Vắc xin theo độ tuổi (hình đầu bài 5) ----
+W, H = 760, 1000
+b = head(W, "Vắc xin cho người lớn theo tuổi", "Dành cho người chưa tiêm đủ và không mang thai", 34)
+NEN, KHI = "#BFE8D1", "#FFE09A"
+b += f'<rect x="40" y="124" width="24" height="24" rx="6" fill="{NEN}" stroke="#0E7C66" stroke-width="1.500"/>' + t(74, 143, "Nên tiêm", 19, 700, INK)
+b += f'<rect x="196" y="124" width="24" height="24" rx="6" fill="{KHI}" stroke="#B45309" stroke-width="1.500"/>' + t(230, 143, "Khi có bệnh nền, nguy cơ hoặc sau khi hỏi bác sĩ", 19, 700, INK)
+b += f'<rect x="40" y="164" width="680" height="54" rx="14" fill="{NAVY}"/>' + t(58, 198, "Vắc xin", 20, 800, "#fff")
+CX = (208, 376, 544)
+for x, s in zip(CX, ("19–49 tuổi", "50–59 tuổi", "Từ 60 tuổi")):
+    b += t(x + 80, 198, s, 20, 800, "#fff", "middle")
+hang = [(["Cúm"], [(0, 3, NEN, "Mỗi năm 1 mũi")]),
+        (["Uốn ván, bạch", "hầu, ho gà"], [(0, 3, NEN, "Nhắc lại mỗi 10 năm")]),
+        (["Viêm gan B"], [(0, 3, KHI, "3 mũi, nếu thử máu thấy cần")]),
+        (["Zona"], [(0, 1, KHI, "Nguy cơ cao"), (1, 2, NEN, "2 mũi, cách 2–6 tháng")]),
+        (["Phế cầu"], [(0, 2, KHI, "Khi có bệnh nền"), (2, 1, NEN, "1 mũi")]),
+        (["RSV"], [(1, 1, KHI, "Có bệnh nền"), (2, 1, NEN, "1 mũi")]),
+        (["Sốt xuất huyết"], [(0, 2, NEN, "2 mũi, cách 3 tháng"), (2, 1, KHI, "Hỏi bác sĩ")]),
+        (["HPV"], [(0, 1, NEN, "Đến 45 tuổi")])]
+for i, (ten, ds) in enumerate(hang):
+    y = 226 + i * 76
+    b += f'<rect x="40" y="{y}" width="680" height="68" rx="14" fill="{"#fff" if i % 2 == 0 else "#EEF5FB"}"/>' + lines(56, y + (41 if len(ten) == 1 else 29), ten, 19, 24, 700, INK)
+    for j, n, c, s in ds:
+        w = 168 * n - 8
+        b += f'<rect x="{CX[j]}" y="{y+10}" width="{w}" height="48" rx="12" fill="{c}" stroke="{"#0E7C66" if c == NEN else "#B45309"}" stroke-width="1.500"/>' + t(CX[j] + w / 2, y + 41, s, 19, 700, INK, "middle")
+    for j in range(3):
+        if not any(a <= j < a + n for a, n, _, _ in ds):
+            b += t(CX[j] + 80, y + 41, "–", 22, 600, MUTED, "middle")
+b += band(846, 100, ["Sởi, quai bị, rubella, thủy đậu: hỏi bác sĩ nếu chưa mắc", "và chưa tiêm. Suy giảm miễn dịch: không tiêm vắc xin sống;", "hỏi bác sĩ điều trị trước."], size=18.5, gap=28)
+b += src(H, "Theo Hội Y học dự phòng Việt Nam (2026)")
+files["vx-theo-tuoi.svg"] = svg(W, H, b, "Vắc xin nên tiêm cho người lớn theo nhóm tuổi 19–49, 50–59 và từ 60 tuổi")
+
+# ---- 97. Theo dõi sau khi tiêm ----
+W, H = 760, 944
+b = head(W, "Sau khi tiêm: theo dõi những gì?", "Phần lớn phản ứng nhẹ và tự hết", 34)
+def the_gio(y, h, c, a, a2, ti, de):
+    s = f'<rect x="40" y="{y}" width="680" height="{h}" rx="20" fill="#fff" stroke="#D7E6F2"/>'
+    s += f'<path d="M60 {y} H200 V{y+h} H60 a20 20 0 0 1 -20 -20 V{y+20} a20 20 0 0 1 20 -20 Z" fill="{c}"/>'
+    s += t(120, y + h / 2 + 2, a, 27, 800, "#fff", "middle") + t(120, y + h / 2 + 31, a2, 19, 700, "#fff", "middle")
+    return s + t(224, y + 42, ti, 21.5, 800, INK) + lines(224, y + 76, de, 19, 28, 500, MUTED)
+b += the_gio(126, 148, "#3A8FCB", "30 phút", "đầu tiên", "Ngồi lại tại điểm tiêm", ["Phản ứng dị ứng nặng rất hiếm", "nhưng có thể xảy ra rất nhanh."])
+b += the_gio(290, 176, "#2270AB", "24 giờ", "hoặc lâu hơn", "Tự theo dõi ở nhà", ["Nhiệt độ, nhịp thở, tinh thần, chỗ tiêm.", "Uống nhiều nước, không đắp gì lên chỗ tiêm.", "Người cao tuổi nên có người ở cùng."])
+b += the_gio(482, 148, "#154A7C", "Vài ngày", "đến 1 tuần", "Phản ứng nhẹ rồi hết", ["Sốt dưới 38,5°C, đau hoặc sưng nhẹ", "chỗ tiêm, mệt."])
+b += panel(40, 650, 680, 236, RED, "#FFECEE", "GỌI 115 HOẶC ĐẾN BỆNH VIỆN NGAY")
+b += dots(68, 744, ["Nổi mày đay, sưng mặt hoặc môi", "Khó thở, tức ngực, đau bụng, nôn", "Choáng, ngất, co giật, lơ mơ, tím tái", "Sốt trên 39°C hoặc phản ứng nặng dần"], RED, 19.5, 37)
+b += src(H, "Theo Hội Y học dự phòng Việt Nam (2026) và Thông tư 13/2026/TT-BYT")
+files["vx-sau-tiem.svg"] = svg(W, H, b, "Theo dõi sau khi tiêm vắc xin: 30 phút, ít nhất 24 giờ, vài ngày đến một tuần và dấu hiệu cần cấp cứu")
+
+# ---- 98. Bảng kiểm trước khi đi khám (hình đầu bài 6) ----
+def kiem(y, h, c, title, items, size=19.5, gap=38):
+    s = f'<rect x="40" y="{y}" width="680" height="{h}" rx="20" fill="#fff" stroke="#D7E6F2"/><path d="M60 {y} H700 a20 20 0 0 1 20 20 V{y+50} H40 V{y+20} a20 20 0 0 1 20 -20 Z" fill="{c}"/>'
+    s += t(66, y + 34, title, 21, 800, "#fff")
+    for i, it in enumerate(items):
+        yy = y + 87 + i * gap
+        s += f'<rect x="64" y="{yy-18}" width="22" height="22" rx="5" fill="#fff" stroke="{c}" stroke-width="2.600"/><path d="M69 {yy-7} l5 5 l9 -11" fill="none" stroke="{c}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>' + t(100, yy, it, size, 600, INK)
+    return s
+W, H = 760, 990
+b = head(W, "Chuẩn bị đi khám: bảng kiểm", "Đánh dấu từng việc trước khi ra khỏi nhà", 34)
+b += kiem(126, 182, "#3A8FCB", "KHI ĐẶT LỊCH", ["Hỏi có cần nhịn ăn, nhịn tiểu không", "Hỏi thuốc nào chờ lấy máu xong mới uống", "Đái tháo đường: xin giờ lấy máu sớm nhất"])
+b += kiem(324, 182, "#2270AB", "TỐI HÔM TRƯỚC", ["Điền phiếu khám, ghi giờ ăn xong", "Xếp sẵn thuốc, giấy tờ, kết quả cũ", "Viết ba câu muốn hỏi bác sĩ"])
+b += kiem(522, 182, "#154A7C", "SÁNG HÔM KHÁM", ["Uống nước lọc; uống thuốc theo lời dặn", "Mặc áo dễ xắn tay", "Đến sớm, ngồi nghỉ 15 phút"])
+b += kiem(720, 220, "#0E7C66", "MANG THEO", ["Căn cước hoặc VNeID, thẻ bảo hiểm y tế", "Tất cả thuốc đang dùng, kể cả thuốc nam", "Bữa sáng; thêm kẹo nếu bị đái tháo đường", "Một người thân nếu được"])
+b += src(H, "Tổng hợp từ các hướng dẫn trong bài")
+files["dk-chuan-bi.svg"] = svg(W, H, b, "Bảng kiểm chuẩn bị đi khám: khi đặt lịch, tối hôm trước, sáng hôm khám và những thứ cần mang theo")
+
+# ---- 99. Thuốc buổi sáng hôm lấy máu ----
+W, H = 760, 900
+b = head(W, "Sáng hôm lấy máu: thuốc nào uống?", "Hãy xác nhận từng thuốc với nơi khám khi đặt lịch", 33)
+b += nhom(126, 130, "#0E7C66", "#EAF7F1", "THƯỜNG UỐNG NHƯ MỌI NGÀY", [("Thuốc huyết áp, thuốc tim: uống với nước lọc", "")], 19.5)
+b += nhom(272, 246, "#B45309", "#FFF4E5", "THƯỜNG CHỜ LẤY MÁU XONG", [("Thuốc đái tháo đường, insulin trước bữa ăn", ""), ("Warfarin, acenocoumarol, khi thử INR", ""), ("Levothyroxine, khi thử tuyến giáp", ""), ("Thuốc cần đo nồng độ trong máu", "")], 19.5, 40)
+b += nhom(534, 206, "#1F7FB8", "#E8F4FC", "BÁO TRƯỚC KHI LẤY MÁU", [("Viên có biotin (đẹp tóc, móng)", ""), ("Viên sắt đã uống trong 10 ngày qua", ""), ("Thuốc nam, thực phẩm chức năng", "")], 19.5, 40)
+b += band(758, 86, ["Không tự ngưng thuốc, không tự bỏ mũi insulin.", "Run tay, vã mồ hôi, đói cồn cào: dừng nhịn, uống nước đường."], "#FFECEE", "#9F1239", 19, 30)
+b += src(H, "Tổng hợp từ các hướng dẫn trong bài; quy định mỗi nơi có thể khác")
+files["dk-thuoc-sang.svg"] = svg(W, H, b, "Thuốc thường uống như mọi ngày, thuốc thường chờ lấy máu xong và thứ cần báo trước khi lấy máu")
+
 OUT.mkdir(exist_ok=True)
 for k, v in files.items():
     (OUT / k).write_text(v, encoding="utf-8")
