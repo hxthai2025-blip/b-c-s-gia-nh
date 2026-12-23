@@ -2,6 +2,16 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 23/12/2026 – Chuyên đề Khám sức khỏe và tầm soát: 6 bản nháp, chưa cài lên web thật
+- **fd-bai-moi 1.11.0** (thay 1.10.2), nay có 32 bài:
+  - 6 bài mới trong mục Sức khỏe gia đình: khám định kỳ theo độ tuổi; đọc kết quả xét nghiệm; tầm soát ung thư; nguy cơ tim mạch; vắc xin người lớn; chuẩn bị đi khám. 14 hình SVG, chuyên đề mới `/chuyen-de/kham-suc-khoe-tam-soat/`.
+  - Khung chính theo văn bản Việt Nam: Chỉ thị 17/CT-TTg, Thông tư 25/2026, QĐ 1983/2026 (yếu tố nguy cơ, bảng nguy cơ tim mạch), QĐ 1740/2026 (viêm gan B), QĐ 3898/2025 (vú), QĐ 3792/2024 (cổ tử cung), sách lịch tiêm chủng 2026 của Hội Y học dự phòng; so sánh với WHO, USPSTF, Hội Ung thư Hoa Kỳ, ADA, ACC/AHA, AAFP, ACIP.
+  - Ngày đăng của bản nháp giữ được cả giờ, để bài 1 đứng đầu các danh sách mới nhất. 26 bài cũ trong gói không đổi.
+- **theme 1.2.8** (thay 1.2.7): menu làm sáng đúng mục Sức khỏe gia đình; ô chuyên đề lẻ cuối cùng ở trang chủ trải hết hàng; chỉnh khoảng cách trang mục; 6 ảnh chia sẻ.
+- **fd-bodymap 1.3.3** (thay 1.3.2): thêm "Nguy cơ nhồi máu cơ tim, đột quỵ" vào nhóm Tim mạch và từ khóa tìm nhanh cho 6 bài.
+- Diễn tập trên bản sao giống web thật, theo hai thứ tự cài: tạo 6 bản nháp, 41 bài đã đăng không đổi, bản nháp đã sửa tay không bị ghi đè. Thử trên Chrome và WebKitGTK.
+- Đối chiếu 45 mã DOI với Crossref. Bảng so sánh Bộ Y tế với các nước và các điểm chờ bác sĩ xem: `_project/PHIEU_NGUON_KHAM_SUC_KHOE.md`. Bộ tệp và hướng dẫn: `_wordpress/dist/kham-suc-khoe/`.
+
 ## 23/12/2026 – Sửa hình đè chữ trên Safari, số liệu và mốc tuổi
 - **Đã cài lên web thật 23/12/2026**, đính chính áp dụng lúc 17:45. Kiểm tra từ ngoài: 80 trang đều mở được, web thật hiển thị đúng trên WebKit cỡ điện thoại và iPad ngang.
 - **theme 1.2.7**: thẻ bài viết có khung hình 4:3 cố định. Trước đây khung giãn theo ảnh và Safari (iPhone, iPad) đẩy ảnh lệch, đè lên chữ. Hình dọc hiện từ đầu hình, ảnh ngang hiện trọn vẹn. Sửa thêm lỗi tràn ngang ở danh sách tài liệu bài Tăng huyết áp trên Safari.

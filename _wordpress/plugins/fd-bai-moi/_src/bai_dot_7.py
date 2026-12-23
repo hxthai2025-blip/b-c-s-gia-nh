@@ -90,7 +90,6 @@ R_STEPS = ref("Van Hoang M, Vu LTH, Bui QTT, et al. Hypertension and its associa
 R_ICOPE = ref("World Health Organization. Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care, 2nd ed. Geneva: WHO; 2024.", url="https://www.who.int/publications/i/item/9789240103726")
 R_GLOBO = ref("International Agency for Research on Cancer. GLOBOCAN 2024: Viet Nam fact sheet.", url="https://gco.iarc.who.int/media/globocan/factsheets/populations/704-viet-nam-fact-sheet.pdf")
 R_GALL = ref("Neal RD, Dolly S, Johnson P, et al. Performance of a multi-cancer early detection test in the randomized controlled NHS-Galleri trial. Nat Med. 2026;32(10):3770–3780.", doi="10.1038/s41591-026-04652-8")
-R_GALLB = ref("McCartney M. Galleri: Trial results show why the NHS must not follow the US FDA in approving the multicancer test. BMJ. 2026;395:e101063.", doi="10.1136/bmj-2026-101063")
 R_NG12 = nice("ng12", "Suspected cancer: recognition and referral")
 R_LIPID26 = ref("Blumenthal RS, Morris PB, Gaudino M, et al. 2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia. J Am Coll Cardiol. 2026;87(19):2624–2757.", doi="10.1016/j.jacc.2025.11.016")
 R_EFLM = ref("Nordestgaard BG, Langsted A, Mora S, et al. Fasting is not routinely required for determination of a lipid profile: clinical and laboratory implications including flagging at desirable concentration cut-points—a joint consensus statement from the European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine. Eur Heart J. 2016;37(25):1944–1958.", doi="10.1093/eurheartj/ehw152")
@@ -798,6 +797,7 @@ B4 = "".join([
         ["<b>130–139 hoặc 85–89</b>, nguy cơ thấp hoặc trung bình", "Thay đổi lối sống tích cực 3–6 tháng, đo lại mỗi 3 tháng"],
     ]),
     f"<p>Bộ Y tế chẩn đoán tăng huyết áp từ <b>140/90</b>; Hội Tim mạch Hoa Kỳ (2025) dùng mốc sớm hơn là <b>130/80</b>. Trên website này, {CONGCU} dùng thang của Hoa Kỳ. "
+    f"Mốc cấp cứu cũng khác nhau: Hoa Kỳ dùng 180/120, còn bài này theo mốc 180/110 của Bộ Y tế. "
     f"Dù theo mốc nào, huyết áp càng gần bình thường thì tim, não và thận càng được bảo vệ. Chi tiết ở bài {lk(THA, 'Tăng huyết áp')}.</p>",
     "<p><b>Giảm muối</b> là việc đáng làm nhất về ăn uống. Người Việt ăn trung bình khoảng <b>8 g muối mỗi ngày</b> (2021), trong khi Bộ Y tế khuyên dưới 5 g, tức chừng một thìa cà phê gạt. Muối đến nhiều từ nước mắm, nước tương và gia vị nêm, chấm: "
     "hãy pha loãng nước chấm, nêm ít lại và bớt chan nước dùng.</p>",
@@ -1360,7 +1360,7 @@ def build():
              "Siêu âm tuyến giáp, dấu ấn ung thư, gói “một ống máu” chưa cần làm khi bạn đang khỏe.",
              "Kết quả bất thường phải được theo dõi đến cùng."],
             F1, [R_1983, R_1982, R_CT17, R_TT25, R_5008, R_7311, R_3087, R_3792, R_3898, R_1740, R_2855, R_3127, R_USP, R_ADA, R_ACSCX, R_WHOCX, R_ACS26, R_AP26,
-                 R_AHA25, R_ICOPE, R_COCH, R_BMJO, R_STEPS, R_USGIAP, R_KR, R_USBT, R_USTUY, R_USVD, R_USNT, R_GALL, R_GALLB],
+                 R_AHA25, R_ICOPE, R_COCH, R_BMJO, R_STEPS, R_USGIAP, R_KR, R_USBT, R_USTUY, R_USVD, R_USNT, R_GALL],
             ("ksk-theo-tuoi.svg", "Bảng các việc nên kiểm tra khi khám sức khỏe định kỳ theo ba nhóm tuổi: 18–39, 40–59 và từ 60 tuổi", "Nên kiểm tra gì theo từng độ tuổi. " + GRAPHIC),
             "Khám sức khỏe định kỳ: nên kiểm tra gì theo từng độ tuổi?",
             "Khám sức khỏe định kỳ ở tuổi 18–39, 40–59 và từ 60 cần kiểm tra gì theo Bộ Y tế 2026, quyền được khám miễn phí và xét nghiệm nào chưa cần làm.",
@@ -1388,7 +1388,7 @@ def build():
              "Có người thân ruột mắc ung thư vú hoặc đại trực tràng: thường bắt đầu sớm hơn 10 năm so với tuổi người đó mắc bệnh.",
              "Kết quả bất thường phải kiểm tra đến cùng; đã có triệu chứng thì đi khám, không chờ tầm soát."],
             F3, [R_3792, R_3898, R_3129, R_1740, R_3127, R_1514, R_1983, R_2812, R_KHVU, R_GLOBO, R_WHOUT, R_WHOCX, R_WHOCTC, R_ACSCX, R_USCX, R_USVU, R_ACS26,
-                 R_AASLD, R_HCCSS, R_USPHOI, R_LDCT, R_LDCTA, R_WHOTL, R_ACSTLT, R_USTLT, R_COPSA, R_PSABL, R_USGIAP, R_KR, R_USBT, R_USTUY, R_GALL, R_GALLB],
+                 R_AASLD, R_HCCSS, R_USPHOI, R_LDCT, R_LDCTA, R_WHOTL, R_ACSTLT, R_USTLT, R_COPSA, R_PSABL, R_USGIAP, R_KR, R_USBT, R_USTUY, R_GALL],
             ("tsut-ba-nhom.svg", "Ba nhóm tầm soát ung thư: nên làm đúng tuổi hoặc khi có nguy cơ, cần bàn với bác sĩ, chưa cần làm ở người khỏe", "Ba nhóm tầm soát ung thư. " + GRAPHIC),
             "Tầm soát ung thư: loại nào nên làm, loại nào chưa cần?",
             "Tầm soát ung thư cổ tử cung, vú, đại trực tràng, gan, phổi, tuyến tiền liệt: ai nên làm, từ mấy tuổi, bao lâu một lần theo Bộ Y tế, WHO và Hoa Kỳ.",
