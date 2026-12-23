@@ -2,6 +2,10 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 23/12/2026 – Bác sĩ trả lời 4 điểm của chuyên đề Khám sức khỏe và tầm soát
+- Giữ mốc siêu âm gan và AFP 6 tháng (điểm 2); giữ "đi khám ngay trong ngày" khi huyết áp từ 180/110 không triệu chứng (điểm 3); bỏ dòng tổng đài cai thuốc lá (điểm 4); sáng hôm lấy máu vẫn uống thuốc huyết áp (điểm 5).
+- **fd-bai-moi 1.11.1** (thay 1.11.0): chỉ bài 4 và bài 6 đổi. Bản nháp chưa sửa được thay bằng nút **Cập nhật bản nháp**. Theme và fd-bodymap không đổi.
+
 ## 23/12/2026 – Chuyên đề Khám sức khỏe và tầm soát: 6 bản nháp, chưa cài lên web thật
 - **fd-bai-moi 1.11.0** (thay 1.10.2), nay có 32 bài:
   - 6 bài mới trong mục Sức khỏe gia đình: khám định kỳ theo độ tuổi; đọc kết quả xét nghiệm; tầm soát ung thư; nguy cơ tim mạch; vắc xin người lớn; chuẩn bị đi khám. 14 hình SVG, chuyên đề mới `/chuyen-de/kham-suc-khoe-tam-soat/`.

@@ -89,10 +89,10 @@ Nguyên tắc khi viết: Bộ Y tế đứng trước; nơi nào các nước k
 | # | Bài | Câu trong bài | Vì sao cần xác nhận |
 |---|---|---|---|
 | 1 | 3 | Cổ tử cung: xét nghiệm HPV bắt đầu từ 25 tuổi | Đã đọc toàn văn QĐ 3792. Phần chính (trang 12, 13) ghi từ 25 tuổi, nhưng sơ đồ ở Phụ lục 3 ghi từ 21 tuổi. Bài theo phần chính, xin bác sĩ xem chọn vậy đã hợp lý chưa |
-| **2** | 1, 3 | Người viêm gan B, C hoặc xơ gan: siêu âm gan và AFP "thường mỗi 6 tháng" | Hai văn bản Bộ Y tế ghi khác nhau (3–6 tháng năm 2020; 3–6 hoặc 6–12 tháng năm 2026). Khoa đang hẹn thế nào? |
-| **3** | 4 | Huyết áp từ 180/110, không triệu chứng: "Đi khám ngay trong ngày" | QĐ 1983 ghi trạm y tế cho thuốc hạ áp rồi chuyển đến nơi khám, không ghi thời hạn. Chữ "trong ngày" là của em |
-| **4** | 4 | Tổng đài cai thuốc lá miễn phí 1800 6606 (Bệnh viện Bạch Mai) | Mới thấy trên báo, chưa thấy trang của bệnh viện. Bác sĩ gọi thử giúp, hoặc bỏ dòng này |
-| **5** | 6 | Thuốc huyết áp: "thường vẫn uống đúng giờ với nước lọc" sáng hôm lấy máu | Chưa thấy văn bản Bộ Y tế. Em chỉ thấy câu này trong kết quả tìm kiếm của Cleveland Clinic và MedlinePlus, không mở được trang nên không dẫn nguồn. Bài có ghi "hãy xác nhận khi đặt lịch" |
+| **2** | 1, 3 | Người viêm gan B, C hoặc xơ gan: siêu âm gan và AFP "thường mỗi 6 tháng" | Hai văn bản Bộ Y tế ghi khác nhau (3–6 tháng năm 2020; 3–6 hoặc 6–12 tháng năm 2026). **Bác sĩ trả lời 23/12/2026: 6 tháng.** Giữ như bài |
+| **3** | 4 | Huyết áp từ 180/110, không triệu chứng: "Đi khám ngay trong ngày" | QĐ 1983 ghi trạm y tế cho thuốc hạ áp rồi chuyển đến nơi khám, không ghi thời hạn. Chữ "trong ngày" là của em. **Bác sĩ trả lời 23/12/2026: giữ** |
+| **4** | 4 | Tổng đài cai thuốc lá miễn phí 1800 6606 (Bệnh viện Bạch Mai) | Mới thấy trên báo, chưa thấy trang của bệnh viện. **Bác sĩ trả lời 23/12/2026: bỏ.** Đã xóa khỏi bài |
+| **5** | 6 | Thuốc huyết áp: "thường vẫn uống đúng giờ với nước lọc" sáng hôm lấy máu | Chưa thấy văn bản Bộ Y tế. Em chỉ thấy câu này trong kết quả tìm kiếm của Cleveland Clinic và MedlinePlus, không mở được trang nên không dẫn nguồn. **Bác sĩ trả lời 23/12/2026: vẫn dặn uống.** Bài nay ghi "vẫn uống đúng giờ với nước lọc, trừ khi bác sĩ dặn khác" |
 | 6 | 6 | Thuốc đái tháo đường: chờ lấy máu xong, ăn sáng rồi mới dùng; hỏi bác sĩ về liều insulin tối hôm trước | Theo Hội Hóa sinh Croatia 2013. Phòng khám dặn có giống không? |
 | 7 | 6 | Nhịn ăn 6 giờ khi siêu âm bụng, ít nhất 6 giờ khi nội soi dạ dày, 4 giờ khi tiêm thuốc cản quang | Đúng văn bản Bộ Y tế 2013–2014 nhưng đã cũ. Xin sửa theo lời dặn của bệnh viện nếu khác |
 | 8 | 5 | "Hãy gọi trước để hỏi loại vắc xin đang có và giá" | Em không có nguồn chắc về vắc xin nào đang sẵn tại TP.HCM (PCV20, RSV, zona, cúm liều cao) nên không ghi tên thương mại và giá |

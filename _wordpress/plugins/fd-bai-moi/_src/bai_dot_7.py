@@ -849,7 +849,6 @@ B4 = "".join([
         "<b>Chọn một ngày</b> trong vòng 30 ngày tới và nói với gia đình.",
         "<b>Ghi lại</b> lúc nào bạn thèm thuốc nhất: sau bữa ăn, khi uống cà phê, khi căng thẳng. Chuẩn bị việc thay thế cho từng lúc đó.",
         "<b>Nếu hút điếu đầu tiên trong 30 phút sau khi thức dậy</b>, bạn có thể đã lệ thuộc nicotin. Hãy hỏi bác sĩ về thuốc hỗ trợ; tư vấn kết hợp với thuốc giúp tăng khả năng bỏ được.",
-        "<b>Gọi tổng đài tư vấn cai thuốc lá miễn phí 1800 6606</b> (Bệnh viện Bạch Mai).",
         "<b>Không dùng thuốc lá điện tử để cai</b>: USPSTF cho rằng chưa đủ bằng chứng và khuyên chọn cách đã được chứng minh.",
         "<b>Hút lại không phải là thất bại.</b> Nhiều người phải thử vài lần mới bỏ được hẳn.",
     ]),
@@ -1212,7 +1211,7 @@ B6 = "".join([
     "<p>Đây là phần dễ sai nhất. Nguyên tắc chung: <b>không tự ngưng thuốc</b>, chỉ hỏi xem sáng hôm đó nên uống trước hay sau khi lấy máu.</p>",
     fig("dk-thuoc-sang.svg", "Ba nhóm thuốc sáng hôm lấy máu: thường uống như mọi ngày, thường chờ lấy máu xong và cần báo trước; hỏi lại nơi khám", "Thuốc buổi sáng hôm lấy máu. " + GRAPHIC),
     table(["Thuốc", "Sáng hôm lấy máu", "Vì sao?"], [
-        ["<b>Thuốc huyết áp, thuốc tim</b>", "Thường vẫn uống đúng giờ với nước lọc. Hãy xác nhận khi đặt lịch", "Bỏ liều có thể làm huyết áp tăng trở lại"],
+        ["<b>Thuốc huyết áp, thuốc tim</b>", "Thuốc huyết áp: vẫn uống đúng giờ với nước lọc, trừ khi bác sĩ dặn khác. Thuốc tim: thường cũng vậy, hãy xác nhận khi đặt lịch", "Bỏ liều có thể làm huyết áp tăng trở lại"],
         ["<b>Thuốc đái tháo đường</b> (viên uống, insulin tiêm trước bữa ăn)", "Chờ lấy máu xong, ăn sáng rồi mới dùng. Hỏi bác sĩ về liều insulin tối hôm trước", "Dùng thuốc mà không ăn dễ gây hạ đường huyết. Người đang tiêm insulin không tự bỏ mũi"],
         ["<b>Warfarin, acenocoumarol</b>, khi thử INR", "Lấy máu trước, uống liều trong ngày sau", "Để kết quả phản ánh đúng liều đang dùng"],
         ["<b>Levothyroxine</b>, khi thử tuyến giáp", "Lấy máu trước, uống sau", "Vừa uống xong, hormon trong máu cao tạm thời"],
@@ -1357,7 +1356,7 @@ F6 = [
     ("Nhịn ăn để thử máu thì có được uống nước không?",
      "Có. Nước lọc không làm sai kết quả, và bạn nên uống như bình thường. Nhịn cả nước có thể làm urê tăng, khó lấy máu và dễ choáng. Chỉ tránh cà phê, trà, sữa, nước ngọt và rượu bia."),
     ("Sáng đi thử máu có uống thuốc huyết áp không?",
-     "Thường là có, uống đúng giờ với nước lọc, trừ khi bác sĩ dặn khác. Hãy hỏi khi đặt lịch. Riêng thuốc đái tháo đường thường chờ lấy máu và ăn sáng xong mới dùng, để tránh hạ đường huyết."),
+     "Có. Bạn vẫn uống đúng giờ với nước lọc, trừ khi bác sĩ dặn khác. Riêng thuốc đái tháo đường thường chờ lấy máu và ăn sáng xong mới dùng, để tránh hạ đường huyết."),
     ("Lỡ ăn sáng rồi thì có phải về không?",
      "Chưa chắc. Hãy báo giờ ăn và món đã ăn. HbA1c, công thức máu, viêm gan B và C, nước tiểu và phần lớn các xét nghiệm mỡ máu vẫn làm được. Đường huyết lúc đói và siêu âm túi mật có thể phải hẹn lại."),
     ("Đang có kinh nguyệt có nên đi khám sức khỏe không?",
@@ -1474,4 +1473,7 @@ def build():
         x["focus_keyword"] = kw
         x["series"] = SERIES
         x["series_order"] = i
+        if x["slug"] in (K4, K6):   # gói 1.11.0 (giao tối 23/12) có bản trước của bài 4 và bài 6
+            x["modified"] = f"{DAY} 22:30"
+            x["replaces_modified"] = [f"{DAY} 20:10"]
     return out
