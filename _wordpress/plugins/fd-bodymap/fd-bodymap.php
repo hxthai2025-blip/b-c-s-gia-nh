@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Family Doctor – Bản đồ sức khỏe
  * Description:       Bản đồ sức khỏe tương tác trên trang chủ (8 nhóm chuyên đề), trang "Dấu hiệu nguy hiểm – khi nào gọi 115" và công cụ "Tra cứu theo triệu chứng".
- * Version:           1.2.0
+ * Version:           1.3.0
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            Family Doctor – bacsi115.com
@@ -11,7 +11,7 @@
  */
 defined( 'ABSPATH' ) || exit;
 
-define( 'FDBM_VER', '1.2.0' );
+define( 'FDBM_VER', '1.3.0' );
 define( 'FDBM_DIR', plugin_dir_path( __FILE__ ) );
 define( 'FDBM_URL', plugin_dir_url( __FILE__ ) );
 

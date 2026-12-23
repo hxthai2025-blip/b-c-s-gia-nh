@@ -228,9 +228,9 @@ S.append({"id": "o-nong", "name": "Ợ nóng, khó tiêu", "icon": "stomach", "a
  "conditions": [
   C("Trào ngược dạ dày – thực quản (GERD)", ["sau-an"], "Ợ nóng, ợ chua, có thể ho, khàn tiếng.", "hen", "Xem chuyên đề GERD; đi khám nếu kéo dài.", "/chuyen-de/gerd/"),
   C("Khó tiêu chức năng", ["day-bung"], "Đầy bụng, no sớm, đau thượng vị không có tổn thương khi nội soi.", "hen", "Ăn chậm, chia bữa nhỏ; đi khám nếu kéo dài."),
-  C("Viêm loét dạ dày – tá tràng", ["day-bung", "thuoc"], "Đau thượng vị, liên quan bữa ăn, nhất là khi dùng NSAID hoặc nhiễm H. pylori.", "hen", "Đi khám; không tự ý dùng thêm thuốc giảm đau."),
+  C("Viêm loét dạ dày – tá tràng", ["day-bung", "thuoc"], "Đau thượng vị, liên quan bữa ăn, nhất là khi dùng NSAID hoặc nhiễm H. pylori.", "hen", "Đi khám; không tự ý dùng thêm thuốc giảm đau.", "/kien-thuc-tieu-hoa/vi-khuan-hp-ung-thu-da-day-xet-nghiem-diet-tru/"),
   C("GERD kháng trị", ["ko-do"], "Triệu chứng còn dù đã dùng thuốc đúng cách.", "hen", "Đi khám chuyên khoa tiêu hóa.", "/kien-thuc-tieu-hoa/gerd-khang-tri-uong-thuoc-trao-nguoc-khong-khoi/"),
-  C("Cần nội soi sớm (loại trừ ung thư, hẹp, chảy máu)", ["nuot-nghen", "sut-can", "non-mau"], "Nuốt nghẹn, sụt cân, thiếu máu, nôn ra máu là dấu hiệu báo động.", "24h", "Đi khám sớm; nôn ra máu hoặc phân đen: gọi 115."),
+  C("Cần nội soi sớm (loại trừ ung thư, hẹp, chảy máu)", ["nuot-nghen", "sut-can", "non-mau"], "Nuốt nghẹn, sụt cân, thiếu máu, nôn ra máu là dấu hiệu báo động.", "24h", "Đi khám sớm; nôn ra máu hoặc phân đen: gọi 115.", "/kien-thuc-tieu-hoa/ung-thu-da-day-dau-hieu-nguyen-nhan-nguy-co/"),
  ],
  "refs": ["cg184", "ng12", "cg141"]})
 

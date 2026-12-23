@@ -2,6 +2,12 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 23/12/2026 – Chuyên đề Ung thư dạ dày: 6 bản nháp, chưa cài lên web thật
+- **fd-bai-moi 1.9.0** (thay 1.8.0): 6 bài cho người lớn và người nhà (dấu hiệu và nguy cơ; vi khuẩn HP; viêm teo, chuyển sản ruột, loạn sản; tầm soát; chẩn đoán và điều trị; sau cắt dạ dày), 19 hình SVG, chuyên đề mới `/chuyen-de/ung-thu-da-day/`. Lấy phác đồ Bộ Y tế làm khung (QĐ 3127/2020, QĐ 1768/2026, QĐ 708/2015), so sánh với VNAGE 2022, JGCA 2025, Hàn Quốc 2024, CSCO 2023, MAPS III 2025, ACG 2025, ESMO và ASCO 2026. 18 bài cũ trong gói không đổi.
+- **fd-bodymap 1.3.0** (thay 1.2.0): thêm Vi khuẩn HP, Viêm teo – chuyển sản ruột, Ung thư dạ dày và tên thường gọi; Tra cứu triệu chứng (mục Ợ nóng, khó tiêu) dẫn tới bài HP và bài dấu hiệu.
+- **theme 1.2.5** (thay 1.2.4): 6 ảnh chia sẻ mới.
+- Bộ tệp `_wordpress/dist/ung-thu-da-day/` gồm cả chuyên đề Ung thư đại tràng, dùng thay bộ trước. 27 điểm chờ bác sĩ xem và bảng so sánh Bộ Y tế với các nước: `_project/PHIEU_NGUON_UNG_THU_DA_DAY.md`.
+
 ## 23/12/2026 – Bổ sung khuyến cáo cho 5 bài Ung thư đại tràng, chưa cài lên web thật
 - **fd-bai-moi 1.8.0** (thay 1.7.0): thêm hai hướng dẫn của Bộ Y tế (QĐ 2549/2018; QĐ 1768 ngày 18/6/2026 về dinh dưỡng), bảng so sánh hướng dẫn tầm soát, theo dõi polyp, vận động, tái khám; ESMO 2025–2026, ESGE 2024, BSG 2025, ACP 2023, JSCCR 2024, CSCO 2026, cảnh báo DPYD của FDA; 2 hình mới (cách cắt polyp, nhu cầu dinh dưỡng). 30 tài liệu tham khảo mới; 10 điểm mới chờ bác sĩ xác nhận (số 18–27 trong phiếu nguồn).
 - Bản nháp của gói 1.7.0 được cập nhật bằng nút **Cập nhật bản nháp lên phiên bản mới**; bài đã đăng hoặc đã sửa tay không bị đụng tới. 13 bài cũ không đổi. theme và fd-bodymap giữ nguyên phiên bản.

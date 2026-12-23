@@ -38,12 +38,18 @@ const BAI = {
   'polyp-dai-trang-loai-nguy-co-sau-cat-bao-lau-noi-soi-lai': ['Ung thư đại tràng', 'Polyp đại tràng', 'Loại nào dễ thành ung thư, bao lâu soi lại?', 'search'],
   'ung-thu-dai-trang-chan-doan-giai-doan-dieu-tri': ['Ung thư đại tràng', 'Điều trị ung thư đại tràng', 'Chẩn đoán, các giai đoạn và lựa chọn điều trị', 'list-check'],
   'sau-mo-ung-thu-dai-trang-an-uong-hau-mon-nhan-tao-theo-doi': ['Ung thư đại tràng', 'Sau mổ ung thư đại tràng', 'Ăn uống, vận động và theo dõi tái phát', 'activity'],
+  'ung-thu-da-day-dau-hieu-nguyen-nhan-nguy-co': ['Ung thư dạ dày', 'Dấu hiệu ung thư dạ dày', 'Nguyên nhân và ai có nguy cơ cao', 'stomach'],
+  'vi-khuan-hp-ung-thu-da-day-xet-nghiem-diet-tru': ['Ung thư dạ dày', 'Vi khuẩn HP và ung thư dạ dày', 'Ai cần xét nghiệm, diệt trừ và kiểm tra lại?', 'flask'],
+  'viem-teo-chuyen-san-ruot-loan-san-da-day-bao-lau-noi-soi-lai': ['Ung thư dạ dày', 'Viêm teo, chuyển sản ruột, loạn sản dạ dày', 'Có phải ung thư không, bao lâu soi lại?', 'search'],
+  'tam-soat-ung-thu-da-day-noi-soi-tu-may-tuoi': ['Ung thư dạ dày', 'Tầm soát ung thư dạ dày', 'Nội soi từ mấy tuổi, xét nghiệm máu có đủ không?', 'calendar'],
+  'ung-thu-da-day-chan-doan-giai-doan-dieu-tri': ['Ung thư dạ dày', 'Điều trị ung thư dạ dày', 'Chẩn đoán, các giai đoạn và lựa chọn điều trị', 'list-check'],
+  'sau-cat-da-day-an-uong-dumping-vitamin-b12-theo-doi': ['Ung thư dạ dày', 'Sau cắt dạ dày', 'Ăn uống, hội chứng dumping, vitamin B12 và theo dõi', 'activity'],
 };
 
 const sprite = fs.readFileSync(path.join(T, 'icons.svg'), 'utf8');
 const base = url.pathToFileURL(T).href;
 // Giữ từ ghép trên cùng một dòng
-const GHEP = ['bệnh trĩ', 'trĩ nội', 'trĩ ngoại', 'trĩ hỗn hợp', 'dạ dày', 'phẫu thuật', 'thủ thuật', 'tai biến', 'mắc phải', 'hành động', 'phân biệt', 'thực quản', 'tại nhà', 'mang thai', 'tắc mạch', 'hen suyễn', 'người lớn', 'điều trị', 'cấp cứu', 'xét nghiệm', 'cần làm', 'mạch máu não', 'tiểu đường'];
+const GHEP = ['bệnh trĩ', 'trĩ nội', 'trĩ ngoại', 'trĩ hỗn hợp', 'dạ dày', 'phẫu thuật', 'thủ thuật', 'tai biến', 'mắc phải', 'hành động', 'phân biệt', 'thực quản', 'tại nhà', 'mang thai', 'tắc mạch', 'hen suyễn', 'người lớn', 'điều trị', 'cấp cứu', 'xét nghiệm', 'cần làm', 'mạch máu não', 'tiểu đường', 'ung thư', 'vi khuẩn', 'viêm teo', 'chuyển sản ruột', 'loạn sản', 'vitamin B12', 'hội chứng dumping', 'soi lại', 'mấy tuổi', 'giai đoạn'];
 const dinh = (s) => GHEP.reduce((x, g) => x.replace(new RegExp(g, 'gi'), (m) => m.replace(/ /g, '\u00a0')), s);
 const html = ([cat, title0, sub0, icon]) => {
   const title = dinh(title0), sub = dinh(sub0);

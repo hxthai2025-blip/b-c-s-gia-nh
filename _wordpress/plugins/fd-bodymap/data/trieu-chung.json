@@ -1281,7 +1281,8 @@
      ],
      "desc": "Đau thượng vị, liên quan bữa ăn, nhất là khi dùng NSAID hoặc nhiễm H. pylori.",
      "level": "hen",
-     "advice": "Đi khám; không tự ý dùng thêm thuốc giảm đau."
+     "advice": "Đi khám; không tự ý dùng thêm thuốc giảm đau.",
+     "link": "/kien-thuc-tieu-hoa/vi-khuan-hp-ung-thu-da-day-xet-nghiem-diet-tru/"
     },
     {
      "name": "GERD kháng trị",
@@ -1302,7 +1303,8 @@
      ],
      "desc": "Nuốt nghẹn, sụt cân, thiếu máu, nôn ra máu là dấu hiệu báo động.",
      "level": "24h",
-     "advice": "Đi khám sớm; nôn ra máu hoặc phân đen: gọi 115."
+     "advice": "Đi khám sớm; nôn ra máu hoặc phân đen: gọi 115.",
+     "link": "/kien-thuc-tieu-hoa/ung-thu-da-day-dau-hieu-nguyen-nhan-nguy-co/"
     }
    ],
    "refs": [

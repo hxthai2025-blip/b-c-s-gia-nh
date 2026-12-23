@@ -1014,6 +1014,348 @@ b += band(728, 82, ["Không nhịn ăn, không theo chế độ keto.", "Suy tim
 b += src(H, "Theo Bộ Y tế, Quyết định 1768/QĐ-BYT ngày 18/6/2026")
 files["smdt-dinh-duong.svg"] = svg(W, H, b, "Nhu cầu năng lượng, chất đạm và nước mỗi ngày của người bệnh ung thư")
 
+# ======================= ĐỢT 5 (23/12/2026): chuyên đề Ung thư dạ dày =======================
+def pill(cx, cy, s, c, w=150, h=44, size=18):
+    return f'<rect x="{cx-w/2}" y="{cy-h/2}" width="{w}" height="{h}" rx="{h/2}" fill="{c}"/>' + t(cx, round(cy + size * 0.36, 1), s, size, 800, "#fff", "middle")
+
+# ---- 58. Dấu hiệu cần đi khám (hình đầu bài 1) ----
+W, H = 760, 932
+b = head(W, "Ung thư dạ dày: khi nào cần đi khám?", "Giai đoạn sớm thường không có triệu chứng", 32)
+b += panel(40, 130, 680, 378, ORG, "#FFF4E5", "ĐI KHÁM VÀ NỘI SOI SỚM")
+b += dots(70, 226, ["Khó tiêu mới xuất hiện: nữ từ 35, nam từ 40 tuổi", "Khó tiêu không đỡ khi uống thuốc, hoặc hay tái phát", "Nuốt nghẹn tăng dần",
+                    "Sụt cân không chủ ý", "Thiếu máu, xanh xao, mệt không rõ lý do", "Nôn tái diễn, nôn ra thức ăn cũ", "Sờ thấy khối ở vùng bụng trên"], ORG, 19, 42)
+b += panel(40, 528, 680, 260, RED, "#FFECEE", "ĐI CẤP CỨU NGAY")
+b += dots(70, 622, ["Nôn ra máu, hoặc chất sẫm như bã cà phê", "Phân đen như nhựa đường, kèm choáng, vã mồ hôi", "Đau bụng dữ dội, đột ngột, bụng cứng", "Nôn liên tục, hoặc nghẹn không nuốt được cả nước"], RED, 19, 42)
+b += band(808, 72, ["Các dấu hiệu này không chắc là ung thư,", "nhưng cần nội soi để tìm nguyên nhân."], size=18, gap=27)
+b += src(H, "Theo Bộ Y tế (QĐ 3127) và đồng thuận VNAGE 2022")
+files["utdd-dau-hieu.svg"] = svg(W, H, b, "Dấu hiệu cần đi khám sớm và cần cấp cứu trong ung thư dạ dày")
+
+# ---- 59. Vị trí khối u và triệu chứng gợi ý ----
+W, H = 760, 950
+b = head(W, "Ung thư hay nằm ở đâu trong dạ dày?", "Hình nhìn từ phía trước: bên trái người bệnh ở phía phải hình", 31)
+b += '<rect x="40" y="126" width="680" height="484" rx="22" fill="#fff" stroke="#D7E6F2"/>'
+DD = "M372 236 C376 300 408 342 398 396 C390 436 336 444 286 446 L286 500 C330 510 356 566 432 566 C546 560 616 470 616 344 C616 246 574 186 504 186 C454 186 420 208 414 236 Z"
+b += f'<clipPath id="ddvt"><path d="{DD}"/></clipPath>'
+b += '<path d="M393 140 L393 246" stroke="#F3C6BA" stroke-width="42" fill="none"/>'
+b += '<path d="M290 473 C232 470 192 484 188 520 L188 590" stroke="#E9D5A8" stroke-width="46" fill="none" stroke-linejoin="round"/>'
+b += '<g clip-path="url(#ddvt)"><path d="M260 170 H640 V580 H260 Z" fill="#F7B7A8"/><path d="M360 170 H640 V262 H360 Z" fill="#F9CFC4"/><path d="M260 400 L402 400 L490 580 L260 580 Z" fill="#C4472F"/></g>'
+b += f'<path d="{DD}" fill="none" stroke="#B5543F" stroke-width="5"/>'
+b += '<path d="M380 250 C388 304 414 342 402 398" fill="none" stroke="#B42318" stroke-width="13" stroke-linecap="round"/>'
+b += '<path d="M286 442 V504" stroke="#7A1B2C" stroke-width="12" stroke-linecap="round"/>'
+b += t(346, 176, "Thực quản", 18, 600, MUTED, "end") + t(512, 226, "Đáy vị", 19, 700, INK, "middle") + t(512, 250, "12%", 19, 700, INK, "middle") + t(516, 366, "Thân vị", 20, 700, INK, "middle")
+b += t(352, 236, "Tâm vị 9%", 19, 700, INK, "end")
+b += lines(366, 318, ["Bờ cong nhỏ", "18–30%"], 22, 30, 800, DRED, "end")
+b += t(368, 490, "Hang môn vị", 20, 800, "#fff", "middle") + t(394, 526, "60–70%", 28, 800, "#fff", "middle")
+b += t(266, 536, "Môn vị", 18, 700, "#7A1B2C", "middle") + t(222, 584, "Tá tràng", 18, 600, MUTED)
+b += lines(628, 486, ["Bờ cong", "lớn 3%"], 18, 24, 600, MUTED)
+for i, (c, ti, de) in enumerate([("#C4472F", "Hang môn vị", "Mau no; u gây hẹp thì nôn ra thức ăn cũ"),
+                                 ("#F2994A", "Thân vị, bờ cong", "Kín đáo: đau âm ỉ, chán ăn, thiếu máu"),
+                                 ("#2D9CDB", "Gần thực quản", "Nuốt nghẹn tăng dần, từ đồ đặc đến đồ lỏng")]):
+    y = 626 + i * 66
+    b += f'<rect x="40" y="{y}" width="680" height="56" rx="14" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="12" height="56" rx="6" fill="{c}"/>'
+    b += t(70, y + 36, ti, 20, 800, INK) + t(256, y + 36, de, 18, 500, MUTED)
+b += band(834, 56, ["Triệu chứng chỉ gợi ý. Muốn biết chắc cần nội soi và sinh thiết."], size=18)
+b += src(H, "Tỉ lệ theo Bộ Y tế (QĐ 3127). Hình sơ họa, không theo tỉ lệ thật")
+files["utdd-vi-tri.svg"] = svg(W, H, b, "Các vùng của dạ dày, nơi ung thư hay gặp và triệu chứng gợi ý")
+
+# ---- 60. Yếu tố nguy cơ ----
+W, H = 760, 790
+b = head(W, "Yếu tố làm tăng nguy cơ", "Có yếu tố nguy cơ không có nghĩa là chắc chắn mắc bệnh")
+A = [["Tuổi tăng dần; nam mắc nhiều", "gấp 2–4 lần nữ"], ["Cha mẹ, anh chị em ruột, con", "bị ung thư dạ dày"], ["Viêm teo, chuyển sản ruột,", "loạn sản dạ dày"], ["Từng cắt một phần dạ dày"], ["Viêm dạ dày tự miễn"], ["Đột biến gen CDH1 (hiếm)"]]
+B = [["Nhiễm vi khuẩn HP:", "nguy cơ gấp khoảng 6 lần,", "nhưng điều trị được"], ["Ăn mặn, đồ muối, đồ khô,", "đồ hun khói"], ["Ít rau, ít trái cây tươi"], ["Hút thuốc lá"], ["Rượu bia"], ["Thức ăn để lâu, không giữ lạnh"]]
+b += column(40, 130, 330, 490, NAVY, "#E6F3FC", "KHÔNG THAY ĐỔI ĐƯỢC", A, 18, 26, 26) + column(390, 130, 330, 490, GRN, "#E8F8F0", "CÓ THỂ THAY ĐỔI", B, 18, 26, 26)
+b += band(640, 92, ["Có yếu tố ở cột trái: hỏi bác sĩ về nội soi định kỳ.", "Cột phải: những việc bạn làm được ngay hôm nay."], size=19, gap=30)
+b += src(H, "Theo Bộ Y tế (QĐ 3127) và ACG 2025")
+files["utdd-nguy-co.svg"] = svg(W, H, b, "Yếu tố nguy cơ ung thư dạ dày thay đổi được và không thay đổi được")
+
+# ---- 61. Ai nên xét nghiệm HP (hình đầu bài 2) ----
+W, H = 760, 900
+b = head(W, "Ai nên xét nghiệm vi khuẩn HP?", "Đã xét nghiệm và dương tính thì nên điều trị")
+b += panel(40, 130, 680, 336, GRN, "#E8F8F0", "NÊN XÉT NGHIỆM")
+b += dots(70, 226, ["Loét dạ dày, loét hành tá tràng (đang hoặc từng bị)", "Khó tiêu kéo dài", "Cha mẹ, anh chị em ruột, con bị ung thư dạ dày",
+                    "Viêm teo, chuyển sản ruột, loạn sản dạ dày", "Đã cắt ung thư dạ dày qua nội soi hoặc phẫu thuật", "Đã cắt u tuyến, polyp tăng sản của dạ dày"], GRN, 19, 42)
+b += panel(40, 486, 680, 252, ORG, "#FFF4E5", "NÊN CÂN NHẮC VỚI BÁC SĨ")
+b += dots(70, 582, ["Uống lâu dài aspirin hoặc thuốc kháng viêm", "Cần thuốc giảm acid (PPI) kéo dài vì trào ngược", "Thiếu máu thiếu sắt chưa rõ nguyên nhân", "Khỏe mạnh nhưng lo ung thư dạ dày"], ORG, 19, 42)
+b += band(758, 82, ["Việt Nam chưa khuyến cáo xét nghiệm hàng loạt cho mọi người.", "Đừng tự xét nghiệm rồi tự mua kháng sinh."], size=18, gap=30)
+b += src(H, "Theo Bộ Y tế (QĐ 708) và đồng thuận VNAGE 2022")
+files["hp-ai-can-xet-nghiem.svg"] = svg(W, H, b, "Ai nên xét nghiệm và điều trị vi khuẩn HP theo Bộ Y tế và VNAGE")
+
+# ---- 62. 100 người nhiễm HP ----
+W, H = 760, 700
+b = head(W, "Trong 100 người nhiễm HP", "Mỗi hình là một người; theo dõi suốt đời")
+b += '<rect x="40" y="126" width="680" height="444" rx="22" fill="#fff" stroke="#D7E6F2"/>'
+def nguoi(x, y, c):
+    return f'<circle cx="{x}" cy="{y}" r="8.5" fill="{c}"/><path d="M{x-12} {y+27} v-7 a12 9 0 0 1 24 0 v7 Z" fill="{c}"/>'
+for k in range(100):
+    r, q = divmod(k, 10)
+    c = RED if k < 3 else (ORG if k < 13 else "#B9CFE2")
+    b += nguoi(84 + q * 35, 158 + r * 40, c)
+for y, c, so, de in [(206, RED, "1–3 người", ["bị ung thư dạ dày,", "thường sau nhiều năm"]), (328, ORG, "Khoảng 10 người", ["bị loét dạ dày", "hoặc tá tràng"]), (450, "#7FA3C2", "Phần lớn còn lại", ["viêm dạ dày nhẹ,", "không có biến chứng nặng"])]:
+    b += f'<rect x="444" y="{y-28}" width="10" height="92" rx="5" fill="{c}"/>' + t(470, y, so, 24, 800, INK) + lines(470, y + 32, de, 18, 26, 500, MUTED)
+b += band(588, 56, ["Diệt HP giảm khoảng 36% nguy cơ mắc ung thư dạ dày."], "#E8F8F0", DGRN, 19)
+b += src(H, "Theo VNAGE 2022 và phân tích gộp Ford 2025. Màu đỏ vẽ ở mức cao nhất (3 người)")
+files["hp-100-nguoi.svg"] = svg(W, H, b, "Trong 100 người nhiễm vi khuẩn HP: khoảng 10 người bị loét, 1 đến 3 người bị ung thư dạ dày")
+
+# ---- 63. Các xét nghiệm tìm HP ----
+W, H = 760, 860
+b = head(W, "Nên chọn xét nghiệm HP nào?", "Mục tiêu: biết vi khuẩn có đang hoạt động hay không")
+rows = [("Test thở", GRN, "NÊN DÙNG", ["Thổi hơi, không cần nội soi.", "Dùng để chẩn đoán và kiểm tra sau điều trị."]),
+        ("Test nhanh khi nội soi", GRN, "NÊN DÙNG", ["Làm trên mẫu sinh thiết.", "Thuận tiện nhất nếu bạn đã cần nội soi."]),
+        ("Tìm kháng nguyên trong phân", BLU, "THAY THẾ", ["Không cần nội soi, dùng nhiều trên thế giới;", "dữ liệu ở người lớn Việt Nam còn ít."]),
+        ("Xét nghiệm máu (kháng thể)", RED, "KHÔNG NÊN", ["Có thể còn dương tính rất lâu", "sau khi vi khuẩn đã hết."])]
+for i, (n, c, p, de) in enumerate(rows):
+    y = 130 + i * 134
+    b += card(40, y, 680, 120, c) + t(72, y + 42, n, 22, 800, INK) + lines(72, y + 74, de, 18, 28, 500, MUTED) + pill(617, y + 34, p, c, 158, 40, 17)
+b += '<rect x="40" y="672" width="680" height="128" rx="16" fill="#FFF4E5"/>' + t(64, 710, "Để kết quả không bị sai, trước khi làm test:", 20, 800, "#9A4B00")
+b += dots(74, 746, ["Ngưng kháng sinh và bismuth ít nhất 4 tuần", "Ngưng thuốc giảm acid nhóm PPI ít nhất 2 tuần (hỏi bác sĩ trước)"], ORG, 18, 34)
+b += src(H, "Theo đồng thuận VNAGE 2022")
+files["hp-xet-nghiem.svg"] = svg(W, H, b, "So sánh test thở, test nhanh khi nội soi, xét nghiệm phân và xét nghiệm máu tìm HP")
+
+# ---- 64. Uống thuốc diệt HP đúng cách ----
+W, H = 760, 950
+b = head(W, "Uống thuốc diệt HP cho đúng", "Lần đầu tiên là lần dễ thành công nhất")
+b += steps([(GRN, "Đủ 4 thuốc, đủ 14 ngày", ["Không tự bỏ thuốc khi thấy đỡ đau."]),
+            (BLU, "Thuốc giảm acid: trước bữa ăn 30 phút", ["Bữa sáng và bữa tối. Kháng sinh uống cùng bữa ăn."]),
+            (PUR, "Uống với một ly nước đầy", ["Tránh sữa, đồ nhiều canxi: uống trước 1 giờ hoặc sau 2 giờ."]),
+            (RED, "Không rượu bia, không thuốc lá", ["Kiêng rượu bia thêm ít nhất 3 ngày sau khi hết thuốc."]),
+            (ORG, "Phân sẫm màu do bismuth là bình thường", ["Phân đen như nhựa đường, dính, hôi: đi khám ngay."]),
+            (NAVY, "Kiểm tra lại sau ít nhất 4 tuần", ["Hết đau không có nghĩa là đã hết vi khuẩn."])], y0=130, step=122, h=108, title_size=21, size=18)
+b += t(380, 890, "Tê bì, phát ban: ngưng thuốc và báo bác sĩ. Khó thở: gọi 115.", 18, 700, DRED, "middle")
+b += src(H, "Theo đồng thuận VNAGE 2022 và thông tin thuốc MedlinePlus")
+files["hp-uong-thuoc.svg"] = svg(W, H, b, "Sáu lưu ý khi uống thuốc diệt HP bốn thuốc có bismuth")
+
+# ---- 65. Từ viêm mạn đến ung thư (hình đầu bài 3) ----
+W, H = 760, 900
+b = head(W, "Từ viêm mạn đến ung thư dạ dày", "Nhiều năm, nhiều bước; phần lớn không đi hết con đường này", 32)
+b += '<rect x="40" y="126" width="680" height="318" rx="20" fill="#fff" stroke="#D7E6F2"/>'
+def tuyen(x, y0, w, h, c, lum="#FFFFFF"):
+    return f'<path d="M{x-w/2} {y0} v{h-w/2} a{w/2} {w/2} 0 0 0 {w} 0 v-{h-w/2} Z" fill="{c}"/><path d="M{x} {y0+5} v{h-w-2}" stroke="{lum}" stroke-width="4" stroke-linecap="round"/>'
+# các lớp của thành dạ dày; bề mặt niêm mạc mỏng đi ở đoạn viêm teo
+b += '<path d="M56 350 V238 H176 C198 238 196 286 218 286 H300 C322 286 318 256 340 256 H444 C458 256 458 242 472 242 H606 V350 Z" fill="#FCE3DB"/>'
+b += '<path d="M56 350 H704 V364 H56 Z" fill="#E9A693"/><path d="M56 364 H704 V400 H56 Z" fill="#F6CFC3"/><path d="M56 400 H704 V430 H56 Z" fill="#D9826F"/>'
+for n, x in [("Viêm mạn", 118), ("Viêm teo", 258), ("Chuyển sản|ruột", 394), ("Loạn sản", 530), ("Ung thư", 656)]:
+    a = n.split("|")
+    b += lines(x, 166 if len(a) == 2 else 178, a, 19, 24, 800, INK, "middle")
+for x in (70, 94, 118, 142, 166):
+    b += tuyen(x, 238, 15, 98, "#F08A75")
+for x, y in ((82, 268), (106, 292), (130, 262), (154, 300), (82, 312), (130, 318), (106, 338), (154, 336), (82, 342), (178, 286), (178, 326)):
+    b += f'<circle cx="{x}" cy="{y}" r="4" fill="#6A4FBF"/>'
+for x in (226, 260, 294):
+    b += tuyen(x, 286, 15, 48, "#F08A75")
+for x, y in ((243, 306), (277, 316), (243, 334), (277, 338), (310, 322), (210, 324)):
+    b += f'<circle cx="{x}" cy="{y}" r="4" fill="#6A4FBF"/>'
+for x in (350, 379, 408, 437):
+    b += tuyen(x, 256, 22, 84, "#4C93C3")
+    for yy in (272, 290, 308):
+        b += f'<circle cx="{x-6}" cy="{yy}" r="4.5" fill="#fff"/><circle cx="{x+6}" cy="{yy+9}" r="4.5" fill="#fff"/>'
+for x, h in ((482, 92), (500, 100), (518, 86), (536, 101), (554, 90), (572, 99), (590, 88)):
+    b += tuyen(x, 242, 17, h, "#8E5AA8", "#E4D3EE")
+b += '<path d="M604 256 C612 222 636 238 652 222 C674 208 702 222 700 254 C706 292 694 330 702 372 C698 418 670 412 654 424 C630 428 614 402 610 374 C598 342 612 302 604 256 Z" fill="#7A1B2C"/>'
+for x, y, r in ((634, 268, 11), (670, 250, 9), (680, 304, 12), (640, 322, 10), (664, 372, 11), (632, 378, 7)):
+    b += f'<circle cx="{x}" cy="{y}" r="{r}" fill="#B5384A"/>'
+b += f'<path d="M60 474 L690 474" stroke="{NAVY}" stroke-width="6" stroke-linecap="round"/><path d="M684 460 L708 474 L684 488 Z" fill="{NAVY}"/>'
+b += f'<rect x="246" y="454" width="268" height="40" rx="20" fill="{NAVY}"/>' + t(380, 481, "Thường kéo dài nhiều năm", 18, 800, "#fff", "middle")
+rows = [(GRN, "Viêm teo, chuyển sản ruột", ["Chưa phải ung thư. Khoảng 2 trên 1.000 người có chuyển", "sản ruột tiến triển thành ung thư mỗi năm."]),
+        (ORG, "Loạn sản", ["Chưa xâm lấn, nhưng gần ung thư nhất. Cần đánh giá lại", "sớm; thấy tổn thương thì cắt qua nội soi."]),
+        (BLU, "Có thể làm chậm lại", ["Diệt HP, bỏ thuốc lá, ăn nhạt, và soi lại đúng hẹn", "nếu thuộc nhóm nguy cơ cao."])]
+for i, (c, ti, de) in enumerate(rows):
+    y = 510 + i * 118
+    b += card(40, y, 680, 106, c) + t(72, y + 36, ti, 21, 800, INK) + lines(72, y + 65, de, 18, 25, 500, MUTED)
+b += src(H, "Hình sơ họa. Số liệu theo AGA 2020 và ACG 2025")
+files["tut-chuoi-tien-trien.svg"] = svg(W, H, b, "Chuỗi thay đổi của niêm mạc dạ dày: viêm mạn, viêm teo, chuyển sản ruột, loạn sản, ung thư")
+
+# ---- 66. Bao lâu nội soi lại ----
+W, H = 760, 890
+b = head(W, "Bao lâu cần nội soi lại?", "Sau khi đã điều trị vi khuẩn HP (nếu có)")
+b += f'<rect x="40" y="128" width="680" height="54" rx="12" fill="{NAVY}"/>' + t(60, 162, "Kết quả nội soi và sinh thiết", 18, 800, "#fff") + t(618, 162, "Soi lại", 18, 800, "#fff", "middle")
+rows = [(["Viêm teo hoặc chuyển sản ruột nhẹ, chỉ ở", "hang vị, không có yếu tố nguy cơ"], ["Không cần", "định kỳ"], GRN),
+        (["Nhẹ, nhưng có người thân ruột thịt bị ung thư", "dạ dày, hoặc HP chưa sạch"], ["3 năm"], BLU),
+        (["Nặng, lan rộng (OLGA, OLGIM III–IV), hoặc", "chuyển sản ruột thể không hoàn toàn"], ["1–3 năm"], ORG),
+        (["Loạn sản độ thấp, soi kỹ không thấy", "tổn thương"], ["12 tháng"], RED),
+        (["Loạn sản độ cao, soi kỹ không thấy", "tổn thương"], ["6 tháng"], RED),
+        (["Loạn sản và nhìn thấy tổn thương", "khi nội soi"], ["Cắt qua", "nội soi"], "#9F1239")]
+for i, (n, v, c) in enumerate(rows):
+    y = 194 + i * 96
+    b += f'<rect x="40" y="{y}" width="680" height="84" rx="14" fill="#fff" stroke="#D7E6F2"/>' + lines(60, y + 36, n, 19, 27, 700, INK)
+    b += f'<rect x="534" y="{y+10}" width="168" height="64" rx="{16 if len(v) == 2 else 32}" fill="{c}"/>' + lines(618, y + (49 if len(v) == 1 else 37), v, 21 if len(v) == 1 else 18, 25, 800, "#fff", "middle")
+b += band(782, 62, ["Soi kỹ một lần, lấy đủ mẫu, quan trọng hơn soi thật nhiều lần."], size=18)
+b += src(H, "Theo đồng thuận VNAGE 2022 và MAPS III 2025 (châu Âu)")
+files["tut-lich-soi-lai.svg"] = svg(W, H, b, "Lịch nội soi lại theo mức độ viêm teo, chuyển sản ruột và loạn sản")
+
+# ---- 67. Tầm soát từ mấy tuổi (hình đầu bài 4) ----
+W, H = 760, 960
+b = head(W, "Nội soi dạ dày từ mấy tuổi?", "Dành cho người chưa có triệu chứng")
+rows = [(GRN, ["45–50", "tuổi"], "Không có yếu tố nguy cơ đặc biệt", ["Nội soi kiểm tra nếu có điều kiện (Bộ Y tế).", "Lần sau tùy kết quả lần soi đầu."]),
+        (BLU, ["40", "tuổi"], "Cha mẹ, anh chị em ruột hoặc con mắc bệnh", ["Nội soi thường xuyên từ 40 tuổi (Bộ Y tế); sớm hơn", "nếu người thân mắc bệnh khi còn trẻ."]),
+        (ORG, ["1–3", "năm một lần"], "Đã có viêm teo, chuyển sản ruột lan rộng", ["Soi lại định kỳ theo mức nguy cơ, không tính", "theo tuổi (VNAGE 2022)."]),
+        (RED, ["Theo", "chuyên", "khoa"], "Nghi ung thư dạ dày di truyền", ["Nhiều người trong nhà mắc bệnh, hoặc có người mắc", "thể lan tỏa trước 50 tuổi: tư vấn di truyền."])]
+for i, (c, lab, ti, de) in enumerate(rows):
+    y = 130 + i * 158
+    b += f'<rect x="40" y="{y}" width="680" height="142" rx="18" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="132" height="142" rx="18" fill="{c}"/><rect x="154" y="{y}" width="18" height="142" fill="{c}"/>'
+    if lab[0][0].isdigit():
+        b += t(106, y + 76, lab[0], 36 if len(lab[0]) > 3 else 44, 800, "#fff", "middle") + t(106, y + 106, lab[1], 19 if len(lab[1]) < 6 else 18, 700, "#fff", "middle")
+    else:
+        b += lines(106, y + 50, lab, 20, 28, 800, "#fff", "middle")
+    b += t(192, y + 46, ti, 20, 800, INK) + lines(192, y + 82, de, 18, 30, 500, MUTED)
+b += band(776, 122, ["Đang sụt cân, nuốt nghẹn, nôn kéo dài, thiếu máu,", "đi ngoài phân đen hoặc khó tiêu kéo dài:", "đi khám ngay, không chờ đến tuổi tầm soát."], "#FFECEE", DRED, 19, 32)
+b += src(H, "Theo Bộ Y tế (QĐ 3127), VNAGE 2022 và MAPS III 2025")
+files["tsdd-bat-dau.svg"] = svg(W, H, b, "Tuổi bắt đầu nội soi tầm soát ung thư dạ dày theo mức nguy cơ")
+
+# ---- 68. Xét nghiệm nào dùng được ----
+W, H = 760, 890
+b = head(W, "Xét nghiệm nào tìm được ung thư sớm?", "Khi tầm soát ở người chưa có triệu chứng", 32)
+rows = [("Nội soi dạ dày", GRN, "TIN CẬY NHẤT", "Thấy tổn thương nhỏ và lấy được sinh thiết"),
+        ("Test tìm vi khuẩn HP", BLU, "NÊN LÀM KÈM", "Không tìm ung thư, mà tìm nguyên nhân chữa được"),
+        ("Pepsinogen trong máu", ORG, "CHỈ GỢI Ý", "Cho biết niêm mạc có thể bị teo, không thay nội soi"),
+        ("X-quang dạ dày có cản quang", ORG, "ÍT DÙNG", "Kết quả bất thường vẫn phải nội soi"),
+        ("CEA, CA 72-4, CA 19-9", RED, "KHÔNG DÙNG", "Thường bình thường ở giai đoạn sớm"),
+        ("Siêu âm bụng, chụp CT", RED, "KHÔNG DÙNG", "Không thấy được ung thư giai đoạn sớm")]
+for i, (n, c, p, de) in enumerate(rows):
+    y = 130 + i * 106
+    b += card(40, y, 680, 94, c) + t(72, y + 40, n, 22, 800, INK) + t(72, y + 72, de, 18, 500, MUTED) + pill(618, y + 33, p, c, 176, 38, 17)
+b += band(774, 72, ["Gói khám chỉ có xét nghiệm máu và siêu âm", "chưa phải là tầm soát ung thư dạ dày."], "#FFF4E5", "#9A4B00", 18, 28)
+b += src(H, "Theo Bộ Y tế (QĐ 3127), ACG 2025 và hướng dẫn Nhật Bản")
+files["tsdd-lua-chon.svg"] = svg(W, H, b, "So sánh giá trị của nội soi, test HP, xét nghiệm máu, siêu âm trong tầm soát ung thư dạ dày")
+
+# ---- 69. Chuẩn bị nội soi dạ dày ----
+W, H = 760, 940
+b = head(W, "Chuẩn bị nội soi dạ dày", "Dạ dày càng sạch, càng ít bỏ sót tổn thương nhỏ")
+b += steps([(PUR, "Báo thuốc đang dùng", ["Thuốc chống đông, thuốc đái tháo đường, thuốc tiêm", "giảm cân. Không tự ngưng khi chưa hỏi bác sĩ."]),
+            (ORG, "Hỏi trước nếu có làm test HP", ["Thường ngưng thuốc giảm acid PPI 2 tuần,", "kháng sinh và bismuth 4 tuần."]),
+            (BLU, "Nhịn ăn, thường ít nhất 6 giờ", ["Nơi soi sẽ dặn giờ ngừng uống nước,", "nhất là khi có tiêm thuốc an thần."]),
+            (GRN, "Uống thuốc tan bọt khi được đưa", ["Giúp bác sĩ nhìn rõ niêm mạc."]),
+            (NAVY, "Sau khi soi", ["Hết tê họng mới ăn uống. Có tiêm an thần: cần người", "đưa về, không lái xe trong ngày."])], y0=130, step=144, h=128, size=18)
+b += band(852, 50, ["Đau bụng dữ dội, nôn ra máu, phân đen: đến bệnh viện ngay."], "#FFECEE", DRED, 18)
+b += t(380, 926, "Nơi nội soi có thể có hướng dẫn riêng, hãy làm theo.", 15, 400, SRC, "middle")
+files["tsdd-chuan-bi.svg"] = svg(W, H, b, "Năm bước chuẩn bị nội soi dạ dày")
+
+# ---- 70. Các giai đoạn ung thư dạ dày (hình đầu bài 5) ----
+W, H = 760, 930
+b = head(W, "Các giai đoạn ung thư dạ dày", "Dựa trên độ sâu của u, số hạch và di căn")
+L = [("Niêm mạc", "#FBD5CB", 46), ("Dưới niêm mạc", "#F7B7A8", 34), ("Lớp cơ", "#E58E7B", 54), ("Thanh mạc", "#C96A58", 20)]
+y = 220
+b += '<rect x="40" y="130" width="680" height="352" rx="20" fill="#fff" stroke="#D7E6F2"/>'
+for n, c, h in L:
+    b += f'<rect x="196" y="{y}" width="508" height="{h}" fill="{c}"/>' + t(184, y + h / 2 + 6, n, 17, 700, MUTED, "end")
+    y += h
+b += t(184, 420, "Hạch", 17, 700, MUTED, "end")
+xs = [246, 348, 450, 552, 654]
+for x, d, n, hot in zip(xs, [28, 74, 128, 148, 152], ["0", "I", "II", "III", "IV"], [0, 0, 1, 3, 3]):
+    b += f'<path d="M{x-34} 214 Q{x} {186} {x+34} 214 L{x+26} {220+d*0.7} Q{x} {220+d*1.12} {x-26} {220+d*0.7} Z" fill="#7A1B2C"/>'
+    b += t(x, 172, n, 26, 800, NAVY, "middle")
+    for j, k in enumerate((-28, -2, 24)):
+        b += f'<circle cx="{x+k}" cy="{414 + (9 if j == 1 else 0)}" r="10" fill="{"#7A1B2C" if j < hot else "#BFE3C8"}" stroke="#fff" stroke-width="2"/>'
+b += f'<path d="M654 438 L654 456" stroke="{RED}" stroke-width="4"/><path d="M645 452 L654 468 L663 452 Z" fill="{RED}"/>'
+b += t(632, 470, "gan, phúc mạc, phổi…", 16, 700, DRED, "end")
+rows = [("0", "Tế bào ung thư chỉ ở lớp bề mặt, chưa xâm nhập"), ("I", "Còn nông: tới dưới niêm mạc hoặc lớp cơ; ít hoặc chưa có hạch"), ("II", "Ăn sâu hơn, hoặc nhiều hạch hơn"),
+        ("III", "Ăn sâu, thường đã lan nhiều hạch"), ("IV", "Di căn xa: gan, phúc mạc, phổi, xương, hạch ở xa")]
+for i, (n, de) in enumerate(rows):
+    y = 500 + i * 66
+    c = [GRN, GRN, BLU, ORG, RED][i]
+    b += f'<rect x="40" y="{y}" width="680" height="56" rx="14" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="76" height="56" rx="14" fill="{c}"/>'
+    b += t(78, y + 37, n, 24, 800, "#fff", "middle") + t(136, y + 36, de, 18, 600, INK)
+b += band(834, 48, ["“Ung thư dạ dày sớm”: u chưa vượt quá lớp dưới niêm mạc."], "#E8F8F0", DGRN, 18)
+b += t(380, 910, "Hình sơ họa, theo hệ thống TNM (AJCC 8) trong hướng dẫn của Bộ Y tế", 15, 400, SRC, "middle")
+files["utdd-giai-doan.svg"] = svg(W, H, b, "Các giai đoạn 0, I, II, III, IV của ung thư dạ dày")
+
+# ---- 71. Các bước chẩn đoán ----
+W, H = 760, 930
+b = head(W, "Từ nghi ngờ đến kế hoạch điều trị", "Các bước thường gặp")
+b += steps([(BLU, "Nội soi dạ dày và sinh thiết", ["Lấy 6–8 mẫu; giải phẫu bệnh khẳng định ung thư.", "Kết hợp tìm vi khuẩn HP."]),
+            (NAVY, "Chụp CT ngực, bụng, chậu", ["Xem khối u, hạch, gan, phổi, dịch ổ bụng", "để xác định giai đoạn."]),
+            (ORG, "Khi cần: siêu âm nội soi, nội soi ổ bụng", ["Đo độ sâu của u còn nông; tìm nốt di căn phúc mạc", "mà CT có thể không thấy."]),
+            (PUR, "Xét nghiệm dấu ấn của khối u", ["HER2, PD-L1, MMR/MSI, CLDN18.2 khi bệnh tiến xa:", "giúp chọn thuốc phù hợp."]),
+            (GRN, "Đánh giá dinh dưỡng và hội chẩn", ["Phẫu thuật, ung bướu, nội soi, hình ảnh, giải phẫu", "bệnh cùng thống nhất kế hoạch."])], y0=130, step=146, h=130, size=18)
+b += src(H, "Theo Bộ Y tế (QĐ 3127), JGCA 2025 và ASCO 2026")
+files["utdd-chan-doan.svg"] = svg(W, H, b, "Năm bước chẩn đoán ung thư dạ dày trước khi điều trị")
+
+# ---- 72. Điều trị theo giai đoạn ----
+W, H = 760, 900
+b = head(W, "Điều trị theo giai đoạn", "Kế hoạch cụ thể do hội chẩn quyết định cho từng người")
+rows = [(["Rất", "sớm"], GRN, "Cắt qua nội soi (ESD)", ["U còn ở lớp niêm mạc, nhỏ, đủ tiêu chuẩn. Giữ được", "dạ dày; sau đó diệt HP và nội soi theo hẹn."]),
+        (["I"], BLU, "Phẫu thuật", ["Cắt dạ dày và vét hạch.", "Phần lớn không cần hóa trị sau mổ."]),
+        (["II–III"], ORG, "Phẫu thuật kết hợp hóa trị", ["Vét hạch D2, ít nhất 15 hạch. Hóa trị sau mổ;", "u tiến triển tại chỗ có thể hóa trị trước mổ."]),
+        (["IV"], RED, "Thuốc toàn thân theo dấu ấn khối u", ["Hóa trị, thuốc nhắm đích, thuốc miễn dịch. Mổ khi", "chảy máu, hẹp, thủng; chăm sóc giảm nhẹ sớm."])]
+for i, (lab, c, ti, de) in enumerate(rows):
+    y = 130 + i * 152
+    b += f'<rect x="40" y="{y}" width="680" height="138" rx="18" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="110" height="138" rx="18" fill="{c}"/><rect x="132" y="{y}" width="18" height="138" fill="{c}"/>'
+    b += (t(95, y + 80, lab[0], 32, 800, "#fff", "middle") if len(lab) == 1 else lines(95, y + 63, lab, 24, 32, 800, "#fff", "middle"))
+    b += t(170, y + 46, ti, 22, 800, INK) + lines(170, y + 80, de, 18, 30, 500, MUTED)
+b += band(744, 92, ["Mọi giai đoạn: bồi dưỡng dinh dưỡng, bỏ thuốc lá,", "kiểm soát đau và hỗ trợ tâm lý."], size=19, gap=32)
+b += src(H, "Theo Bộ Y tế (QĐ 3127), JGCA 2025, Hàn Quốc 2024 và ASCO 2026")
+files["utdd-dieu-tri.svg"] = svg(W, H, b, "Điều trị ung thư dạ dày theo giai đoạn từ rất sớm đến di căn")
+
+# ---- 73. Lộ trình ăn sau cắt dạ dày (hình đầu bài 6) ----
+W, H = 760, 940
+b = head(W, "Ăn lại sau cắt dạ dày", "Từng bước một; bước sau khi bước trước đã ổn")
+st = [(BLU, ["Bước 1", "3–5 ngày"], "Sữa, súp lỏng", ["Từng ngụm 30–50 ml, tăng dần mỗi ngày."]),
+      (GRN, ["Bước 2", "3–5 ngày"], "Súp xay", ["Từ 6 bữa mỗi ngày, mỗi bữa 200–300 ml."]),
+      (ORG, ["Bước 3", "5–7 ngày"], "Cháo hạt với thịt và rau", ["Mỗi suất khoảng 50 g gạo và từ 50 g thịt."]),
+      (PUR, ["Bước 4", "ngày 21–30"], "Cơm nấu nhừ, rau non", ["Tập ăn từng ít một, ăn chậm, nhai kỹ."]),
+      (NAVY, ["Hai tháng", "đầu"], "Hạn chế đồ nhiều xơ dai", ["Như măng, rau già, dễ gây đầy bụng, khó tiêu."])]
+for i, (c, tm, ti, de) in enumerate(st):
+    y = 130 + i * 116
+    b += f'<rect x="40" y="{y}" width="680" height="102" rx="18" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="150" height="102" rx="18" fill="{c}"/><rect x="172" y="{y}" width="18" height="102" fill="{c}"/>'
+    b += lines(115, y + 46, tm, 20, 28, 800, "#fff", "middle") + t(212, y + 44, ti, 22, 800, INK) + lines(212, y + 76, de, 18, 28, 500, MUTED)
+b += '<rect x="40" y="714" width="680" height="112" rx="16" fill="#E8F8F0"/>' + dots(70, 752, ["Thấy no: nghỉ 10 phút rồi ăn tiếp; mỗi bữa 45–60 phút", "Uống nước cách bữa ăn ít nhất 30 phút khi đã ăn đặc"], GRN, 19, 40)
+b += band(840, 50, ["Bệnh viện của bạn dặn khác? Hãy theo lời dặn của bác sĩ."], size=18)
+b += src(H, "Theo Bộ Y tế (QĐ 3127) và đồng thuận về dumping 2020")
+files["scdd-lo-trinh-an.svg"] = svg(W, H, b, "Lộ trình ăn uống sau cắt dạ dày: từ lỏng, súp xay, cháo đến cơm mềm")
+
+# ---- 74. Dumping sớm và muộn ----
+W, H = 760, 900
+b = head(W, "Mệt, vã mồ hôi sau khi ăn?", "Hai kiểu hội chứng dumping sau cắt dạ dày")
+b += '<rect x="40" y="126" width="680" height="104" rx="18" fill="#fff" stroke="#D7E6F2"/>'
+b += f'<path d="M90 170 L670 170" stroke="#CFE0F0" stroke-width="8" stroke-linecap="round"/><path d="M90 170 L283 170" stroke="{ORG}" stroke-width="12" stroke-linecap="round"/><path d="M290 170 L670 170" stroke="{PUR}" stroke-width="12" stroke-linecap="round"/>'
+for x, a in ((90, "Ăn xong"), (287, "1 giờ"), (670, "3 giờ")):
+    b += f'<circle cx="{x}" cy="170" r="11" fill="#fff" stroke="{NAVY}" stroke-width="5"/>' + t(x if x < 600 else 686, 210, a, 18, 800, INK, "middle" if x < 600 else "end")
+A = [["Đầy bụng, đau quặn, sôi bụng"], ["Buồn nôn, tiêu chảy"], ["Tim đập nhanh, đỏ mặt"], ["Mệt lả, muốn nằm xuống"]]
+B = [["Run, vã mồ hôi"], ["Đói cồn cào, hoa mắt"], ["Khó tập trung, lơ mơ"], ["Nặng có thể ngất"]]
+b += column(40, 248, 330, 330, ORG, "#FFF4E5", "SỚM: TRONG 1 GIỜ", A, 18, 26, 20) + column(390, 248, 330, 330, PUR, "#F1ECFB", "MUỘN: 1–3 GIỜ", B, 18, 26, 20)
+b += lines(62, 530, ["Do thức ăn xuống ruột quá nhanh,", "kéo nước vào ruột"], 17, 25, 700, "#9A4B00") + lines(412, 530, ["Do đường huyết hạ", "sau khi tăng nhanh"], 17, 25, 700, "#5B3FA8")
+b += '<rect x="40" y="596" width="680" height="180" rx="16" fill="#E8F8F0"/>' + t(64, 634, "Cách giảm", 21, 800, DGRN)
+b += dots(74, 670, ["Ăn ít, chia nhiều bữa, nhai kỹ", "Uống nước cách bữa ăn ít nhất 30 phút", "Tránh nước ngọt, trà sữa, bánh kẹo; ăn đủ đạm"], GRN, 19, 38)
+b += band(792, 54, ["Tái diễn nhiều lần, hoặc ngất sau ăn: đi khám."], "#FFECEE", DRED, 19)
+b += src(H, "Theo đồng thuận quốc tế về hội chứng dumping 2020")
+files["scdd-dumping.svg"] = svg(W, H, b, "So sánh dumping sớm và dumping muộn sau cắt dạ dày")
+
+# ---- 75. Thiếu sắt và vitamin B12 ----
+W, H = 760, 630
+b = head(W, "Thiếu chất sau cắt dạ dày rất hay gặp", "Tỉ lệ người bệnh bị thiếu, theo dõi tại Hàn Quốc", 32)
+C1, C2 = "#2D7FC1", "#C2410C"
+def thanh(x, y, v, c, dai=530, cao=24):
+    w = round(dai * v / 100)
+    return (f'<path d="M{x} {y} H{x+dai} V{y+cao} H{x} Z" fill="#EEF4FA"/>'
+            f'<path d="M{x} {y} H{x+w-4} a4 4 0 0 1 4 4 V{y+cao-4} a4 4 0 0 1 -4 4 H{x} Z" fill="{c}"/>')
+b += f'<path d="M40 128 h20 v20 h-20 Z" fill="{C1}"/>' + t(70, 145, "Cắt phần dưới dạ dày", 18, 700, INK) + f'<path d="M300 128 h20 v20 h-20 Z" fill="{C2}"/>' + t(330, 145, "Cắt toàn bộ dạ dày", 18, 700, INK)
+for i, (ti, sub, v1, l1, v2, l2) in enumerate([("Thiếu sắt", "sau 3 năm", 64.8, "64,8%", 90.5, "90,5%"), ("Thiếu vitamin B12", "sau 4 năm", 15.7, "15,7%", 100, "100%")]):
+    y = 168 + i * 170
+    b += f'<rect x="40" y="{y}" width="680" height="156" rx="18" fill="#fff" stroke="#D7E6F2"/>' + t(64, y + 42, ti, 22, 800, INK) + t(696, y + 42, sub, 18, 600, MUTED, "end")
+    for k, (v, l, c) in enumerate(((v1, l1, C1), (v2, l2, C2))):
+        yy = y + 64 + k * 42
+        b += thanh(64, yy, v, c) + t(696, yy + 20, l, 22, 800, INK, "end")
+b += band(508, 72, ["Thiếu B12 kéo dài có thể gây tổn thương thần kinh không hồi phục:", "cần kiểm tra và bổ sung đều."], "#FFF4E5", "#9A4B00", 18, 28)
+b += src(H, "Theo hướng dẫn ung thư dạ dày Hàn Quốc 2024")
+files["scdd-thieu-chat.svg"] = svg(W, H, b, "Tỉ lệ thiếu sắt và vitamin B12 sau cắt một phần và cắt toàn bộ dạ dày")
+
+# ---- 76. Lịch theo dõi sau điều trị ----
+W, H = 760, 820
+b = head(W, "Lịch theo dõi sau điều trị", "Theo Bộ Y tế; bác sĩ có thể điều chỉnh cho từng người")
+b += f'<rect x="40" y="128" width="680" height="54" rx="12" fill="{NAVY}"/>' + t(60, 162, "Kiểm tra", 18, 800, "#fff") + t(440, 162, "Năm 1–2", 18, 800, "#fff", "middle") + t(620, 162, "Năm 3–5", 18, 800, "#fff", "middle")
+rows = [(["Khám, CEA,", "CA 72-4, CA 19-9"], ["Mỗi 3–6", "tháng"], ["Mỗi", "6 tháng"], BLU),
+        (["CT, siêu âm,", "X-quang"], ["Mỗi 3–6", "tháng"], ["Mỗi 6–12", "tháng"], PUR),
+        (["Nội soi", "dạ dày"], ["Mỗi 6–12", "tháng"], ["Mỗi 6–12", "tháng"], GRN)]
+for i, (n, a1, a2, c) in enumerate(rows):
+    y = 194 + i * 114
+    b += f'<rect x="40" y="{y}" width="680" height="102" rx="16" fill="#fff" stroke="#D7E6F2"/>' + lines(60, y + 46, n, 21, 30, 800, INK)
+    for cx, v in ((440, a1), (620, a2)):
+        b += f'<rect x="{cx-82}" y="{y+14}" width="164" height="74" rx="16" fill="{c}"/>' + lines(cx, y + 45, v, 19, 26, 800, "#fff", "middle")
+b += '<rect x="40" y="536" width="680" height="128" rx="16" fill="#FFF4E5"/>' + t(64, 574, "Đừng quên dinh dưỡng", 21, 800, "#9A4B00")
+b += dots(74, 610, ["Cân nặng, vitamin B12, sắt: mỗi 3–6 tháng trong năm đầu,"], ORG, 18, 34) + t(92, 638, "sau đó thưa dần đến mỗi 6–12 tháng (Hàn Quốc 2024)", 18, 600, INK)
+b += band(680, 84, ["PET-CT: chỉ khi nghi tái phát hoặc dấu ấn ung thư tăng.", "Có triệu chứng mới thì khám ngay, không chờ đến hẹn."], size=18, gap=32)
+b += src(H, "Theo Bộ Y tế (QĐ 3127)")
+files["scdd-theo-doi.svg"] = svg(W, H, b, "Lịch theo dõi sau điều trị ung thư dạ dày theo Bộ Y tế: khám, dấu ấn, CT và nội soi")
+
 OUT.mkdir(exist_ok=True)
 for k, v in files.items():
     (OUT / k).write_text(v, encoding="utf-8")

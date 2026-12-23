@@ -7,7 +7,7 @@ Kết quả trong _wordpress/dist/:
   familydoctor-v4-theme.zip    (giao diện con: chỉ đổi trang chủ; cài sau theme gốc, xem trước trước khi bật)
   family-doctor-core.zip       (Plugin → Cài mới → Tải lên)
   fd-bodymap.zip               (plugin Bản đồ sức khỏe, Dấu hiệu nguy hiểm, Tra cứu triệu chứng)
-  fd-bai-moi.zip               (gói bài mới: tăng huyết áp, đái tháo đường type 2, cúm mùa, thoái hóa khớp gối, viêm quanh khớp vai, …, chuyên đề ung thư đại tràng)
+  fd-bai-moi.zip               (gói bài mới: tăng huyết áp, đái tháo đường type 2, cúm mùa, thoái hóa khớp gối, viêm quanh khớp vai, …, chuyên đề ung thư đại tràng, chuyên đề ung thư dạ dày)
   assets-img.zip               (giải nén vào thư mục gốc của website: tạo /assets/img/...)
 """
 import pathlib
@@ -50,7 +50,7 @@ zip_dir(WP / "themes/familydoctor-v4", "familydoctor-v4-theme.zip", "familydocto
 zip_dir(WP / "plugins/family-doctor-core", "family-doctor-core.zip", "family-doctor-core")
 SKIP.add("trieu_chung.py")  # mã nguồn sinh dữ liệu, không cần trên máy chủ
 zip_dir(WP / "plugins/fd-bodymap", "fd-bodymap.zip", "fd-bodymap")
-SKIP.update({"hinh.py", "bai_viet.py", "thoai_hoa_khop_goi.py", "thoai-hoa-khop-goi.md", "viem_quanh_khop_vai.py", "viem-quanh-khop-vai.md", "bai_dot_2.py", "bai_dot_3.py", "bai_dot_4.py"})
+SKIP.update({"hinh.py", "bai_viet.py", "thoai_hoa_khop_goi.py", "thoai-hoa-khop-goi.md", "viem_quanh_khop_vai.py", "viem-quanh-khop-vai.md", "bai_dot_2.py", "bai_dot_3.py", "bai_dot_4.py", "bai_dot_5.py"})
 zip_dir(WP / "plugins/fd-bai-moi", "fd-bai-moi.zip", "fd-bai-moi")
 zip_dir(WP / "plugins/fd-duyet-chuyen-mon", "fd-duyet-chuyen-mon.zip", "fd-duyet-chuyen-mon")
 
@@ -63,8 +63,9 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
 print(f"family-doctor-core-nhe.zip: {out.stat().st_size // 1024} KB")
 
 # Bộ tệp gửi bác sĩ, đánh số theo thứ tự cài (WordPress nhận theo thư mục bên trong, tên tệp zip không ảnh hưởng).
-# dist/dot-1/ là bộ đã cài ngày 22/12/2026, giữ nguyên, không tạo lại.
-BO = DIST / "ung-thu-dai-trang"
+# dist/dot-1/ (đã cài 22/12/2026) và dist/ung-thu-dai-trang/ (gửi 23/12/2026) giữ nguyên, không tạo lại.
+# Bộ ung-thu-da-day gồm cả chuyên đề Ung thư đại tràng, thay được bộ trước.
+BO = DIST / "ung-thu-da-day"
 BO.mkdir(exist_ok=True)
 for i, (src, name) in enumerate([
     ("familydoctor-theme.zip", "familydoctor-giao-dien"),
@@ -72,4 +73,4 @@ for i, (src, name) in enumerate([
     ("fd-bai-moi.zip", "fd-bai-moi"),
 ], 1):
     (BO / f"{i}-{name}.zip").write_bytes((DIST / src).read_bytes())
-print("ung-thu-dai-trang:", ", ".join(sorted(p.name for p in BO.glob("*.zip"))))
+print("ung-thu-da-day:", ", ".join(sorted(p.name for p in BO.glob("*.zip"))))

@@ -37,10 +37,13 @@ function fdbm_config() {
 			'desc'     => 'Dạ dày, thực quản, đại tràng, hậu môn, gan, mật, tụy.',
 			'cats'     => array( 'kien-thuc-tieu-hoa', 'gan-mat-tuy' ),
 			'dest'     => 'kien-thuc-tieu-hoa',
-			'series'   => array( 'gerd', 'hau-mon-truc-trang', 'ung-thu-dai-trang' ),
+			'series'   => array( 'gerd', 'hau-mon-truc-trang', 'ung-thu-dai-trang', 'ung-thu-da-day' ),
 			'symptoms' => array( 'dau-bung', 'o-nong', 'tieu-chay', 'di-ngoai-ra-mau' ),
 			'diseases' => array(
 				array( 'GERD – trào ngược dạ dày thực quản', 'gerd-la-gi-trieu-chung-phan-biet-viem-loet-da-day' ),
+				array( 'Vi khuẩn HP', 'vi-khuan-hp-ung-thu-da-day-xet-nghiem-diet-tru' ),
+				array( 'Viêm teo, chuyển sản ruột ở dạ dày', 'viem-teo-chuyen-san-ruot-loan-san-da-day-bao-lau-noi-soi-lai' ),
+				array( 'Ung thư dạ dày', 'ung-thu-da-day-dau-hieu-nguyen-nhan-nguy-co' ),
 				array( 'Bệnh trĩ', 'benh-tri-la-gi-nguyen-nhan-trieu-chung-dieu-tri' ),
 				array( 'Rò hậu môn (mạch lươn)', 'ro-hau-mon-mach-luon' ),
 				array( 'Sỏi túi mật', 'soi-tui-mat-nguyen-nhan-trieu-chung-dieu-tri' ),
@@ -140,6 +143,11 @@ function fdbm_aliases() {
 		'tam-soat-ung-thu-dai-trang-xet-nghiem-phan-noi-soi'  => 'nội soi đại tràng, xét nghiệm máu ẩn trong phân, tầm soát ung thư ruột',
 		'polyp-dai-trang-loai-nguy-co-sau-cat-bao-lau-noi-soi-lai' => 'polyp ruột, polyp trực tràng',
 		'sau-mo-ung-thu-dai-trang-an-uong-hau-mon-nhan-tao-theo-doi' => 'hậu môn nhân tạo, ăn gì sau mổ ruột',
+		'ung-thu-da-day-dau-hieu-nguyen-nhan-nguy-co'         => 'ung thư bao tử, K dạ dày, u dạ dày',
+		'vi-khuan-hp-ung-thu-da-day-xet-nghiem-diet-tru'      => 'vi trùng HP, HP dạ dày, Helicobacter pylori, test thở HP, viêm loét dạ dày',
+		'viem-teo-chuyen-san-ruot-loan-san-da-day-bao-lau-noi-soi-lai' => 'viêm teo dạ dày, dị sản ruột, nghịch sản dạ dày, viêm dạ dày mạn',
+		'tam-soat-ung-thu-da-day-noi-soi-tu-may-tuoi'         => 'nội soi dạ dày, nội soi bao tử, tầm soát ung thư bao tử',
+		'sau-cat-da-day-an-uong-dumping-vitamin-b12-theo-doi' => 'mổ dạ dày ăn gì, cắt bao tử, hội chứng dumping',
 	);
 }
 
