@@ -146,26 +146,32 @@ function fdbn_update_drafts( $data ) {
 
 /**
  * Nhập bài qua plugin Core, luôn là bản nháp để bác sĩ duyệt rồi mới đăng.
- * Core chỉ đọc được ngày, nên giờ của phiên bản (nếu có) được ghi lại sau khi nhập, chỉ cho bài vừa tạo.
+ * Core chỉ đọc được ngày, nên giờ đăng và giờ phiên bản (nếu có) được ghi lại sau khi nhập, chỉ cho bài vừa tạo.
+ * Giờ đăng lệch nhau vài phút giúp bài 1 của chuyên đề đứng trước ở các danh sách "mới nhất".
  */
 function fdbn_import( $data ) {
 	global $wpdb;
 	$gio = array();
+	$cot = array( 'published' => 'post_date', 'modified' => 'post_modified' );
 	foreach ( $data as &$a ) {
 		$a['draft_only'] = true;
-		if ( strlen( $a['modified'] ) > 10 ) {
-			if ( ! fdbn_find( $a['slug'] ) ) {
-				$gio[ $a['slug'] ] = fdbn_ts( $a['modified'] );
+		foreach ( $cot as $k => $c ) {
+			if ( strlen( $a[ $k ] ) > 10 ) {
+				if ( ! fdbn_find( $a['slug'] ) ) {
+					$ts                               = fdbn_ts( $a[ $k ] );
+					$gio[ $a['slug'] ][ $c . '_gmt' ] = $ts;
+					$gio[ $a['slug'] ][ $c ]          = get_date_from_gmt( $ts );
+				}
+				$a[ $k ] = substr( $a[ $k ], 0, 10 );
 			}
-			$a['modified'] = substr( $a['modified'], 0, 10 );
 		}
 	}
 	unset( $a );
 	$result = fdc_run_import( $data, false );
-	foreach ( $gio as $slug => $mod ) {
+	foreach ( $gio as $slug => $set ) {
 		$p = fdbn_find( $slug );
 		if ( $p ) {
-			$wpdb->update( $wpdb->posts, array( 'post_modified_gmt' => $mod, 'post_modified' => get_date_from_gmt( $mod ) ), array( 'ID' => $p->ID ) );
+			$wpdb->update( $wpdb->posts, $set, array( 'ID' => $p->ID ) );
 			clean_post_cache( $p->ID );
 		}
 	}

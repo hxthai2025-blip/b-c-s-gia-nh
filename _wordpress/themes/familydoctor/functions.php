@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FD_VERSION', '1.2.7' );
+define( 'FD_VERSION', '1.2.8' );
 
 add_action( 'after_setup_theme', 'fd_setup' );
 function fd_setup() {
@@ -90,12 +90,14 @@ function fd_nav_items() {
 		$t = get_term_by( 'slug', $slug, 'category' );
 		return $t ? get_category_link( $t ) : home_url( '/' . $slug . '/' );
 	};
+	// Bài thuộc mục "Sức khỏe gia đình" thì sáng mục đó, không sáng "Kiến thức y khoa".
+	$family = is_category( 'suc-khoe-gia-dinh' ) || ( is_singular( 'post' ) && has_category( 'suc-khoe-gia-dinh' ) );
 	return array(
 		array( 'Trang chủ', home_url( '/' ), is_front_page() ),
 		array( 'Tra cứu bệnh lý', get_post_type_archive_link( 'benh_ly' ) ?: home_url( '/benh-ly/' ), is_post_type_archive( 'benh_ly' ) || is_singular( 'benh_ly' ) ),
 		array( 'Triệu chứng', fd_symptom_tool_url() ?: home_url( '/trieu-chung/' ), is_tax( 'trieu_chung' ) || is_page( array( 'trieu-chung', 'tra-cuu-theo-trieu-chung' ) ) ),
-		array( 'Sức khỏe gia đình', $cat( 'suc-khoe-gia-dinh' ), is_category( 'suc-khoe-gia-dinh' ) ),
-		array( 'Kiến thức y khoa', home_url( '/kien-thuc-y-khoa/' ), is_page( 'kien-thuc-y-khoa' ) || is_singular( 'post' ) || ( is_category() && ! is_category( 'suc-khoe-gia-dinh' ) ) || is_tax( 'chuyen_de' ) ),
+		array( 'Sức khỏe gia đình', $cat( 'suc-khoe-gia-dinh' ), $family ),
+		array( 'Kiến thức y khoa', home_url( '/kien-thuc-y-khoa/' ), is_page( 'kien-thuc-y-khoa' ) || ( ( is_singular( 'post' ) || is_category() ) && ! $family ) || is_tax( 'chuyen_de' ) ),
 		array( 'Công cụ sức khỏe', home_url( '/cong-cu-suc-khoe/' ), is_page( 'cong-cu-suc-khoe' ) ),
 		array( 'Về Family Doctor', home_url( '/gioi-thieu/' ), is_page( array( 'gioi-thieu', 'doi-ngu-chuyen-mon', 'quy-trinh-bien-tap', 'chinh-sach-kiem-duyet-y-khoa', 'lien-he' ) ) || is_author() ),
 	);

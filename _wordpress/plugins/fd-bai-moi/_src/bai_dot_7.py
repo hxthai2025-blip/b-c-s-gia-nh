@@ -68,8 +68,8 @@ R_7311 = ref("Bộ Y tế. Công văn số 7311/BYT-KCB ngày 29/9/2026 về vi�
 R_3898 = ref("Bộ Y tế. Hướng dẫn sàng lọc phát hiện sớm ung thư vú, ban hành kèm theo Quyết định số 3898/QĐ-BYT ngày 18/12/2025.", url="https://cdn.thuvienphapluat.vn/uploads/DanLuat-BanAn/2025/2/685061.pdf")
 R_3792 = ref("Bộ Y tế. Hướng dẫn dự phòng và kiểm soát ung thư cổ tử cung, ban hành kèm theo Quyết định số 3792/QĐ-BYT ngày 17/12/2024.", url="https://bongsonhospital.com.vn/wp-content/uploads/2025/01/9-HD-DPKS-UTCTC-kem-QD3792.pdf")
 R_1740 = ref("Bộ Y tế. Hướng dẫn chẩn đoán, điều trị viêm gan vi rút B, ban hành kèm theo Quyết định số 1740/QĐ-BYT ngày 16/6/2026.", url=KCB + "20260617/BYT__QD_ban_hanh_HDCDT_viem_gan_vi_rut_B_-_final_2_signed_8c1b5.pdf")
-R_3129 = ref("Bộ Y tế. Hướng dẫn chẩn đoán và điều trị ung thư biểu mô tế bào gan, ban hành kèm theo Quyết định số 3129/QĐ-BYT ngày 17/7/2020.", url=KCB + "20210723//3129_QD-BYT_Huong-dan-chan-doan-va-dieu-tri-ung-thu-bieu-mo-te-bao-gan.pdf")
-R_3087 = ref("Bộ Y tế. Hướng dẫn chẩn đoán và điều trị tiền đái tháo đường, ban hành kèm theo Quyết định số 3087/QĐ-BYT ngày 16/7/2020.", url=KCB + "20210723//3087_QD-BYT_Huong-dan-chan-doan-va-dieu-tri-tien-dai-thao-duong-1.pdf")
+R_3129 = ref("Bộ Y tế. Hướng dẫn chẩn đoán và điều trị ung thư biểu mô tế bào gan, ban hành kèm theo Quyết định số 3129/QĐ-BYT ngày 17/7/2020.", url=KCB + "20210723/3129_QD-BYT_Huong-dan-chan-doan-va-dieu-tri-ung-thu-bieu-mo-te-bao-gan.pdf")
+R_3087 = ref("Bộ Y tế. Hướng dẫn chẩn đoán và điều trị tiền đái tháo đường, ban hành kèm theo Quyết định số 3087/QĐ-BYT ngày 16/7/2020.", url=KCB + "20210723/3087_QD-BYT_Huong-dan-chan-doan-va-dieu-tri-tien-dai-thao-duong-1.pdf")
 R_2388 = ref("Bộ Y tế. Hướng dẫn chẩn đoán và điều trị bệnh thận mạn và một số bệnh lý thận, ban hành kèm theo Quyết định số 2388/QĐ-BYT ngày 12/8/2024.", url=KCB + "20240826/QD_ban_hanh_HD_chan_doan__dieu_tri_benh_than_man_va_mot_so_benh_ly_than__2024_08_12_f0584.pdf")
 R_3192 = ref("Bộ Y tế. Hướng dẫn chẩn đoán và điều trị tăng huyết áp, ban hành kèm theo Quyết định số 3192/QĐ-BYT ngày 31/8/2010.", url=KCB + "20210723/huong_dan_chan_doan_dieu_tri_tha.pdf")
 R_320 = ref("Bộ Y tế. Hướng dẫn quy trình kỹ thuật chuyên ngành Hóa sinh, ban hành kèm theo Quyết định số 320/QĐ-BYT năm 2014.", url=KCB + "20210723/H%C3%B3a-sinh.pdf")
@@ -1122,8 +1122,8 @@ F5 = [
 ]
 
 # ================================================================ 6. CHUẨN BỊ ĐI KHÁM
-R_3805 = ref("Bộ Y tế. Hướng dẫn quy trình kỹ thuật Nội khoa, chuyên ngành Tiêu hóa, ban hành kèm theo Quyết định số 3805/QĐ-BYT ngày 25/9/2014.", url=KCB + "20210723//Huong-dan-QTKT-Tieu-Hoa.pdf")
-R_25 = ref("Bộ Y tế. Hướng dẫn quy trình kỹ thuật Chẩn đoán hình ảnh và điện quang can thiệp, ban hành kèm theo Quyết định số 25/QĐ-BYT ngày 3/1/2013.", url=KCB + "20210723//Ch%E1%BA%A9n-%C4%91o%C3%A1n-h%C3%ACnh-%E1%BA%A3nh-v%C3%A0-%C4%91i%E1%BB%87n-quang-can-thi%E1%BB%87p-Radiologyl.pdf")
+R_3805 = ref("Bộ Y tế. Hướng dẫn quy trình kỹ thuật Nội khoa, chuyên ngành Tiêu hóa, ban hành kèm theo Quyết định số 3805/QĐ-BYT ngày 25/9/2014.", url=KCB + "20210723/Huong-dan-QTKT-Tieu-Hoa.pdf")
+R_25 = ref("Bộ Y tế. Hướng dẫn quy trình kỹ thuật Chẩn đoán hình ảnh và điện quang can thiệp, ban hành kèm theo Quyết định số 25/QĐ-BYT ngày 3/1/2013.", url=KCB + "20210723/Ch%E1%BA%A9n-%C4%91o%C3%A1n-h%C3%ACnh-%E1%BA%A3nh-v%C3%A0-%C4%91i%E1%BB%87n-quang-can-thi%E1%BB%87p-Radiologyl.pdf")
 R_AUPR = ref("Lee L, Rankin W. Preparation for blood tests: what can go wrong before the sample reaches the lab. Aust Prescr. 2025;48(4):122–127.", doi="10.18773/austprescr.2025.034")
 R_CRO = ref("Nikolac N, Šupak Smolčić V, Šimundić AM, Ćelap I. Croatian Society of Medical Biochemistry and Laboratory Medicine: national recommendations for venous blood sampling. Biochem Med (Zagreb). 2013;23(3):242–254.", doi="10.11613/BM.2013.031")
 R_CROTG = ref("Bokulić A, Zec I, Marijančević D, et al. National recommendations of the Croatian society of medical biochemistry and laboratory medicine: Thyroid function tests from the laboratory point of view. Biochem Med (Zagreb). 2025;35(3):030505.", doi="10.11613/BM.2025.030505")
@@ -1444,8 +1444,9 @@ def build():
         (["Chuẩn bị đi khám", "Xét nghiệm máu", "An toàn thuốc", "Y học gia đình"], "chuẩn bị đi khám", 6),
     ]
     for x, (tags, kw, i) in zip(out, extra):
-        x["published"] = DAY
-        x["modified"] = DAY
+        # Sau loạt dạ dày (8:00 cùng ngày); bài 1 muộn nhất để đứng đầu các danh sách "mới nhất".
+        x["published"] = f"{DAY} 20:0{6 - i}"
+        x["modified"] = f"{DAY} 20:10"
         x["tags"] = tags
         x["focus_keyword"] = kw
         x["series"] = SERIES
