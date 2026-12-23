@@ -55,6 +55,7 @@ NGUYHIEM = lk("/dau-hieu-nguy-hiem/", "trang Dấu hiệu nguy hiểm")
 # ---------------------------------------------------------------- tài liệu tham khảo dùng chung
 KCB = "https://kcb.vn/upload/2005611/"
 R_1983 = ref("Bộ Y tế. Hướng dẫn kiểm soát yếu tố nguy cơ, người có yếu tố nguy cơ, người mắc bệnh không lây nhiễm tại cộng đồng, ban hành kèm theo Quyết định số 1983/QĐ-BYT ngày 1/7/2026.", url="https://hoiyhocduphong.vn/wp-content/uploads/2026/07/9.-QD.1983-BYT.pdf")
+R_1982 = ref("Bộ Y tế. Hướng dẫn chuyên môn các biện pháp thực hiện dinh dưỡng trong phòng bệnh, ban hành kèm theo Quyết định số 1982/QĐ-BYT ngày 1/7/2026.", url="https://hoiyhocduphong.vn/wp-content/uploads/2026/07/8.-QD.1982-BYT.pdf")
 R_CT17 = ref("Thủ tướng Chính phủ. Chỉ thị số 17/CT-TTg ngày 6/5/2026 về khám sức khỏe định kỳ hoặc khám sàng lọc miễn phí cho người dân.", url=KCB + "20260507/17_CT-TTg_06052026-signed_d4c35.pdf")
 R_TT25 = ref("Bộ Y tế. Thông tư số 25/2026/TT-BYT ngày 30/6/2026 sửa đổi, bổ sung một số thông tư, trong đó có quy định về khám sức khỏe tại Thông tư số 32/2023/TT-BYT.", url=KCB + "20260708/Thong_tu_bo_sung_sua_doi_mot_so_TT_trinh_ban_hanh_signed_3f70c.pdf")
 R_5008 = ref("Bộ Y tế. Công văn số 5008/BYT-KCB ngày 6/7/2026 về việc hướng dẫn nội dung chuyên môn khám sức khỏe định kỳ cho người dân.", url=KCB + "20260707/Cong_van_so_5008__BYT-KCB_ngay_06_7_2026__thay_the_CV_so_3401_signed_f0c0f.pdf")
@@ -176,7 +177,7 @@ B1 = "".join([
         ["<b>Đường huyết</b>", "Thử nhanh khi khám", "Hoa Kỳ: nếu bình thường, lặp lại sau 3 năm"],
         ["<b>Điện tim</b> tìm rung nhĩ", "Làm khi khám, để đánh giá nguy cơ đột quỵ", "USPSTF: chưa đủ bằng chứng để khuyên làm hoặc không làm"],
         ["<b>Lưu lượng đỉnh</b> (thổi hơi) tìm bệnh phổi tắc nghẽn", "Làm khi khám, cùng với hỏi ho, đờm, khó thở", "USPSTF: không tầm soát ở người không có triệu chứng hô hấp"],
-        ["<b>Mỡ máu, nguy cơ tim mạch 10 năm</b>", "Rối loạn mỡ máu là một trong 9 yếu tố nguy cơ chính", "Hoa Kỳ: ước tính nguy cơ ở người 40–75 tuổi để quyết định dùng statin"],
+        ["<b>Mỡ máu, nguy cơ tim mạch 10 năm</b>", "Nguy cơ tăng rõ từ 40 tuổi, nên sàng lọc rối loạn mỡ máu; đây là một trong 9 yếu tố nguy cơ tim mạch chính", "Hoa Kỳ: ước tính nguy cơ ở người 40–75 tuổi để quyết định dùng statin"],
         ["<b>Vú</b>", "40–70 tuổi: mỗi năm khám và chụp X-quang vú", "Hoa Kỳ: 40–74 tuổi, mỗi 2 năm"],
         ["<b>Cổ tử cung</b>", "Tiếp tục đến 65 tuổi; có thể dừng sớm hơn nếu đủ điều kiện", "Hoa Kỳ: dừng ở 65 tuổi nếu các lần trước bình thường"],
         ["<b>Đại trực tràng</b>", "Hỏi triệu chứng từ 40 tuổi", "Hoa Kỳ: tầm soát từ 45 tuổi"],
@@ -191,6 +192,7 @@ B1 = "".join([
         ["<b>Mật độ xương</b>", "Hoa Kỳ: phụ nữ từ 65 tuổi, hoặc sớm hơn sau mãn kinh nếu có nguy cơ"],
         ["<b>Động mạch chủ bụng</b>, siêu âm một lần", "Hoa Kỳ: nam 65–75 tuổi từng hút thuốc"],
         ["<b>Nguy cơ té ngã</b>", "Hoa Kỳ: từ 65 tuổi, người dễ ngã nên được hướng dẫn tập thăng bằng và sức cơ"],
+        ["<b>Nguy cơ suy dinh dưỡng</b>", "Bộ Y tế (7/2026): phiếu 6 câu về ăn uống, sụt cân 3 tháng qua, đi lại, bệnh cấp hoặc chấn động tâm lý, trí nhớ, BMI. Từ 11/14 điểm trở xuống là có nguy cơ"],
         ["<b>Thuốc đang uống</b>", "WHO: rà soát định kỳ xem thuốc nào không còn cần"],
         ["<b>Vắc xin</b>", f"Cúm mỗi năm, phế cầu, zona và các vắc xin khác: xem bài {k(K5, 'Vắc xin cho người lớn và người cao tuổi')}"],
     ]),
@@ -423,7 +425,7 @@ B2 = "".join([
         ["<b>Creatinin</b>", "Nam 62–106, nữ 44–88 µmol/L (Bộ Y tế 2014)", "Phụ thuộc khối cơ và bữa ăn nhiều thịt, nên không đủ để đánh giá một mình"],
         ["<b>Mức lọc cầu thận</b> (eGFR)", "Dưới 60 mL/phút/1,73 m² lần đầu: làm lại trong vòng 2 tuần (Bộ Y tế 2024)", "Tính từ creatinin, tuổi, giới. Đây là con số quan trọng nhất"],
         ["<b>Tỉ số albumin/creatinin nước tiểu</b> (ACR)", "Trên 3 mg/mmol (30 mg/g) là bất thường", "Phát hiện thận tổn thương sớm, khi creatinin vẫn bình thường"],
-        ["<b>Urê</b>", "1,7–8,3 mmol/L", "Tăng khi mất nước, ăn nhiều đạm, suy thận"],
+        ["<b>Urê</b>", "1,7–8,3 mmol/L", "Tăng: bệnh thận, sốt hoặc nhiễm trùng, bệnh tim mạch, ăn nhiều đạm. Giảm: suy gan nặng, suy dinh dưỡng"],
     ]),
     "<p>Chỉ gọi là <b>bệnh thận mạn</b> khi bất thường kéo dài <b>từ 3 tháng</b> trở lên. Một lần creatinin tăng nhẹ có thể do mất nước, thuốc giảm đau kháng viêm hoặc tập nặng. "
     f"Hãy ngưng tự uống thuốc giảm đau, uống đủ nước và thử lại theo hẹn. Xem bài {lk(THAN, 'Bệnh thận mạn')}.</p>",
@@ -477,7 +479,7 @@ F2 = [
     ("Kết quả in đậm có phải là tôi bị bệnh không?",
      "Chưa chắc. In đậm hoặc chữ H, L chỉ báo rằng con số nằm ngoài khoảng tham chiếu của phòng xét nghiệm. Khoảng 5% người khỏe cũng nằm ngoài khoảng này. Bác sĩ sẽ xem mức lệch, kết quả cũ, triệu chứng và thuốc bạn đang dùng."),
     ("Men gan tăng nhẹ có cần uống thuốc bổ gan không?",
-     "Không nên tự uống. Việc cần làm là tìm nguyên nhân: rượu bia, gan nhiễm mỡ, viêm gan B hoặc C, thuốc và thực phẩm chức năng. Nhiều sản phẩm “mát gan”, thuốc nam không rõ nguồn gốc lại chính là nguyên nhân gây hại gan."),
+     "Không nên tự uống. Việc cần làm là tìm nguyên nhân: rượu bia, gan nhiễm mỡ, viêm gan B hoặc C, thuốc và thực phẩm chức năng. Nhiều sản phẩm “mát gan”, thuốc nam không rõ nguồn gốc lại có thể là nguyên nhân gây hại gan."),
     ("Vì sao hai nơi xét nghiệm cho kết quả khác nhau?",
      "Mỗi nơi dùng máy và hóa chất khác nhau, giờ lấy máu và việc ăn uống cũng khác. Chênh lệch nhỏ là bình thường. Để theo dõi lâu dài, nên làm ở cùng một nơi và so với khoảng tham chiếu của nơi đó."),
     ("Xét nghiệm máu bình thường có loại trừ được ung thư không?",
@@ -834,7 +836,7 @@ B4 = "".join([
     h2(8, "loi-song", "Vận động, ăn uống, cân nặng, rượu bia"),
     table(["Việc cần làm", "Mục tiêu theo Bộ Y tế", "Cách bắt đầu"], [
         ["<b>Vận động</b>", "Ít nhất 150 phút mức vừa hoặc 75 phút mức nặng mỗi tuần", "Đi bộ nhanh 30 phút, 5 ngày mỗi tuần; có thể chia thành từng lần 10–15 phút"],
-        ["<b>Rau và trái cây</b>", "Ít nhất 400 g mỗi ngày", "Tương đương 2 bát con rau hoặc trái cây; thêm một đĩa rau vào mỗi bữa chính"],
+        ["<b>Rau và trái cây</b>", "Ít nhất 400 g mỗi ngày", "Chia ra khoảng 240–320 g rau và 160–240 g trái cây; thêm một đĩa rau vào mỗi bữa chính"],
         ["<b>Muối</b>", "Dưới 5 g mỗi ngày", "Nếm trước khi thêm; bớt nước chấm"],
         ["<b>Cân nặng</b>", "BMI 18,5–22,9; vòng eo dưới 90 cm (nam), 80 cm (nữ)", "Giảm từ từ, không nhịn ăn kéo dài, không dùng sản phẩm giảm cân không rõ nguồn gốc"],
         ["<b>Rượu bia</b>", "Tốt nhất là không uống", "Đặt ngày không rượu; không ép nhau uống"],
@@ -881,4 +883,233 @@ F4 = [
      "Mỗi lần khám sức khỏe định kỳ hằng năm, và sau khoảng 3 tháng thay đổi lối sống hoặc điều trị. Hãy tính lại sớm hơn nếu bạn mới phát hiện đái tháo đường, tăng huyết áp hoặc có người thân bị nhồi máu cơ tim, đột quỵ khi còn trẻ."),
     ("Dầu cá, tỏi đen hay nấm có thay được thuốc không?",
      "Không. Hướng dẫn mỡ máu Hoa Kỳ 2026 không khuyến cáo dùng thực phẩm bổ sung để hạ LDL hoặc triglycerid. Nếu đang dùng, hãy báo cho bác sĩ vì có thể tương tác với thuốc."),
+]
+
+# ================================================================ 5. VẮC XIN CHO NGƯỜI LỚN
+HYHDP = "https://hoiyhocduphong.vn/"
+IRIS = "https://iris.who.int/server/api/core/bitstreams/"
+R_LICH26 = ref("Hội Y học dự phòng Việt Nam (chủ biên: Phan Trọng Lân, Trần Đắc Phu). Khuyến cáo lịch tiêm chủng cho mọi lứa tuổi ở Việt Nam, tái bản lần 3 có sửa chữa và bổ sung. Hà Nội: Nhà xuất bản Y học; 2026.", url=HYHDP + "wp-content/uploads/2026/01/Sach-Khuyen-cao-lich-tiem-chung-cho-moi-lua-tuoi-tai-ban-lan-3-2026.pdf")
+R_HOICUM = ref("Hội Y học dự phòng Việt Nam. Lịch tiêm chủng vắc xin cúm.", url=HYHDP + "vac-xin-lich-tiem-chung-vac-xin-cum/")
+R_WCUM = ref("World Health Organization. Vaccines against influenza: WHO position paper – May 2022. Wkly Epidemiol Rec. 2022;97(19):185–208.", url="https://www.who.int/publications/i/item/who-wer9719")
+R_WZONA = ref("World Health Organization. WHO position paper on herpes zoster vaccines – July 2025. Wkly Epidemiol Rec. 2025;100(27/28):265–284.", url=IRIS + "265193ca-9091-42ec-bed6-b8aeb9c1b37b/content")
+R_WCOVID = ref("World Health Organization. WHO position paper on COVID-19 vaccines – July 2026. Wkly Epidemiol Rec. 2026;101(30):134–151.", url=IRIS + "abc7e160-6cd7-4762-a492-40293d4fa7b1/content")
+R_WSXH = ref("World Health Organization. WHO position paper on dengue vaccines – May 2024. Wkly Epidemiol Rec. 2024;99(18):203–224.", url="https://www.who.int/publications/i/item/who-wer-9918-203-224")
+R_WHPV = ref("World Health Organization. Human papillomavirus vaccines: WHO position paper (2022 update). Wkly Epidemiol Rec. 2022;97(50):645–672.", url="https://www.who.int/publications/i/item/who-wer9750-645-672")
+R_WVGB = ref("World Health Organization. Hepatitis B vaccines: WHO position paper – July 2017. Wkly Epidemiol Rec. 2017;92(27):369–392.", url="https://www.who.int/publications/i/item/who-wer9227")
+R_WDAI = ref("World Health Organization. Rabies: fact sheet (cập nhật 17/9/2026).", url="https://www.who.int/news-room/fact-sheets/detail/rabies")
+R_AAFP26 = ref("Savoy M, Wehr C. 2026–2027 Influenza, RSV, and SARS-CoV-2 Immunization Recommendations for Nonpregnant, Immunocompetent Adults and Health Care Personnel. Am Fam Physician. 2026;114(5) (đăng trực tuyến 16/10/2026).", url="https://www.aafp.org/assets/image/upload/v1792188721/aafp-2026-2027-immunization-recommendations.pdf")
+R_ACIP25 = ref("Kobayashi M, Leidner AJ, Gierke R, et al. Expanded Recommendations for Use of Pneumococcal Conjugate Vaccines Among Adults Aged ≥50 Years: Recommendations of the Advisory Committee on Immunization Practices — United States, 2024. MMWR Morb Mortal Wkly Rep. 2025;74(1):1–8.", doi="10.15585/mmwr.mm7401a1")
+R_ESC25 = ref("Heidecker B, Libby P, Vassiliou VS, et al. Vaccination as a new form of cardiovascular prevention: a European Society of Cardiology clinical consensus statement. Eur Heart J. 2025;46(36):3518–3531.", doi="10.1093/eurheartj/ehaf384")
+
+B5 = "".join([
+    "<p>Nhiều người nghĩ tiêm vắc xin là chuyện của trẻ nhỏ. Nhưng miễn dịch giảm dần theo năm tháng, và những bệnh như cúm, viêm phổi do phế cầu, zona lại thường nặng hơn ở người lớn tuổi và người có bệnh nền.</p>",
+    "<p>Bài viết trả lời hai câu hỏi: <b>tôi nên tiêm gì</b> và <b>tiêm khi nào</b>. Nội dung dựa trên sách khuyến cáo lịch tiêm chủng năm 2026 của Hội Y học dự phòng Việt Nam và các hướng dẫn của Bộ Y tế, "
+    "sau đó so sánh với Tổ chức Y tế Thế giới (WHO) và Hoa Kỳ. Bài dành cho người lớn không mang thai.</p>",
+    box("info", "Năm điều cần nhớ",
+        ul([
+            "<b>Cúm: mỗi năm một mũi</b> cho mọi người lớn, tốt nhất trước mùa cúm, khoảng tháng 9–10.",
+            "<b>Viêm gan B: thử máu trước rồi mới tiêm.</b> Nếu chưa nhiễm và chưa có miễn dịch thì tiêm đủ 3 mũi.",
+            "<b>Từ 50 tuổi</b>, hỏi về vắc xin zona. <b>Từ 60 tuổi</b>, hoặc sớm hơn nếu có bệnh nền, hỏi thêm phế cầu và RSV.",
+            "<b>Uốn ván, bạch hầu, ho gà: nhắc lại mỗi 10 năm.</b> Vi khuẩn uốn ván có trong đất, bụi và phân, lây qua vết thương.",
+            "<b>Tiêm xong, ở lại ít nhất 30 phút</b> và theo dõi tại nhà ít nhất 24 giờ.",
+        ])),
+    fig("vx-theo-tuoi.svg", "Bảng vắc xin nên tiêm cho người lớn theo ba nhóm tuổi 19–49, 50–59 và từ 60 tuổi", "Vắc xin cho người lớn theo độ tuổi. " + GRAPHIC),
+    h3("dua-tren", "Bài viết dựa trên những hướng dẫn nào?"),
+    table(["Nguồn", "Dùng cho phần nào"], [
+        ["<b>Hội Y học dự phòng Việt Nam</b>: Khuyến cáo lịch tiêm chủng cho mọi lứa tuổi (tái bản lần 3, 2026)", "Khung chính của bài: loại vắc xin và lịch tiêm theo tuổi, theo bệnh nền"],
+        ["<b>Bộ Y tế</b>: Thông tư 13 (2026)", "Khám trước khi tiêm, theo dõi sau khi tiêm"],
+        ["<b>Bộ Y tế</b>: Quyết định 1983, 1740, 3848 (2026) và 2388 (2024)", "Vắc xin phòng biến chứng tim mạch và ung thư; viêm gan B; sốt xuất huyết; bệnh thận mạn"],
+        ["<b>WHO</b>: viêm gan B 2017, cúm và HPV 2022, sốt xuất huyết 2024, zona 2025, COVID-19 2026", "So sánh độ tuổi và nhóm ưu tiên"],
+        ["<b>Hoa Kỳ</b>: Viện Hàn lâm Bác sĩ Gia đình (AAFP) 2026–2027; Ủy ban Tư vấn Tiêm chủng (ACIP) 2025", "Cúm, RSV, COVID-19; phế cầu"],
+        ["<b>Châu Âu</b>: Hội Tim mạch châu Âu (ESC) 2025", "Vắc xin và bệnh tim mạch"],
+    ]),
+
+    h2(1, "vi-sao", "Vì sao người lớn vẫn cần tiêm?"),
+    ul([
+        "<b>Miễn dịch giảm dần theo thời gian.</b> Những mũi tiêm lúc nhỏ không bảo vệ suốt đời.",
+        "<b>Nhiều người chưa từng được tiêm đủ</b>, và nhiều vắc xin chỉ mới có những năm gần đây.",
+        "<b>Tuổi cao và bệnh nền làm bệnh nặng hơn.</b> Cúm, phế cầu và RSV có thể gây viêm phổi, làm nặng thêm suy tim và bệnh phổi tắc nghẽn.",
+        "<b>Bảo vệ người trong nhà.</b> Người lớn là nguồn lây bệnh cho trẻ nhỏ.",
+    ]),
+    "<p>Tháng 7/2026, Bộ Y tế đưa tiêm chủng vào hướng dẫn phòng bệnh không lây nhiễm: vắc xin <b>viêm gan B và HPV</b> để phòng ung thư; vắc xin <b>cúm, phế cầu, zona, RSV</b> để phòng đợt cấp và biến chứng của bệnh tim mạch như nhồi máu cơ tim, đột quỵ và bệnh phổi tắc nghẽn mạn tính. "
+    "Hội Tim mạch châu Âu (2025) cũng ghi nhận vắc xin cúm giúp giảm các biến cố tim mạch lớn.</p>",
+
+    h2(2, "theo-tuoi", "Nên tiêm gì theo độ tuổi?"),
+    "<p>Bảng này dành cho người <b>chưa tiêm đủ</b>. Nếu bạn có bệnh nền, xem thêm phần 4.</p>",
+    table(["Vắc xin", "19–49 tuổi", "50–59 tuổi", "Từ 60 tuổi"], [
+        ["<b>Cúm</b>", "Mỗi năm 1 mũi", "Mỗi năm 1 mũi", "Mỗi năm 1 mũi, có thể chọn loại liều cao"],
+        ["<b>Uốn ván, bạch hầu, ho gà</b>", "1 mũi, rồi nhắc mỗi 10 năm. Chưa từng tiêm: 3 mũi (0, 1, 6 tháng)", "Như bên", "Như bên"],
+        ["<b>Viêm gan B</b>", "3 mũi (0, 1, 6 tháng) nếu thử máu thấy cần", "Như bên", "Như bên"],
+        ["<b>Zona</b>", "2 mũi, chỉ khi có nguy cơ cao", "2 mũi, cách 2–6 tháng", "2 mũi, cách 2–6 tháng"],
+        ["<b>Phế cầu</b>", "Khi có bệnh nền", "Khi có bệnh nền", "1 mũi; loại vắc xin tùy lần tiêm trước"],
+        ["<b>RSV</b>", "Không tiêm thường quy", "1 mũi nếu có bệnh nền", "1 mũi"],
+        ["<b>Sốt xuất huyết</b>", "2 mũi, cách 3 tháng", "2 mũi, cách 3 tháng", "2 mũi, cách 3 tháng; nên bàn với bác sĩ trước (phần 3)"],
+        ["<b>HPV</b>", "3 mũi (0, 2, 6 tháng), đến 45 tuổi", "Không", "Không"],
+        ["<b>Sởi, quai bị, rubella</b>", "2 mũi, cách 1 tháng", "2 mũi, cách 1 tháng", "2 mũi, cách 1 tháng"],
+        ["<b>Thủy đậu</b>", "2 mũi, cách 1 tháng, nếu chưa mắc", "Khi có nguy cơ", "Khi có nguy cơ"],
+    ]),
+    "<p>Viêm gan A, não mô cầu, viêm não Nhật Bản, thương hàn, sốt vàng: hãy hỏi thêm nếu nơi ở, công việc hoặc chuyến đi sắp tới có nguy cơ.</p>",
+    "<p><b>Chi phí:</b> chương trình tiêm miễn phí của Nhà nước dành cho trẻ em và phụ nữ có thai. Người lớn phần lớn tiêm theo hình thức tự nguyện và tự chi trả. "
+    "Hãy gọi trước cho cơ sở tiêm chủng để hỏi loại vắc xin đang có và giá.</p>",
+
+    h2(3, "tung-loai", "Từng loại vắc xin: điều cần biết"),
+    h3("cum", "Cúm: mỗi năm một mũi"),
+    ul([
+        "<b>Vì sao phải tiêm lại?</b> Vi rút cúm thay đổi liên tục nên vắc xin được cập nhật hằng năm.",
+        "<b>Khi nào?</b> Khoảng tháng 9–10, vì cơ thể cần chừng 2 tuần để tạo đủ kháng thể. Lỡ thời điểm này vẫn nên tiêm, do cúm ở nước ta lưu hành quanh năm.",
+        "<b>Loại nào?</b> Người từ 60 tuổi có thể chọn loại liều cao. Nếu không có, hãy tiêm loại thường, đừng chờ.",
+        "<b>Dị ứng trứng?</b> Hãy báo trước. Sách của Hội Y học dự phòng xếp dị ứng trứng vào chống chỉ định. WHO và Hoa Kỳ thì cho phép tiêm; WHO khuyên theo dõi ít nhất 15 phút tại nơi có thể cấp cứu.",
+    ]),
+    f"<p>Cách nhận biết và điều trị cúm có trong bài {lk(CUM, 'Cúm mùa')}.</p>",
+    h3("phe-cau", "Phế cầu: phòng viêm phổi, nhiễm trùng máu và viêm màng não"),
+    "<p>Phế cầu là vi khuẩn hay gây viêm phổi nặng ở người từ 50 tuổi và người có bệnh mạn tính. Vắc xin có hai họ: loại cộng hợp (PCV13, PCV15, PCV20) và loại polysaccharide (PPSV23). Con số là số típ vi khuẩn mà vắc xin phòng được.</p>",
+    table(["Bạn đã từng tiêm", "Nên làm gì tiếp?"], [
+        ["Chưa tiêm lần nào, hoặc không nhớ", "Một mũi PCV20 là đủ. Hoặc PCV15 trước, sau đó PPSV23: thường cách ít nhất 1 năm, sớm nhất là 8 tuần nếu suy giảm miễn dịch"],
+        ["Chỉ PCV13 hoặc chỉ PPSV23", "Một mũi PCV20, cách mũi trước ít nhất 1 năm"],
+        ["Cả PCV13 và PPSV23", "Hỏi bác sĩ về một mũi PCV20, cách mũi cuối ít nhất 5 năm"],
+    ]),
+    f"<p>Người khỏe mạnh không cần tiêm nhắc PPSV23 thường quy. Xem thêm bài {lk(VPHOI, 'Viêm phổi mắc phải cộng đồng')}.</p>",
+    h3("zona", "Zona (giời leo): hai mũi từ 50 tuổi"),
+    "<p>Ai từng mắc thủy đậu đều có thể bị zona, vì vi rút nằm yên trong hạch thần kinh rồi hoạt động lại. Theo WHO, khoảng <b>1 trong 3 người</b> sẽ mắc trong đời; trong số người sống đến 85 tuổi, khoảng một nửa từng bị. "
+    "Khoảng 5–30% người bệnh bị đau dai dẳng sau zona, có khi kéo dài nhiều tháng đến nhiều năm.</p>",
+    ul([
+        "<b>Lịch tiêm</b>: 2 mũi, cách 2–6 tháng. Người suy giảm miễn dịch có thể tiêm mũi hai sau 1–2 tháng.",
+        "<b>Mũi hai rất quan trọng.</b> Nếu trễ hẹn, kể cả hơn một năm, vẫn nên tiêm tiếp và không cần làm lại từ đầu.",
+        "<b>Hiệu quả</b>: một nghiên cứu theo dõi trong thực tế cho thấy giảm khoảng 70% số ca mắc ở người từ 50 tuổi, và khoảng 64% ở người có bệnh làm suy giảm miễn dịch. Miễn dịch còn duy trì đến 11 năm sau tiêm.",
+        "<b>Đã từng bị zona vẫn nên tiêm</b>, sau khi qua giai đoạn cấp. Không cần xét nghiệm xem từng mắc thủy đậu hay chưa.",
+        "<b>Phản ứng hay gặp</b>: đau chỗ tiêm (khoảng 8 trên 10 người), mệt, sốt, đau cơ; thường hết sau 1–3 ngày. Nên chọn ngày hôm sau không phải làm việc nặng.",
+    ]),
+    h3("viem-gan-b", "Viêm gan B: thử máu trước khi tiêm"),
+    "<p>Khoảng 9,4% người từ 18 tuổi ở nước ta đang nhiễm viêm gan B và phần lớn không biết. Vì vậy cần xét nghiệm trước để không bỏ sót người cần điều trị:</p>",
+    table(["Kết quả xét nghiệm", "Việc cần làm"], [
+        ["<b>HBsAg dương tính</b>", "Đang nhiễm: không tiêm, đi khám chuyên khoa gan"],
+        ["HBsAg âm tính, <b>anti-HBc dương tính</b>", "Đã từng nhiễm: không cần tiêm. Báo bác sĩ trước khi hóa trị hoặc dùng thuốc ức chế miễn dịch"],
+        ["Chỉ <b>anti-HBs từ 10 mIU/mL</b>", "Đã có miễn dịch. Nếu trước đây tiêm chưa đủ mũi thì hoàn tất"],
+        ["<b>Cả ba đều âm tính</b>", "Tiêm 3 mũi (0, 1, 6 tháng). Nếu có điều kiện, thử lại anti-HBs sau mũi cuối 1–2 tháng"],
+    ]),
+    ul([
+        "<b>Đừng để muộn.</b> Theo WHO, tỉ lệ tạo được miễn dịch từ 90% trở lên khi tiêm trước 50 tuổi, và giảm còn khoảng 80% ở tuổi 60. Nếu tiêm đủ mà không đáp ứng, có thể tiêm thêm một đợt 3 mũi.",
+        "<b>Người đái tháo đường</b> là nhóm được nhấn mạnh nên tiêm. Hãy nói rõ bệnh nền, vì nhãn của một loại vắc xin ghi chống chỉ định ở người bệnh tim, thận, gan và đái tháo đường; khi đó cần chọn loại khác.",
+        f"<b>Vợ chồng, người sống cùng nhà với người nhiễm</b> nên xét nghiệm và tiêm. Cách đọc ba xét nghiệm có trong bài {k(K2, 'Đọc kết quả xét nghiệm máu, nước tiểu', '#viem-gan')}.",
+    ]),
+    h3("uon-van", "Uốn ván, bạch hầu, ho gà: nhắc lại mỗi 10 năm"),
+    "<p>Trong các lần nhắc, nên có ít nhất một mũi có thêm thành phần ho gà (Tdap). Khi bị thương, hãy rửa sạch vết thương và đi khám ngay trong ngày. Việc tiêm tùy vào mũi gần nhất:</p>",
+    ul([
+        "<b>Đã tiêm đủ, mũi cuối cách đây 5–10 năm</b>: vết thương sạch và nhỏ thì không cần tiêm; vết lớn hoặc bẩn cần thêm một mũi.",
+        "<b>Mũi cuối trên 10 năm, tiêm chưa đủ hoặc không nhớ</b>: cần tiêm một mũi. Với vết lớn hoặc bẩn, bác sĩ có thể tiêm thêm huyết thanh (globulin) kháng uốn ván.",
+    ]),
+    h3("rsv", "RSV: vi rút hợp bào hô hấp"),
+    "<p>RSV không chỉ gây bệnh ở trẻ nhỏ. Ở người lớn tuổi hoặc người có bệnh tim, phổi, đái tháo đường, bệnh thận, béo phì, vi rút này có thể gây viêm phổi và làm nặng thêm suy tim, bệnh phổi tắc nghẽn. "
+    "Vắc xin tiêm <b>một mũi</b> từ 60 tuổi, hoặc từ 50 tuổi nếu có bệnh nền. Hiện chưa có khuyến cáo tiêm nhắc lại. "
+    "Hội chứng Guillain-Barré (yếu liệt do viêm dây thần kinh) là biến cố rất hiếm: ước tính tăng thêm khoảng 18 ca trên 1 triệu liều với một loại vắc xin RSV. Nếu bạn từng mắc hội chứng này, hãy báo trước khi tiêm.</p>",
+    h3("sot-xuat-huyet", "Sốt xuất huyết"),
+    ul([
+        "<b>Lịch tiêm</b>: 2 mũi, cách 3 tháng. Không cần thử máu xem đã từng mắc hay chưa. Lần mắc thứ hai thường dễ nặng hơn, nên người đã từng mắc cũng cần phòng bệnh.",
+        "<b>Đây là vắc xin sống</b>, nên không dùng cho người suy giảm miễn dịch, đang uống corticoid liều cao, đang mang thai hoặc cho con bú.",
+        "<b>Từ 60 tuổi, hãy bàn kỹ với bác sĩ.</b> Bộ Y tế (12/2026) ghi nhận nhóm tuổi này có tỉ lệ nhập viện và tử vong do sốt xuất huyết cao hơn 3–5 lần. Tuy nhiên WHO (2024) tạm giới hạn đến 60 tuổi, chờ thêm dữ liệu về hiệu quả và an toàn.",
+        "<b>Tiêm rồi vẫn phải diệt muỗi</b>, lăng quăng và ngủ màn.",
+    ]),
+    h3("hpv", "HPV: cho cả nam và nữ, đến 45 tuổi"),
+    f"<p>Vắc xin phòng các bệnh do HPV như ung thư cổ tử cung, ung thư hậu môn, mụn cóc sinh dục. Hiệu quả cao nhất khi tiêm trước lần quan hệ tình dục đầu tiên; càng lớn tuổi lợi ích càng giảm. "
+    f"Từ 15 đến 45 tuổi cần 3 mũi (0, 2, 6 tháng). Vắc xin chỉ phòng, không chữa được nhiễm HPV đã có, nên phụ nữ đã tiêm <b>vẫn phải tầm soát ung thư cổ tử cung</b>. Xem bài {k(K3, 'Tầm soát ung thư ở người lớn', '#co-tu-cung')}.</p>",
+    h3("covid-19", "COVID-19: tình hình tại Việt Nam"),
+    "<p>Theo sách của Hội Y học dự phòng (thông tin đến hết năm 2025), các vắc xin COVID-19 <b>hiện không còn được sử dụng tại Việt Nam</b> vì đã hết thời hạn cấp phép khẩn cấp. "
+    "WHO (7/2026) vẫn khuyên nhóm nguy cơ cao nhất, như người từ 75–80 tuổi, người từ 60 tuổi có bệnh nền nặng và người suy giảm miễn dịch, tiêm ít nhất một liều mỗi năm. "
+    "Nếu bạn thuộc nhóm này, hãy hỏi cơ sở tiêm chủng xem đã có vắc xin mới được cấp phép hay chưa.</p>",
+    h3("dai", "Bị chó, mèo cắn hoặc cào: xử trí bệnh dại ngay"),
+    "<p>Bệnh dại khi đã phát thì gần như chắc chắn tử vong, nhưng phòng được nếu xử trí sớm. <b>Rửa vết thương ngay bằng xà phòng dưới vòi nước ít nhất 15 phút</b>, rồi đến cơ sở tiêm chủng hoặc bệnh viện ngay trong ngày. "
+    "Người chưa từng tiêm cần 5 mũi vào các ngày 0, 3, 7, 14, 28; vết thương nặng có thể cần thêm huyết thanh kháng dại. Sau khi bị cắn, <b>không có chống chỉ định</b> tiêm vắc xin dại, kể cả khi có bệnh nền hoặc đang mang thai.</p>",
+
+    h2(4, "benh-nen", "Có bệnh nền thì ưu tiên gì?"),
+    table(["Bạn có", "Nên ưu tiên", "Điều cần lưu ý"], [
+        ["<b>Bệnh tim mạch, từng đột quỵ</b>", "Cúm mỗi năm, phế cầu, RSV (từ 50 tuổi), zona (từ 50 tuổi)", "Báo trước nếu đang dùng thuốc chống đông hoặc có bệnh dễ chảy máu"],
+        ["<b>COPD, hen</b>", "Cúm mỗi năm, phế cầu, RSV (từ 50 tuổi), nhắc uốn ván – bạch hầu – ho gà", "Tiêm khi bệnh đang ổn định"],
+        ["<b>Đái tháo đường</b>", "Cúm mỗi năm, phế cầu, viêm gan B, RSV (từ 50 tuổi), zona", "Hỏi loại vắc xin viêm gan B phù hợp"],
+        ["<b>Bệnh thận mạn</b>", "Cúm mỗi năm; phế cầu và viêm gan B, nhất là khi eGFR dưới 30", "Bộ Y tế (2024): thử anti-HBs 1–2 tháng sau khi tiêm đủ, sau đó mỗi năm"],
+        ["<b>Bệnh gan mạn</b>", "Cúm, phế cầu; viêm gan A và B nếu chưa có miễn dịch", "Thử máu trước khi tiêm viêm gan B"],
+        ["<b>Sắp hóa trị, cắt lách, ghép tạng hoặc dùng thuốc ức chế miễn dịch</b>", "Phế cầu, cúm, zona, viêm gan B", "Nếu kịp, tiêm trước khi bắt đầu điều trị; riêng phế cầu trước ít nhất 2 tuần"],
+    ]),
+    "<p><b>Suy giảm miễn dịch thì không tiêm vắc xin sống</b>: sởi – quai bị – rubella, thủy đậu, sốt xuất huyết. Vắc xin bất hoạt vẫn tiêm được, nhưng cơ thể đáp ứng kém hơn. "
+    "Trong thời gian hóa trị hoặc xạ trị, thường chỉ tiêm vắc xin cúm bất hoạt; vắc xin phế cầu nên chờ ít nhất 3 tháng sau khi kết thúc. Người dùng corticoid trên 14 ngày phải dừng thuốc ít nhất 1 tháng mới tiêm được vắc xin sống; <b>không tự ngưng thuốc</b>, hãy hỏi bác sĩ điều trị. "
+    "Người sống cùng nhà cũng nên tiêm đủ, vì đó là một lớp bảo vệ cho người bệnh.</p>",
+    f"<p>Mức eGFR được giải thích trong bài {lk(THAN, 'Bệnh thận mạn')}.</p>",
+
+    h2(5, "so-sanh", "Việt Nam và quốc tế khác nhau ở đâu?"),
+    table(["Vắc xin", "Việt Nam (Hội Y học dự phòng, Bộ Y tế)", "WHO", "Hoa Kỳ"], [
+        ["<b>Cúm</b>", "Mọi người lớn, mỗi năm", "Ưu tiên nhân viên y tế, người có bệnh nền, người lớn tuổi, phụ nữ mang thai", "Mọi người từ 19 tuổi. Từ 65 tuổi ưu tiên loại tăng cường, nhưng không chờ nếu chưa có"],
+        ["<b>Phế cầu</b>", "Từ 60 tuổi; mọi tuổi nếu có bệnh nền", "Các nước nên ưu tiên trẻ em trước (2021)", "Mọi người từ 50 tuổi; 19–49 tuổi nếu có bệnh nền"],
+        ["<b>Zona</b>", "Từ 50 tuổi; từ 18 tuổi nếu nguy cơ cao", "Người lớn tuổi, ở những nước mà zona là vấn đề sức khỏe quan trọng", "–"],
+        ["<b>RSV</b>", "Từ 60 tuổi; từ 50 tuổi nếu có bệnh nền", "–", "Từ 75 tuổi; 50–74 tuổi nếu có nguy cơ"],
+        ["<b>Sốt xuất huyết</b>", "Từ 4 tuổi, không ghi giới hạn tuổi trên", "Trẻ 6–16 tuổi ở vùng dịch nặng; người có bệnh nền đến 60 tuổi", "–"],
+        ["<b>COVID-19</b>", "Không còn sử dụng (thông tin đến hết 2025)", "Nhóm nguy cơ cao nhất: ít nhất 1 liều mỗi năm", "Mọi người từ 19 tuổi, mỗi năm; từ 65 tuổi 2 mũi"],
+    ]),
+    "<p>Dấu “–” nghĩa là bài chưa dùng nguồn của tổ chức đó cho mục này. Các mốc tuổi khác nhau vì mỗi nơi có loại vắc xin, chi phí và tình hình bệnh khác nhau. Khi ở Việt Nam, hãy theo khuyến cáo trong nước và tư vấn của bác sĩ khám trước tiêm.</p>",
+
+    h2(6, "truoc-trong-sau", "Trước, trong và sau khi tiêm"),
+    h3("truoc-tiem", "Trước khi tiêm: năm điều cần nói với bác sĩ"),
+    ul([
+        "Bạn đang mắc bệnh gì, có sốt hay đang điều trị đợt cấp không.",
+        "Các thuốc đang uống, nhất là corticoid, thuốc ức chế miễn dịch, thuốc chống đông.",
+        "Từng dị ứng thuốc, thức ăn hoặc phản ứng nặng với lần tiêm trước.",
+        "Đang mang thai, có thể mang thai hoặc đang cho con bú.",
+        "Đã tiêm những gì, khi nào. Mang theo sổ tiêm hoặc ảnh chụp.",
+    ]),
+    table(["Tình huống", "Có tiêm được không?"], [
+        ["Cảm nhẹ không sốt, đang uống kháng sinh", "Thường vẫn tiêm được"],
+        ["Bệnh mạn tính đang ổn định", "Tiêm được, và là nhóm nên tiêm"],
+        ["Sốt từ 38°C, bệnh cấp tính, bệnh mạn tính đang nặng lên", "Hoãn, tiêm khi ổn định"],
+        ["Từng phản vệ nặng với đúng loại vắc xin hoặc thành phần đó", "Không tiêm loại đó"],
+    ]),
+    h3("sau-tiem", "Sau khi tiêm: theo dõi những gì?"),
+    fig("vx-sau-tiem.svg", "Các mốc theo dõi sau khi tiêm vắc xin: ở lại 30 phút, theo dõi tại nhà ít nhất 24 giờ, phản ứng nhẹ hết trong vài ngày đến một tuần", "Theo dõi sau khi tiêm vắc xin. " + GRAPHIC),
+    ul([
+        "<b>30 phút đầu</b>: ngồi lại tại điểm tiêm. Phản ứng dị ứng nặng rất hiếm nhưng có thể xảy ra nhanh và cần được xử trí ngay.",
+        "<b>Ít nhất 24 giờ tiếp theo</b>: theo dõi tại nhà nhiệt độ, nhịp thở, tinh thần, chỗ tiêm. Người cao tuổi sống một mình nên có người đến ở cùng.",
+        "<b>Phản ứng thường gặp</b>: sốt nhẹ dưới 38,5°C, đau hoặc sưng nhẹ chỗ tiêm, mệt; hết sau vài ngày đến một tuần. Uống nhiều nước, nghỉ ngơi, không đè và không đắp bất cứ thứ gì lên chỗ tiêm. Thuốc hạ sốt dùng theo hướng dẫn của nhân viên y tế.",
+        "<b>Ghi lại</b> tên vắc xin, ngày tiêm, ngày hẹn. Xin giấy xác nhận hoặc kiểm tra trên hồ sơ điện tử.",
+    ]),
+
+    h2(7, "tinh-huong", "Nhiều mũi cùng lúc, lỡ hẹn, mất sổ: xử trí thế nào?"),
+    table(["Tình huống", "Cách xử trí"], [
+        ["<b>Tiêm nhiều loại trong một buổi</b>", "Được, ở các vị trí khác nhau. Cúm và phế cầu thường tiêm cùng buổi. Có thể mệt và đau cơ nhiều hơn một chút"],
+        ["<b>Hai vắc xin sống</b>", "Tiêm cùng ngày, hoặc cách nhau ít nhất 4 tuần. Riêng vắc xin sốt xuất huyết: không tiêm cùng ngày với vắc xin sống khác, trừ sốt vàng"],
+        ["<b>Lỡ hẹn mũi tiếp theo</b>", "Tiêm tiếp mũi còn thiếu, không cần làm lại từ đầu"],
+        ["<b>Mất sổ, không nhớ đã tiêm gì</b>", "Không có giấy tờ thì coi như chưa tiêm. Riêng viêm gan B có thể thử máu để biết"],
+        ["<b>Đã tiêm đủ mà vẫn mắc bệnh</b>", "Có thể xảy ra, vì không vắc xin nào bảo vệ 100% và mức bảo vệ khác nhau tùy loại. Hãy đi khám như bình thường"],
+    ]),
+
+    h2(8, "vi-du", "Ví dụ: kế hoạch cho một người 65 tuổi bị đái tháo đường"),
+    "<p>Người này không nhớ đã tiêm gì trong 10 năm qua. Kế hoạch dưới đây chỉ để hình dung; bác sĩ khám trước tiêm sẽ điều chỉnh cho từng người.</p>",
+    table(["Lần", "Thời điểm", "Việc nên làm"], [
+        ["1", "Tháng đầu", "Khám, thử máu viêm gan B (ba xét nghiệm). Tiêm cúm và phế cầu"],
+        ["2", "1 tháng sau", "Zona mũi 1; uốn ván – bạch hầu – ho gà; viêm gan B mũi 1 nếu cần"],
+        ["3", "2 tháng sau", "RSV; viêm gan B mũi 2"],
+        ["4", "3–7 tháng sau", "Zona mũi 2 (cách mũi 1 từ 2 đến 6 tháng)"],
+        ["5", "7 tháng sau", "Viêm gan B mũi 3"],
+        ["Mỗi năm", "Tháng 9–10", "Cúm, đồng thời xem lại sổ tiêm"],
+    ]),
+    f"<p>Hãy mang danh sách thuốc và sổ tiêm mỗi lần đi khám. Xem bài {k(K6, 'Chuẩn bị đi khám')}.</p>",
+    box("danger", "Báo nhân viên y tế hoặc gọi 115 ngay nếu sau tiêm có",
+        ul([
+            "Nổi mày đay, ngứa khắp người, sưng mặt hoặc môi.",
+            "Khó thở, thở rít, tức ngực.",
+            "Đau bụng, nôn; choáng, lạnh tay chân hoặc ngất.",
+            "Co giật, lơ mơ, gọi hỏi không đáp ứng, tím tái.",
+        ]) + f"<p>Sốt trên 39°C hoặc phản ứng nặng dần sau khi về nhà: đến bệnh viện ngay, mang theo phiếu tiêm. Xem thêm {NGUYHIEM}.</p>"),
+])
+F5 = [
+    ("Tôi không nhớ đã tiêm những gì, có phải tiêm lại hết không?",
+     "Nếu không có sổ hoặc giấy tờ thì coi như chưa tiêm. Với viêm gan B, thử máu sẽ biết bạn đã có miễn dịch hay chưa. Các loại còn lại, bác sĩ khám trước tiêm sẽ chọn những mũi cần nhất theo tuổi và bệnh nền."),
+    ("Đang cảm nhẹ hoặc đang uống kháng sinh có tiêm được không?",
+     "Bệnh nhẹ, không sốt hoặc đang uống kháng sinh thường không phải lý do để hoãn. Hãy hoãn khi sốt từ 38°C hoặc đang mắc bệnh cấp tính nặng."),
+    ("Đang uống thuốc huyết áp, thuốc tiểu đường có tiêm được không?",
+     "Được, khi bệnh đang ổn định; đây là nhóm nên tiêm. Cứ uống thuốc như bình thường. Nếu bạn dùng thuốc chống đông hoặc có bệnh dễ chảy máu, hãy báo trước để nhân viên y tế chọn cách tiêm phù hợp."),
+    ("Tôi đã bị zona rồi, có cần tiêm nữa không?",
+     "Vẫn nên tiêm, vì zona có thể tái phát. Hãy đợi hết giai đoạn cấp, khi mụn nước đã lành, rồi hỏi bác sĩ về lịch 2 mũi."),
+    ("Tôi 48 tuổi, tiêm HPV còn ích lợi không?",
+     "Vắc xin HPV đang được dùng tại Việt Nam cho người đến 45 tuổi. Sau tuổi này, với phụ nữ, việc có ích nhất là tầm soát ung thư cổ tử cung đúng hẹn."),
+    ("Tiêm cúm và phế cầu cùng một ngày có sao không?",
+     "Không sao. Hai loại này thường được tiêm cùng buổi, ở hai vị trí khác nhau. Bạn có thể thấy mệt và đau cơ nhiều hơn một chút so với tiêm riêng."),
+    ("Bố mẹ tôi trên 80 tuổi, còn nên tiêm không?",
+     "Nên, vì tuổi càng cao, cúm, phế cầu và zona càng dễ gây biến chứng. Khuyến cáo trong nước không ghi giới hạn tuổi trên cho vắc xin cúm và phế cầu. Hãy đưa các cụ đến khám trước tiêm khi bệnh nền đang ổn định và theo dõi sát trong 24 giờ đầu."),
 ]
