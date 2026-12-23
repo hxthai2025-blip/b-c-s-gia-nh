@@ -787,7 +787,7 @@ b = head(W, "Tầm soát từ bao nhiêu tuổi?", "Tùy mức nguy cơ của t�
 rows = [(GRN, ["45", "tuổi"], "Nguy cơ trung bình", ["Không triệu chứng, không có người thân mắc bệnh.", "Tầm soát đều đến 75 tuổi; 76–85 tuổi hỏi bác sĩ."]),
         (BLU, ["40", "tuổi"], "Một người thân ruột thịt mắc bệnh từ 60 tuổi", ["Các lựa chọn xét nghiệm và khoảng cách giống", "người nguy cơ trung bình, nhưng bắt đầu sớm hơn."]),
         (ORG, ["40", "hoặc", "sớm hơn"], "Người thân mắc trước 60 tuổi, hoặc từ 2 người", ["Từ 40 tuổi, hoặc sớm hơn 10 năm so với tuổi người", "thân mắc trẻ nhất. Nội soi mỗi 5 năm."]),
-        (RED, ["Theo", "chuyên", "khoa"], "Nguy cơ rất cao", ["Lynch: nội soi từ 20–25 tuổi, mỗi 1–2 năm.", "Viêm loét đại tràng, Crohn: từ khoảng 8 năm mắc bệnh."])]
+        (RED, ["Theo", "chuyên", "khoa"], "Nguy cơ rất cao", ["Lynch: nội soi từ 20–25 tuổi, mỗi 1–2 năm.", "Viêm loét đại tràng, Crohn: từ 8 năm sau triệu chứng đầu."])]
 for i, (c, lab, ti, de) in enumerate(rows):
     y = 130 + i * 158
     b += f'<rect x="40" y="{y}" width="680" height="142" rx="18" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="132" height="142" rx="18" fill="{c}"/><rect x="154" y="{y}" width="18" height="142" fill="{c}"/>'
@@ -979,6 +979,40 @@ for x, a in ((180, "1 năm"), (380, "3 năm sau đó"), (580, "mỗi 5 năm")):
 b += band(600, 96, ["Soi sớm hơn (3–6 tháng) nếu trước mổ chưa soi hết đại tràng.", "Có thể dày hơn khi phát hiện polyp mới."], size=18, gap=32)
 b += src(H, "Theo NCCN và ASCRS; NICE khuyên theo dõi CEA và CT trong 3 năm đầu")
 files["smdt-theo-doi.svg"] = svg(W, H, b, "Lịch theo dõi sau điều trị ung thư đại tràng: khám, CEA, CT và nội soi")
+
+# ---- 56. Cách cắt polyp theo kích thước ----
+W, H = 760, 800
+b = head(W, "Cắt polyp: kích thước nào, cách nào?", "Nguyên tắc: cắt trọn polyp kèm một viền niêm mạc lành")
+rows = [("Dưới 10 mm", GRN, 13, "Thòng lọng lạnh, không dùng điện", ["Lấy thêm viền lành 1–2 mm.", "Thường về trong ngày."]),
+        ("10–19 mm", BLU, 22, "Thòng lọng có dòng điện", ["Dành cho polyp không cuống.", "Theo dõi chảy máu trong khoảng 2 tuần."]),
+        ("Từ 20 mm", ORG, 34, "Tiêm nâng niêm mạc rồi cắt (EMR)", ["Đốt viền vết cắt để giảm mọc lại.", "Cắt nhiều mảnh: soi kiểm tra trong khoảng 6 tháng."]),
+        ("Nghi ung thư sâu", RED, 40, "Hội chẩn, có thể cần phẫu thuật", ["Một số trường hợp chọn lọc cắt tách dưới", "niêm mạc (ESD) tại trung tâm có kinh nghiệm."])]
+for i, (n, c, r, ti, de) in enumerate(rows):
+    y = 130 + i * 142
+    b += f'<rect x="40" y="{y}" width="680" height="128" rx="18" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="190" height="128" rx="18" fill="#F1F6FB"/>'
+    b += f'<path d="M62 {y+88} L208 {y+88}" stroke="#E58E7B" stroke-width="8" stroke-linecap="round"/><path d="M{135-r} {y+84} A{r} {r} 0 0 1 {135+r} {y+84} Z" fill="{c}"/>'
+    b += t(135, y + 116, n, 19, 800, INK, "middle") + t(250, y + 44, ti, 21, 800, INK) + lines(250, y + 76, de, 18, 28, 500, MUTED)
+b += band(702, 56, ["Không dùng kìm sinh thiết để cắt polyp vì dễ bỏ sót mô."], size=18)
+b += src(H, "Theo ESGE 2024 (Hội Nội soi Tiêu hóa châu Âu)")
+files["polyp-cach-cat.svg"] = svg(W, H, b, "Cách cắt polyp đại tràng theo kích thước, từ dưới 10 mm đến trên 20 mm")
+
+# ---- 57. Nhu cầu dinh dưỡng mỗi ngày ----
+W, H = 760, 860
+b = head(W, "Mỗi ngày cần ăn uống bao nhiêu?", "Tính theo cân nặng của người bệnh ung thư đã ổn định sau mổ", 32)
+b += f'<rect x="40" y="128" width="680" height="54" rx="12" fill="{NAVY}"/>' + t(60, 162, "Nhu cầu", 18, 800, "#fff") + t(484, 162, "Nặng 50 kg", 18, 800, "#fff", "middle") + t(636, 162, "Nặng 60 kg", 18, 800, "#fff", "middle")
+rows = [("Năng lượng", "25–30 kcal cho mỗi kg", ["1.250–1.500", "kcal"], ["1.500–1.800", "kcal"], ORG),
+        ("Chất đạm", "Ít nhất 1,2 g cho mỗi kg", ["Ít nhất", "60 g"], ["Ít nhất", "72 g"], GRN),
+        ("Nước", "30–40 ml cho mỗi kg", ["1,5–2 lít"], ["1,8–2,4 lít"], BLU)]
+for i, (n, d, a1, a2, c) in enumerate(rows):
+    y = 194 + i * 108
+    b += f'<rect x="40" y="{y}" width="680" height="96" rx="16" fill="#fff" stroke="#D7E6F2"/>' + t(60, y + 42, n, 22, 800, INK) + t(60, y + 72, d, 18, 500, MUTED)
+    for cx, v in ((484, a1), (636, a2)):
+        b += f'<rect x="{cx-70}" y="{y+12}" width="140" height="72" rx="16" fill="{c}"/>' + lines(cx, y + (55 if len(v) == 1 else 43), v, 19, 26, 800, "#fff", "middle")
+b += '<rect x="40" y="530" width="680" height="182" rx="16" fill="#E8F8F0"/>' + t(64, 568, "60 g đạm có thể đến từ (ước tính)", 20, 800, "#067647")
+b += dots(74, 606, ["150 g thịt nạc hoặc cá: khoảng 30 g", "1 quả trứng và 1 ly sữa 200 ml: khoảng 13 g", "100 g đậu phụ và cơm trong ngày: khoảng 20 g"], GRN, 19, 38)
+b += band(728, 82, ["Không nhịn ăn, không theo chế độ keto.", "Suy tim, suy thận: hỏi bác sĩ lượng nước và đạm phù hợp."], "#FFECEE", DRED, 18, 30)
+b += src(H, "Theo Bộ Y tế, Quyết định 1768/QĐ-BYT ngày 18/6/2026")
+files["smdt-dinh-duong.svg"] = svg(W, H, b, "Nhu cầu năng lượng, chất đạm và nước mỗi ngày của người bệnh ung thư")
 
 OUT.mkdir(exist_ok=True)
 for k, v in files.items():
