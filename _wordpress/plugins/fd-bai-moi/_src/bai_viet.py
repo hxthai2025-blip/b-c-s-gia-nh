@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sinh data/articles.json cho plugin fd-bai-moi (24 bài: 3 bài ưu tiên, 2 bài cơ xương khớp, Đợt 2, Đợt 3, chuyên đề Ung thư đại tràng và chuyên đề Ung thư dạ dày).
+"""Sinh data/articles.json cho plugin fd-bai-moi (26 bài: 3 bài ưu tiên, 2 bài cơ xương khớp, Đợt 2, Đợt 3, chuyên đề Ung thư đại tràng và chuyên đề Ung thư dạ dày).
 
 Chạy: python3 _wordpress/plugins/fd-bai-moi/_src/bai_viet.py
 {IMG} được plugin thay bằng đường dẫn thư mục img/ của plugin khi nhập.
@@ -518,6 +518,8 @@ if __name__ == "__main__":
     ARTICLES.extend(dot4())
     from bai_dot_5 import build as dot5
     ARTICLES.extend(dot5())
+    from bai_dot_6 import build as dot6
+    ARTICLES.extend(dot6())
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(ARTICLES, ensure_ascii=False, indent=1), encoding="utf-8")
     for a in ARTICLES:

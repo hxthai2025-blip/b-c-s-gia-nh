@@ -148,6 +148,8 @@ function fdbm_aliases() {
 		'viem-teo-chuyen-san-ruot-loan-san-da-day-bao-lau-noi-soi-lai' => 'viêm teo dạ dày, dị sản ruột, nghịch sản dạ dày, viêm dạ dày mạn',
 		'tam-soat-ung-thu-da-day-noi-soi-tu-may-tuoi'         => 'nội soi dạ dày, nội soi bao tử, tầm soát ung thư bao tử',
 		'sau-cat-da-day-an-uong-dumping-vitamin-b12-theo-doi' => 'mổ dạ dày ăn gì, cắt bao tử, hội chứng dumping',
+		'hoa-tri-ung-thu-da-day-tac-dung-phu-cham-soc-tai-nha' => 'vô hóa chất, truyền hóa chất, tác dụng phụ hóa trị, sốt khi hóa trị, thuốc miễn dịch, rụng tóc',
+		'ung-thu-da-day-giai-doan-cuoi-giam-dau-cham-soc-tai-nha' => 'giảm đau ung thư, morphin, chăm sóc giảm nhẹ, chăm sóc cuối đời, ung thư di căn',
 	);
 }
 
@@ -284,6 +286,16 @@ function fdbm_data() {
 	/* chỉ mục tìm nhanh: bài, bệnh lý, chuyên mục, chuyên đề đã đăng + mục của công cụ tra cứu triệu chứng */
 	$index = array();
 	$alias = fdbm_aliases();
+	/* chuyên đề đứng trước: danh sách gợi ý chỉ hiện 8 mục, trang chuyên đề dẫn tới đủ các bài */
+	if ( taxonomy_exists( 'chuyen_de' ) ) {
+		$terms = get_terms( array( 'taxonomy' => 'chuyen_de', 'hide_empty' => true ) );
+		foreach ( is_wp_error( $terms ) ? array() : $terms as $t ) {
+			$l = get_term_link( $t );
+			if ( ! is_wp_error( $l ) ) {
+				$index[] = array( 'n' => 'Chuyên đề ' . $t->name, 'u' => $l, 't' => 'Chuyên đề' );
+			}
+		}
+	}
 	$posts = get_posts(
 		array(
 			'post_type'      => array( 'post', 'benh_ly' ),
@@ -291,6 +303,14 @@ function fdbm_data() {
 			'posts_per_page' => 400,
 			'no_found_rows'  => true,
 		)
+	);
+	/* mới nhất trước; bài cùng ngày trong một chuyên đề xếp theo thứ tự bài, để bài mở đầu hiện trước */
+	usort(
+		$posts,
+		function ( $a, $b ) {
+			$d = strcmp( $b->post_date, $a->post_date );
+			return $d ? $d : (int) get_post_meta( $a->ID, 'fdc_series_order', true ) <=> (int) get_post_meta( $b->ID, 'fdc_series_order', true );
+		}
 	);
 	foreach ( $posts as $p ) {
 		$cats = get_the_category( $p->ID );
@@ -306,15 +326,6 @@ function fdbm_data() {
 	}
 	foreach ( get_categories( array( 'hide_empty' => true ) ) as $cat ) {
 		$index[] = array( 'n' => $cat->name, 'u' => get_category_link( $cat ), 't' => 'Chuyên mục' );
-	}
-	if ( taxonomy_exists( 'chuyen_de' ) ) {
-		$terms = get_terms( array( 'taxonomy' => 'chuyen_de', 'hide_empty' => true ) );
-		foreach ( is_wp_error( $terms ) ? array() : $terms as $t ) {
-			$l = get_term_link( $t );
-			if ( ! is_wp_error( $l ) ) {
-				$index[] = array( 'n' => 'Chuyên đề ' . $t->name, 'u' => $l, 't' => 'Chuyên đề' );
-			}
-		}
 	}
 	foreach ( $sym_url as $s ) {
 		$index[] = array( 'n' => $s['name'], 'u' => $s['url'], 't' => 'Tra cứu triệu chứng' );

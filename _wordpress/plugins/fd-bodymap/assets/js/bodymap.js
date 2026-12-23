@@ -125,7 +125,10 @@
 
   /* tìm nhanh trên chỉ mục nội dung đã đăng (dữ liệu thật từ WordPress) */
   function norm(s) { return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d"); }
-  var INDEX = (DATA.index || []).map(function (x) { return { n: x.n, u: x.u, t: x.t, k: norm(x.n + " " + x.t + " " + (x.a || "")) }; });
+  function low(s) { return (s || "").toLowerCase().normalize("NFC"); }
+  var INDEX = (DATA.index || []).map(function (x) { var s = x.n + " " + x.t + " " + (x.a || ""); return { n: x.n, u: x.u, t: x.t, k: norm(s), r: low(s) }; });
+  /* khớp nguyên cụm có dấu lên trước, rồi cụm không dấu: gõ "bệnh trĩ" thì các bài chỉ có chữ "điều trị" xuống sau */
+  function rank(x, raw, q) { return (x.u ? 4 : 0) + (x.r.indexOf(raw) >= 0 ? 2 : 0) + (x.k.indexOf(q) >= 0 ? 1 : 0); }
   $$(".bm-search").forEach(function (box) {
     var inp = $("input", box), ul = $(".bm-sug", box), timer, active = -1;
     function close() { ul.hidden = true; inp.setAttribute("aria-expanded", "false"); active = -1; }
@@ -143,7 +146,7 @@
           if (seen[x.n + x.u]) return false;
           for (var i = 0; i < words.length; i++) if (x.k.indexOf(words[i]) < 0) return false;
           seen[x.n + x.u] = 1; return true;
-        }).sort(function (a, b) { return (b.u ? 1 : 0) - (a.u ? 1 : 0); }).slice(0, 8);
+        }).sort(function (a, b) { return rank(b, low(raw), q) - rank(a, low(raw), q); }).slice(0, 8);
         if (!out.length) {
           var l = el("li"); var m = el("div", "msg", "Chưa có bài về “" + raw + "”. ");
           var s = link("Tìm trong toàn bộ trang", box.querySelector("form").action + "?s=" + encodeURIComponent(raw)); m.appendChild(s);

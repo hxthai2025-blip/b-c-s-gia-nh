@@ -1356,6 +1356,188 @@ b += band(680, 84, ["PET-CT: chỉ khi nghi tái phát hoặc dấu ấn ung th�
 b += src(H, "Theo Bộ Y tế (QĐ 3127)")
 files["scdd-theo-doi.svg"] = svg(W, H, b, "Lịch theo dõi sau điều trị ung thư dạ dày theo Bộ Y tế: khám, dấu ấn, CT và nội soi")
 
+# ================ Bổ sung chuyên đề Ung thư dạ dày: bài 7 (hóa trị) và bài 8 (giai đoạn muộn) ================
+def dang_nguoi(cx, y, c="#DCE9F5"):
+    """Dáng người nhìn từ phía trước, cao khoảng 640; cx là trục giữa, y là đỉnh đầu."""
+    g = lambda d, w: f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+    s = f'<circle cx="{cx}" cy="{y+46}" r="44" fill="{c}"/><rect x="{cx-17}" y="{y+82}" width="34" height="36" fill="{c}"/>'
+    s += f'<path d="M{cx-84} {y+150} Q{cx-82} {y+112} {cx-40} {y+108} H{cx+40} Q{cx+82} {y+112} {cx+84} {y+150} L{cx+66} {y+300} L{cx+70} {y+396} H{cx-70} L{cx-66} {y+300} Z" fill="{c}"/>'
+    s += g(f"M{cx-72} {y+142} L{cx-104} {y+262} L{cx-118} {y+372}", 32) + g(f"M{cx+72} {y+142} L{cx+104} {y+262} L{cx+118} {y+372}", 32)
+    s += g(f"M{cx-36} {y+392} L{cx-40} {y+520} L{cx-40} {y+628}", 54) + g(f"M{cx+36} {y+392} L{cx+40} {y+520} L{cx+40} {y+628}", 54)
+    s += f'<ellipse cx="{cx-120}" cy="{y+396}" rx="17" ry="24" fill="{c}"/><ellipse cx="{cx+120}" cy="{y+396}" rx="17" ry="24" fill="{c}"/>'
+    s += f'<ellipse cx="{cx-46}" cy="{y+654}" rx="32" ry="15" fill="{c}"/><ellipse cx="{cx+46}" cy="{y+654}" rx="32" ry="15" fill="{c}"/>'
+    return s
+
+def phoi(cx, y, c="#F3B6A6"):
+    return (f'<path d="M{cx-8} {y+4} C{cx-20} {y-8} {cx-46} {y+10} {cx-52} {y+58} C{cx-54} {y+82} {cx-40} {y+86} {cx-12} {y+76} Z" fill="{c}"/>'
+            f'<path d="M{cx+8} {y+4} C{cx+20} {y-8} {cx+46} {y+10} {cx+52} {y+58} C{cx+54} {y+82} {cx+40} {y+86} {cx+12} {y+76} Z" fill="{c}"/>')
+
+def noi(x1, y1, x2, y2, c):
+    """Đường dẫn từ chú thích tới điểm trên cơ thể."""
+    return f'<path d="M{x1} {y1} L{x2} {y2}" stroke="{c}" stroke-width="2.5" fill="none"/><circle cx="{x2}" cy="{y2}" r="6" fill="{c}" stroke="#fff" stroke-width="2"/>'
+
+def noi2(x1, y1, xe, x2, y2, c):
+    """Đường dẫn gấp khúc: đi ngang qua hết phần chữ rồi mới tới điểm trên cơ thể."""
+    return f'<path d="M{x1} {y1} H{xe} L{x2} {y2}" stroke="{c}" stroke-width="2.5" fill="none" stroke-linejoin="round"/><circle cx="{x2}" cy="{y2}" r="6" fill="{c}" stroke="#fff" stroke-width="2"/>'
+
+# ---- 77. Ba mức xử trí khi hóa trị (hình đầu bài 7) ----
+W, H = 760, 1010
+b = head(W, "Đang hóa trị: khi nào cần đi viện?", "Ba mức xử trí cho người bệnh và gia đình")
+def muc(y, h, c, bg, title, items, size=19, gap=36):
+    return panel(40, y, 680, h, c, bg, title) + dots(72, y + 92, items, c, size, gap, 600)
+b += muc(126, 216, GRN, "#E8F8F0", "TỰ CHĂM SÓC TẠI NHÀ", ["Buồn nôn nhẹ, chán ăn, thay đổi mùi vị", "Mệt nhưng vẫn đi lại, ăn uống được", "Rụng tóc, khô da tay chân, táo bón nhẹ"], gap=40)
+b += muc(358, 246, ORG, "#FFF4E5", "GỌI KHOA ĐIỀU TRỊ TRONG NGÀY", ["Vẫn nôn dù đã uống thuốc; tiêu chảy nhiều hơn hẳn", "Loét miệng khó ăn uống; tay chân đỏ rát, tê tăng", "Ho mới, mau hụt hơi khi gắng sức", "Dưới 38°C nhưng thấy không khỏe"], gap=39)
+b += muc(620, 284, RED, "#FFECEE", "ĐẾN BỆNH VIỆN NGAY, KỂ CẢ BAN ĐÊM", ["Sốt từ 38°C hoặc rét run; mệt lả, lơ mơ", "Khó thở, đau ngực, sưng đau một bên chân", "Nôn ra máu, phân đen, chảy máu không cầm", "Nôn, tiêu chảy liên tục, không giữ được nước", "Đau bụng dữ dội, bụng cứng"], gap=39)
+b += band(918, 48, ["Nói ngay: “Tôi đang hóa trị”. Khó thở, lơ mơ, ngất: gọi 115."], "#E6F3FC", NAVY, 19)
+b += src(H, "Theo Bộ Y tế (QĐ 1514, QĐ 1768), NICE CG151 và SITC 2021")
+files["htdd-ba-muc.svg"] = svg(W, H, b, "Ba mức xử trí khi đang hóa trị: tự chăm sóc tại nhà, gọi khoa điều trị trong ngày, đến bệnh viện ngay")
+
+# ---- 78. Chuẩn bị trước lần truyền đầu tiên ----
+W, H = 760, 1000
+b = head(W, "Trước lần truyền đầu tiên", "Sáu việc nên làm xong từ sớm")
+b += steps([(RED, "Xét nghiệm viêm gan B", ["Bắt buộc theo Bộ Y tế 2026. Cần uống thuốc phòng", "thì bắt đầu trước hóa trị 2 tuần."]),
+            (BLU, "Xét nghiệm khác, tùy thuốc", ["Công thức máu, gan, thận; có thể thêm tuyến giáp,", "siêu âm tim hoặc CT ngực."]),
+            (PUR, "Khám răng", ["Chữa răng sâu, viêm nướu để giảm nguy cơ", "nhiễm trùng từ miệng."]),
+            (ORG, "Ghi danh sách thuốc đang dùng", ["Kể cả thuốc nam, vitamin, thực phẩm chức năng,", "thuốc chống đông, đái tháo đường."]),
+            (NAVY, "Lập thẻ hóa trị để trong ví", ["Tên thuốc, ngày truyền gần nhất, bệnh kèm theo,", "số điện thoại gọi ban đêm."]),
+            (GRN, "Chuẩn bị đồ dùng và người đi cùng", ["Nhiệt kế, oresol, bàn chải mềm, kem dưỡng ẩm,", "găng tay, sổ ghi triệu chứng."])], y0=126, step=138, h=126, size=18)
+b += src(H, "Theo Bộ Y tế (QĐ 1740/2026), NICE CG151, MASCC/ISOO 2020 và SITC 2021")
+files["htdd-chuan-bi.svg"] = svg(W, H, b, "Sáu việc cần chuẩn bị trước lần hóa trị đầu tiên")
+
+# ---- 79. Tác dụng phụ theo vị trí ----
+W, H = 760, 930
+b = head(W, "Thuốc nào hay gây khó chịu ở đâu?", "Không phải ai cũng gặp; báo sớm để được chỉnh thuốc")
+b += '<rect x="40" y="126" width="680" height="726" rx="22" fill="#fff" stroke="#D7E6F2"/>'
+Y0 = 150
+b += dang_nguoi(380, Y0)
+b += f'<path d="M336 {Y0+46} A44 44 0 0 1 424 {Y0+46} C414 {Y0+24} 398 {Y0+18} 380 {Y0+18} C362 {Y0+18} 346 {Y0+24} 336 {Y0+46} Z" fill="#6B4A3A"/>'
+b += f'<path d="M366 {Y0+68} Q380 {Y0+76} 394 {Y0+68}" stroke="#B5543F" stroke-width="5" fill="none" stroke-linecap="round"/>'
+b += phoi(380, Y0 + 134) + f'<path d="M386 {Y0+190} C374 {Y0+176} 356 {Y0+190} 372 {Y0+208} L386 {Y0+222} L400 {Y0+208} C416 {Y0+190} 398 {Y0+176} 386 {Y0+190} Z" fill="#C4472F"/>'
+b += f'<path d="M392 {Y0+240} C420 {Y0+232} 430 {Y0+262} 412 {Y0+284} C398 {Y0+300} 372 {Y0+302} 362 {Y0+290} C380 {Y0+286} 392 {Y0+268} 392 {Y0+240} Z" fill="#E58E7B"/>'
+b += f'<path d="M340 {Y0+318} h76 a11 11 0 0 1 0 22 h-68 a11 11 0 0 0 0 22 h72" fill="none" stroke="#E0B27A" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>'
+trai = [(176, "Rụng tóc", ["Paclitaxel, docetaxel,", "irinotecan"], PUR, 346, Y0 + 26, 166, 250),
+        (300, "Loét miệng", ["5-FU, capecitabine,", "TS-1"], RED, 370, Y0 + 72, 188, 250),
+        (424, "Buồn nôn, nôn", ["Cisplatin, zolbetuximab;", "oxaliplatin: mức vừa"], ORG, 374, Y0 + 290, 218, 268),
+        (548, "Đỏ rát tay, chân", ["Capecitabine"], RED, 262, Y0 + 398, 230, 240),
+        (672, "Tê bì, sợ lạnh", ["Oxaliplatin; tê bì còn", "do cisplatin, paclitaxel"], BLU, 336, Y0 + 648, 206, 254)]
+phai = [(176, "Tuyến giáp", ["Thuốc miễn dịch"], GRN, 382, Y0 + 104),
+        (300, "Phổi: ho, khó thở", ["T-DXd,", "thuốc miễn dịch"], RED, 424, Y0 + 184),
+        (424, "Tim", ["Trastuzumab:", "cần siêu âm tim"], DRED, 392, Y0 + 204),
+        (548, "Tiêu chảy", ["Irinotecan, 5-FU; thuốc", "miễn dịch gây viêm ruột"], ORG, 420, Y0 + 350),
+        (672, "Bạch cầu thấp", ["Docetaxel, paclitaxel,", "irinotecan: đề phòng sốt"], NAVY, 418, Y0 + 520)]
+for y, ti, de, c, px, py, x1, xe in trai:
+    b += noi2(x1, y + 2, xe, px, py, c) + f'<rect x="52" y="{y-14}" width="8" height="{44+len(de)*24}" rx="4" fill="{c}"/>' + t(70, y + 8, ti, 19, 800, INK) + lines(70, y + 34, de, 15.5, 22, 500, MUTED)
+for y, ti, de, c, px, py in phai:
+    b += noi(516, y + 10, px, py, c) + f'<rect x="514" y="{y-14}" width="8" height="{44+len(de)*24}" rx="4" fill="{c}"/>' + t(532, y + 8, ti, 19, 800, INK) + lines(532, y + 34, de, 15.5, 22, 500, MUTED)
+b += src(H, "T-DXd: trastuzumab deruxtecan. Theo MASCC/ESMO 2023, SITC 2021 và các tổng quan")
+files["htdd-tac-dung-phu.svg"] = svg(W, H, b, "Các tác dụng phụ thường gặp của thuốc điều trị ung thư dạ dày theo vị trí trên cơ thể và thuốc hay gây ra")
+
+# ---- 80. Thời điểm tác dụng phụ của thuốc miễn dịch ----
+W, H = 760, 660
+b = head(W, "Tác dụng phụ thường đến khi nào?", "Thuốc miễn dịch; số tuần kể từ khi bắt đầu dùng thuốc")
+b += '<rect x="40" y="126" width="680" height="388" rx="20" fill="#fff" stroke="#D7E6F2"/>'
+X = lambda w: 268 + w * 26
+for w in (0, 4, 8, 12, 16):
+    b += f'<path d="M{X(w)} 176 V492" stroke="#E3ECF5" stroke-width="2"/>' + t(X(w), 162, "Bắt đầu" if w == 0 else ("Tuần 4" if w == 4 else str(w)), 17, 600, MUTED, "middle")
+rows = [("Da", "ban đỏ, ngứa", 3, 4, "tuần 3–4"), ("Ruột", "tiêu chảy", 5, 10, "tuần 5–10"), ("Gan", "men gan tăng", 1, 15, "tuần 1–15"), ("Phổi, tuyến giáp,", "tim, thần kinh", 0, 16, "bất cứ lúc nào")]
+for i, (n, de, a1, a2, nh) in enumerate(rows):
+    y = 192 + i * 76
+    c = "#2D7FC1" if i < 3 else "#8A5A00"
+    b += t(62, y + 24, n, 20, 800, INK) + t(62, y + 50, de, 17, 500, MUTED)
+    b += f'<rect x="{X(a1)}" y="{y+16}" width="{(a2-a1)*26}" height="24" rx="4" fill="{c}"/>'
+    if i == 3:
+        b += f'<path d="M{X(16)-2} {y+8} L{X(16)+20} {y+28} L{X(16)-2} {y+48} Z" fill="{c}"/>'
+    b += (t(X(a2) + 10, y + 35, nh, 17, 700, INK) if a2 < 12 else t(X(a1) + 14, y + 34, nh, 17, 800, "#fff"))
+b += band(530, 82, ["Có thể xuất hiện cả sau khi ngưng thuốc trên 6–12 tháng.", "Khi khám bệnh, luôn nói bạn từng dùng thuốc miễn dịch."], "#FFF4E5", "#7A4A00", 18, 30)
+b += src(H, "Theo Hội Trị liệu miễn dịch ung thư Hoa Kỳ (SITC 2021)")
+files["htdd-mien-dich.svg"] = svg(W, H, b, "Thời điểm thường xuất hiện tác dụng phụ của thuốc miễn dịch: da tuần 3 đến 4, ruột tuần 5 đến 10, gan tuần 1 đến 15, và có thể sau khi ngưng thuốc")
+
+# ---- 81. Chăm sóc giảm nhẹ đi cùng điều trị (hình đầu bài 8) ----
+W, H = 760, 850
+b = head(W, "Chăm sóc giảm nhẹ: bắt đầu sớm", "Đi song song với điều trị, không đợi đến những ngày cuối")
+b += '<clipPath id="gndd1"><rect x="40" y="132" width="680" height="270" rx="20"/></clipPath><g clip-path="url(#gndd1)">'
+b += f'<rect x="40" y="132" width="680" height="270" fill="{NAVY}"/><path d="M40 364 C240 352 420 318 560 200 C590 174 606 150 616 132 H720 V402 H40 Z" fill="#12A066"/></g>'
+b += lines(70, 184, ["Điều trị ung thư"], 25, 30, 800, "#fff") + lines(70, 218, ["phẫu thuật, hóa trị, thuốc nhắm đích,", "miễn dịch, xạ trị"], 18, 26, 500, "#D9E8F6")
+b += lines(694, 330, ["Chăm sóc giảm nhẹ"], 25, 30, 800, "#fff", "end") + lines(694, 362, ["giảm đau, ăn uống, tinh thần, gia đình"], 18, 26, 600, "#E3F7EC", "end")
+for x, a, anc in ((40, "Lúc chẩn đoán", "start"), (380, "Bệnh tiến triển", "middle"), (720, "Những ngày cuối", "end")):
+    b += t(x, 434, a, 18, 700, INK, anc)
+b += f'<path d="M190 428 H296" stroke="#9FB6CC" stroke-width="3"/><path d="M292 420 L306 428 L292 436 Z" fill="#9FB6CC"/><path d="M464 428 H556" stroke="#9FB6CC" stroke-width="3"/><path d="M552 420 L566 428 L552 436 Z" fill="#9FB6CC"/>'
+o = [(RED, "Giảm đau", "và khó thở, nôn, mất ngủ"), (ORG, "Ăn uống", "theo sức, theo sở thích"), (PUR, "Tinh thần", "lắng nghe, bớt lo âu"), (BLU, "Quyết định", "chăm sóc ở đâu, thế nào"), (GRN, "Gia đình", "hướng dẫn, san sẻ việc"), (NAVY, "Chi phí, thủ tục", "công tác xã hội, trạm y tế")]
+for i, (c, ti, de) in enumerate(o):
+    x, y = 40 + (i % 2) * 346, 462 + (i // 2) * 98
+    b += f'<rect x="{x}" y="{y}" width="334" height="86" rx="16" fill="#fff" stroke="#D7E6F2"/><rect x="{x}" y="{y}" width="12" height="86" rx="6" fill="{c}"/>' + t(x + 32, y + 38, ti, 21, 800, INK) + t(x + 32, y + 66, de, 17, 500, MUTED)
+b += band(764, 44, ["Hỏi bác sĩ: “Bệnh viện mình có khoa chăm sóc giảm nhẹ không?”"], size=18)
+b += src(H, "Hình sơ họa. Theo Bộ Y tế (QĐ 1768/2026, QĐ 3127) và ESMO 2021")
+files["gndd-giam-nhe.svg"] = svg(W, H, b, "Chăm sóc giảm nhẹ bắt đầu từ sớm, song song với điều trị ung thư, và tăng dần khi bệnh tiến triển")
+
+# ---- 82. Thang đau và nhóm thuốc ----
+W, H = 760, 880
+b = head(W, "Bạn đau mấy điểm?", "Thang đau 0–10 và nhóm thuốc theo Bộ Y tế")
+mau = ["#12B76A"] + ["#6CBF4B"] * 4 + ["#F2A32B"] * 3 + ["#DE4A4F"] * 3
+for i, c in enumerate(mau):
+    x = 40 + i * 62
+    b += f'<rect x="{x}" y="132" width="58" height="66" rx="12" fill="{c}"/>' + t(x + 29, 176, str(i), 27, 800, "#fff" if i in (0, 8, 9, 10) else INK, "middle")
+b += t(69, 226, "Không đau", 16, 700, MUTED, "start").replace('x="69"', 'x="40"') + t(720, 226, "Đau nhất có thể", 16, 700, MUTED, "end")
+rows = [("1–4", "Nhẹ", "#4B9A2C", "Thuốc không gây nghiện", ["Ví dụ paracetamol, theo đơn bác sĩ"]),
+        ("5–7", "Vừa", "#C77700", "Opioid yếu", ["Ví dụ tramadol, codein, thường phối hợp paracetamol"]),
+        ("8–10", "Nặng", "#C9353B", "Opioid mạnh", ["Ví dụ morphin, oxycodone, miếng dán fentanyl"])]
+for i, (d, n, c, ti, de) in enumerate(rows):
+    y = 250 + i * 108
+    b += f'<rect x="40" y="{y}" width="680" height="96" rx="18" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="126" height="96" rx="18" fill="{c}"/><rect x="148" y="{y}" width="18" height="96" fill="{c}"/>'
+    b += t(103, y + 46, d, 30, 800, "#fff", "middle") + t(103, y + 76, n, 19, 700, "#fff", "middle") + t(188, y + 42, ti, 22, 800, INK) + lines(188, y + 74, de, 18, 26, 500, MUTED)
+b += f'<rect x="40" y="574" width="680" height="72" rx="16" fill="#F1ECFB"/>' + lines(62, 604, ["Đau rát bỏng, như điện giật: có thể thêm thuốc giảm đau thần kinh.", "Mức đau vừa và nặng có thể được dùng opioid ngay (WHO 2018)."], 17.5, 28, 600, "#4A2F96")
+b += '<rect x="40" y="660" width="680" height="122" rx="16" fill="#E8F8F0"/>' + dots(70, 694, ["Uống đúng giờ, không đợi đau mới uống", "Ghi điểm đau mỗi ngày, mang theo khi tái khám", "Dùng opioid: phòng táo bón ngay từ đầu"], GRN, 18.5, 36)
+b += band(796, 44, ["Không tự mua ibuprofen, diclofenac: dễ chảy máu dạ dày."], "#FFECEE", DRED, 18)
+b += src(H, "Theo Bộ Y tế (QĐ 1514), WHO 2018 và NICE CG140")
+files["gndd-thang-dau.svg"] = svg(W, H, b, "Thang đau từ 0 đến 10 và nhóm thuốc giảm đau tương ứng theo Bộ Y tế")
+
+# ---- 83. Nhận thuốc giảm đau gây nghiện ----
+W, H = 760, 930
+b = head(W, "Nhận thuốc giảm đau gây nghiện", "Năm bước theo Thông tư 26/2025/TT-BYT")
+b += steps([(NAVY, "Lập hồ sơ và viết cam kết", ["Bệnh viện lập hồ sơ ngoại trú; người bệnh hoặc", "người đại diện viết cam kết theo mẫu."]),
+            (BLU, "Nhận đơn tối đa 30 ngày", ["Chia thành 3 đợt liên tiếp,", "mỗi đợt không quá 10 ngày."]),
+            (GRN, "Lĩnh thuốc trong 5 ngày", ["Tính từ ngày kê đơn.", "Hỏi rõ ngày nhận đợt 2 và đợt 3."]),
+            (ORG, "Người bệnh không đi khám được?", ["Xin giấy xác nhận của trạm y tế xã, phường (mỗi lần", "kê đơn một giấy), kèm tóm tắt bệnh án."]),
+            (RED, "Không dùng hết: trả lại", ["Trả nơi đã cấp hoặc bán để hủy; không bán, cho, tặng.", "Cất thuốc trong tủ có khóa."])], y0=126, step=144, h=130, size=18)
+b += band(848, 40, ["Quy định có thể thay đổi: gọi hỏi khoa dược trước khi đi."], size=18)
+b += src(H, "Theo Điều 7, 8 và 12 của Thông tư 26/2025/TT-BYT (Bộ Y tế)")
+files["gndd-nhan-thuoc.svg"] = svg(W, H, b, "Các bước nhận thuốc giảm đau gây nghiện cho người bệnh ung thư theo Thông tư 26/2025/TT-BYT")
+
+# ---- 84. Vấn đề hay gặp ở giai đoạn muộn ----
+W, H = 760, 836
+b = head(W, "Khó chịu nào cũng có cách giúp", "Các vấn đề hay gặp khi ung thư dạ dày tiến triển")
+b += '<rect x="40" y="126" width="680" height="576" rx="22" fill="#fff" stroke="#D7E6F2"/>'
+Y0 = 146
+b += '<clipPath id="gndd2"><rect x="40" y="126" width="680" height="575" rx="22"/></clipPath><g clip-path="url(#gndd2)">' + dang_nguoi(380, Y0) + '</g>'
+b += phoi(380, Y0 + 134)
+b += f'<path d="M318 {Y0+306} Q380 {Y0+286} 442 {Y0+306} L446 {Y0+388} H314 Z" fill="#CFE6F7"/>'
+b += f'<path d="M340 {Y0+322} h76 a11 11 0 0 1 0 22 h-68 a11 11 0 0 0 0 22 h72" fill="none" stroke="#E0B27A" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>'
+b += f'<path d="M392 {Y0+232} C424 {Y0+222} 436 {Y0+258} 414 {Y0+282} C398 {Y0+298} 370 {Y0+300} 358 {Y0+288} C380 {Y0+284} 392 {Y0+262} 392 {Y0+232} Z" fill="#E58E7B"/><circle cx="372" cy="{Y0+288}" r="11" fill="#7A1B2C"/>'
+b += "".join(f'<rect x="374" y="{Y0+126+k*17}" width="12" height="11" rx="3" fill="#8FA7BE"/>' for k in range(6))
+trai = [(184, "Khó thở", ["Ngồi tựa cao, quạt nhẹ", "hướng về mặt; thuốc", "theo đơn"], BLU, 336, Y0 + 184, 160, 264),
+        (378, "Hẹp lối ra dạ dày", ["Nôn thức ăn cũ: đặt", "stent hoặc nối vị tràng"], ORG, 366, Y0 + 288, 240, 264),
+        (560, "Dịch ổ bụng", ["Chọc hút tại bệnh viện", "giúp bớt căng tức"], BLU, 326, Y0 + 372, 200, 264)]
+phai = [(184, "Đau xương, lưng", ["Thuốc giảm đau, xạ trị;", "yếu chân, bí tiểu: đi", "viện ngay"], PUR, 384, Y0 + 170),
+        (378, "Khối u chảy máu", ["Nôn máu, phân đen:", "cấp cứu, cầm máu"], RED, 420, Y0 + 256),
+        (560, "Tắc ruột", ["Bụng chướng, nôn: đến", "bệnh viện, không uống", "thuốc xổ"], RED, 424, Y0 + 344)]
+for y, ti, de, c, px, py, x1, xe in trai:
+    b += noi2(x1, y, xe, px, py, c) + f'<rect x="54" y="{y-16}" width="8" height="{40+len(de)*25}" rx="4" fill="{c}"/>' + t(74, y + 6, ti, 19, 800, INK) + lines(74, y + 33, de, 16, 24, 500, MUTED)
+for y, ti, de, c, px, py in phai:
+    b += noi(510, y + 6, px, py, c) + f'<rect x="508" y="{y-16}" width="8" height="{40+len(de)*25}" rx="4" fill="{c}"/>' + t(528, y + 6, ti, 19, 800, INK) + lines(528, y + 33, de, 16, 24, 500, MUTED)
+b += band(718, 72, ["Báo sớm khi mới có dấu hiệu: xử trí dễ hơn", "và người bệnh đỡ phải chịu đựng."], size=18.5, gap=29)
+b += src(H, "Hình sơ họa. Theo Bộ Y tế (QĐ 1514, 3127), ESMO 2021 và MASCC 2022")
+files["gndd-van-de.svg"] = svg(W, H, b, "Các vấn đề hay gặp ở ung thư dạ dày giai đoạn muộn: hẹp môn vị, dịch ổ bụng, chảy máu, tắc ruột, khó thở, đau xương")
+
+# ---- 85. Những ngày cuối: nên và không nên ----
+W, H = 760, 800
+b = head(W, "Những ngày cuối: giữ cho dễ chịu", "Những việc nhỏ gia đình có thể làm")
+A = [["Lau miệng, làm ẩm môi,", "nhấp ngụm nhỏ nếu nuốt được"], ["Tiếp tục thuốc giảm đau", "theo đơn"], ["Đổi tư thế nhẹ nhàng; nằm", "nghiêng khi thở khò khè"], ["Nói chuyện, nắm tay, giữ", "phòng yên và dịu sáng"], ["Có sẵn số điện thoại bác sĩ,", "trạm y tế"]]
+B = [["Ép ăn, ép uống:", "dễ sặc"], ["Truyền dịch để đỡ khát:", "không có tác dụng đó"], ["Hút đờm nhiều lần:", "dễ làm nặng hơn"], ["Ngưng thuốc giảm đau", "đột ngột"], ["Xoa bóp, chà mạnh lên", "vùng da đỏ"]]
+b += column(40, 126, 334, 500, GRN, "#E8F8F0", "NÊN", A, 18.5, 27, 26) + column(386, 126, 334, 500, RED, "#FFECEE", "KHÔNG NÊN", B, 18.5, 27, 26)
+b += band(642, 100, ["Ngủ nhiều, ít nói, tay chân lạnh, thở không đều là những", "thay đổi thường gặp. Bứt rứt nhiều: gọi bác sĩ để tìm", "nguyên nhân như đau hoặc bí tiểu."], size=18, gap=28)
+b += src(H, "Theo Bộ Y tế (QĐ 1768/2026), ESMO 2021 và NICE NG31, CG179")
+files["gndd-ngay-cuoi.svg"] = svg(W, H, b, "Nên và không nên làm trong những ngày cuối của người bệnh ung thư")
+
 OUT.mkdir(exist_ok=True)
 for k, v in files.items():
     (OUT / k).write_text(v, encoding="utf-8")

@@ -8,7 +8,7 @@ Nguyên tắc: nêu phác đồ Bộ Y tế trước, sau đó so sánh với đ
 Đọc toàn văn: QĐ 3127/QĐ-BYT 2020 (ung thư dạ dày), QĐ 708/QĐ-BYT 2015 (phần diệt H. pylori), QĐ 1768/QĐ-BYT 2026 (dinh dưỡng);
   VNAGE 2022 (H. pylori); JGCA 2025; Hàn Quốc 2024; CSCO 2023; Trung Quốc 2024 (ung thư dạ dày sớm); ACG 2025; AGA 2020;
   JSGE 2026; HDGC 2020; đồng thuận dumping 2020; các tổng quan truy cập mở 2026.
-Đọc phần khuyến cáo chính thức: MAPS III 2025 (châu Âu). Đọc qua tóm tắt hoặc tổng quan: ESMO 2026, NCCN 2026, ACG H. pylori 2024, IARC 2026.
+Đọc phần khuyến cáo chính thức: MAPS III 2025 (châu Âu). Đọc qua tóm tắt hoặc tổng quan: ESMO 2026, NCCN 2026, ACG H. pylori 2024, IARC 2026, Bangkok II 2026, Taipei II 2025.
 Các điểm cần bác sĩ xác nhận nằm trong _project/PHIEU_NGUON_UNG_THU_DA_DAY.md. Mọi DOI đã đối chiếu Crossref.
 Không ghi liều thuốc diệt HP và liều hóa trị trong bài.
 """
@@ -17,6 +17,7 @@ from bai_dot_3 import box, h3, ref, nice
 from bai_dot_4 import R_BYTDD, R_NG12, R_NG89, R_VTE, R_SURV, R_ASCOEX, R_ESPENS, R_FDA, R_CEA, R_GLOBO
 
 DAY = "2026-12-23"
+DAY2 = "2026-12-23 12:00"   # phiên bản thứ hai trong ngày của bài 2, 5, 6 (giờ Việt Nam)
 SERIES = "ung-thu-da-day"
 CAT = "kien-thuc-tieu-hoa"
 
@@ -26,6 +27,8 @@ S3 = "viem-teo-chuyen-san-ruot-loan-san-da-day-bao-lau-noi-soi-lai"
 S4 = "tam-soat-ung-thu-da-day-noi-soi-tu-may-tuoi"
 S5 = "ung-thu-da-day-chan-doan-giai-doan-dieu-tri"
 S6 = "sau-cat-da-day-an-uong-dumping-vitamin-b12-theo-doi"
+S7 = "hoa-tri-ung-thu-da-day-tac-dung-phu-cham-soc-tai-nha"            # nội dung ở bai_dot_6.py
+S8 = "ung-thu-da-day-giai-doan-cuoi-giam-dau-cham-soc-tai-nha"         # nội dung ở bai_dot_6.py
 DT_TS = "tam-soat-ung-thu-dai-trang-xet-nghiem-phan-noi-soi"   # bài thuộc chuyên đề Ung thư đại tràng
 
 
@@ -55,6 +58,11 @@ R_YEOH = ref("Yeoh KG. Metaplasia and the Origins of Gastric Cancer: Implication
 R_CAPELLI = ref("Capelli C, Gattuso A, Grosso R, et al. Management of Gastric Precancerous Lesions and Early Cancer: Practice-Oriented Answers to Clinical Questions. Cancers. 2026;18(14):2276.", doi="10.3390/cancers18142276")
 R_CNEGC = ref("Li P, Li Z, Linghu E, et al. Chinese national clinical practice guidelines on the prevention, diagnosis, and treatment of early gastric cancer. Chin Med J. 2024;137(8):887–908.", doi="10.1097/CM9.0000000000003101")
 R_PARK = ref("Park JY, Georges D, Alberts CJ, et al. Global lifetime estimates of expected and preventable gastric cancers across 185 countries. Nat Med. 2025;31(9):3020–3027.", doi="10.1038/s41591-025-03793-6")
+R_BKK = ref("Vilaichone R, Quach DT, Bongkotvirawan P, et al. Helicobacter pylori Management in ASEAN Countries: The Bangkok II Consensus Report. J Gastroenterol Hepatol. 2026;41(12):3816–3838.", doi="10.1111/jgh.70779")
+R_TAIPEI = ref("Liou JM, Malfertheiner P, Hong TC, et al. Screening and eradication of Helicobacter pylori for gastric cancer prevention: Taipei Global Consensus II. Gut. 2025;74(11):1767–1791.", doi="10.1136/gutjnl-2025-336027")
+R_NHACA = ref("Lim NR, Kim B. Family-Based Helicobacter pylori Screening and Eradication: Evidence and Guidelines. Korean J Helicobacter Up Gastrointest Res. 2026;26(4):384–391.", doi="10.7704/kjhugr.2026.0056")
+R_SOSANHHP = ref("Sugimoto M, Murata M. Differences and trends in worldwide clinical guidelines for Helicobacter pylori infection. Transl Gastroenterol Hepatol. 2026;11:47.", doi="10.21037/tgh-2025-159")
+R_1740 = ref("Bộ Y tế. Hướng dẫn chẩn đoán, điều trị bệnh viêm gan vi rút B, ban hành kèm theo Quyết định số 1740/QĐ-BYT ngày 16/6/2026.", url="https://kcb.vn/upload/2005611/20260617/BYT__QD_ban_hanh_HDCDT_viem_gan_vi_rut_B_-_final_2_signed_8c1b5.pdf")
 R_FORD = ref("Ford AC, Yuan Y, Park JY, et al. Eradication Therapy to Prevent Gastric Cancer in Helicobacter pylori–Positive Individuals: Systematic Review and Meta-Analysis. Gastroenterology. 2025;169(2):261–276.", doi="10.1053/j.gastro.2024.12.033")
 R_CHOI = ref("Choi IJ, Kim CG, Lee JY, et al. Family History of Gastric Cancer and Helicobacter pylori Treatment. N Engl J Med. 2020;382(5):427–436.", doi="10.1056/NEJMoa1909666")
 R_PAN = ref("Pan KF, Li WQ, Zhang L, et al. Gastric cancer prevention by community eradication of Helicobacter pylori: a cluster-randomized controlled trial. Nat Med. 2024;30(11):3250–3260.", doi="10.1038/s41591-024-03153-w")
@@ -68,8 +76,8 @@ R_YEN = ref("Yen CC, Wu IC, Yu CC, et al. Tackling similarities and differences 
 R_LIX = ref("Li X, Yin JY, Wu W. Immunotherapy and targeted therapy for gastric cancer: insights from the 2026 ASCO guideline updates and perioperative advances. Exp Hematol Oncol. 2026;15(1):137.", doi="10.1186/s40164-026-00861-6")
 R_MATTER = ref("Janjigian YY, Al-Batran SE, Wainberg ZA, et al. Perioperative Durvalumab in Gastric and Gastroesophageal Junction Cancer. N Engl J Med. 2025;393(3):217–230.", doi="10.1056/NEJMoa2503701")
 R_DG04 = ref("Shitara K, Van Cutsem E, Gümüş M, et al. Trastuzumab Deruxtecan or Ramucirumab plus Paclitaxel in Gastric Cancer. N Engl J Med. 2025;393(4):336–348.", doi="10.1056/NEJMoa2503119")
-R_SPOT = ref("Shitara K, Lordick F, Bang YJ, et al. Zolbetuximab plus mFOLFOX6 in patients with CLDN18.2-positive, HER2-negative gastric or gastro-oesophageal junction adenocarcinoma (SPOTLIGHT). Lancet. 2023;401(10389):1655–1668.", doi="10.1016/S0140-6736(23)00620-7")
-R_KN811 = ref("Janjigian YY, Kawazoe A, Bai Y, et al. Pembrolizumab plus trastuzumab and chemotherapy for HER2-positive gastric or gastro-oesophageal junction adenocarcinoma (KEYNOTE-811). Lancet. 2023;402(10418):2197–2208.", doi="10.1016/S0140-6736(23)02033-0")
+R_SPOT = ref("Shitara K, Lordick F, Bang YJ, et al. Zolbetuximab plus mFOLFOX6 in patients with CLDN18.2-positive, HER2-negative, untreated, locally advanced unresectable or metastatic gastric or gastro-oesophageal junction adenocarcinoma (SPOTLIGHT): a multicentre, randomised, double-blind, phase 3 trial. Lancet. 2023;401(10389):1655–1668.", doi="10.1016/S0140-6736(23)00620-7")
+R_KN811 = ref("Janjigian YY, Kawazoe A, Bai Y, et al. Pembrolizumab plus trastuzumab and chemotherapy for HER2-positive gastric or gastro-oesophageal junction adenocarcinoma: interim analyses from the phase 3 KEYNOTE-811 randomised placebo-controlled trial. Lancet. 2023;402(10418):2197–2208.", doi="10.1016/S0140-6736(23)02033-0")
 R_CM649 = ref("Janjigian YY, Shitara K, Moehler M, et al. First-line nivolumab plus chemotherapy versus chemotherapy alone for advanced gastric, gastro-oesophageal junction, and oesophageal adenocarcinoma (CheckMate 649). Lancet. 2021;398(10294):27–40.", doi="10.1016/S0140-6736(21)00797-2")
 R_DUMP = ref("Scarpellini E, Arts J, Karamanolis G, et al. International consensus on the diagnosis and management of dumping syndrome. Nat Rev Endocrinol. 2020;16(8):448–466.", doi="10.1038/s41574-020-0357-5")
 R_ACSSV = ref("American Cancer Society. Stomach Cancer Survival Rates (cập nhật 27/2/2026).", url="https://www.cancer.org/cancer/types/stomach-cancer/detection-diagnosis-staging/survival-rates.html")
@@ -275,7 +283,8 @@ B2 = "".join([
         ["Khỏe mạnh nhưng muốn kiểm tra vì lo ung thư", "Có thể làm sau khi được giải thích lợi và hại (Bộ Y tế, VNAGE)"],
     ]),
     h3("the-gioi", "Thế giới đang mở rộng hơn"),
-    "<p>Hướng dẫn mới của Hội Tiêu hóa Nhật Bản (JSGE 2026) khuyên điều trị cho <b>mọi người lớn</b> bị nhiễm, bất kể tuổi. "
+    "<p>Hướng dẫn mới của Hội Tiêu hóa Nhật Bản (JSGE 2026) khuyên điều trị cho <b>mọi người lớn</b> bị nhiễm, bất kể tuổi; "
+    "Đồng thuận toàn cầu Đài Bắc II (2025) cũng theo hướng này để phòng ung thư dạ dày. "
     "Nhóm chuyên gia của IARC (2026) khuyên những nơi có tỉ lệ ung thư dạ dày từ trung bình đến cao tổ chức chương trình xét nghiệm và điều trị HP cho cộng đồng. "
     "Đài Loan đang mở rộng chương trình này ra toàn quốc, kết hợp với tầm soát ung thư đại trực tràng. "
     "Ở Việt Nam, nếu bạn khỏe mạnh và còn phân vân, hãy trao đổi với bác sĩ thay vì tự xét nghiệm rồi tự mua thuốc.</p>",
@@ -303,11 +312,13 @@ B2 = "".join([
     table(["Hướng dẫn", "Lựa chọn đầu tiên"], [
         ["<b>Bộ Y tế 2015</b> (Quyết định 708)", "Bộ ba có clarithromycin <b>chỉ dùng ở nơi vi khuẩn kháng thuốc này dưới 20%</b>. Nơi kháng nhiều hơn: <b>4 thuốc có bismuth, 14 ngày</b>"],
         ["<b>VNAGE 2022</b> (Việt Nam)", "<b>4 thuốc có bismuth, 14 ngày</b> (PPI, bismuth, tetracycline, metronidazole). Không dùng bộ ba có clarithromycin"],
+        ["<b>ASEAN 2026</b> (đồng thuận Bangkok II, có chuyên gia Việt Nam)", "<b>4 thuốc có bismuth, 14 ngày</b>. Nhóm thuốc giảm acid mới (PCAB) có nhiều hứa hẹn. Ai điều trị xong cũng cần kiểm tra lại"],
+        ["<b>Đài Bắc II 2025</b> (đồng thuận toàn cầu)", "<b>4 thuốc có bismuth, 14 ngày</b>"],
         ["<b>ACG 2024</b> (Hoa Kỳ)", "<b>4 thuốc có bismuth, 14 ngày</b>. Chỉ dùng clarithromycin khi đã biết vi khuẩn còn nhạy"],
         ["<b>JSGE 2026</b> (Nhật Bản)", "Phác đồ có thuốc giảm acid thế hệ mới (vonoprazan); thử độ nhạy với clarithromycin trước nếu làm được"],
     ]),
-    "<p>Nhìn qua thì mỗi nơi một khác, nhưng áp dụng vào Việt Nam lại thống nhất. Tỉ lệ kháng clarithromycin ở nước ta khoảng <b>34%</b>, "
-    "vượt mốc 20% của Bộ Y tế, nên cả hai tài liệu Việt Nam đều dẫn tới <b>phác đồ 4 thuốc có bismuth trong 14 ngày</b>. "
+    "<p>Phần lớn hướng dẫn mới gặp nhau ở một điểm: <b>4 thuốc có bismuth, uống 14 ngày</b>. Phác đồ này cũng hợp với Việt Nam: "
+    "tỉ lệ kháng clarithromycin ở nước ta khoảng <b>34%</b>, vượt mốc 20% của Bộ Y tế, nên cả hai tài liệu Việt Nam đều dẫn tới cùng lựa chọn. "
     "Vi khuẩn cũng kháng metronidazole nhiều (khoảng 69%), nhưng khi uống đủ 4 thuốc, đủ 14 ngày, phần lớn thử nghiệm trong nước "
     "vẫn đạt tỉ lệ sạch vi khuẩn <b>từ 90% trở lên</b> (VNAGE).</p>",
     h3("khi-that-bai", "Khi lần đầu không thành công"),
@@ -353,8 +364,17 @@ B2 = "".join([
         "<b>Không mớm cơm</b>, không nhai thức ăn cho trẻ nhỏ.",
         "Dùng riêng bát đũa, bàn chải; có đũa gắp chung. VNAGE cho rằng lây qua đũa có lẽ rất hiếm, nhưng đây vẫn là thói quen vệ sinh tốt.",
     ]),
-    "<p>Cả nhà <b>không nhất thiết</b> phải xét nghiệm cùng lúc. Nên ưu tiên người có triệu chứng dạ dày và người thân ruột thịt của người bị ung thư dạ dày. "
-    "Trẻ em có chỉ định riêng, cần hỏi bác sĩ nhi khoa.</p>",
+    h3("ca-nha-xet-nghiem", "Cả nhà có cần xét nghiệm cùng lúc?"),
+    "<p>Không bắt buộc, nhưng đây là điểm các hướng dẫn đang thay đổi. Hướng dẫn Hoa Kỳ (ACG 2024) khuyên xét nghiệm và điều trị cho <b>người lớn sống cùng nhà</b> với người nhiễm. "
+    "Đồng thuận Đài Bắc II (2025) coi cách làm theo gia đình là hướng có thể hữu ích. "
+    "Gộp các nghiên cứu nhỏ cho thấy khi cả nhà cùng điều trị, vi khuẩn sạch nhiều hơn và ít tái nhiễm hơn, nhưng bằng chứng còn hạn chế.</p>",
+    "<p>Nếu chưa thể làm cho cả nhà, hãy ưu tiên theo thứ tự:</p>",
+    ul([
+        "<b>Cha mẹ, anh chị em ruột, con</b> của người bị ung thư dạ dày: nhóm có bằng chứng chắc nhất là điều trị giúp giảm ung thư.",
+        "Người đang có <b>triệu chứng dạ dày</b>.",
+        "Vợ, chồng và người lớn ăn ở cùng, khi trong nhà có người <b>đã sạch vi khuẩn rồi lại nhiễm</b>.",
+    ]),
+    "<p>Trẻ em có chỉ định riêng, cần hỏi bác sĩ nhi khoa.</p>",
 ])
 F2 = [
     ("HP dương tính có phải là bị ung thư không?", "Không. HP dương tính chỉ cho biết dạ dày đang có vi khuẩn. Khoảng 1–3% người nhiễm bị ung thư dạ dày, thường sau nhiều năm. Muốn biết niêm mạc có tổn thương hay không, cần nội soi khi có chỉ định."),
@@ -725,6 +745,7 @@ B5 = "".join([
     "<p>Thời điểm bắt đầu hóa trị sau mổ do bác sĩ quyết định, khi vết mổ đã lành và bạn ăn uống được.</p>",
     h3("tac-dung-phu", "Tác dụng phụ cần báo sớm"),
     ul([
+        "<b>Trước khi bắt đầu</b>: Bộ Y tế (6/2026) yêu cầu xét nghiệm <b>viêm gan B</b>. Người có nguy cơ được uống thuốc phòng để vi rút không bùng phát trong lúc hóa trị.",
         "<b>Tê bì, châm chích bàn tay, bàn chân</b> do oxaliplatin hoặc nhóm taxane: báo để được chỉnh liều.",
         "<b>Tiêu chảy, loét miệng, đỏ rát bàn tay bàn chân</b> do 5-FU hoặc capecitabine. Một số ít người thiếu men DPD có thể ngộ độc rất nặng ngay từ đợt đầu; "
         "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) khuyên xét nghiệm gen <b>DPYD</b> trước khi dùng. Hãy hỏi bác sĩ nơi có thể làm.",
@@ -734,6 +755,7 @@ B5 = "".join([
         ul(["Sốt từ 38°C hoặc rét run (có thể là nhiễm trùng nặng khi bạch cầu thấp).", "Nôn ra máu, đi ngoài phân đen.", "Nôn hoặc tiêu chảy nhiều lần, không uống bù được.",
             "Đau bụng dữ dội, bụng cứng.", "Khó thở, đau ngực, sưng đau một bên chân."])
         + "<p>Gọi <strong>115</strong> khi khó thở, lơ mơ hoặc ngất. Nói rõ với nhân viên y tế rằng bạn <strong>đang hóa trị</strong>.</p>"),
+    f"<p>Cách chuẩn bị, xử trí từng tác dụng phụ và ăn uống khi đang truyền thuốc được viết riêng trong bài {a(S7, 'Hóa trị ung thư dạ dày: tác dụng phụ và chăm sóc tại nhà')}.</p>",
 
     h2(7, "giai-doan-4", "Khi ung thư đã di căn (giai đoạn IV)"),
     "<p>Mục tiêu là sống lâu hơn, ít triệu chứng và giữ chất lượng cuộc sống. Theo Bộ Y tế, hóa trị mang lại lợi ích rõ ràng so với chỉ chăm sóc triệu chứng ở người còn đủ sức. "
@@ -752,7 +774,8 @@ B5 = "".join([
         "Khi hẹp môn vị, có thể nối vị tràng hoặc đặt stent để ăn uống được.",
         "<b>Di căn rất ít ổ và đáp ứng tốt với thuốc</b>: một số người được cân nhắc mổ tại trung tâm chuyên sâu.",
         "<b>Hóa trị nóng trong ổ bụng (HIPEC)</b> và xét nghiệm DNA khối u trong máu (ctDNA): hiện <b>chưa phải</b> cách làm chuẩn trong các hướng dẫn. Hãy hỏi kỹ lợi ích và chi phí nếu được giới thiệu.",
-        "<b>Chăm sóc giảm nhẹ</b>: giảm đau, chống nôn, chọc hút dịch, hỗ trợ dinh dưỡng và tâm lý, nên bắt đầu sớm và song song với điều trị ung thư.",
+        f"<b>Chăm sóc giảm nhẹ</b>: giảm đau, chống nôn, chọc hút dịch, hỗ trợ dinh dưỡng và tâm lý, nên bắt đầu sớm và song song với điều trị ung thư. "
+        f"Xem bài {a(S8, 'Giai đoạn cuối: giảm đau, ăn uống và chăm sóc tại nhà')}.",
     ]),
     "<p>Một số thuốc nêu trên có chi phí rất cao, chưa chắc sẵn có hoặc được bảo hiểm y tế chi trả tại Việt Nam. "
     "Hãy hỏi phòng bảo hiểm y tế của bệnh viện <b>tại thời điểm điều trị</b> về mức chi trả, điều kiện và chương trình hỗ trợ thuốc.</p>",
@@ -898,6 +921,7 @@ B6 = "".join([
         "<b>Viên sắt và viên canxi</b> nên uống cách nhau 4–5 giờ để hấp thu tốt hơn.",
         "<b>Viên tránh thai</b> có thể kém hiệu quả sau cắt toàn bộ dạ dày; hãy hỏi bác sĩ về cách tránh thai khác.",
         "<b>Thuốc đái tháo đường và huyết áp</b>: khi ăn ít và sụt cân, liều cũ có thể thành quá mạnh. Đo thường xuyên hơn và tái khám sớm.",
+        f"<b>Còn hóa trị sau mổ</b>: xem cách ăn uống, xử trí nôn, tiêu chảy và dấu hiệu phải đi viện ngay trong bài {a(S7, 'Hóa trị ung thư dạ dày')}.",
     ]),
 
     h2(6, "sinh-hoat-van-dong", "Sinh hoạt và vận động"),
@@ -979,7 +1003,7 @@ def build():
              "Test thở, test nhanh khi nội soi và xét nghiệm phân đáng tin; không dùng xét nghiệm máu để quyết định điều trị.",
              "Lựa chọn đầu tiên ở Việt Nam: phác đồ 4 thuốc có bismuth, uống đủ 14 ngày theo đơn bác sĩ.",
              "Kiểm tra lại ít nhất 4 tuần sau khi hết kháng sinh và 2 tuần sau khi ngưng thuốc giảm acid nhóm PPI."],
-            F2, [R_BYTHP, R_BYT, R_VNAGE, R_ACGHP, R_JSGE, R_IARC, R_AP26, R_FORD, R_CHOI, R_PAN, R_LEE, R_CNEGC, R_MEDHP],
+            F2, [R_BYTHP, R_BYT, R_VNAGE, R_BKK, R_TAIPEI, R_ACGHP, R_JSGE, R_SOSANHHP, R_NHACA, R_IARC, R_AP26, R_FORD, R_CHOI, R_PAN, R_LEE, R_CNEGC, R_MEDHP],
             ("hp-ai-can-xet-nghiem.svg", "Ai nên xét nghiệm và điều trị vi khuẩn HP theo Bộ Y tế và VNAGE", "Ai nên xét nghiệm vi khuẩn HP. " + GRAPHIC),
             "Vi khuẩn HP: ai cần xét nghiệm, cách diệt và kiểm tra lại",
             "Vi khuẩn HP nguy hiểm thế nào, ai nên xét nghiệm, chọn test nào, phác đồ 4 thuốc 14 ngày theo Bộ Y tế và VNAGE, uống thuốc đúng cách, khi nào kiểm tra lại.",
@@ -1017,7 +1041,7 @@ def build():
              "Giai đoạn IV: thuốc được chọn theo HER2, PD-L1, MSI và CLDN18.2.",
              "Người suy dinh dưỡng nên được bồi dưỡng khoảng 10–14 ngày trước mổ (Bộ Y tế 2026).",
              "Đang hóa trị mà sốt từ 38°C: đến bệnh viện ngay."],
-            F5, [R_BYT, R_BYTDD, R_JGCA, R_KR, R_CSCO, R_CNEGC, R_MAPS, R_CAPELLI, R_ESMO, R_YEN, R_LIX, R_MATTER, R_DG04, R_SPOT, R_KN811, R_CM649, R_ACG, R_ACSSV, R_FDA],
+            F5, [R_BYT, R_BYTDD, R_1740, R_JGCA, R_KR, R_CSCO, R_CNEGC, R_MAPS, R_CAPELLI, R_ESMO, R_YEN, R_LIX, R_MATTER, R_DG04, R_SPOT, R_KN811, R_CM649, R_ACG, R_ACSSV, R_FDA],
             ("utdd-giai-doan.svg", "Các giai đoạn 0, I, II, III, IV của ung thư dạ dày", "Các giai đoạn ung thư dạ dày. Đồ họa: Family Doctor, hình sơ họa"),
             "Ung thư dạ dày: chẩn đoán, giai đoạn, điều trị (2026)",
             "Các bước chẩn đoán, ý nghĩa giai đoạn I–IV, cắt qua nội soi, phẫu thuật, hóa trị, thuốc nhắm đích và miễn dịch: phác đồ Bộ Y tế so với hướng dẫn quốc tế 2026.",
@@ -1051,4 +1075,7 @@ def build():
         x["focus_keyword"] = kw
         x["series"] = SERIES
         x["series_order"] = i
+        if x["slug"] in (S2, S5, S6):   # bản nháp giao sáng 23/12 được cập nhật nếu bác sĩ chưa sửa tay
+            x["modified"] = DAY2
+            x["replaces_modified"] = [DAY]
     return out

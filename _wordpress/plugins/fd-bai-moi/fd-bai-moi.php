@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Family Doctor – Bài viết mới
  * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng, Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn, chuyên đề Ung thư đại tràng gồm 5 bài, chuyên đề Ung thư dạ dày gồm 6 bài). Tự tạo chuyên mục Thận – Tiết niệu nếu chưa có. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
- * Version: 1.9.0
+ * Version: 1.10.0
  * Requires PHP: 7.4
  * Author: Family Doctor
  * Text Domain: fd-bai-moi
@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FDBN_VER', '1.9.0' );
+define( 'FDBN_VER', '1.10.0' );
 
 add_action( 'admin_menu', function () {
 	add_management_page( 'Nhập bài mới', 'Nhập bài mới', 'manage_options', 'fd-bai-moi', 'fdbn_page' );
@@ -63,7 +63,8 @@ function fdbn_extra_meta( $data ) {
  * Bài đã đăng hoặc đã được sửa tay thì không bao giờ bị ghi đè.
  */
 function fdbn_ts( $day ) {
-	return gmdate( 'Y-m-d H:i:s', strtotime( $day . ' 08:00:00 +0700' ) );
+	// "2026-12-23" tính là 8 giờ sáng; "2026-12-23 12:00" dùng khi một bài có hai phiên bản trong ngày (giờ Việt Nam).
+	return gmdate( 'Y-m-d H:i:s', strtotime( ( strlen( $day ) > 10 ? $day . ':00' : $day . ' 08:00:00' ) . ' +0700' ) );
 }
 
 function fdbn_update_state( $a, $p ) {
@@ -144,6 +145,34 @@ function fdbn_update_drafts( $data ) {
 }
 
 /**
+ * Nhập bài qua plugin Core, luôn là bản nháp để bác sĩ duyệt rồi mới đăng.
+ * Core chỉ đọc được ngày, nên giờ của phiên bản (nếu có) được ghi lại sau khi nhập, chỉ cho bài vừa tạo.
+ */
+function fdbn_import( $data ) {
+	global $wpdb;
+	$gio = array();
+	foreach ( $data as &$a ) {
+		$a['draft_only'] = true;
+		if ( strlen( $a['modified'] ) > 10 ) {
+			if ( ! fdbn_find( $a['slug'] ) ) {
+				$gio[ $a['slug'] ] = fdbn_ts( $a['modified'] );
+			}
+			$a['modified'] = substr( $a['modified'], 0, 10 );
+		}
+	}
+	unset( $a );
+	$result = fdc_run_import( $data, false );
+	foreach ( $gio as $slug => $mod ) {
+		$p = fdbn_find( $slug );
+		if ( $p ) {
+			$wpdb->update( $wpdb->posts, array( 'post_modified_gmt' => $mod, 'post_modified' => get_date_from_gmt( $mod ) ), array( 'ID' => $p->ID ) );
+			clean_post_cache( $p->ID );
+		}
+	}
+	return $result;
+}
+
+/**
  * Tạo các chuyên mục mà gói bài cần nhưng website chưa có (không đổi chuyên mục đã có).
  * Hiện có: Thận – Tiết niệu (than-tiet-nieu).
  */
@@ -165,11 +194,19 @@ function fdbn_ensure_series() {
 	}
 	$need = array(
 		'ung-thu-dai-trang' => array( 'Ung thư đại tràng', 'Loạt bài cho người lớn và gia đình: dấu hiệu, tầm soát, polyp, điều trị và chăm sóc sau mổ ung thư đại tràng.' ),
-		'ung-thu-da-day'    => array( 'Ung thư dạ dày', 'Loạt bài cho người lớn và gia đình: dấu hiệu, vi khuẩn HP, viêm teo và chuyển sản ruột, tầm soát, điều trị và chăm sóc sau cắt dạ dày.' ),
+		'ung-thu-da-day'    => array(
+			'Ung thư dạ dày',
+			'Loạt bài cho người lớn và gia đình: dấu hiệu, vi khuẩn HP, viêm teo và chuyển sản ruột, tầm soát, điều trị, hóa trị, chăm sóc sau cắt dạ dày và chăm sóc giảm nhẹ.',
+			// Mô tả do gói 1.9.0 tạo ra; còn nguyên văn thì thay bằng mô tả mới, đã sửa tay thì giữ.
+			'Loạt bài cho người lớn và gia đình: dấu hiệu, vi khuẩn HP, viêm teo và chuyển sản ruột, tầm soát, điều trị và chăm sóc sau cắt dạ dày.',
+		),
 	);
 	foreach ( $need as $slug => $info ) {
-		if ( ! term_exists( $slug, 'chuyen_de' ) ) {
+		$t = get_term_by( 'slug', $slug, 'chuyen_de' );
+		if ( ! $t ) {
 			wp_insert_term( $info[0], 'chuyen_de', array( 'slug' => $slug, 'description' => $info[1] ) );
+		} elseif ( isset( $info[2] ) && $t->description === $info[2] ) {
+			wp_update_term( $t->term_id, 'chuyen_de', array( 'description' => $info[1] ) );
 		}
 	}
 }
@@ -207,13 +244,9 @@ function fdbn_page() {
 		}
 	}
 	if ( $core && isset( $_POST['fdbn_nonce'] ) && wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['fdbn_nonce'] ) ), 'fdbn_import' ) ) {
-		foreach ( $data as &$a ) {
-			$a['draft_only'] = true; // Luôn tạo bản nháp; bác sĩ duyệt rồi mới đăng.
-		}
-		unset( $a );
 		fdbn_ensure_categories();
 		fdbn_ensure_series();
-		$result = fdc_run_import( $data, false );
+		$result = fdbn_import( $data );
 		fdbn_extra_meta( $data );
 		if ( function_exists( 'fdbm_flush' ) ) {
 			fdbm_flush();

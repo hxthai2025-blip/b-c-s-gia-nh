@@ -44,12 +44,14 @@ const BAI = {
   'tam-soat-ung-thu-da-day-noi-soi-tu-may-tuoi': ['Ung thư dạ dày', 'Tầm soát ung thư dạ dày', 'Nội soi từ mấy tuổi, xét nghiệm máu có đủ không?', 'calendar'],
   'ung-thu-da-day-chan-doan-giai-doan-dieu-tri': ['Ung thư dạ dày', 'Điều trị ung thư dạ dày', 'Chẩn đoán, các giai đoạn và lựa chọn điều trị', 'list-check'],
   'sau-cat-da-day-an-uong-dumping-vitamin-b12-theo-doi': ['Ung thư dạ dày', 'Sau cắt dạ dày', 'Ăn uống, hội chứng dumping, vitamin B12 và theo dõi', 'activity'],
+  'hoa-tri-ung-thu-da-day-tac-dung-phu-cham-soc-tai-nha': ['Ung thư dạ dày', 'Đang hóa trị ung thư dạ dày', 'Tác dụng phụ, ăn uống, khi nào phải đi viện ngay', 'thermometer'],
+  'ung-thu-da-day-giai-doan-cuoi-giam-dau-cham-soc-tai-nha': ['Ung thư dạ dày', 'Giảm đau và chăm sóc tại nhà', 'Khi ung thư dạ dày ở giai đoạn cuối', 'heart'],
 };
 
 const sprite = fs.readFileSync(path.join(T, 'icons.svg'), 'utf8');
 const base = url.pathToFileURL(T).href;
 // Giữ từ ghép trên cùng một dòng
-const GHEP = ['bệnh trĩ', 'trĩ nội', 'trĩ ngoại', 'trĩ hỗn hợp', 'dạ dày', 'phẫu thuật', 'thủ thuật', 'tai biến', 'mắc phải', 'hành động', 'phân biệt', 'thực quản', 'tại nhà', 'mang thai', 'tắc mạch', 'hen suyễn', 'người lớn', 'điều trị', 'cấp cứu', 'xét nghiệm', 'cần làm', 'mạch máu não', 'tiểu đường', 'ung thư', 'vi khuẩn', 'viêm teo', 'chuyển sản ruột', 'loạn sản', 'vitamin B12', 'hội chứng dumping', 'soi lại', 'mấy tuổi', 'giai đoạn'];
+const GHEP = ['bệnh trĩ', 'trĩ nội', 'trĩ ngoại', 'trĩ hỗn hợp', 'dạ dày', 'phẫu thuật', 'thủ thuật', 'tai biến', 'mắc phải', 'hành động', 'phân biệt', 'thực quản', 'tại nhà', 'mang thai', 'tắc mạch', 'hen suyễn', 'người lớn', 'điều trị', 'cấp cứu', 'xét nghiệm', 'cần làm', 'mạch máu não', 'tiểu đường', 'ung thư', 'vi khuẩn', 'viêm teo', 'chuyển sản ruột', 'loạn sản', 'vitamin B12', 'hội chứng dumping', 'soi lại', 'mấy tuổi', 'giai đoạn', 'hóa trị', 'tác dụng phụ', 'giảm đau', 'chăm sóc', 'đi viện ngay'];
 const dinh = (s) => GHEP.reduce((x, g) => x.replace(new RegExp(g, 'gi'), (m) => m.replace(/ /g, '\u00a0')), s);
 const html = ([cat, title0, sub0, icon]) => {
   const title = dinh(title0), sub = dinh(sub0);

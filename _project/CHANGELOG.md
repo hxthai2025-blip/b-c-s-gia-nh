@@ -2,6 +2,16 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 23/12/2026 – Ung thư dạ dày: thêm bài 7 và 8, cập nhật bài 2, 5, 6, chưa cài lên web thật
+- **fd-bai-moi 1.10.0** (thay 1.9.0), nay có 26 bài:
+  - Bài 7 "Hóa trị: tác dụng phụ, ăn uống và chăm sóc tại nhà" và bài 8 "Giai đoạn cuối: giảm đau, ăn uống và chăm sóc tại nhà", 9 hình SVG. Khung chính theo Bộ Y tế: QĐ 1514/2020, QĐ 1740/2026 (viêm gan B trước hóa trị), QĐ 1768/2026, Thông tư 26/2025; so sánh với WHO 2018, NICE, ESMO, MASCC, SITC, ASCO, FDA.
+  - Bài 2 thêm đồng thuận Bangkok II 2026 và Đài Bắc II 2025, mục mới "Cả nhà có cần xét nghiệm cùng lúc?". Bài 5 và 6 thêm xét nghiệm viêm gan B và liên kết sang bài mới.
+  - Bản nháp cũ của bài 2, 5, 6 được thay bằng nút **Cập nhật bản nháp lên phiên bản mới**. Mốc cập nhật nay có thể kèm giờ ("2026-12-23 12:00") để phân biệt hai phiên bản trong một ngày; `fdbn_import()` ghi lại giờ sau khi nhập vì plugin Core chỉ đọc được ngày.
+- **fd-bodymap 1.3.1** (thay 1.3.0): từ khóa tìm kiếm cho hai bài mới; ô Tìm nhanh đưa trang chuyên đề lên đầu, xếp bài theo thứ tự trong chuyên đề và ưu tiên cụm khớp nguyên dấu ("bệnh trĩ" không còn lẫn "điều trị").
+- **theme 1.2.6** (thay 1.2.5): 2 ảnh chia sẻ mới.
+- Đối chiếu 154 mã DOI của cả gói bài với Crossref: mã nào cũng có thật, đúng bài.
+- Phiếu nguồn thêm hai bảng so sánh và 19 điểm mới (số 28–46): `_project/PHIEU_NGUON_UNG_THU_DA_DAY.md`.
+
 ## 23/12/2026 – Chuyên đề Ung thư dạ dày: 6 bản nháp, chưa cài lên web thật
 - **fd-bai-moi 1.9.0** (thay 1.8.0): 6 bài cho người lớn và người nhà (dấu hiệu và nguy cơ; vi khuẩn HP; viêm teo, chuyển sản ruột, loạn sản; tầm soát; chẩn đoán và điều trị; sau cắt dạ dày), 19 hình SVG, chuyên đề mới `/chuyen-de/ung-thu-da-day/`. Lấy phác đồ Bộ Y tế làm khung (QĐ 3127/2020, QĐ 1768/2026, QĐ 708/2015), so sánh với VNAGE 2022, JGCA 2025, Hàn Quốc 2024, CSCO 2023, MAPS III 2025, ACG 2025, ESMO và ASCO 2026. 18 bài cũ trong gói không đổi.
 - **fd-bodymap 1.3.0** (thay 1.2.0): thêm Vi khuẩn HP, Viêm teo – chuyển sản ruột, Ung thư dạ dày và tên thường gọi; Tra cứu triệu chứng (mục Ợ nóng, khó tiêu) dẫn tới bài HP và bài dấu hiệu.
