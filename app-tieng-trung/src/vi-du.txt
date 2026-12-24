@@ -1,0 +1,535 @@
+我爱我的女儿。|Tôi yêu con gái tôi.
+今天是十二月二十四日。|Hôm nay là ngày 24 tháng 12.
+请问，王小姐在吗？|Xin hỏi, cô Vương có ở đây không?
+我们坐船去吧。|Mình đi bằng thuyền nhé.
+这个西瓜三公斤。|Quả dưa hấu này ba ki-lô.
+姐姐喜欢穿红色的衣服。|Chị gái thích mặc quần áo màu đỏ.
+你的脸红了！|Mặt bạn đỏ rồi kìa!
+请回答我的问题。|Hãy trả lời câu hỏi của tôi.
+我们的教室很大。|Lớp học của chúng tôi rất rộng.
+请进，请坐。|Mời vào, mời ngồi.
+那个男人是我丈夫。|Người đàn ông kia là chồng tôi.
+那个女人是谁？|Người phụ nữ kia là ai?
+昨天是阴天，今天晴了。|Hôm qua trời âm u, hôm nay nắng rồi.
+这个题我不会做。|Bài này tôi không biết làm.
+您贵姓？我姓王。|Quý danh là gì ạ? Tôi họ Vương.
+外面下雪了，真漂亮！|Ngoài trời tuyết rơi rồi, đẹp quá!
+多运动，身体好。|Vận động nhiều thì khỏe.
+你说得对。|Bạn nói đúng.|对:2
+这件事对我很重要。|Việc này rất quan trọng với tôi.|对:1
+他比我矮一点儿。|Anh ấy thấp hơn tôi một chút.
+别着急，我有办法。|Đừng cuống, tôi có cách.
+经理在办公室里。|Giám đốc ở trong văn phòng.
+我吃饱了，谢谢。|Tôi no rồi, cảm ơn.
+北方的冬天很冷。|Mùa đông miền Bắc rất lạnh.
+我的背有点儿疼。|Lưng tôi hơi đau.
+他的鼻子很高。|Mũi anh ấy rất cao.
+明天有一个篮球比赛。|Ngày mai có một trận bóng rổ.
+你必须休息。|Bạn bắt buộc phải nghỉ ngơi.
+大家对他表示感谢。|Mọi người bày tỏ sự cảm ơn với anh ấy.
+孩子们的表演很好看。|Màn biểu diễn của bọn trẻ rất hay.
+这个宾馆很安静。|Khách sạn này rất yên tĩnh.
+你想参加我们的会议吗？|Bạn muốn tham gia cuộc họp của chúng tôi không?
+这件衬衫太小了。|Cái áo sơ mi này nhỏ quá.
+他的数学成绩很好。|Điểm toán của cậu ấy rất tốt.
+太阳出现了。|Mặt trời xuất hiện rồi.
+这个词语是什么意思？|Từ ngữ này nghĩa là gì?
+我每个周末打扫房间。|Cuối tuần nào tôi cũng dọn phòng.
+睡觉前请关灯。|Trước khi ngủ hãy tắt đèn.
+手机上有地图。|Trên điện thoại có bản đồ.
+我给你发电子邮件。|Tôi gửi thư điện tử cho bạn.
+太阳从东边出来。|Mặt trời mọc từ phía đông.
+往东走，别往西走。|Đi về phía đông, đừng đi về phía tây.
+孩子喜欢看动物。|Trẻ con thích xem động vật.
+请读一下这段话。|Hãy đọc đoạn này.
+今天的天气多么好啊！|Thời tiết hôm nay đẹp biết bao!
+我饿了，也渴了。|Tôi đói rồi, cũng khát rồi.
+我的耳朵不舒服。|Tai tôi khó chịu.
+现在九点十 分。|Bây giờ chín giờ mười phút.
+附近有超市吗？|Gần đây có siêu thị không?
+考试以前要复习。|Trước khi thi phải ôn tập.
+我感冒了，不想去上班。|Tôi bị cảm, không muốn đi làm.
+请根据句子回答问题。|Hãy căn cứ vào câu để trả lời câu hỏi.
+外面刮风了，多穿点儿。|Bên ngoài nổi gió rồi, mặc thêm vào.
+他们两个人是什么关系？|Hai người họ có quan hệ gì?
+谢谢你的关心。|Cảm ơn sự quan tâm của bạn.
+这是一本关于历史的书。|Đây là một quyển sách về lịch sử.
+我要一杯果汁。|Cho tôi một cốc nước ép.
+过去的事就别想了。|Chuyện đã qua thì đừng nghĩ nữa.
+花园里的花都开了。|Hoa trong vườn nở hết rồi.
+她很会画画儿。|Cô ấy vẽ rất giỏi.
+他画了一只黄色的鸟。|Cậu ấy vẽ một con chim màu vàng.
+我喜欢黄苹果。|Tôi thích táo vàng.
+这是一个很好的机会。|Đây là một cơ hội rất tốt.
+你能教我汉语吗？|Bạn dạy tôi tiếng Trung được không?
+我的脚很疼，走不了了。|Chân tôi đau lắm, không đi nổi nữa.
+桌子的角上有一本书。|Ở góc bàn có một quyển sách.
+这条街道很干净。|Con phố này rất sạch.
+他们下个月结婚。|Tháng sau họ kết hôn.
+今天的电视节目很有意思。|Chương trình ti vi hôm nay rất thú vị.
+比赛几点结束？|Trận đấu mấy giờ kết thúc?
+我想跟你借一本书。|Tôi muốn mượn bạn một quyển sách.
+我每天经过那个银行。|Ngày nào tôi cũng đi qua ngân hàng đó.
+这双鞋旧了，换新的吧。|Đôi giày này cũ rồi, đổi đôi mới đi.
+会议在北京举行。|Hội nghị được tổ chức ở Bắc Kinh.
+这个句子我看不懂。|Câu này tôi đọc không hiểu.
+她的女儿真可爱。|Con gái cô ấy đáng yêu quá.
+现在三点一刻。|Bây giờ ba giờ mười lăm.
+家里来客人了。|Nhà có khách đến rồi.
+别哭了，没事了。|Đừng khóc nữa, ổn rồi.
+你会用筷子吗？|Bạn biết dùng đũa không?
+他八点就离开家了。|Tám giờ anh ấy đã rời nhà.
+这个礼物是送给你的。|Món quà này là tặng bạn.
+门口有一辆车。|Ở cửa có một chiếc xe.
+春天，树都绿了。|Mùa xuân, cây cối đều xanh.
+经理对我的工作很满意。|Giám đốc rất hài lòng với công việc của tôi.
+外面冷，戴上帽子吧。|Ngoài trời lạnh, đội mũ vào đi.
+我早上吃面包，喝牛奶。|Buổi sáng tôi ăn bánh mì, uống sữa.
+你儿子上几年级？|Con trai bạn học lớp mấy?
+把水果放在盘子里。|Để hoa quả vào đĩa đi.
+我最近胖了三公斤。|Dạo này tôi béo lên ba cân.
+他只喝啤酒，不喝别的。|Anh ấy chỉ uống bia, không uống thứ khác.
+这些葡萄很甜。|Chỗ nho này rất ngọt.
+他的普通话说得很好。|Anh ấy nói tiếng phổ thông rất tốt.
+真奇怪，门怎么开了？|Lạ thật, sao cửa lại mở?
+还有其他问题吗？|Còn câu hỏi nào khác không?
+请用铅笔写。|Hãy viết bằng bút chì.
+这条裙子适合你。|Cái váy này hợp với bạn.
+要下雨了，带上伞。|Sắp mưa rồi, mang ô đi.
+我听见有人说话的声音。|Tôi nghe thấy tiếng người nói.
+这个消息使大家很高兴。|Tin này làm mọi người rất vui.
+我想去世界各地旅游。|Tôi muốn đi du lịch khắp thế giới.
+叔叔是出租车司机。|Chú tôi là tài xế taxi.
+睡觉前要刷牙。|Trước khi ngủ phải đánh răng.
+这双筷子是新的。|Đôi đũa này là đồ mới.
+今天太阳很大。|Hôm nay nắng to.
+我最喜欢上体育课。|Tôi thích học giờ thể dục nhất.
+我同意你的看法。|Tôi đồng ý với quan điểm của bạn.
+她的头发又黑又长。|Tóc cô ấy vừa đen vừa dài.
+我在图书馆看书。|Tôi đọc sách ở thư viện.
+我想再吃一碗米饭。|Tôi muốn ăn thêm một bát cơm.
+这辆车十万块。|Chiếc xe này một trăm nghìn tệ.
+为了健康，我每天跑步。|Vì sức khỏe, ngày nào tôi cũng chạy bộ.
+请问，洗手间在哪儿？|Xin hỏi, nhà vệ sinh ở đâu?
+猴子喜欢吃香蕉。|Khỉ thích ăn chuối.
+我们的爱好相同。|Sở thích của chúng tôi giống nhau.
+我相信你一定能做好。|Tôi tin bạn nhất định làm tốt.
+路上小心！|Đi đường cẩn thận nhé!
+校长在给学生讲话。|Hiệu trưởng đang nói chuyện với học sinh.
+我的鞋在哪儿？|Giày của tôi ở đâu?
+爷爷每天看新闻。|Ngày nào ông cũng xem tin tức.
+我给妈妈写了一封信。|Tôi viết cho mẹ một bức thư.
+熊猫爱吃什么？|Gấu trúc thích ăn gì?
+老师的要求很高。|Yêu cầu của thầy rất cao.
+他一边吃饭，一边看手机。|Cậu ấy vừa ăn cơm vừa xem điện thoại.
+我喜欢听音乐。|Tôi thích nghe nhạc.
+银行几点开门？|Ngân hàng mấy giờ mở cửa?
+手机影响了他的学习。|Điện thoại ảnh hưởng đến việc học của cậu ấy.
+孩子都喜欢玩游戏。|Trẻ con đều thích chơi trò chơi.
+你愿意帮助我吗？|Bạn sẵn lòng giúp tôi không?
+孩子长大了。|Đứa trẻ lớn rồi.
+谢谢你照顾我的孩子。|Cảm ơn bạn đã chăm sóc con tôi.
+站在中间的人是我。|Người đứng ở giữa là tôi.
+这种水果叫什么？|Loại quả này tên là gì?
+他的主要工作是教书。|Công việc chính của anh ấy là dạy học.
+不会的字可以查字典。|Chữ nào không biết thì tra từ điển.
+茶有什么作用？|Trà có tác dụng gì?
+这是一个关于爱情的电影。|Đây là một bộ phim về tình yêu.
+会议的时间安排好了吗？|Đã sắp xếp thời gian họp chưa?
+开车要注意安全。|Lái xe phải chú ý an toàn.
+房间里太暗了，开灯吧。|Trong phòng tối quá, bật đèn lên đi.
+请按时吃药。|Hãy uống thuốc đúng giờ.
+请按照要求填写表格。|Hãy điền tờ khai theo yêu cầu.
+价格包括早饭吗？|Giá có bao gồm bữa sáng không?
+妈妈抱着孩子。|Mẹ bế con.
+报纸报道了这件事。|Báo đã đưa tin về việc này.
+我想报名参加汉语班。|Tôi muốn đăng ký lớp tiếng Trung.
+我本来想去，可是太忙了。|Tôi vốn định đi, nhưng bận quá.
+我把号码写在笔记本上了。|Tôi viết số vào sổ tay rồi.
+请再说一遍。|Xin nói lại một lần nữa.
+你的发音很标准。|Phát âm của bạn rất chuẩn.
+我不知道怎么表达。|Tôi không biết diễn đạt thế nào.
+老师表扬了他。|Thầy giáo khen cậu ấy.
+饼干在盒子里。|Bánh quy ở trong hộp.
+他是一位医学博士。|Anh ấy là tiến sĩ y khoa.
+车坏了，我不得不走路。|Xe hỏng, tôi đành phải đi bộ.
+这儿的菜不仅好吃，而且便宜。|Món ở đây không chỉ ngon mà còn rẻ.
+请把桌子擦干净。|Hãy lau sạch bàn.
+你猜我今年多大？|Bạn đoán xem năm nay tôi bao nhiêu tuổi?
+我需要准备会议的材料。|Tôi cần chuẩn bị tài liệu cho cuộc họp.
+昨天我们参观了长城。|Hôm qua chúng tôi tham quan Vạn Lý Trường Thành.
+长江是中国最长的河。|Trường Giang là con sông dài nhất Trung Quốc.
+价格不能超过一千块。|Giá không được vượt quá một nghìn tệ.
+外面太吵了，关上窗户吧。|Ngoài kia ồn quá, đóng cửa sổ lại đi.
+祝你成功！|Chúc bạn thành công!
+他是一个诚实的人。|Anh ấy là người trung thực.
+她比同学们成熟。|Cô ấy chín chắn hơn các bạn học.
+我想成为一名律师。|Tôi muốn trở thành luật sư.
+您可以乘坐地铁去机场。|Anh chị có thể đi tàu điện ngầm ra sân bay.
+这个不对，请重新写。|Cái này sai rồi, hãy viết lại.
+这里不能抽烟。|Ở đây không được hút thuốc.
+经理去上海出差了。|Giám đốc đi công tác Thượng Hải rồi.
+我们几点出发？|Chúng ta xuất phát lúc mấy giờ?
+请把材料用传真发给我。|Hãy gửi tài liệu cho tôi bằng fax.
+这本词典很有用。|Quyển từ điển này rất hữu ích.
+我从来没喝过这种茶。|Tôi chưa từng uống loại trà này.
+他太粗心了，常常写错字。|Cậu ấy cẩu thả quá, hay viết sai chữ.
+这个答案不正确。|Đáp án này không chính xác.
+她今天打扮得很漂亮。|Hôm nay cô ấy ăn diện rất đẹp.
+对不起，打扰一下。|Xin lỗi, làm phiền một chút.
+请帮我打印这份材料。|Nhờ in giúp tôi tài liệu này.
+这双鞋打折吗？|Đôi giày này có giảm giá không?
+从这儿走大概要十分钟。|Từ đây đi khoảng mười phút.
+越南大使馆在哪儿？|Đại sứ quán Việt Nam ở đâu?
+这里大约有五百人。|Ở đây có khoảng năm trăm người.
+他戴着一副眼镜。|Anh ấy đeo kính.
+我代表公司欢迎大家。|Tôi thay mặt công ty chào mừng mọi người.
+谁能代替他的工作？|Ai có thể thay công việc của anh ấy?
+当地人都很友好。|Người địa phương đều rất thân thiện.
+当时我不知道怎么办。|Lúc đó tôi không biết làm thế nào.
+小心，这把刀很快。|Cẩn thận, con dao này sắc lắm.
+我们的导游会说英语。|Hướng dẫn viên của chúng tôi biết nói tiếng Anh.
+春天到处都是花。|Mùa xuân khắp nơi đều là hoa.
+他赢了比赛，很得意。|Anh ấy thắng trận, rất đắc ý.
+我买了苹果、香蕉、葡萄等。|Tôi mua táo, chuối, nho, v.v.|等:2
+我们只有一个地球。|Chúng ta chỉ có một Trái Đất.
+请写一下你的地址。|Hãy viết địa chỉ của bạn.
+我的钥匙掉了。|Tôi bị rơi chìa khóa.
+警察正在调查这件事。|Cảnh sát đang điều tra việc này.
+这个动作很难。|Động tác này rất khó.
+请听对话，回答问题。|Hãy nghe đối thoại và trả lời câu hỏi.
+银行就在超市对面。|Ngân hàng ở ngay đối diện siêu thị.
+他送我一朵花。|Anh ấy tặng tôi một bông hoa.
+儿童票半价。|Vé trẻ em nửa giá.
+这样做是违反法律的。|Làm như vậy là vi phạm pháp luật.
+你能帮我翻译这个句子吗？|Bạn dịch giúp tôi câu này được không?
+每个人都有自己的烦恼。|Ai cũng có phiền não của mình.
+没有人反对这个计划。|Không ai phản đối kế hoạch này.
+这本小说反映了农村的生活。|Cuốn tiểu thuyết này phản ánh đời sống nông thôn.
+这不在我的工作范围内。|Việc này không nằm trong phạm vi công việc của tôi.
+这个方法很有效果。|Phương pháp này rất hiệu quả.
+记者访问了那位作者。|Phóng viên phỏng vấn tác giả đó.
+学校什么时候放暑假？|Khi nào trường nghỉ hè?
+三分之一的学生来自外国。|Một phần ba học sinh đến từ nước ngoài.|…分之…:1
+我要一份饺子。|Cho tôi một suất sủi cảo.
+他的经验很丰富。|Kinh nghiệm của anh ấy rất phong phú.
+这里的风景真美丽。|Phong cảnh ở đây thật đẹp.
+快走吧，否则会迟到。|Đi nhanh lên, nếu không sẽ muộn.
+这个价格符合我们的要求。|Giá này phù hợp yêu cầu của chúng tôi.
+他很富，但是不快乐。|Anh ta rất giàu nhưng không vui.
+我父亲和母亲都是老师。|Cha và mẹ tôi đều là giáo viên.
+请复印两份。|Hãy phô tô hai bản.
+这个问题很复杂。|Vấn đề này rất phức tạp.
+这件事由我负责。|Việc này do tôi phụ trách.
+北方的冬天很干燥。|Mùa đông miền Bắc rất hanh khô.
+这个故事让我很感动。|Câu chuyện này làm tôi rất cảm động.
+你感觉怎么样？|Bạn cảm thấy thế nào?
+他们的感情很深。|Tình cảm của họ rất sâu đậm.
+非常感谢您的帮助。|Rất cảm ơn sự giúp đỡ của ông bà.
+这是一家高级饭店。|Đây là một nhà hàng cao cấp.
+各位朋友，大家好！|Các bạn thân mến, xin chào!
+我弟弟个子很高。|Em trai tôi vóc người rất cao.
+语言是交流的工具。|Ngôn ngữ là công cụ giao tiếp.
+从我家到机场有二十公里。|Từ nhà tôi đến sân bay hai mươi ki-lô-mét.
+你一个月的工资是多少？|Lương một tháng của bạn là bao nhiêu?
+我们有共同的爱好。|Chúng tôi có sở thích chung.
+一个人在外国很孤单。|Một mình ở nước ngoài rất cô đơn.
+我估计他不会来了。|Tôi đoán anh ấy sẽ không đến nữa.
+老师经常鼓励我们。|Thầy cô thường khuyến khích chúng tôi.
+观众都站起来鼓掌。|Khán giả đều đứng dậy vỗ tay.
+顾客很满意我们的服务。|Khách hàng rất hài lòng với dịch vụ của chúng tôi.
+对不起，我不是故意的。|Xin lỗi, tôi không cố ý.
+墙上挂着一张地图。|Trên tường treo một tấm bản đồ.
+他负责管理这家超市。|Anh ấy phụ trách quản lý siêu thị này.
+这里的光太暗了。|Ánh sáng ở đây tối quá.
+我从广播里听到了这个消息。|Tôi nghe tin này từ đài phát thanh.
+电视上的广告太多了。|Quảng cáo trên ti vi nhiều quá.
+周末我喜欢逛商店。|Cuối tuần tôi thích dạo cửa hàng.
+公司规定八点上班。|Công ty quy định tám giờ vào làm.
+这是一家国际公司。|Đây là một công ty quốc tế.
+学习是一个长期的过程。|Học tập là một quá trình lâu dài.
+海洋里有许多动物。|Trong đại dương có rất nhiều động vật.
+她很害羞，不敢说话。|Cô ấy rất ngại, không dám nói.
+你寒假有什么打算？|Kỳ nghỉ đông bạn có dự định gì?
+他跑步以后出了很多汗。|Chạy bộ xong anh ấy ra nhiều mồ hôi.
+您的航班推迟了。|Chuyến bay của anh chị bị hoãn.
+这些产品的质量都合格。|Chất lượng các sản phẩm này đều đạt.
+这本书太厚了。|Quyển sách này dày quá.
+灯忽然不亮了。|Đèn bỗng nhiên không sáng nữa.
+护士给孩子打针。|Y tá tiêm cho đứa trẻ.
+我怀疑他在骗人。|Tôi nghi ngờ anh ta đang lừa người.
+我还你钱。|Tôi trả tiền bạn.|还:2
+这张照片让我回忆起过去。|Tấm ảnh này làm tôi nhớ lại quá khứ.
+学校有很多活动。|Trường có nhiều hoạt động.
+我妹妹性格很活泼。|Em gái tôi tính rất hoạt bát.
+他获得了第一名。|Cậu ấy giành được giải nhất.
+学语言要打好基础。|Học ngôn ngữ phải xây nền tảng tốt.
+听到这个消息，她很激动。|Nghe tin này cô ấy rất xúc động.
+他工作很积极。|Anh ấy làm việc rất tích cực.
+请大家八点在门口集合。|Mời mọi người tám giờ tập hợp ở cửa.
+这个问题极其重要。|Vấn đề này vô cùng quan trọng.
+幸好你来得及时。|May mà bạn đến kịp thời.
+我去寄一封信。|Tôi đi gửi một bức thư.
+现在的技术发展得很快。|Công nghệ bây giờ phát triển rất nhanh.
+休息一下再继续吧。|Nghỉ một chút rồi tiếp tục nhé.
+她是一名记者。|Cô ấy là một phóng viên.
+我们买了新的家具。|Chúng tôi mua đồ nội thất mới.
+前面有一个加油站。|Phía trước có một trạm xăng.
+我在减肥，不吃晚饭。|Tôi đang giảm cân, không ăn tối.
+我们应该减少污染。|Chúng ta nên giảm ô nhiễm.
+年底公司发奖金。|Cuối năm công ty phát thưởng.
+温度降低了，多穿点儿衣服。|Nhiệt độ giảm rồi, mặc thêm quần áo vào.
+请明天交作业。|Ngày mai hãy nộp bài tập.
+父母为他感到骄傲。|Bố mẹ tự hào về cậu ấy.
+这里交通很方便。|Giao thông ở đây rất thuận tiện.
+王教授的课很受欢迎。|Lớp của giáo sư Vương rất được yêu thích.
+父母都很重视孩子的教育。|Bố mẹ đều coi trọng việc giáo dục con cái.
+我接受你的意见。|Tôi tiếp nhận ý kiến của bạn.
+请节约用水。|Hãy tiết kiệm nước.
+尽管很累，他还是来了。|Mặc dù rất mệt, anh ấy vẫn đến.
+会议正在进行。|Cuộc họp đang diễn ra.
+医院里禁止抽烟。|Trong bệnh viện cấm hút thuốc.
+昨天的比赛太精彩了！|Trận đấu hôm qua đặc sắc quá!
+爷爷喜欢听京剧。|Ông thích nghe Kinh kịch.
+这是一次难忘的经历。|Đây là một trải nghiệm khó quên.
+你今天精神很好。|Hôm nay tinh thần bạn rất tốt.
+有困难可以找警察。|Gặp khó khăn có thể tìm cảnh sát.
+他竟然忘了我的生日！|Anh ấy thế mà quên sinh nhật tôi!
+现在的竞争很大。|Bây giờ cạnh tranh rất lớn.
+她在镜子前面打扮。|Cô ấy trang điểm trước gương.
+北京举办过奥运会。|Bắc Kinh từng tổ chức Thế vận hội.
+两个城市的距离不远。|Khoảng cách hai thành phố không xa.
+别生气，我在开玩笑。|Đừng giận, tôi đùa thôi.
+门前有一棵大树。|Trước cửa có một cây to.
+他一直咳嗽，应该去看大夫。|Anh ấy cứ ho mãi, nên đi khám bác sĩ.
+这只小狗真可怜。|Chú chó con này thật tội nghiệp.
+他肯定会来的。|Anh ấy chắc chắn sẽ đến.
+早上的空气很新鲜。|Không khí buổi sáng rất trong lành.
+这种药很苦。|Loại thuốc này rất đắng.
+这条路很宽。|Con đường này rất rộng.
+我困了，想睡觉。|Tôi buồn ngủ rồi, muốn ngủ.
+公司打算扩大市场。|Công ty định mở rộng thị trường.
+请拉开门，不要推。|Hãy kéo cửa ra, đừng đẩy.
+垃圾桶在哪儿？|Thùng rác ở đâu?
+别着急，还来得及。|Đừng cuống, còn kịp mà.
+他很懒，不爱打扫。|Cậu ấy lười, không thích dọn dẹp.
+他们的爱情很浪漫。|Tình yêu của họ rất lãng mạn.
+动物园里有老虎。|Trong vườn thú có hổ.
+我的头发长了，要去理发。|Tóc tôi dài rồi, phải đi cắt.
+他的理想是当医生。|Lý tưởng của cậu ấy là làm bác sĩ.
+这个箱子很重，我没有力气。|Cái hòm này nặng, tôi không có sức.
+我喜欢运动，例如跑步、游泳。|Tôi thích thể thao, ví dụ như chạy bộ, bơi.
+我们俩是好朋友。|Hai chúng tôi là bạn thân.
+有事请跟我联系。|Có việc xin liên lạc với tôi.
+秋天很凉快。|Mùa thu rất mát mẻ.
+天亮了，起床吧。|Trời sáng rồi, dậy thôi.
+看完电影她流泪了。|Xem xong phim cô ấy rơi nước mắt.
+今年流行这种颜色。|Năm nay thịnh hành màu này.
+麻烦您帮我拍张照片。|Phiền anh chị chụp giúp tôi tấm ảnh.
+他做事很马虎。|Anh ấy làm việc rất qua loa.
+毛巾在洗手间里。|Khăn mặt ở trong nhà vệ sinh.
+昨天我做了一个奇怪的梦。|Hôm qua tôi mơ một giấc mơ lạ.
+这里的停车是免费的。|Đỗ xe ở đây miễn phí.
+中国有五十六个民族。|Trung Quốc có năm mươi sáu dân tộc.
+你来中国的目的是什么？|Mục đích bạn đến Trung Quốc là gì?
+这本书的内容很有趣。|Nội dung quyển sách này rất thú vị.
+可以问您的年龄吗？|Tôi hỏi tuổi của anh chị được không?
+春天来了，天气暖和了。|Mùa xuân đến, trời ấm lên rồi.
+我偶尔喝咖啡。|Thỉnh thoảng tôi uống cà phê.
+请按照顺序排列。|Hãy sắp xếp theo thứ tự.
+你的判断是对的。|Phán đoán của bạn là đúng.
+经理批评了他。|Giám đốc phê bình anh ấy.
+她的皮肤很白。|Da cô ấy rất trắng.
+我写了一篇文章。|Tôi viết một bài văn.
+我们去打乒乓球吧。|Mình đi đánh bóng bàn đi.
+平时我七点起床。|Ngày thường tôi dậy lúc bảy giờ.
+瓶子里没有水了。|Trong chai hết nước rồi.
+我的袜子破了。|Tất của tôi rách rồi.
+这种情况很普遍。|Tình trạng này rất phổ biến.
+首先要多听，其次要多说。|Trước hết phải nghe nhiều, thứ đến phải nói nhiều.
+我有三个朋友，其中一个是中国人。|Tôi có ba người bạn, trong đó một người là người Trung Quốc.
+南方的气候很湿润。|Khí hậu miền Nam rất ẩm.
+过马路千万要小心。|Qua đường nhất thiết phải cẩn thận.
+我想申请去中国的签证。|Tôi muốn xin visa đi Trung Quốc.
+有人在敲门。|Có người đang gõ cửa.
+河上有一座桥。|Trên sông có một cây cầu.
+女儿最爱吃巧克力。|Con gái thích ăn sô-cô-la nhất.
+今天的工作很轻松。|Công việc hôm nay rất nhẹ nhàng.
+我想跟经理请假。|Tôi muốn xin giám đốc nghỉ.
+小时候我家很穷。|Hồi nhỏ nhà tôi rất nghèo.
+这两个词有什么区别？|Hai từ này khác nhau thế nào?
+钱全部花完了。|Tiền tiêu hết sạch rồi.
+我们缺少有经验的人。|Chúng tôi thiếu người có kinh nghiệm.
+一群孩子在公园里玩。|Một đám trẻ đang chơi trong công viên.
+他很有钱，然而并不幸福。|Anh ta nhiều tiền, tuy nhiên không hạnh phúc.
+有任何问题都可以问我。|Có bất kỳ câu hỏi nào cũng có thể hỏi tôi.
+别乱扔东西。|Đừng vứt đồ bừa bãi.
+十年过去了，他仍然没变。|Mười năm trôi qua, anh ấy vẫn không đổi.
+我每天写日记。|Ngày nào tôi cũng viết nhật ký.
+地铁入口在前面。|Lối vào tàu điện ngầm ở phía trước.
+这个面包很软。|Bánh mì này rất mềm.
+森林里的空气真好。|Không khí trong rừng thật tốt.
+他躺在沙发上睡着了。|Anh ấy nằm trên sô pha ngủ mất rồi.
+别伤心，会好的。|Đừng buồn, sẽ ổn thôi.
+请稍微等一下。|Xin đợi một chút.
+我们生活在现代社会。|Chúng ta sống trong xã hội hiện đại.
+这条河很深。|Con sông này rất sâu.
+他很忙，甚至周末也上班。|Anh ấy rất bận, thậm chí cuối tuần cũng đi làm.
+生命只有一次。|Sinh mệnh chỉ có một lần.
+还剩几张票？|Còn thừa mấy tấm vé?
+失败是成功之母。|Thất bại là mẹ thành công.
+师傅，请在前面停车。|Bác tài ơi, cho dừng ở phía trước.
+别让父母失望。|Đừng để bố mẹ thất vọng.
+实际情况不是这样。|Tình hình thực tế không phải vậy.
+食品安全很重要。|An toàn thực phẩm rất quan trọng.
+这个手机怎么使用？|Điện thoại này sử dụng thế nào?
+妈妈去市场买菜了。|Mẹ đi chợ mua rau rồi.
+现在是二十一世纪。|Bây giờ là thế kỷ hai mươi mốt.
+他的收入不高。|Thu nhập của anh ấy không cao.
+你把房间收拾一下。|Con dọn phòng đi.
+北京是中国的首都。|Bắc Kinh là thủ đô của Trung Quốc.
+太热了，我受不了！|Nóng quá, tôi chịu không nổi!
+售货员对顾客很热情。|Nhân viên bán hàng rất nhiệt tình với khách.
+昨天的比赛我们输了。|Trận hôm qua chúng tôi thua.
+我对这里不熟悉。|Tôi không quen thuộc nơi này.
+数量不多，质量很好。|Số lượng không nhiều, chất lượng rất tốt.
+请写下这些数字。|Hãy viết những con số này.
+你哥哥真帅！|Anh trai bạn đẹp trai thật!
+你去超市的时候顺便买点儿盐。|Bạn đi siêu thị thì tiện thể mua ít muối.
+祝你一切顺利！|Chúc bạn mọi việc thuận lợi!
+她正在读硕士。|Cô ấy đang học thạc sĩ.
+这个苹果很酸。|Quả táo này rất chua.
+所有的人都来了。|Tất cả mọi người đều đến rồi.
+他的态度很友好。|Thái độ của anh ấy rất thân thiện.
+她会弹钢琴。|Cô ấy biết chơi piano.
+这个汤真香。|Món canh này thơm thật.
+我们正在讨论这个问题。|Chúng tôi đang thảo luận vấn đề này.
+我讨厌下雨天。|Tôi ghét ngày mưa.
+这个城市有什么特点？|Thành phố này có đặc điểm gì?
+宾馆提供免费的早饭。|Khách sạn cung cấp bữa sáng miễn phí.
+请完成填空题。|Hãy làm bài điền vào chỗ trống.
+这个公司的条件不错。|Điều kiện của công ty này khá tốt.
+雨停止了。|Mưa tạnh rồi.
+这个菜挺好吃的。|Món này khá ngon.
+我通过了考试！|Tôi thi đỗ rồi!
+大家都很同情他。|Mọi người đều đồng cảm với anh ấy.
+会议推迟到明天。|Cuộc họp hoãn đến ngày mai.
+进门要脱鞋。|Vào nhà phải cởi giày.
+我完全同意。|Tôi hoàn toàn đồng ý.
+他网球打得很好。|Anh ấy chơi quần vợt rất giỏi.
+粗心的人往往会出错。|Người cẩu thả thường hay mắc lỗi.
+这个网站很有用。|Trang web này rất hữu ích.
+在路上玩很危险。|Chơi trên đường rất nguy hiểm.
+今天的温度是三十度。|Nhiệt độ hôm nay là ba mươi độ.
+两个经理握了握手。|Hai giám đốc bắt tay nhau.
+从无到有，很不容易。|Từ không thành có, chẳng dễ chút nào.
+这个电影太无聊了。|Phim này chán quá.
+西红柿鸡蛋面很好吃。|Mì trứng cà chua rất ngon.
+这个广告很吸引人。|Quảng cáo này rất thu hút.
+洗衣机坏了，得修一下。|Máy giặt hỏng rồi, phải sửa.
+这里有时间限制吗？|Ở đây có giới hạn thời gian không?
+我的看法跟你相反。|Quan điểm của tôi ngược với bạn.
+请详细说明一下。|Hãy giải thích chi tiết.
+你的手机响了。|Điện thoại bạn kêu kìa.
+我对你很信任。|Tôi rất tin tưởng bạn.
+你要对自己有信心。|Bạn phải có lòng tin vào bản thân.
+可以用信用卡吗？|Dùng thẻ tín dụng được không?
+孩子们兴奋得睡不着。|Bọn trẻ phấn khích không ngủ được.
+我六点就醒了。|Sáu giờ tôi đã tỉnh rồi.
+表格上要写性别和年龄。|Trên tờ khai phải ghi giới tính và tuổi.
+祝你们幸福！|Chúc hai bạn hạnh phúc!
+他的手流血了。|Tay anh ấy chảy máu rồi.
+牙膏用完了。|Kem đánh răng hết rồi.
+越南在亚洲。|Việt Nam ở châu Á.
+你快点儿呀！|Bạn nhanh lên nào!
+菜太咸了，盐放多了。|Món này mặn quá, cho nhiều muối rồi.
+我们的老师很严格。|Thầy của chúng tôi rất nghiêm khắc.
+他是北京大学的研究生。|Anh ấy là nghiên cứu sinh Đại học Bắc Kinh.
+演出七点开始。|Buổi diễn bắt đầu lúc bảy giờ.
+那个演员很有名。|Diễn viên đó rất nổi tiếng.
+今天阳光很好。|Hôm nay nắng đẹp.
+要养成早睡的习惯。|Phải tạo thói quen ngủ sớm.
+他高兴的样子真可爱。|Dáng vẻ vui mừng của cậu ấy thật đáng yêu.
+我忘了带钥匙。|Tôi quên mang chìa khóa.
+也许他明天会来。|Có lẽ mai anh ấy sẽ đến.
+请打开第十页。|Hãy mở trang mười.
+秋天，叶子黄了。|Mùa thu, lá vàng rồi.
+中国有十四亿人。|Trung Quốc có 1,4 tỷ người.
+你有什么意见吗？|Bạn có ý kiến gì không?
+她对艺术很感兴趣。|Cô ấy rất hứng thú với nghệ thuật.
+他病了，因此没来。|Anh ấy ốm, vì vậy không đến.
+你要什么饮料？|Bạn muốn đồ uống gì?
+抽烟会引起很多病。|Hút thuốc gây ra nhiều bệnh.
+他给我的印象很好。|Anh ấy để lại cho tôi ấn tượng rất tốt.
+我们赢了！|Chúng ta thắng rồi!
+她是个勇敢的女孩子。|Cô ấy là một cô gái dũng cảm.
+我永远不会忘记你。|Tôi sẽ mãi mãi không quên bạn.
+他说话很幽默。|Anh ấy nói chuyện rất hài hước.
+她是一名优秀的学生。|Cô ấy là một học sinh xuất sắc.
+我喜欢水果，尤其是西瓜。|Tôi thích hoa quả, nhất là dưa hấu.
+由于天气原因，飞机晚点了。|Do thời tiết, máy bay bị trễ.
+认识您很愉快。|Rất vui được quen anh chị.
+大家都累了，于是回家了。|Mọi người đều mệt, thế là về nhà.
+汉语语法不太难。|Ngữ pháp tiếng Trung không khó lắm.
+他们在打羽毛球。|Họ đang đánh cầu lông.
+上课前要预习。|Trước giờ học phải xem bài trước.
+请原谅我。|Hãy tha thứ cho tôi.
+今天晚上我有约会。|Tối nay tôi có hẹn.
+每天阅读半个小时。|Mỗi ngày đọc nửa tiếng.
+这里不允许停车。|Ở đây không cho phép đỗ xe.
+她在看杂志。|Cô ấy đang xem tạp chí.
+咱们走吧！|Chúng mình đi thôi!
+我暂时住在朋友家。|Tôi tạm thời ở nhà bạn.
+学习汉语的人增加了。|Số người học tiếng Trung tăng lên.
+公司的收入增长得很快。|Thu nhập công ty tăng trưởng rất nhanh.
+这条路太窄了。|Con đường này hẹp quá.
+我们公司正在招聘。|Công ty chúng tôi đang tuyển dụng.
+他是我真正的朋友。|Anh ấy là người bạn thật sự của tôi.
+周末我整理了房间。|Cuối tuần tôi sắp xếp lại phòng.
+她的房间很整齐。|Phòng cô ấy rất ngăn nắp.
+他的体温很正常。|Thân nhiệt của anh ấy bình thường.
+你来得正好！|Bạn đến vừa đúng lúc!
+你怎么证明这是你的？|Bạn chứng minh cái này là của bạn thế nào?
+明天是正式的会议。|Ngày mai là cuộc họp chính thức.
+知识是学不完的。|Kiến thức học mãi không hết.
+这本书值得看。|Quyển sách này đáng đọc.
+你可以直接告诉我。|Bạn có thể nói thẳng với tôi.
+植物需要阳光和水。|Thực vật cần ánh nắng và nước.
+你的职业是什么？|Nghề nghiệp của bạn là gì?
+他指着地图说话。|Anh ấy chỉ vào bản đồ mà nói.
+至少要等一个小时。|Ít nhất phải đợi một tiếng.
+这辆车是中国制造的。|Chiếc xe này do Trung Quốc sản xuất.
+他的中文很流利。|Tiếng Trung của anh ấy rất lưu loát.
+这是考试的重点。|Đây là trọng điểm của kỳ thi.
+农村里有很多猪。|Ở nông thôn có nhiều lợn.
+天气逐渐变冷了。|Trời dần dần trở lạnh.
+这是个好主意！|Đây là ý hay đấy!
+他是一位著名的作者。|Ông ấy là một tác giả nổi tiếng.
+我是专门来看你的。|Tôi đến chuyên để thăm bạn.
+做生意不一定赚钱。|Làm ăn không nhất định kiếm được tiền.
+他的回答很准确。|Câu trả lời của anh ấy rất chính xác.
+请准时参加会议。|Hãy tham gia họp đúng giờ.
+请仔细看一遍。|Hãy xem kỹ một lượt.
+我们总结一下今天的内容。|Chúng ta tổng kết nội dung hôm nay.
+这个班由二十个学生组成。|Lớp này gồm hai mươi học sinh.
+学校组织学生去参观。|Trường tổ chức cho học sinh đi tham quan.
+张开嘴，让我看看。|Há miệng ra cho tôi xem nào.
+这座山很高。|Ngọn núi này rất cao.
+这个座位有人吗？|Chỗ này có ai ngồi chưa?
+今天的天真蓝。|Trời hôm nay xanh thật.
+我对画画儿有兴趣。|Tôi có hứng thú với vẽ tranh.
+这儿的冬天冷而干燥。|Mùa đông ở đây lạnh mà hanh khô.
+我喜欢跟朋友聊天。|Tôi thích trò chuyện với bạn bè.
+我去银行取钱。|Tôi đi ngân hàng rút tiền.
+一共十五元。|Tổng cộng mười lăm đồng.
+他的手流血了，快叫医生。|Tay anh ấy chảy máu rồi, mau gọi bác sĩ.
+医生说我的血没有问题。|Bác sĩ nói máu của tôi không có vấn đề gì.
+往南走就是火车站。|Đi về phía nam là đến ga tàu.
+这是我们共同的回忆。|Đây là kỷ niệm chung của chúng tôi.
+晚饭后我们去公园散步。|Sau bữa tối chúng tôi đi dạo công viên.
+昨天晚上的雪很大。|Tuyết tối qua rất lớn.
+天阴了，可能会下雨。|Trời âm u rồi, có thể sẽ mưa.
+她看起来很年轻。|Cô ấy trông rất trẻ.
+小心火！|Cẩn thận lửa!
+我十分感谢你的帮助。|Tôi hết sức cảm ơn sự giúp đỡ của bạn.
+行，没问题。|Được, không vấn đề gì.

@@ -1,0 +1,48 @@
+1|你叫什么名字？|Bạn tên là gì?|我叫阿明。|Mình tên là Minh.
+1|你是哪国人？|Bạn là người nước nào?|我是越南人。|Mình là người Việt Nam.
+1|你家有几个人？|Nhà bạn có mấy người?|我家有五个人。|Nhà mình có năm người.
+1|你做什么工作？|Bạn làm nghề gì?|我在医院工作。|Mình làm ở bệnh viện.
+1|现在几点？|Bây giờ mấy giờ?|现在八点半。|Bây giờ tám giờ rưỡi.
+1|今天星期几？|Hôm nay thứ mấy?|今天星期三。|Hôm nay thứ Tư.
+1|你想吃什么？|Bạn muốn ăn gì?|我想吃米饭和菜。|Mình muốn ăn cơm và rau.
+1|你喜欢喝茶还是喝咖啡？|Bạn thích uống trà hay cà phê?|我喜欢喝咖啡。|Mình thích uống cà phê.
+1|你会说汉语吗？|Bạn biết nói tiếng Trung không?|会一点儿，我正在学。|Biết một chút, mình đang học.
+1|你明天去哪儿？|Ngày mai bạn đi đâu?|我明天去朋友家。|Mai mình đến nhà bạn.
+1|这个多少钱？|Cái này bao nhiêu tiền?|这个二十块钱。|Cái này hai mươi tệ.
+1|你住在哪儿？|Bạn sống ở đâu?|我住在河内。|Mình sống ở Hà Nội.
+2|你为什么学汉语？|Vì sao bạn học tiếng Trung?|因为我想跟中国朋友聊天儿。|Vì mình muốn trò chuyện với bạn người Trung.
+2|你每天几点起床？|Hằng ngày bạn dậy lúc mấy giờ?|我每天六点起床。|Ngày nào mình cũng dậy lúc sáu giờ.
+2|你家离公司远吗？|Nhà bạn cách công ty có xa không?|不太远，坐车十五分钟。|Không xa lắm, đi xe mười lăm phút.
+2|你去过中国吗？|Bạn đến Trung Quốc bao giờ chưa?|没去过，我很想去。|Chưa, mình rất muốn đi.
+2|你最喜欢什么颜色？|Bạn thích màu gì nhất?|我最喜欢白色。|Mình thích màu trắng nhất.
+2|你在做什么呢？|Bạn đang làm gì đấy?|我正在看书呢。|Mình đang đọc sách.
+2|昨天晚上你做什么了？|Tối qua bạn làm gì?|我在家看电视了。|Mình ở nhà xem ti vi.
+2|你哪儿不舒服？|Bạn khó chịu ở đâu?|我头疼，想休息一下。|Mình đau đầu, muốn nghỉ một chút.
+2|火车站怎么走？|Ga tàu đi thế nào?|往前走，在左边。|Đi thẳng, ở bên trái.
+2|周末我们一起去游泳，好吗？|Cuối tuần mình cùng đi bơi nhé?|好啊，几点见面？|Được, mấy giờ gặp?
+2|今天比昨天热吗？|Hôm nay nóng hơn hôm qua không?|今天比昨天热一点儿。|Hôm nay nóng hơn hôm qua một chút.
+2|你汉语说得真好！|Bạn nói tiếng Trung giỏi thật!|哪里哪里，还差得远呢。|Đâu có, còn kém xa lắm.
+3|你学汉语多长时间了？|Bạn học tiếng Trung bao lâu rồi?|我学了三个月了。|Mình học được ba tháng rồi.
+3|你是怎么来的？|Bạn đến đây bằng gì?|我是坐地铁来的。|Mình đến bằng tàu điện ngầm.
+3|你有什么爱好？|Bạn có sở thích gì?|除了看书，我还喜欢爬山。|Ngoài đọc sách, mình còn thích leo núi.
+3|你觉得汉语什么最难？|Bạn thấy tiếng Trung khó nhất là gì?|我觉得写汉字最难。|Mình thấy viết chữ Hán khó nhất.
+3|下班以后你一般做什么？|Tan làm bạn thường làm gì?|我一般先锻炼，然后回家吃饭。|Mình thường tập thể dục trước rồi về nhà ăn cơm.
+3|你能帮我一个忙吗？|Bạn giúp mình một việc được không?|当然可以，什么事？|Tất nhiên, việc gì thế?
+3|你把手机放在哪儿了？|Bạn để điện thoại ở đâu rồi?|我把手机放在包里了。|Mình để điện thoại trong túi rồi.
+3|你的家乡是个什么样的地方？|Quê bạn là nơi thế nào?|又安静又漂亮，人也很热情。|Vừa yên tĩnh vừa đẹp, người cũng rất nhiệt tình.
+3|这条裤子怎么样？|Cái quần này thế nào?|颜色不错，但是有点儿长。|Màu được đấy, nhưng hơi dài.
+3|你怎么迟到了？|Sao bạn đến muộn thế?|对不起，路上车太多了。|Xin lỗi, trên đường nhiều xe quá.
+3|你更喜欢夏天还是冬天？|Bạn thích mùa hè hay mùa đông hơn?|我更喜欢冬天，因为夏天太热了。|Mình thích mùa đông hơn, vì mùa hè nóng quá.
+3|如果明天下雨，怎么办？|Nếu mai mưa thì sao?|如果下雨，我们就在家看电影。|Nếu mưa thì mình ở nhà xem phim.
+4|请简单介绍一下你自己。|Hãy giới thiệu ngắn gọn về bản thân.|我叫阿明，在医院工作，性格比较安静。|Tôi tên Minh, làm ở bệnh viện, tính khá trầm.
+4|你怎么看网上购物？|Bạn nghĩ sao về mua sắm trên mạng?|很方便，不过质量不一定好。|Rất tiện, nhưng chất lượng chưa chắc tốt.
+4|你压力大的时候怎么办？|Khi áp lực lớn bạn làm thế nào?|我会去跑步，或者跟朋友聊聊。|Mình đi chạy bộ hoặc tâm sự với bạn bè.
+4|对你来说，什么最重要？|Đối với bạn, điều gì quan trọng nhất?|对我来说，家人的健康最重要。|Với mình, sức khỏe của gia đình là quan trọng nhất.
+4|你将来有什么计划？|Tương lai bạn có kế hoạch gì?|我打算提高汉语水平，然后去中国工作。|Mình định nâng cao tiếng Trung rồi sang Trung Quốc làm việc.
+4|你觉得怎样才能学好汉语？|Theo bạn làm sao để học tốt tiếng Trung?|只要每天坚持练习，就能学好。|Chỉ cần ngày nào cũng kiên trì luyện là học tốt được.
+4|你跟别人有误会的时候怎么办？|Khi hiểu lầm với người khác bạn làm gì?|我会主动解释，把事情说清楚。|Mình chủ động giải thích, nói rõ mọi chuyện.
+4|这个价格能再便宜一点儿吗？|Giá này bớt thêm được không?|如果您多买几件，可以打八折。|Nếu anh chị mua thêm vài cái thì giảm 20%.
+4|你们国家有什么特别的节日？|Nước bạn có ngày lễ gì đặc biệt?|春节最热闹，大家都回家团圆。|Tết là náo nhiệt nhất, mọi người đều về nhà đoàn tụ.
+4|周末来我家吃饭，怎么样？|Cuối tuần đến nhà mình ăn cơm nhé?|谢谢你的邀请，我一定来！|Cảm ơn bạn đã mời, mình nhất định đến!
+4|你为什么想换工作？|Vì sao bạn muốn đổi việc?|因为我想积累更多的经验。|Vì mình muốn tích lũy thêm kinh nghiệm.
+4|你能谈谈你的缺点吗？|Bạn có thể nói về khuyết điểm của mình không?|我有时候太着急，正在努力改变。|Đôi khi tôi nóng vội, tôi đang cố thay đổi.

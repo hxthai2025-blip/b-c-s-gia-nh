@@ -1,0 +1,271 @@
+阿明|A1 ming2|Minh (tên người)
+王丽|Wang2 Li4|Vương Lệ (tên người)
+李明|Li3 Ming2|Lý Minh (tên người)
+王明|Wang2 Ming2|Vương Minh (tên người)
+小王|Xiao3 Wang2|Tiểu Vương (gọi thân mật người họ Vương)
+小张|Xiao3 Zhang1|Tiểu Trương (gọi thân mật người họ Trương)
+小月|Xiao3 yue4|Tiểu Nguyệt (tên người)
+王|Wang2|Vương (họ)
+米米|Mi3 mi5|Mễ Mễ (tên mèo)
+白白|Bai2 bai5|Bạch Bạch (tên mèo)
+越南|Yue4 nan2|Việt Nam
+河内|He2 nei4|Hà Nội
+上海|Shang4 hai3|Thượng Hải
+说|shuo1|nói
+一点儿|yi4 dian3 r5|một chút
+有点儿|you3 dian3 r5|hơi (có chút)
+点儿|dian3 r5|chút, một ít
+这个|zhe4 ge5|cái này
+那个|na4 ge5|cái kia
+哪个|na3 ge5|cái nào
+这么|zhe4 me5|như thế này, đến thế
+那么|na4 me5|như thế, vậy thì
+这样|zhe4 yang4|như thế này
+怎样|zen3 yang4|như thế nào
+这里|zhe4 li5|ở đây
+那边|na4 bian5|bên kia
+见|jian4|gặp, thấy
+你们|ni3 men5|các bạn
+他们|ta1 men5|họ
+人们|ren2 men5|mọi người
+杯|bei1|cốc, ly (lượng từ)
+瓶|ping2|chai (lượng từ)
+前|qian2|trước
+后|hou4|sau
+后面|hou4 mian5|phía sau
+里面|li3 mian5|bên trong
+外面|wai4 mian5|bên ngoài
+下面|xia4 mian5|bên dưới
+楼下|lou2 xia4|dưới nhà, tầng dưới
+门口|men2 kou3|cửa ra vào
+身边|shen1 bian1|bên mình
+更|geng4|hơn, càng
+从|cong2|từ
+网上|wang3 shang5|trên mạng
+订|ding4|đặt trước
+天|tian1|ngày; trời
+每天|mei3 tian1|mỗi ngày
+天天|tian1 tian1|ngày nào cũng
+头|tou2|đầu
+学|xue2|học
+上学|shang4 xue2|đi học
+发音|fa1 yin1|phát âm
+英语|Ying1 yu3|tiếng Anh
+口语|kou3 yu3|khẩu ngữ
+汉字|Han4 zi4|chữ Hán
+试衣间|shi4 yi1 jian1|phòng thử đồ
+付|fu4|trả (tiền)
+付钱|fu4 qian2|trả tiền
+车|che1|xe
+忘|wang4|quên
+早|zao3|sớm
+早就|zao3 jiu4|từ lâu đã
+感兴趣|gan3 xing4 qu4|có hứng thú
+事|shi4|việc, chuyện
+有意思|you3 yi4 si5|thú vị
+有时候|you3 shi2 hou5|có lúc
+打|da3|đánh; chơi; gọi
+打开|da3 kai1|mở ra
+打招呼|da3 zhao1 hu5|chào hỏi
+打折|da3 zhe2|giảm giá
+折|zhe2|phần (giảm giá: 九折 = còn 90%)
+电|dian4|điện, pin
+电话|dian4 hua4|điện thoại
+话|hua4|lời nói
+的话|de5 hua4|nếu…
+饮食|yin3 shi2|ăn uống
+刚|gang1|vừa mới
+有空儿|you3 kong4 r5|có thời gian rảnh
+退|tui4|trả lại (hàng)
+小票|xiao3 piao4|hóa đơn
+评价|ping2 jia4|đánh giá, nhận xét
+不同|bu4 tong2|khác nhau
+嘛|ma5|mà (trợ từ: hiển nhiên)
+今年|jin1 nian2|năm nay
+明年|ming2 nian2|sang năm
+上个月|shang4 ge5 yue4|tháng trước
+下个月|xia4 ge5 yue4|tháng sau
+斤|jin1|nửa cân (500 g)
+跑|pao3|chạy
+白色|bai2 se4|màu trắng
+黑色|hei1 se4|màu đen
+红色|hong2 se4|màu đỏ
+蓝色|lan2 se4|màu xanh lam
+睡|shui4|ngủ
+不好|bu4 hao3|không tốt
+词|ci2|từ
+踢|ti1|đá
+美元|Mei3 yuan2|đô la Mỹ
+怎么办|zen3 me5 ban4|làm thế nào bây giờ
+怎么了|zen3 me5 le5|sao thế
+办|ban4|làm (thủ tục, việc)
+手续|shou3 xu4|thủ tục
+托运|tuo1 yun4|ký gửi hành lý
+晚|wan3|muộn; buổi tối
+晚点|wan2 dian3|trễ giờ
+帮|bang1|giúp
+饭|fan4|cơm, bữa ăn
+吃饭|chi1 fan4|ăn cơm
+做饭|zuo4 fan4|nấu ăn
+饭店|fan4 dian4|nhà hàng, khách sạn
+锁|suo3|khóa
+怕|pa4|sợ
+变|bian4|biến đổi
+变成|bian4 cheng2|biến thành
+亲切|qin1 qie4|thân thuộc, gần gũi
+答应|da1 ying5|nhận lời, đồng ý
+父母|fu4 mu3|bố mẹ
+累|lei4|mệt
+既|ji4|đã, vừa (既…又…)
+比如|bi3 ru2|ví dụ
+客气|ke4 qi5|khách sáo
+别客气|bie2 ke4 qi5|đừng khách sáo
+生意|sheng1 yi5|việc buôn bán
+长期|chang2 qi1|lâu dài
+合作|he2 zuo4|hợp tác
+货|huo4|hàng hóa
+过敏|guo4 min3|dị ứng
+病|bing4|bệnh
+结果|jie2 guo3|kết quả
+哈哈|ha1 ha1|ha ha
+哪国|na3 guo2|nước nào
+家乡|jia1 xiang1|quê hương
+春节|Chun1 Jie2|Tết Nguyên đán
+团圆|tuan2 yuan2|đoàn tụ
+篮球|lan2 qiu2|bóng rổ
+知道|zhi1 dao4|biết
+第二|di4 er4|thứ hai
+第三|di4 san1|thứ ba
+第四|di4 si4|thứ tư
+第|di4|thứ (số thứ tự)
+游|you2|bơi
+兔子|tu4 zi5|con thỏ
+聊|liao2|trò chuyện
+聊天儿|liao2 tian1 r5|trò chuyện
+养|yang3|nuôi
+匹|pi3|con (lượng từ ngựa)
+摔|shuai1|ngã
+摔倒|shuai1 dao3|ngã xuống
+战争|zhan4 zheng1|chiến tranh
+故事|gu4 shi5|câu chuyện
+应聘|ying4 pin4|ứng tuyển, xin việc
+赶|gan3|vội, chạy cho kịp
+录取|lu4 qu3|tuyển chọn, nhận vào
+脾气|pi2 qi5|tính tình
+等于|deng3 yu2|bằng, có nghĩa là
+反而|fan3 er2|trái lại
+节奏|jie2 zou4|nhịp độ
+并|bing4|(nhấn mạnh phủ định); và
+到达|dao4 da2|đến nơi
+外国人|wai4 guo2 ren2|người nước ngoài
+外卖|wai4 mai4|đồ ăn giao tận nơi
+老人|lao3 ren2|người già
+从前|cong2 qian2|ngày xưa
+再也|zai4 ye3|(không) … nữa
+只好|zhi3 hao3|đành phải
+出门|chu1 men2|ra khỏi nhà
+出国|chu1 guo2|ra nước ngoài
+来说|lai2 shuo1|(đối với…) mà nói
+回事|hui2 shi4|chuyện (怎么回事: chuyện gì thế)
+起来|qi3 lai2|lên; (看起来: trông có vẻ)
+下来|xia4 lai2|xuống; tiếp tục được
+看起来|kan4 qi3 lai2|trông có vẻ
+看来|kan4 lai2|xem ra
+越来越|yue4 lai2 yue4|ngày càng
+没错|mei2 cuo4|đúng vậy
+算了|suan4 le5|thôi bỏ đi
+不错|bu2 cuo4|khá tốt
+没事|mei2 shi4|không sao; rảnh
+好看|hao3 kan4|đẹp, hay
+还有|hai2 you3|còn có
+只有|zhi3 you3|chỉ có
+有人|you3 ren2|có người
+家人|jia1 ren2|người nhà
+大学|da4 xue2|đại học
+这些|zhe4 xie1|những cái này
+下次|xia4 ci4|lần sau
+月底|yue4 di3|cuối tháng
+坏事|huai4 shi4|chuyện xấu
+好事|hao3 shi4|chuyện tốt
+哪里|na3 li5|đâu (哪里哪里: đâu có, khiêm tốn)
+男|nan2|nam
+女|nv3|nữ
+手|shou3|tay
+外国|wai4 guo2|nước ngoài
+法国|Fa3 guo2|nước Pháp
+上|shang4|trên; lên; trước; đi học, đi làm
+上课|shang4 ke4|vào học
+堵|du3|tắc, kẹt
+面|mian4|mì; mặt
+画画儿|hua4 hua4 r5|vẽ tranh
+什么样|shen2 me5 yang4|như thế nào
+回忆起|hui2 yi4 qi3|nhớ lại
+孩子们|hai2 zi5 men5|bọn trẻ
+散散步|san4 san5 bu4|đi dạo một chút
+事情|shi4 qing5|sự việc
+东边|dong1 bian1|phía đông
+黄色|huang2 se4|màu vàng
+封|feng1|bức (lượng từ thư)
+查|cha2|tra, kiểm tra
+填写|tian2 xie3|điền (biểu mẫu)
+医学|yi1 xue2|y học
+名|ming2|(lượng từ chỉ người); tên
+常常|chang2 chang2|thường hay
+副|fu4|cặp, bộ (lượng từ kính)
+半价|ban4 jia4|nửa giá
+违反|wei2 fan3|vi phạm
+来自|lai2 zi4|đến từ
+服务|fu2 wu4|phục vụ, dịch vụ
+产品|chan3 pin3|sản phẩm
+幸好|xing4 hao3|may mà
+感到|gan3 dao4|cảm thấy
+受欢迎|shou4 huan1 ying2|được yêu thích
+奥运会|Ao4 yun4 hui4|Thế vận hội
+动物园|dong4 wu4 yuan2|vườn thú
+箱子|xiang1 zi5|cái hòm, va li
+重|zhong4|nặng
+拍|pai1|chụp (ảnh); vỗ
+停车|ting2 che1|đỗ xe
+南方|nan2 fang1|miền Nam
+母|mu3|mẹ
+雨|yu3|mưa
+度|du4|độ
+握|wo4|nắm
+流血|liu2 xue4|chảy máu
+体温|ti3 wen1|thân nhiệt
+山|shan1|núi
+你好|ni3 hao3|xin chào
+您好|nin2 hao3|xin chào (lịch sự)
+请问|qing3 wen4|xin hỏi
+中国人|Zhong1 guo2 ren2|người Trung Quốc
+越南人|Yue4 nan2 ren2|người Việt Nam
+年轻人|nian2 qing1 ren2|người trẻ, thanh niên
+玩玩儿|wan2 wan5 r5|chơi cho vui
+做起|zuo4 qi3|làm bắt đầu từ
+同学们|tong2 xue2 men5|các bạn học
+放假|fang4 jia4|nghỉ lễ, được nghỉ
+睡着|shui4 zhao2|ngủ thiếp đi
+睡不着|shui4 bu5 zhao2|không ngủ được
+教书|jiao1 shu1|dạy học
+长大|zhang3 da4|lớn lên
+各地|ge4 di4|các nơi
+阴天|yin1 tian1|trời âm u
+下雪|xia4 xue3|tuyết rơi
+贵姓|gui4 xing4|quý danh (họ gì)
+晚饭|wan3 fan4|bữa tối
+早饭|zao3 fan4|bữa sáng
+邻居们|lin2 ju1 men5|những người hàng xóm
+走不了|zou3 bu5 liao3|không đi nổi
+要是|yao4 shi5|nếu
+火车|huo3 che1|tàu hỏa
+火车票|huo3 che1 piao4|vé tàu
+下班|xia4 ban1|tan làm
+多大|duo1 da4|bao nhiêu tuổi; to thế nào
+别人|bie2 ren5|người khác
+回来|hui2 lai5|trở về
+回家|hui2 jia1|về nhà
+出来|chu1 lai5|ra (ngoài)
+不行|bu4 xing2|không được
+听说|ting1 shuo1|nghe nói
+听懂|ting1 dong3|nghe hiểu
+看不懂|kan4 bu5 dong3|đọc không hiểu

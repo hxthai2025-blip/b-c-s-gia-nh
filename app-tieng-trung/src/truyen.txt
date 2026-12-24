@@ -1,0 +1,147 @@
+# 1|我的一天|Một ngày của tôi
+我叫小月，我是学生。|Mình tên là Tiểu Nguyệt, mình là học sinh.
+我早上七点吃饭，八点去学校。|Mình ăn sáng lúc bảy giờ, tám giờ đến trường.
+上午我学习汉语，下午我看书。|Buổi sáng mình học tiếng Trung, buổi chiều đọc sách.
+我的老师很好，同学也很好。|Thầy cô rất tốt, bạn học cũng rất tốt.
+晚上我在家看电视，十点睡觉。|Buổi tối mình ở nhà xem ti vi, mười giờ đi ngủ.
+? Tiểu Nguyệt đến trường lúc mấy giờ?|Tám giờ|Bảy giờ|Mười giờ
+? Buổi chiều bạn ấy làm gì?|Đọc sách|Xem ti vi|Học tiếng Trung
+# 1|小猫在哪儿|Mèo con ở đâu
+我家有一只小猫，它叫白白。|Nhà mình có một con mèo con, tên là Bạch Bạch.
+今天下雨，很冷，小猫不见了。|Hôm nay mưa, rất lạnh, mèo con không thấy đâu.
+它在桌子下面吗？不在。|Nó ở dưới gầm bàn à? Không có.
+它在椅子上吗？也不在。|Nó ở trên ghế à? Cũng không.
+我去看我的衣服，它在衣服里睡觉呢！|Mình ra xem quần áo, nó đang ngủ trong đống áo!
+? Cuối cùng mèo con ở đâu?|Trong quần áo|Dưới gầm bàn|Trên ghế
+? Thời tiết hôm nay thế nào?|Mưa và lạnh|Nóng|Nắng đẹp
+# 1|买水果|Mua hoa quả
+今天是星期六，我和妈妈去商店。|Hôm nay thứ Bảy, mình và mẹ đi cửa hàng.
+妈妈想买水果，我想买书。|Mẹ muốn mua hoa quả, mình muốn mua sách.
+苹果五块钱，妈妈买了六个。|Táo năm tệ, mẹ mua sáu quả.
+书很贵，八十块，我没买。|Sách đắt, tám mươi tệ, mình không mua.
+妈妈说：“没关系，明天爸爸给你买。”|Mẹ nói: “Không sao, mai bố mua cho con.”
+? Vì sao “mình” không mua sách?|Vì sách đắt|Vì hết sách|Vì không thích
+? Mẹ mua mấy quả táo?|Sáu quả|Năm quả|Tám quả
+# 1|中国朋友|Người bạn Trung Quốc
+我有一个中国朋友，他叫王明。|Mình có một người bạn Trung Quốc, tên là Vương Minh.
+他住在北京，是医生。|Cậu ấy sống ở Bắc Kinh, là bác sĩ.
+我不会写很多汉字，但是我会说一点儿。|Mình chưa viết được nhiều chữ Hán, nhưng nói được một chút.
+我们星期天打电话，他说汉语，我听。|Chủ nhật bọn mình gọi điện, cậu ấy nói tiếng Trung, mình nghe.
+明年我想去北京看他。|Sang năm mình muốn đến Bắc Kinh thăm cậu ấy.
+? Vương Minh làm nghề gì?|Bác sĩ|Giáo viên|Học sinh
+? Họ gọi điện vào ngày nào?|Chủ nhật|Thứ Bảy|Thứ Hai
+# 2|找眼镜|Đi tìm kính
+爷爷早上起床，要看报纸。|Sáng ông dậy, muốn đọc báo.
+可是他找不到眼镜了。|Nhưng ông không tìm thấy kính đâu.
+他问奶奶：“你看见我的眼镜了吗？”|Ông hỏi bà: “Bà có thấy kính của tôi không?”
+奶奶笑着说：“你自己找吧，离你很近。”|Bà cười nói: “Ông tự tìm đi, gần ông lắm.”
+爷爷找了桌子和椅子，都没有。|Ông tìm trên bàn, trên ghế, đều không có.
+最后他去洗脸，才知道眼镜就在自己的头上！|Cuối cùng ông đi rửa mặt, mới biết kính ở ngay trên đầu mình!
+? Kính của ông ở đâu?|Trên đầu ông|Trên bàn|Chỗ bà
+? Vì sao bà cười?|Vì bà thấy kính ở đâu|Vì đọc báo vui|Vì ông rửa mặt
+# 2|第一次坐飞机|Lần đầu đi máy bay
+去年夏天，我第一次坐飞机。|Mùa hè năm ngoái, mình đi máy bay lần đầu.
+我早上五点就起床了，因为我怕迟到。|Năm giờ sáng mình đã dậy vì sợ muộn.
+到了机场，人非常多，我有点儿紧张。|Đến sân bay, người rất đông, mình hơi hồi hộp.
+坐在我旁边的是一位老先生，他送给我一块糖。|Ngồi cạnh mình là một ông cụ, ông cho mình một viên kẹo.
+他说：“别怕，吃块糖，看看外面吧。”|Ông nói: “Đừng sợ, ăn viên kẹo, nhìn ra ngoài xem.”
+外面的云白白的，真漂亮，我不怕了。|Mây bên ngoài trắng muốt, đẹp thật, mình hết sợ.
+? Ông cụ cho “mình” cái gì?|Một viên kẹo|Một quyển sách|Một cốc nước
+? Vì sao dậy lúc năm giờ?|Vì sợ muộn|Vì trời nóng|Vì nhà xa
+# 2|妹妹学游泳|Em gái học bơi
+我妹妹八岁了，她很想学游泳。|Em gái mình tám tuổi, rất muốn học bơi.
+第一天，她怕水，站在旁边不下去。|Ngày đầu, em sợ nước, đứng bên cạnh không xuống.
+第二天，爸爸和她一起下水，她笑了。|Ngày thứ hai, bố xuống nước cùng em, em cười.
+第三天，她已经能游五米了。|Ngày thứ ba, em đã bơi được năm mét.
+现在她游得比我还快！|Bây giờ em bơi còn nhanh hơn mình!
+爸爸说：“不怕慢，就怕站。”|Bố nói: “Không sợ chậm, chỉ sợ đứng yên.”
+? Ngày thứ ba em bơi được bao xa?|Năm mét|Tám mét|Chưa bơi được
+? Câu của bố khuyên điều gì?|Cứ tiến lên, đừng dừng lại|Phải bơi thật nhanh|Đừng xuống nước
+# 2|服务员的手表|Chiếc đồng hồ của người phục vụ
+王先生在饭馆吃饭，走的时候忘了拿手表。|Ông Vương ăn ở quán, lúc về quên cầm đồng hồ.
+服务员看见了，马上跑出去找他。|Người phục vụ thấy, lập tức chạy ra tìm ông.
+可是王先生已经坐出租车走了。|Nhưng ông Vương đã đi taxi mất rồi.
+服务员等了三天，每天都把手表放在身边。|Người phục vụ đợi ba ngày, ngày nào cũng để đồng hồ bên mình.
+第四天，王先生回来了，他非常高兴。|Ngày thứ tư, ông Vương quay lại, ông vui lắm.
+他说：“这是我妻子送的，谢谢你！”|Ông nói: “Cái này vợ tôi tặng, cảm ơn cậu!”
+? Ai tặng ông Vương chiếc đồng hồ?|Vợ ông|Người phục vụ|Bạn ông
+? Ông Vương quay lại vào ngày nào?|Ngày thứ tư|Ngày thứ ba|Ngay hôm đó
+# 3|搬家以后|Sau khi chuyển nhà
+上个月，我搬到了一个新的地方。|Tháng trước mình chuyển đến một chỗ ở mới.
+刚开始我谁都不认识，觉得很难过。|Lúc đầu mình chẳng quen ai, thấy rất buồn.
+有一天晚上，电梯突然坏了，我和一位阿姨都在里面。|Một tối, thang máy đột nhiên hỏng, mình và một cô cùng ở trong đó.
+我很害怕，但是阿姨一直跟我聊天儿，还给我讲笑话。|Mình rất sợ, nhưng cô ấy cứ trò chuyện với mình, còn kể chuyện cười.
+二十分钟以后，我们终于出来了。|Hai mươi phút sau, cuối cùng bọn mình cũng ra được.
+后来我才知道，她就是我的邻居。|Về sau mình mới biết cô chính là hàng xóm của mình.
+现在，我们每个周末都一起去公园锻炼。|Bây giờ cuối tuần nào bọn mình cũng cùng đi công viên tập thể dục.
+? Người trong thang máy là ai?|Hàng xóm|Đồng nghiệp|Giáo viên
+? Cô ấy đã làm gì để giúp?|Trò chuyện, kể chuyện cười|Gọi điện cho thợ|Dạy tập thể dục
+# 3|等兔子的人|Người ngồi đợi thỏ
+从前有一个人，他每天在地里工作。|Ngày xưa có một người, ngày nào cũng làm việc ngoài đồng.
+一天，一只兔子跑得太快，撞到树上，死了。|Một hôm, một con thỏ chạy quá nhanh, đâm vào cây, chết.
+他很高兴，把兔子带回家，吃了一顿好饭。|Anh ta vui lắm, đem thỏ về nhà, ăn một bữa ngon.
+他想：“如果每天都有兔子，我就不用工作了。”|Anh ta nghĩ: “Nếu ngày nào cũng có thỏ, mình khỏi phải làm việc.”
+从那天开始，他天天坐在树下等兔子。|Từ hôm đó, ngày nào anh ta cũng ngồi dưới gốc cây đợi thỏ.
+可是，再也没有兔子来，地里却长满了草。|Nhưng chẳng còn con thỏ nào đến, mà ruộng thì mọc đầy cỏ.
+? Vì sao người đó bỏ việc?|Muốn ngồi đợi thỏ|Bị ốm|Tìm được việc khác
+? Truyện phê phán điều gì?|Trông chờ may mắn, không chịu làm|Chạy quá nhanh|Ăn quá nhiều
+# 3|不带手机的一天|Một ngày không mang điện thoại
+昨天我出门的时候，忘记带手机了。|Hôm qua lúc ra khỏi nhà mình quên mang điện thoại.
+在地铁上，我不知道做什么，只好看看别人。|Trên tàu điện, mình không biết làm gì, đành nhìn mọi người.
+大家都在低头看手机，没有一个人说话。|Ai cũng cúi đầu xem điện thoại, không một ai nói chuyện.
+中午，我跟同事一起吃饭，聊了很多有意思的事。|Trưa, mình ăn cùng đồng nghiệp, nói bao nhiêu chuyện thú vị.
+晚上回家的路上，我发现月亮又大又圆。|Tối trên đường về, mình nhận ra trăng vừa to vừa tròn.
+虽然没有手机有点儿不方便，但是我过得很快乐。|Tuy không có điện thoại hơi bất tiện nhưng mình đã rất vui.
+我决定，以后每个星期天都不用手机。|Mình quyết định từ nay Chủ nhật nào cũng không dùng điện thoại.
+? Trên tàu mọi người làm gì?|Xem điện thoại|Trò chuyện|Đọc báo
+? “Mình” quyết định điều gì?|Chủ nhật không dùng điện thoại|Mua điện thoại mới|Không đi tàu nữa
+# 3|奶奶的生日蛋糕|Bánh sinh nhật của bà
+明天是奶奶七十岁的生日，我打算给她做一个蛋糕。|Mai là sinh nhật bảy mươi tuổi của bà, mình định làm cho bà một cái bánh.
+我先去超市买了鸡蛋、牛奶和水果，然后上网学习怎么做。|Mình đi siêu thị mua trứng, sữa, hoa quả trước, rồi lên mạng học cách làm.
+第一个蛋糕太硬，第二个太甜，厨房也被我弄得很乱。|Cái đầu cứng quá, cái thứ hai ngọt quá, bếp cũng bị mình làm bừa bộn.
+我几乎想放弃了，可是一想到奶奶，就又开始做。|Mình suýt bỏ cuộc, nhưng cứ nghĩ đến bà là lại làm tiếp.
+第三个蛋糕虽然不太好看，但是味道很好。|Cái thứ ba tuy không đẹp lắm nhưng vị rất ngon.
+奶奶吃了一口，说：“这是我吃过的最好的蛋糕。”|Bà ăn một miếng rồi nói: “Đây là cái bánh ngon nhất bà từng ăn.”
+? Cái bánh thứ hai bị làm sao?|Quá ngọt|Quá cứng|Bị cháy
+? Vì sao không bỏ cuộc?|Vì nghĩ đến bà|Vì mẹ bắt làm|Vì đã mua nhiều trứng
+# 4|塞翁失马|Tái ông mất ngựa
+从前，有一位老人，他养了一匹很好的马。|Ngày xưa có một ông lão nuôi một con ngựa rất tốt.
+有一天，马突然跑丢了，邻居们都觉得很可惜。|Một hôm ngựa bỗng chạy mất, hàng xóm đều thấy tiếc.
+老人却冷静地说：“这不一定是坏事。”|Ông lão lại bình tĩnh nói: “Chưa chắc đã là chuyện xấu.”
+几个月以后，那匹马不但自己回来了，而且还带回来另外一匹马。|Mấy tháng sau, con ngựa không những tự về mà còn dẫn theo một con ngựa khác.
+大家都来祝贺他，他却说：“这也不一定是好事。”|Mọi người đến chúc mừng, ông lại nói: “Cũng chưa chắc là chuyện hay.”
+果然，他的儿子骑马的时候摔断了腿。|Quả nhiên, con trai ông cưỡi ngựa bị ngã gãy chân.
+后来发生了战争，许多年轻人都死了，他的儿子却因为腿的原因留在了家里。|Sau đó xảy ra chiến tranh, nhiều thanh niên chết, con ông lại nhờ cái chân mà được ở nhà.
+这个故事告诉我们：好事和坏事是可以互相变化的。|Câu chuyện cho ta biết: chuyện tốt và chuyện xấu có thể chuyển hóa lẫn nhau.
+? Vì sao con trai ông sống sót?|Gãy chân nên không phải đi lính|Cưỡi ngựa chạy trốn|Được hàng xóm giúp
+? Bài học của truyện là gì?|Họa phúc có thể đổi chỗ cho nhau|Không nên nuôi ngựa|Phải nghe lời hàng xóm
+# 4|面试迟到的人|Người đến muộn buổi phỏng vấn
+小张去一家大公司应聘，路上却遇到一位老人摔倒了。|Tiểu Trương đi xin việc ở một công ty lớn, trên đường gặp một ông cụ bị ngã.
+周围的人很多，但是没有人敢帮忙。|Xung quanh đông người nhưng không ai dám giúp.
+小张看了看手表，还是决定先把老人送到医院。|Tiểu Trương nhìn đồng hồ, vẫn quyết định đưa ông cụ vào viện trước.
+等他赶到公司的时候，已经迟到了一个小时。|Khi cậu chạy đến công ty thì đã muộn một tiếng.
+他向经理道歉，并且说明了原因。|Cậu xin lỗi giám đốc và giải thích lý do.
+经理说：“能力可以慢慢提高，可是这样的性格不容易找到。”|Giám đốc nói: “Năng lực có thể nâng dần, nhưng tính cách thế này không dễ tìm.”
+第二天，小张收到了公司的通知：他被录取了。|Hôm sau, Tiểu Trương nhận được thông báo: cậu trúng tuyển.
+? Vì sao Tiểu Trương đến muộn?|Đưa ông cụ vào viện|Tắc đường|Dậy muộn
+? Giám đốc coi trọng điều gì?|Tính cách|Bằng cấp|Kinh nghiệm
+# 4|学会说“不”|Học cách nói “không”
+我以前是一个不会拒绝别人的人。|Trước đây mình là người không biết từ chối ai.
+同事请我帮忙，不管多忙，我都会答应。|Đồng nghiệp nhờ giúp, dù bận đến đâu mình cũng nhận lời.
+结果，我自己的工作经常做不完，只好天天加班。|Kết quả là việc của mình thường không xong, đành ngày nào cũng tăng ca.
+时间长了，我越来越累，脾气也越来越差。|Lâu dần, mình ngày càng mệt, tính tình cũng ngày càng tệ.
+有一次，一个朋友对我说：“拒绝不等于没有礼貌。”|Có lần, một người bạn nói với mình: “Từ chối không có nghĩa là bất lịch sự.”
+从那以后，我开始试着说：“真抱歉，我今天实在没有时间。”|Từ đó, mình bắt đầu thử nói: “Thật xin lỗi, hôm nay mình thật sự không có thời gian.”
+让我吃惊的是，大家不但没有生气，反而更尊重我了。|Điều làm mình ngạc nhiên là mọi người không những không giận mà còn tôn trọng mình hơn.
+? Trước đây “mình” có vấn đề gì?|Không biết từ chối|Hay nổi giận|Lười làm việc
+? Khi biết từ chối thì sao?|Được tôn trọng hơn|Mất bạn|Bị phê bình
+# 4|慢一点儿，也没关系|Chậm một chút cũng không sao
+现在的生活节奏越来越快，人们好像总是在赶时间。|Nhịp sống bây giờ ngày càng nhanh, mọi người dường như lúc nào cũng chạy đua với thời gian.
+走路要快，吃饭要快，连休息的时候也在看工作的消息。|Đi phải nhanh, ăn phải nhanh, đến lúc nghỉ cũng xem tin nhắn công việc.
+医生提醒我们，长期紧张对身体没有好处。|Bác sĩ nhắc chúng ta, căng thẳng lâu dài không có lợi cho cơ thể.
+其实，慢下来并不是浪费时间。|Thật ra, chậm lại hoàn toàn không phải lãng phí thời gian.
+每天散散步，陪家人聊聊天儿，心情自然会变好。|Mỗi ngày đi dạo, trò chuyện với gia đình, tâm trạng tự nhiên sẽ tốt lên.
+学语言也是这样，不要只看速度，关键是每天坚持。|Học ngôn ngữ cũng vậy, đừng chỉ nhìn tốc độ, quan trọng là kiên trì mỗi ngày.
+只要方向正确，慢一点儿也能到达。|Chỉ cần đúng hướng, chậm một chút vẫn đến nơi.
+? Theo bài, chậm lại là gì?|Không phải lãng phí thời gian|Là lười biếng|Là việc khó
+? Điều quan trọng khi học ngôn ngữ?|Kiên trì mỗi ngày|Học thật nhanh|Học một mình

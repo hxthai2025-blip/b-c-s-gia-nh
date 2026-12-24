@@ -1,22 +1,40 @@
-1|是 — A là B|是 nối hai danh từ. Phủ định: 不是.|我 是 越南 人=Tôi là người Việt Nam.;他 不 是 老师=Anh ấy không phải giáo viên.
-1|Câu hỏi với 吗|Giữ nguyên trật tự câu kể, thêm 吗 ở cuối.|你 喜欢 喝 茶 吗=Bạn thích uống trà không?;你 爸爸 是 医生 吗=Bố bạn là bác sĩ à?
-1|Từ để hỏi đứng đúng chỗ|什么, 哪儿, 谁, 几 đứng ở chỗ của câu trả lời, không đảo lên đầu.|你 想 吃 什么=Bạn muốn ăn gì?;你 在 哪儿 工作=Bạn làm việc ở đâu?
-1|Thời gian, địa điểm đứng trước động từ|Trật tự: Chủ ngữ + thời gian + 在 + nơi chốn + động từ.|我 明天 在 家 看 书=Mai tôi ở nhà đọc sách.;他 上午 在 学校 学习=Buổi sáng cậu ấy học ở trường.
-1|不 và 没|不 phủ định thói quen, ý muốn, tương lai; 没 phủ định việc đã xảy ra và 有.|我 今天 不 去 商店=Hôm nay tôi không đi cửa hàng.;我 昨天 没 看 电视=Hôm qua tôi không xem ti vi.
-2|比 — so sánh hơn|A + 比 + B + tính từ (+ mức chênh). Không dùng 很.|今天 比 昨天 冷=Hôm nay lạnh hơn hôm qua.;哥哥 比 我 高 一点儿=Anh trai cao hơn tôi một chút.
-2|正在…呢 — đang làm|Diễn tả hành động đang diễn ra.|我 正在 做饭 呢=Tôi đang nấu ăn.;他们 正在 打 篮球=Họ đang chơi bóng rổ.
-2|过 — đã từng|Động từ + 过: trải nghiệm trong quá khứ. Phủ định: 没…过.|我 去 过 北京=Tôi từng đến Bắc Kinh.;我 没 吃 过 羊肉=Tôi chưa từng ăn thịt cừu.
-2|因为…所以 — vì… nên|Trong tiếng Trung thường dùng cả cặp.|因为 下雨 ， 所以 我 没 去=Vì trời mưa nên tôi không đi.
-2|别 / 不要 — đừng|Dùng để ngăn cản, khuyên nhủ.|你 别 说话 了=Đừng nói nữa.;不要 在 这儿 睡觉=Đừng ngủ ở đây.
-3|把 — xử lý một vật|Chủ ngữ + 把 + vật xác định + động từ + kết quả.|请 把 门 关上=Làm ơn đóng cửa lại.;我 把 作业 做完 了=Tôi làm xong bài tập rồi.
-3|被 — câu bị động|Vật chịu tác động + 被 + (người làm) + động từ + kết quả.|我 的 自行车 被 弟弟 骑走 了=Xe đạp của tôi bị em trai đi mất rồi.
-3|越…越 — càng… càng|Mức độ tăng theo nhau. 越来越 = ngày càng.|汉语 越 学 越 有意思=Tiếng Trung càng học càng thú vị.;天气 越来越 热 了=Trời ngày càng nóng.
-3|虽然…但是 — tuy… nhưng|Cặp liên từ nhượng bộ.|虽然 很 累 ， 但是 我 很 高兴=Tuy mệt nhưng tôi rất vui.
-3|一…就 — vừa… đã|Hai việc xảy ra liền nhau.|我 一 回 家 就 洗澡=Tôi vừa về nhà là tắm ngay.
-3|Bổ ngữ khả năng 得 / 不|Động từ + 得/不 + kết quả: làm được hay không.|我 听 得 懂 老师 的 话=Tôi nghe hiểu lời thầy.;黑板 上 的 字 我 看 不 清楚=Chữ trên bảng tôi nhìn không rõ.
-4|只要…就 — chỉ cần… là|Điều kiện đủ.|只要 你 努力 ， 就 能 学好=Chỉ cần bạn cố gắng là học tốt được.
-4|无论…都 — bất kể… đều|Kết quả không đổi trong mọi điều kiện.|无论 天气 怎么样 ， 他 都 去 跑步=Bất kể thời tiết thế nào anh ấy cũng đi chạy.
-4|即使…也 — cho dù… cũng|Giả thiết nhượng bộ.|即使 很 忙 ， 我 也 要 学习=Cho dù bận, tôi vẫn phải học.
-4|不但…而且 — không những… mà còn|Tăng tiến.|他 不但 会 说 汉语 ， 而且 说 得 很 流利=Cậu ấy không những biết nói tiếng Trung mà còn nói rất lưu loát.
-4|连…都 — ngay cả… cũng|Nhấn mạnh trường hợp bất ngờ nhất.|这个 问题 连 老师 都 不 知道=Câu này đến thầy cũng không biết.
-4|难道…吗 — chẳng lẽ… sao|Câu hỏi tu từ.|难道 你 不 认识 我 了 吗=Chẳng lẽ bạn không nhận ra mình nữa à?
+shi|1|是 — A là B|是 nối hai danh từ. Phủ định: 不是.|我 是 越南 人=Tôi là người Việt Nam.;他 不 是 老师=Anh ấy không phải giáo viên.
+ma|1|Câu hỏi với 吗|Giữ nguyên trật tự câu kể, thêm 吗 ở cuối.|你 喜欢 喝 茶 吗=Bạn thích uống trà không?;你 爸爸 是 医生 吗=Bố bạn là bác sĩ à?
+hoi|1|Từ để hỏi đứng đúng chỗ|什么, 哪儿, 谁, 几 đứng ở chỗ của câu trả lời, không đảo lên đầu.|你 想 吃 什么=Bạn muốn ăn gì?;你 在 哪儿 工作=Bạn làm việc ở đâu?
+trattu|1|Thời gian, địa điểm đứng trước động từ|Trật tự: Chủ ngữ + thời gian + 在 + nơi chốn + động từ.|我 明天 在 家 看 书=Mai tôi ở nhà đọc sách.;他 上午 在 学校 学习=Buổi sáng cậu ấy học ở trường.
+bumei|1|不 và 没|不 phủ định thói quen, ý muốn, tương lai; 没 phủ định việc đã xảy ra và 有.|我 今天 不 去 商店=Hôm nay tôi không đi cửa hàng.;我 昨天 没 看 电视=Hôm qua tôi không xem ti vi.
+luongtu|1|Số + lượng từ + danh từ|Giữa số và danh từ phải có lượng từ: 个 (chung), 本 (sách), 杯 (cốc), 件 (áo), 张 (tờ). Số 2 trước lượng từ đọc là 两.|我 买 两 本 书=Tôi mua hai quyển sách.;他 喝 一 杯 茶=Anh ấy uống một cốc trà.
+de1|1|的 — sở hữu, miêu tả|Ngược với tiếng Việt: người sở hữu hoặc phần miêu tả đứng TRƯỚC, danh từ đứng sau 的.|这 是 我 的 手机=Đây là điện thoại của tôi.;他 是 我 妈妈 的 朋友=Ông ấy là bạn của mẹ tôi.
+xiangyao|1|想 / 要 / 会 / 能|想: muốn (nhẹ nhàng) · 要: muốn, cần (dứt khoát) · 会: biết làm nhờ học · 能: có khả năng, có điều kiện.|我 想 喝 水=Tôi muốn uống nước.;他 会 说 汉语=Anh ấy biết nói tiếng Trung.;你 明天 能 来 吗=Ngày mai bạn đến được không?
+le1|1|了 — đã làm xong|Đặt sau động từ để chỉ việc đã hoàn thành. Khi phủ định dùng 没 và bỏ 了.|我 买 了 三 个 苹果=Tôi đã mua ba quả táo.;我 没 买 苹果=Tôi không mua táo.
+nebaa|1|呢 và 吧 cuối câu|呢: hỏi lại “còn… thì sao?”. 吧: rủ rê, đề nghị nhẹ nhàng, “nhé”.|我们 去 看 电影 吧=Chúng mình đi xem phim nhé.;我 喝 茶 ， 你 呢=Tôi uống trà, còn bạn?
+bi|2|比 — so sánh hơn|A + 比 + B + tính từ (+ mức chênh). Không dùng 很.|今天 比 昨天 冷=Hôm nay lạnh hơn hôm qua.;哥哥 比 我 高 一点儿=Anh trai cao hơn tôi một chút.
+zhengzai|2|正在…呢 — đang làm|Diễn tả hành động đang diễn ra.|我 正在 做饭 呢=Tôi đang nấu ăn.;他们 正在 打 篮球=Họ đang chơi bóng rổ.
+guo|2|过 — đã từng|Động từ + 过: trải nghiệm trong quá khứ. Phủ định: 没…过.|我 去 过 北京=Tôi từng đến Bắc Kinh.;我 没 吃 过 羊肉=Tôi chưa từng ăn thịt cừu.
+yinwei|2|因为…所以 — vì… nên|Trong tiếng Trung thường dùng cả cặp.|因为 下雨 ， 所以 我 没 去=Vì trời mưa nên tôi không đi.
+bie|2|别 / 不要 — đừng|Dùng để ngăn cản, khuyên nhủ.|你 别 说话 了=Đừng nói nữa.;不要 在 这儿 睡觉=Đừng ngủ ở đây.
+de2|2|得 — làm thế nào|Động từ + 得 + tính từ để nhận xét một hành động.|他 说 得 很 快=Anh ấy nói rất nhanh.;你 汉语 说 得 真 好=Bạn nói tiếng Trung giỏi thật.
+cong|2|从…到… và 离|从 A 到 B: từ A đến B. A 离 B + 远/近: A cách B xa/gần.|从 我 家 到 公司 要 十 分钟=Từ nhà tôi đến công ty mất mười phút.;学校 离 这儿 很 近=Trường cách đây rất gần.
+kuaile|2|快(要)…了 — sắp|Việc sắp xảy ra. Có thể dùng 就要…了 khi có mốc thời gian.|快 要 下雨 了=Sắp mưa rồi.;火车 八 点 就 要 开 了=Tám giờ là tàu chạy rồi.
+chongdie|2|Động từ lặp lại và 一下|看看, 试试, 等一下… làm câu nói nhẹ nhàng: “một chút, thử xem”.|请 等 一下=Xin đợi một chút.;你 看看 这 本 书=Bạn xem thử quyển sách này.
+geigen|2|给 / 跟 / 对 + người + động từ|Cụm giới từ đứng trước động từ, khác với tiếng Việt.|我 晚上 给 你 打 电话=Tối tôi gọi điện cho bạn.;我 跟 朋友 一起 去=Tôi đi cùng bạn bè.
+ba|3|把 — xử lý một vật|Chủ ngữ + 把 + vật xác định + động từ + kết quả.|请 把 门 关上=Làm ơn đóng cửa lại.;我 把 作业 做完 了=Tôi làm xong bài tập rồi.
+bei|3|被 — câu bị động|Vật chịu tác động + 被 + (người làm) + động từ + kết quả.|我 的 自行车 被 弟弟 骑走 了=Xe đạp của tôi bị em trai đi mất rồi.
+yue|3|越…越 — càng… càng|Mức độ tăng theo nhau. 越来越 = ngày càng.|汉语 越 学 越 有意思=Tiếng Trung càng học càng thú vị.;天气 越来越 热 了=Trời ngày càng nóng.
+suiran|3|虽然…但是 — tuy… nhưng|Cặp liên từ nhượng bộ.|虽然 很 累 ， 但是 我 很 高兴=Tuy mệt nhưng tôi rất vui.
+yijiu|3|一…就 — vừa… đã|Hai việc xảy ra liền nhau.|我 一 回 家 就 洗澡=Tôi vừa về nhà là tắm ngay.
+bunengbu|3|Bổ ngữ khả năng 得 / 不|Động từ + 得/不 + kết quả: làm được hay không.|我 听 得 懂 老师 的 话=Tôi nghe hiểu lời thầy.;黑板 上 的 字 我 看 不 清楚=Chữ trên bảng tôi nhìn không rõ.
+shide|3|是…的 — nhấn mạnh cách thức|Việc đã xảy ra, muốn nhấn mạnh khi nào, ở đâu, bằng cách nào.|我 是 坐 飞机 来 的=Tôi đến bằng máy bay.;你 是 什么 时候 到 的=Bạn đến lúc nào thế?
+youyou|3|又…又… — vừa… vừa…|Hai tính chất cùng có.|这个 房间 又 大 又 干净=Phòng này vừa rộng vừa sạch.;她 又 聪明 又 努力=Cô ấy vừa thông minh vừa chăm chỉ.
+chule|3|除了…(以外)，都 / 还|Đi với 都: trừ ra. Đi với 还/也: ngoài ra còn.|除了 他 以外 ， 我们 都 去=Trừ cậu ấy ra, chúng tôi đều đi.;除了 汉语 ， 她 还 会 说 英语=Ngoài tiếng Trung, cô ấy còn biết tiếng Anh.
+xianranhou|3|先…然后… — trước… rồi…|Kể thứ tự các việc.|我 先 吃 饭 ， 然后 去 上班=Tôi ăn cơm trước, rồi đi làm.;先 写 作业 ， 然后 看 电视=Làm bài tập trước rồi hãy xem ti vi.
+zhiyao|4|只要…就 — chỉ cần… là|Điều kiện đủ.|只要 你 努力 ， 就 能 学好=Chỉ cần bạn cố gắng là học tốt được.
+wulun|4|无论…都 — bất kể… đều|Kết quả không đổi trong mọi điều kiện.|无论 天气 怎么样 ， 他 都 去 跑步=Bất kể thời tiết thế nào anh ấy cũng đi chạy.
+jishi|4|即使…也 — cho dù… cũng|Giả thiết nhượng bộ.|即使 很 忙 ， 我 也 要 学习=Cho dù bận, tôi vẫn phải học.
+budan|4|不但…而且 — không những… mà còn|Tăng tiến.|他 不但 会 说 汉语 ， 而且 说 得 很 流利=Cậu ấy không những biết nói tiếng Trung mà còn nói rất lưu loát.
+lian|4|连…都 — ngay cả… cũng|Nhấn mạnh trường hợp bất ngờ nhất.|这个 问题 连 老师 都 不 知道=Câu này đến thầy cũng không biết.
+nandao|4|难道…吗 — chẳng lẽ… sao|Câu hỏi tu từ.|难道 你 不 认识 我 了 吗=Chẳng lẽ bạn không nhận ra mình nữa à?
+jiran|4|既然…就… — đã… thì…|Từ một sự thật, rút ra kết luận hoặc lời khuyên.|既然 你 累 了 ， 就 休息 一会儿 吧=Bạn đã mệt thì nghỉ một lát đi.;既然 决定 了 ， 就 不要 后悔=Đã quyết định thì đừng hối hận.
+suizhe|4|随着 — cùng với sự…|Một thay đổi kéo theo thay đổi khác.|随着 科学 的 发展 ， 生活 越来越 方便=Cùng với sự phát triển của khoa học, cuộc sống ngày càng tiện lợi.
+daodi|4|到底 / 究竟 — rốt cuộc|Hỏi dồn để có câu trả lời rõ. Không dùng với 吗.|你 到底 想 不 想 去=Rốt cuộc bạn có muốn đi không?;这 究竟 是 怎么 回事=Chuyện này rốt cuộc là thế nào?
+duilaishuo|4|对…来说 — đối với…|Nêu góc nhìn của ai đó.|对 我 来说 ， 汉语 不 太 难=Đối với tôi, tiếng Trung không khó lắm.;对 孩子 来说 ， 健康 最 重要=Đối với trẻ con, sức khỏe là quan trọng nhất.

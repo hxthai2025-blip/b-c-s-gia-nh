@@ -1,0 +1,60 @@
+1|Chào hỏi|hoi
+1|Bạn là người nước nào|shi,ma
+1|Số điện thoại|de1
+1|Gia đình|luongtu
+1|Giới thiệu bạn bè|trattu
+1|Hôm nay là thứ mấy|
+1|Hỏi giờ, hẹn gặp|xiangyao
+1|Đồ vật ở đâu|de1
+1|Gọi đồ uống|xiangyao
+1|Mua đồ|luongtu
+1|Trời nóng hay lạnh|bumei
+1|Hôm qua bạn làm gì|le1
+1|Đi taxi|xiangyao
+1|Chó và mèo|bumei
+1|Rủ đi xem phim|nebaa
+2|Ở lớp tiếng Trung|de2
+2|Sở thích|chongdie
+2|Gọi món|chongdie
+2|Mua hoa quả ở chợ|
+2|Hỏi đường|cong
+2|Gọi điện thoại|geigen
+2|Thời tiết|bi,zhengzai
+2|Anh chị em|bi,de2
+2|Chúc mừng sinh nhật|geigen
+2|Tìm điện thoại|zhengzai
+2|Dậy muộn|kuaile
+2|Rủ chơi thể thao|bie
+2|Mua vé tàu|cong
+2|Bạn từng đến chưa|guo,yinwei
+2|Đi khám bệnh|bie
+3|Quê hương của bạn|shide
+3|Học tiếng Trung|yue
+3|Thuê phòng|youyou
+3|Ở khách sạn|ba
+3|Mua quần áo|
+3|Nấu ăn cùng nhau|xianranhou
+3|Giao đồ ăn|bunengbu
+3|Đổi tiền ở ngân hàng|xianranhou
+3|Nhờ bạn chuyển nhà|ba,chule
+3|Mất xe đạp|bei
+3|Xin nghỉ|ba
+3|Một ngày làm việc|yijiu
+3|Kế hoạch du lịch|suiran
+3|Ở sân bay|bunengbu
+3|Thành phố thay đổi|yue,suiran
+4|Kết bạn, nói chuyện đời sống|duilaishuo
+4|Xin lỗi và giải thích|jishi
+4|Từ chối khéo|jiran
+4|Mời khách ăn cơm|budan
+4|Đổi trả hàng|zhiyao
+4|Khám bệnh kỹ hơn|jishi
+4|Bàn về thói quen sống|wulun
+4|Bày tỏ ý kiến|wulun
+4|Áp lực công việc|jiran
+4|Giải thích hiểu lầm|nandao,lian
+4|Bảo vệ môi trường|suizhe
+4|Khác biệt văn hóa|duilaishuo
+4|Phỏng vấn xin việc|budan
+4|Bàn giá làm ăn|zhiyao
+4|Kế hoạch tương lai|daodi,wulun

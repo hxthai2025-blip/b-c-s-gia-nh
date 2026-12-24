@@ -159,3 +159,262 @@
 确实是这样，所以买以前要看看别人的评价。|Đúng thế thật, nên trước khi mua phải xem đánh giá của người khác.
 不管怎么说，我还是喜欢去商店。|Dù sao đi nữa, mình vẫn thích đến cửa hàng.
 每个人的习惯不同嘛。|Mỗi người một thói quen mà.
+# 1|Số điện thoại
+你的手机号是多少？|Số điện thoại của bạn là bao nhiêu?
+我的手机号是一三八，五六七二，九零四一。|Số của mình là 138 5672 9041. (Khi đọc số điện thoại, người Trung thường đọc số 1 là “yāo”.)
+对不起，请再说一次。|Xin lỗi, bạn nói lại một lần nữa nhé.
+一三八，五六七二，九零四一。|138 5672 9041.
+好的，谢谢！我给你打电话。|Được rồi, cảm ơn! Mình sẽ gọi cho bạn.
+不客气。|Không có gì.
+# 1|Hôm nay là thứ mấy
+今天星期几？|Hôm nay thứ mấy?
+今天星期五。|Hôm nay thứ Sáu.
+今天是几月几号？|Hôm nay ngày mấy tháng mấy?
+今天是八月六号。|Hôm nay mùng 6 tháng 8.
+明天是我妈妈的生日。|Ngày mai là sinh nhật mẹ mình.
+是吗？你想买什么？|Thế à? Bạn định mua gì?
+# 1|Đồ vật ở đâu
+我的书在哪儿？|Sách của mình ở đâu?
+你的书在桌子上。|Sách của bạn ở trên bàn.
+那我的杯子呢？|Thế còn cái cốc của mình?
+杯子在电脑后面。|Cái cốc ở đằng sau máy tính.
+椅子上是谁的衣服？|Quần áo trên ghế là của ai?
+那是我的。|Đó là của mình.
+# 1|Gọi đồ uống
+你想喝什么？|Bạn muốn uống gì?
+我想喝茶。你们有热茶吗？|Mình muốn uống trà. Ở đây có trà nóng không?
+有。你喝大杯还是小杯？|Có. Bạn uống cốc to hay cốc nhỏ?
+小杯。你们有什么吃的？|Cốc nhỏ. Ở đây có gì ăn không?
+有米饭和面条，也有水果。|Có cơm và mì, cũng có hoa quả.
+我要一个苹果，谢谢。|Cho mình một quả táo, cảm ơn.
+# 1|Giới thiệu bạn bè
+这是我的朋友，他叫李明。|Đây là bạn mình, cậu ấy tên là Lý Minh.
+你好，李明！你是学生吗？|Chào Lý Minh! Bạn là sinh viên à?
+是，我在北京学习。|Vâng, mình học ở Bắc Kinh.
+你今年多大了？|Năm nay bạn bao nhiêu tuổi?
+我二十岁。你呢？|Mình hai mươi tuổi. Còn bạn?
+我二十二岁，我工作了。|Mình hai mươi hai, mình đi làm rồi.
+# 1|Trời nóng hay lạnh
+今天天气怎么样？|Hôm nay thời tiết thế nào?
+今天很热，没有下雨。|Hôm nay nóng lắm, không mưa.
+明天呢？明天冷不冷？|Thế ngày mai? Mai có lạnh không?
+明天下雨，有点儿冷。|Mai mưa, hơi lạnh.
+那我明天不去学校了。|Vậy mai mình không đến trường nữa.
+不行，明天有汉语课！|Không được, mai có giờ tiếng Trung đấy!
+# 1|Hôm qua bạn làm gì
+你昨天去哪儿了？|Hôm qua bạn đi đâu thế?
+我去商店了。|Mình đi cửa hàng.
+你买了什么？|Bạn mua gì?
+我买了一件衣服和一些水果。|Mình mua một cái áo và ít hoa quả.
+你的衣服很漂亮！多少钱？|Áo của bạn đẹp quá! Bao nhiêu tiền?
+不贵，八十块钱。|Không đắt, tám mươi tệ.
+# 1|Đi taxi
+你好，请问你去哪儿？|Chào bạn, bạn muốn đi đâu?
+我去火车站。|Tôi đến ga tàu hỏa.
+好的，请坐。|Vâng, mời ngồi.
+现在去，几点能到？|Đi bây giờ thì mấy giờ đến nơi?
+三点二十 分能到。|Ba giờ hai mươi là đến được.
+太好了！到了，多少钱？|Tốt quá! Đến rồi, bao nhiêu tiền ạ?
+# 1|Chó và mèo
+你家有狗吗？|Nhà bạn có chó không?
+没有，我家有一只小猫。|Không, nhà mình có một con mèo nhỏ.
+它叫什么名字？|Nó tên là gì?
+它叫米米，今年两岁。|Nó tên là Mễ Mễ, năm nay hai tuổi.
+它喜欢吃什么？|Nó thích ăn gì?
+它喜欢吃鱼，也喜欢睡觉。|Nó thích ăn cá, cũng thích ngủ.
+# 1|Rủ đi xem phim
+今天晚上你想看电影吗？|Tối nay bạn muốn xem phim không?
+想！什么电影？|Có! Phim gì?
+一个中国电影，很好看。|Một phim Trung Quốc, hay lắm.
+我们几点去？|Mình đi lúc mấy giờ?
+七点，在学校前面见。|Bảy giờ, gặp ở trước trường.
+好，晚上见！|Được, tối gặp nhé!
+# 2|Mua vé tàu
+你好，我要买一张去北京的火车票。|Chào bạn, tôi muốn mua một vé tàu đi Bắc Kinh.
+您要哪天的票？|Anh chị cần vé ngày nào?
+星期六早上的。|Sáng thứ Bảy.
+八点的已经卖完了，十点的可以吗？|Chuyến tám giờ bán hết rồi, mười giờ được không?
+可以。从这儿到北京要几个小时？|Được. Từ đây đến Bắc Kinh mất mấy tiếng?
+要五个小时，票三百二十块。|Mất năm tiếng, vé ba trăm hai mươi tệ.
+# 2|Mua hoa quả ở chợ
+西瓜怎么卖？|Dưa hấu bán thế nào ạ?
+两块五一斤，很甜的。|Hai tệ rưỡi nửa cân (một 斤 = 500 g), ngọt lắm.
+太贵了，便宜一点儿吧。|Đắt quá, bớt chút đi.
+您买多少？买多了可以便宜。|Anh chị mua bao nhiêu? Mua nhiều thì bớt được.
+我要一个大的，再买两斤苹果。|Tôi lấy một quả to, thêm một cân táo (hai 斤) nữa.
+好，一共三十块，再送您一个苹果。|Được, tổng cộng ba mươi tệ, tặng thêm một quả táo.
+# 2|Chúc mừng sinh nhật
+生日快乐！这是送给你的。|Chúc mừng sinh nhật! Cái này tặng bạn.
+谢谢你！我可以现在打开吗？|Cảm ơn bạn! Mình mở ra bây giờ được không?
+当然可以，希望你喜欢。|Tất nhiên, mong là bạn thích.
+是手表！真漂亮，我非常喜欢。|Đồng hồ này! Đẹp thật, mình thích lắm.
+快来吃鸡蛋面吧，都准备好了。|Mau đến ăn mì trứng nào, chuẩn bị xong cả rồi.
+大家都坐，我们一起唱歌吧！|Mọi người ngồi đi, mình cùng hát nhé!
+# 2|Anh chị em
+这是你家人的照片吗？|Đây là ảnh gia đình bạn à?
+对，左边是我哥哥，右边是我妹妹。|Đúng, bên trái là anh trai mình, bên phải là em gái.
+你哥哥比你高吗？|Anh trai bạn cao hơn bạn không?
+他比我高得多，但是我跑得比他快。|Anh ấy cao hơn mình nhiều, nhưng mình chạy nhanh hơn.
+你妹妹的眼睛真大！她几岁？|Mắt em gái bạn to thật! Em mấy tuổi?
+她七岁，已经上学了。|Em bảy tuổi, đi học rồi.
+# 2|Tìm điện thoại
+你在找什么？|Bạn đang tìm gì thế?
+我的手机不见了。|Điện thoại của mình không thấy đâu.
+别着急，是什么颜色的？|Đừng cuống, nó màu gì?
+黑色的，很新。|Màu đen, còn mới.
+是不是在你的衣服里？|Có phải trong áo bạn không?
+啊，找到了！我真笨。|A, tìm thấy rồi! Mình ngốc thật.
+# 2|Dậy muộn
+快起床，已经七点半了！|Dậy mau, bảy giờ rưỡi rồi!
+什么？我八点就要上课了！|Hả? Tám giờ mình phải vào học rồi!
+你昨天几点睡的？|Hôm qua bạn ngủ lúc mấy giờ?
+十二点多，我在准备考试。|Hơn mười hai giờ, mình ôn thi.
+先喝点儿牛奶再走吧。|Uống chút sữa đã rồi hãy đi.
+来不及了，我在路上吃。再见！|Không kịp nữa rồi, mình ăn trên đường. Tạm biệt!
+# 2|Bạn từng đến chưa
+你去过上海吗？|Bạn từng đến Thượng Hải chưa?
+去过两次。你呢？|Mình đến hai lần rồi. Còn bạn?
+我没去过，但是我很想去。|Mình chưa đến, nhưng rất muốn đi.
+你为什么想去上海？|Sao bạn muốn đi Thượng Hải?
+因为听说那儿晚上特别漂亮。|Vì nghe nói ở đó buổi tối đẹp lắm.
+下个月我们一起去旅游吧！|Tháng sau mình cùng đi du lịch nhé!
+# 2|Ở lớp tiếng Trung
+对不起，我没听懂。|Xin lỗi, em nghe chưa hiểu.
+哪个地方不懂？|Chỗ nào chưa hiểu?
+您说得太快了，请说慢一点儿。|Thầy nói nhanh quá, xin nói chậm một chút.
+好的。这个词的意思是“准备”。|Được. Từ này có nghĩa là “chuẩn bị”.
+这个字怎么读？怎么写？|Chữ này đọc thế nào? Viết thế nào?
+跟我一起读，再写三次。|Đọc cùng thầy, rồi viết ba lần.
+# 2|Rủ chơi thể thao
+下班以后你有事吗？|Tan làm bạn có bận gì không?
+没事，怎么了？|Không, sao thế?
+我们一起去踢足球吧。|Mình cùng đi đá bóng đi.
+我踢得不好，我更喜欢跑步。|Mình đá không giỏi, mình thích chạy bộ hơn.
+没关系，大家都是玩玩儿。|Không sao, mọi người đều đá cho vui thôi.
+那好，等我五分钟，我去换衣服。|Vậy được, đợi mình năm phút, mình đi thay đồ.
+# 3|Đổi tiền ở ngân hàng
+您好，我想换一些人民币。|Chào chị, tôi muốn đổi ít Nhân dân tệ.
+您带护照了吗？|Anh chị có mang hộ chiếu không?
+带了，给您。今天一百美元能换多少？|Có, đây ạ. Hôm nay 100 đô đổi được bao nhiêu?
+差不多七百块。您想换多少？|Khoảng bảy trăm tệ. Anh chị muốn đổi bao nhiêu?
+我换三百美元。|Tôi đổi ba trăm đô.
+请在这儿写您的名字，然后等一会儿。|Mời viết tên ở đây, rồi đợi một lát.
+# 3|Ở sân bay
+请问，去北京的飞机在哪儿办手续？|Xin hỏi, chuyến bay đi Bắc Kinh làm thủ tục ở đâu?
+在三层，请先坐电梯上去。|Ở tầng ba, mời đi thang máy lên trước.
+我只有一个行李箱，可以带上飞机吗？|Tôi chỉ có một va li, mang lên máy bay được không?
+这个太大了，需要办托运。|Cái này to quá, cần ký gửi.
+好的。飞机几点起飞？会不会晚点？|Vâng. Mấy giờ máy bay cất cánh? Có bị trễ không?
+现在天气不错，应该不会晚点。|Bây giờ thời tiết tốt, chắc không trễ đâu.
+# 3|Nhờ bạn chuyển nhà
+周末你能帮我搬家吗？|Cuối tuần bạn giúp mình chuyển nhà được không?
+没问题，东西多不多？|Không vấn đề gì, đồ có nhiều không?
+不太多，除了冰箱，别的都很轻。|Không nhiều lắm, trừ tủ lạnh ra thì đều nhẹ.
+把冰箱放在哪儿？|Để tủ lạnh ở đâu?
+先把它放在门口，然后我们一起抬。|Cứ để nó ở cửa đã, rồi mình cùng khiêng.
+搬完了你得请我吃饭啊！|Chuyển xong bạn phải mời mình ăn cơm đấy!
+# 3|Mất xe đạp
+你怎么走路来了？|Sao bạn lại đi bộ đến?
+我的自行车被人骑走了。|Xe đạp của mình bị người ta lấy mất rồi.
+什么时候发现的？|Phát hiện lúc nào?
+刚才下楼的时候才发现。|Vừa nãy xuống nhà mới biết.
+你把车放在哪儿了？|Bạn để xe ở đâu?
+放在楼下，忘记锁了，真难过。|Để dưới nhà, quên khóa, buồn thật.
+# 3|Nấu ăn cùng nhau
+冰箱里还有什么菜？|Trong tủ lạnh còn món gì?
+只有几个鸡蛋和一条鱼。|Chỉ còn mấy quả trứng và một con cá.
+那我们去超市买点儿新鲜的菜吧。|Vậy mình đi siêu thị mua ít rau tươi đi.
+好，你做鱼，我做米饭。|Ừ, bạn làm cá, mình nấu cơm.
+你会做鱼吗？我怕做得不好吃。|Bạn biết làm cá không? Mình sợ làm không ngon.
+别担心，用手机看着学，一定没问题。|Đừng lo, vừa xem điện thoại vừa học, chắc chắn ổn.
+# 3|Quê hương của bạn
+你是在哪儿出生的？|Bạn sinh ra ở đâu?
+我是在越南河内出生的。|Mình sinh ra ở Hà Nội, Việt Nam.
+河内是个什么样的城市？|Hà Nội là thành phố như thế nào?
+又热闹又漂亮，历史也很长。|Vừa náo nhiệt vừa đẹp, lịch sử cũng lâu đời.
+什么季节去最好？|Đi mùa nào là đẹp nhất?
+秋天，天气不冷也不热，特别舒服。|Mùa thu, trời không lạnh cũng không nóng, rất dễ chịu.
+# 3|Một ngày làm việc
+你每天几点上班？|Hằng ngày bạn đi làm lúc mấy giờ?
+八点半上班，一到公司就开会。|Tám rưỡi vào làm, vừa đến công ty là họp.
+工作忙不忙？|Công việc có bận không?
+有时候很忙，中午只能休息半个小时。|Có lúc rất bận, trưa chỉ nghỉ được nửa tiếng.
+同事对你怎么样？|Đồng nghiệp đối với bạn thế nào?
+他们都很热情，经常帮助我解决问题。|Họ đều nhiệt tình, hay giúp mình giải quyết vấn đề.
+# 3|Giao đồ ăn
+喂，您好，您的外卖到了。|A lô, chào anh chị, đồ ăn của anh chị đến rồi.
+这么快！你现在在哪儿？|Nhanh thế! Bạn đang ở đâu?
+我在楼下，可是电梯坏了。|Tôi ở dưới nhà, nhưng thang máy hỏng rồi.
+没关系，我下去拿，请等我两分钟。|Không sao, tôi xuống lấy, đợi tôi hai phút nhé.
+好的，我站在门口，穿蓝色的衣服。|Vâng, tôi đứng ở cửa, mặc áo xanh.
+看见你了，辛苦了！|Thấy bạn rồi, vất vả quá!
+# 3|Thành phố thay đổi
+你多久没回来了？|Bao lâu rồi bạn chưa về?
+五年了，这里的变化真大。|Năm năm rồi, ở đây thay đổi nhiều thật.
+是啊，楼越来越高，车也越来越多了。|Đúng thế, nhà ngày càng cao, xe cũng ngày càng nhiều.
+以前这儿是一条小河，对吗？|Trước đây chỗ này là con sông nhỏ, đúng không?
+对，现在变成公园了，老人都喜欢来这儿锻炼。|Đúng, giờ thành công viên rồi, người già thích đến đây tập thể dục.
+虽然变化很大，但是我还是觉得很亲切。|Tuy thay đổi nhiều nhưng mình vẫn thấy rất thân thuộc.
+# 4|Từ chối khéo
+这个周末我们去爬山，你也来吧！|Cuối tuần này bọn mình đi leo núi, bạn cũng đến nhé!
+谢谢你的邀请，不过这个周末恐怕不行。|Cảm ơn bạn đã mời, nhưng cuối tuần này e là không được.
+怎么了？又要加班吗？|Sao vậy? Lại phải tăng ca à?
+不是，我答应陪父母去看亲戚。|Không, mình đã hứa đi thăm họ hàng cùng bố mẹ.
+那太可惜了，下次一定要来啊。|Tiếc quá, lần sau nhất định phải đến nhé.
+一定！下次我请客，算是道歉。|Nhất định! Lần sau mình khao, coi như xin lỗi.
+# 4|Áp lực công việc
+你最近看起来很累，压力很大吧？|Dạo này trông bạn mệt lắm, áp lực nhiều phải không?
+是啊，任务太多，我差不多每天都加班。|Ừ, việc nhiều quá, mình gần như ngày nào cũng tăng ca.
+既然这么辛苦，就应该跟经理谈谈。|Đã vất vả thế thì nên nói chuyện với giám đốc.
+我怕他觉得我能力不够。|Mình sợ anh ấy nghĩ mình thiếu năng lực.
+你想得太多了。说清楚情况，他会理解的。|Bạn nghĩ nhiều quá. Nói rõ tình hình, anh ấy sẽ hiểu.
+你说得对，我明天就去跟他商量。|Bạn nói đúng, mai mình sẽ đi bàn với anh ấy.
+# 4|Bảo vệ môi trường
+买东西的时候，你还用塑料袋吗？|Khi mua đồ bạn còn dùng túi ni lông không?
+很少用了，我一般自己带包。|Ít dùng rồi, mình thường tự mang túi.
+这个习惯真好，既省钱又保护环境。|Thói quen này tốt thật, vừa tiết kiệm vừa bảo vệ môi trường.
+随着经济的发展，污染也越来越严重。|Cùng với sự phát triển kinh tế, ô nhiễm cũng ngày càng nghiêm trọng.
+所以每个人都有责任从小事做起。|Vì vậy ai cũng có trách nhiệm bắt đầu từ việc nhỏ.
+对，比如少开车，多坐地铁。|Đúng, ví dụ bớt lái xe, đi tàu điện ngầm nhiều hơn.
+# 4|Mời khách ăn cơm
+欢迎欢迎，请坐！大家随便点菜，别客气。|Chào mừng, mời ngồi! Mọi người cứ gọi món thoải mái, đừng khách sáo.
+您太客气了。这家饭店的环境真不错。|Anh chị khách sáo quá. Quán này không gian đẹp thật.
+这儿的鱼很有名，您一定要尝尝。|Cá ở đây nổi tiếng lắm, nhất định phải nếm thử.
+味道好极了，一点儿也不咸。|Vị ngon tuyệt, không mặn chút nào.
+来，为我们的友谊干杯！|Nào, cạn ly vì tình bạn của chúng ta!
+干杯！祝您身体健康，生意越来越好！|Cạn ly! Chúc anh chị mạnh khỏe, làm ăn ngày càng phát đạt!
+# 4|Bàn giá làm ăn
+如果我们买一千件，价格能不能再低一点儿？|Nếu chúng tôi mua một nghìn chiếc, giá có thể thấp hơn chút không?
+这个质量，这个价格已经很低了。|Chất lượng này thì giá vậy là thấp lắm rồi.
+我们希望长期合作，请您再考虑一下。|Chúng tôi mong hợp tác lâu dài, mong anh chị cân nhắc thêm.
+这样吧，只要您先付一半，我就给您打九折。|Thế này nhé, chỉ cần anh chị trả trước một nửa, tôi giảm 10%.
+可以。最晚什么时候能收到货？|Được. Muộn nhất khi nào nhận được hàng?
+您放心，月底以前保证送到。|Anh chị yên tâm, đảm bảo giao trước cuối tháng.
+# 4|Khám bệnh kỹ hơn
+大夫，我最近肚子经常疼，晚上睡不好。|Bác sĩ ơi, dạo này tôi hay đau bụng, đêm ngủ không ngon.
+疼了多长时间了？吃饭以后更严重吗？|Đau bao lâu rồi? Sau khi ăn có nặng hơn không?
+差不多两个星期了，吃辣的以后特别难受。|Khoảng hai tuần rồi, ăn cay xong đặc biệt khó chịu.
+您对什么药过敏吗？以前得过什么病？|Anh chị có dị ứng thuốc gì không? Trước đây từng mắc bệnh gì?
+没有。严重吗？需要打针吗？|Không ạ. Có nặng không? Có phải tiêm không?
+先做个检查，等结果出来再决定。|Kiểm tra trước đã, đợi có kết quả rồi quyết định.
+# 4|Khác biệt văn hóa
+你刚来中国的时候，有什么不习惯的吗？|Lúc mới đến Trung Quốc, bạn có gì chưa quen không?
+有啊，朋友见面就问“你吃饭了吗”，我以为他要请客。|Có chứ, bạn bè gặp là hỏi “ăn cơm chưa”, mình tưởng họ định mời.
+哈哈，其实那只是打招呼。|Ha ha, thật ra đó chỉ là lời chào thôi.
+后来我才明白，不同的文化有不同的礼貌。|Về sau mình mới hiểu, văn hóa khác nhau có phép lịch sự khác nhau.
+对外国人来说，这确实容易误会。|Với người nước ngoài thì đúng là dễ hiểu lầm.
+所以学语言，一定要了解文化。|Cho nên học ngôn ngữ nhất định phải tìm hiểu văn hóa.
+# 4|Kế hoạch tương lai
+毕业以后你到底有什么打算？|Tốt nghiệp xong rốt cuộc bạn định thế nào?
+我还没决定，可能先工作，也可能出国留学。|Mình chưa quyết, có thể đi làm trước, cũng có thể du học.
+你父母支持你出国吗？|Bố mẹ có ủng hộ bạn ra nước ngoài không?
+他们说，无论我怎么选择，都会支持我。|Họ nói dù mình chọn thế nào cũng sẽ ủng hộ.
+真羡慕你！我父母希望我当律师。|Ghen tị với bạn thật! Bố mẹ mình muốn mình làm luật sư.
+关键是你自己喜欢什么，别后悔就好。|Quan trọng là bạn thích gì, đừng hối hận là được.
+# 4|Giải thích hiểu lầm
+你昨天为什么不接我的电话？你生气了吗？|Sao hôm qua bạn không nghe máy của mình? Bạn giận à?
+没有啊！你误会了，我的手机丢了。|Đâu có! Bạn hiểu lầm rồi, mình mất điện thoại.
+难道你不能用别人的手机告诉我吗？|Chẳng lẽ bạn không mượn máy người khác báo mình được sao?
+我不记得你的号码，连妈妈的号码都忘了。|Mình không nhớ số của bạn, đến số của mẹ còn quên.
+原来是这样，是我太着急了，对不起。|Hóa ra là vậy, tại mình nóng vội quá, xin lỗi nhé.
+没事，说清楚就好了。|Không sao, nói rõ là được rồi.
