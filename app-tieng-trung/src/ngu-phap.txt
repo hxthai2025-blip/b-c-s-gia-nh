@@ -1,0 +1,22 @@
+1|是 — A là B|是 nối hai danh từ. Phủ định: 不是.|我 是 越南 人=Tôi là người Việt Nam.;他 不 是 老师=Anh ấy không phải giáo viên.
+1|Câu hỏi với 吗|Giữ nguyên trật tự câu kể, thêm 吗 ở cuối.|你 喜欢 喝 茶 吗=Bạn thích uống trà không?;你 爸爸 是 医生 吗=Bố bạn là bác sĩ à?
+1|Từ để hỏi đứng đúng chỗ|什么, 哪儿, 谁, 几 đứng ở chỗ của câu trả lời, không đảo lên đầu.|你 想 吃 什么=Bạn muốn ăn gì?;你 在 哪儿 工作=Bạn làm việc ở đâu?
+1|Thời gian, địa điểm đứng trước động từ|Trật tự: Chủ ngữ + thời gian + 在 + nơi chốn + động từ.|我 明天 在 家 看 书=Mai tôi ở nhà đọc sách.;他 上午 在 学校 学习=Buổi sáng cậu ấy học ở trường.
+1|不 và 没|不 phủ định thói quen, ý muốn, tương lai; 没 phủ định việc đã xảy ra và 有.|我 今天 不 去 商店=Hôm nay tôi không đi cửa hàng.;我 昨天 没 看 电视=Hôm qua tôi không xem ti vi.
+2|比 — so sánh hơn|A + 比 + B + tính từ (+ mức chênh). Không dùng 很.|今天 比 昨天 冷=Hôm nay lạnh hơn hôm qua.;哥哥 比 我 高 一点儿=Anh trai cao hơn tôi một chút.
+2|正在…呢 — đang làm|Diễn tả hành động đang diễn ra.|我 正在 做饭 呢=Tôi đang nấu ăn.;他们 正在 打 篮球=Họ đang chơi bóng rổ.
+2|过 — đã từng|Động từ + 过: trải nghiệm trong quá khứ. Phủ định: 没…过.|我 去 过 北京=Tôi từng đến Bắc Kinh.;我 没 吃 过 羊肉=Tôi chưa từng ăn thịt cừu.
+2|因为…所以 — vì… nên|Trong tiếng Trung thường dùng cả cặp.|因为 下雨 ， 所以 我 没 去=Vì trời mưa nên tôi không đi.
+2|别 / 不要 — đừng|Dùng để ngăn cản, khuyên nhủ.|你 别 说话 了=Đừng nói nữa.;不要 在 这儿 睡觉=Đừng ngủ ở đây.
+3|把 — xử lý một vật|Chủ ngữ + 把 + vật xác định + động từ + kết quả.|请 把 门 关上=Làm ơn đóng cửa lại.;我 把 作业 做完 了=Tôi làm xong bài tập rồi.
+3|被 — câu bị động|Vật chịu tác động + 被 + (người làm) + động từ + kết quả.|我 的 自行车 被 弟弟 骑走 了=Xe đạp của tôi bị em trai đi mất rồi.
+3|越…越 — càng… càng|Mức độ tăng theo nhau. 越来越 = ngày càng.|汉语 越 学 越 有意思=Tiếng Trung càng học càng thú vị.;天气 越来越 热 了=Trời ngày càng nóng.
+3|虽然…但是 — tuy… nhưng|Cặp liên từ nhượng bộ.|虽然 很 累 ， 但是 我 很 高兴=Tuy mệt nhưng tôi rất vui.
+3|一…就 — vừa… đã|Hai việc xảy ra liền nhau.|我 一 回 家 就 洗澡=Tôi vừa về nhà là tắm ngay.
+3|Bổ ngữ khả năng 得 / 不|Động từ + 得/不 + kết quả: làm được hay không.|我 听 得 懂 老师 的 话=Tôi nghe hiểu lời thầy.;黑板 上 的 字 我 看 不 清楚=Chữ trên bảng tôi nhìn không rõ.
+4|只要…就 — chỉ cần… là|Điều kiện đủ.|只要 你 努力 ， 就 能 学好=Chỉ cần bạn cố gắng là học tốt được.
+4|无论…都 — bất kể… đều|Kết quả không đổi trong mọi điều kiện.|无论 天气 怎么样 ， 他 都 去 跑步=Bất kể thời tiết thế nào anh ấy cũng đi chạy.
+4|即使…也 — cho dù… cũng|Giả thiết nhượng bộ.|即使 很 忙 ， 我 也 要 学习=Cho dù bận, tôi vẫn phải học.
+4|不但…而且 — không những… mà còn|Tăng tiến.|他 不但 会 说 汉语 ， 而且 说 得 很 流利=Cậu ấy không những biết nói tiếng Trung mà còn nói rất lưu loát.
+4|连…都 — ngay cả… cũng|Nhấn mạnh trường hợp bất ngờ nhất.|这个 问题 连 老师 都 不 知道=Câu này đến thầy cũng không biết.
+4|难道…吗 — chẳng lẽ… sao|Câu hỏi tu từ.|难道 你 不 认识 我 了 吗=Chẳng lẽ bạn không nhận ra mình nữa à?

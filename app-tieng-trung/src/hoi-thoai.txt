@@ -1,0 +1,161 @@
+# 1|Chào hỏi
+你好！|Chào bạn!
+你好！你叫什么名字？|Chào bạn! Bạn tên là gì?
+我叫阿明。你呢？|Mình tên là Minh. Còn bạn?
+我叫王丽。认识你很高兴。|Mình là Vương Lệ. Rất vui được biết bạn.
+认识你我也很高兴。|Mình cũng rất vui được biết bạn.
+再见！|Tạm biệt!
+# 1|Bạn là người nước nào
+请问，你是中国人吗？|Xin hỏi, bạn là người Trung Quốc à?
+不是，我是越南人。|Không, mình là người Việt Nam.
+你会说汉语吗？|Bạn biết nói tiếng Trung không?
+我会说一点儿。|Mình biết nói một chút.
+你的汉语很好！|Tiếng Trung của bạn tốt lắm!
+谢谢，我正在学习。|Cảm ơn, mình đang học.
+# 1|Gia đình
+你家有几个人？|Nhà bạn có mấy người?
+我家有四个人。|Nhà mình có bốn người.
+你爸爸做什么工作？|Bố bạn làm nghề gì?
+他是医生，在医院工作。|Ông ấy là bác sĩ, làm ở bệnh viện.
+你妈妈呢？|Còn mẹ bạn?
+她是老师。|Bà ấy là giáo viên.
+# 1|Mua đồ
+你好，这个多少钱？|Chào bạn, cái này bao nhiêu tiền?
+三十块。|Ba mươi đồng.
+太贵了！少一点儿吧。|Đắt quá! Bớt chút đi.
+好吧，二十五块。|Thôi được, hai mươi lăm đồng.
+我买两个。|Mình mua hai cái.
+好的，谢谢你！|Vâng, cảm ơn bạn!
+# 1|Hỏi giờ, hẹn gặp
+现在几点？|Bây giờ mấy giờ?
+现在下午三点。|Bây giờ ba giờ chiều.
+你今天下午做什么？|Chiều nay bạn làm gì?
+我想去商店买衣服。|Mình muốn đi cửa hàng mua quần áo.
+明天你有时间吗？|Ngày mai bạn có thời gian không?
+有，明天见！|Có, mai gặp nhé!
+# 2|Gọi món
+服务员，请给我菜单。|Phục vụ ơi, cho mình thực đơn.
+好的。您想吃什么？|Vâng. Anh chị muốn ăn gì?
+你们这儿什么好吃？|Ở đây có món gì ngon?
+我们的羊肉很好吃。|Thịt cừu của quán rất ngon.
+那来一个羊肉，再要两杯茶。|Vậy cho một phần thịt cừu và hai cốc trà.
+好的，请等一下。|Vâng, xin đợi một chút.
+# 2|Hỏi đường
+请问，火车站怎么走？|Xin hỏi, ga tàu đi thế nào?
+一直往前走，在路的右边。|Cứ đi thẳng, nó ở bên phải đường.
+离这儿远吗？|Cách đây có xa không?
+不太远，走路十分钟。|Không xa lắm, đi bộ mười phút.
+可以坐公共汽车去吗？|Đi xe buýt được không?
+可以，但是走路更快。|Được, nhưng đi bộ nhanh hơn.
+# 2|Đi khám bệnh
+你怎么了？|Bạn bị sao thế?
+医生，我身体不舒服。|Bác sĩ ơi, tôi thấy người không khỏe.
+什么时候开始的？|Bắt đầu từ khi nào?
+从昨天晚上开始的。|Bắt đầu từ tối qua.
+我给你开一点儿药，多喝水。|Tôi kê cho bạn ít thuốc, nhớ uống nhiều nước.
+谢谢医生。|Cảm ơn bác sĩ.
+# 2|Sở thích
+你周末喜欢做什么？|Cuối tuần bạn thích làm gì?
+我喜欢打篮球和游泳。你呢？|Mình thích chơi bóng rổ và bơi. Còn bạn?
+我喜欢唱歌，也喜欢跳舞。|Mình thích hát, cũng thích nhảy.
+那我们星期六一起去唱歌吧！|Vậy thứ Bảy mình cùng đi hát nhé!
+好啊，几点见面？|Được chứ, mấy giờ gặp?
+晚上七点，怎么样？|Bảy giờ tối, được không?
+# 2|Gọi điện thoại
+喂，请问小王在吗？|A lô, cho hỏi Tiểu Vương có đó không?
+他不在，他去上班了。|Cậu ấy không có ở đây, đi làm rồi.
+他什么时候回来？|Khi nào cậu ấy về?
+可能晚上八点。|Có lẽ tám giờ tối.
+请告诉他给我打电话。|Nhờ bảo cậu ấy gọi cho mình.
+没问题。|Không vấn đề gì.
+# 2|Thời tiết
+今天天气怎么样？|Hôm nay thời tiết thế nào?
+今天比昨天冷多了。|Hôm nay lạnh hơn hôm qua nhiều.
+外面下雨了吗？|Ngoài trời mưa chưa?
+正在下呢。|Đang mưa đấy.
+那你别骑自行车了。|Vậy bạn đừng đi xe đạp nữa.
+好，我坐出租车去。|Ừ, mình đi taxi.
+# 3|Thuê phòng
+您好，我想租一个房间。|Chào anh chị, tôi muốn thuê một phòng.
+您想住在什么地方？|Anh chị muốn ở khu nào?
+最好离地铁站近一点儿。|Tốt nhất là gần ga tàu điện ngầm một chút.
+这个房间又干净又安静。|Phòng này vừa sạch vừa yên tĩnh.
+一个月多少钱？|Một tháng bao nhiêu tiền?
+两千块，有空调和冰箱。|Hai nghìn tệ, có điều hòa và tủ lạnh.
+# 3|Ở khách sạn
+你好，我在网上订了一个房间。|Chào bạn, tôi đã đặt phòng trên mạng.
+请把您的护照给我看一下。|Xin cho tôi xem hộ chiếu của anh chị.
+给你。房间在几层？|Đây ạ. Phòng ở tầng mấy?
+在五层，电梯在左边。|Ở tầng năm, thang máy bên trái.
+房间里可以上网吗？|Trong phòng có vào mạng được không?
+可以，密码在桌子上。|Được, mật khẩu để trên bàn.
+# 3|Xin nghỉ
+经理，我想请一天假。|Thưa giám đốc, tôi muốn xin nghỉ một ngày.
+怎么了？你生病了吗？|Sao thế? Bạn ốm à?
+我发烧了，头很疼。|Tôi bị sốt, đau đầu lắm.
+那你快去医院检查一下吧。|Vậy bạn mau đi bệnh viện kiểm tra đi.
+我把工作完成了再走。|Tôi làm xong việc rồi mới đi.
+不用了，身体健康最重要。|Không cần đâu, sức khỏe là quan trọng nhất.
+# 3|Học tiếng Trung
+你学汉语多长时间了？|Bạn học tiếng Trung bao lâu rồi?
+我学了一年多了。|Mình học hơn một năm rồi.
+你觉得汉语难不难？|Bạn thấy tiếng Trung có khó không?
+发音比较难，但是越学越有意思。|Phát âm khá khó, nhưng càng học càng thú vị.
+你是怎么练习口语的？|Bạn luyện nói bằng cách nào?
+我经常跟中国朋友聊天儿。|Mình thường trò chuyện với bạn người Trung.
+# 3|Mua quần áo
+我可以试一下这条裤子吗？|Mình thử cái quần này được không?
+当然可以，试衣间在那边。|Được chứ, phòng thử ở đằng kia.
+这条有点儿短，有长一点儿的吗？|Cái này hơi ngắn, có cái dài hơn không?
+有，您再试试这条。|Có, anh chị thử cái này xem.
+这条很合适。可以用手机付钱吗？|Cái này vừa đấy. Trả bằng điện thoại được không?
+可以，欢迎下次再来。|Được, hẹn lần sau lại đến.
+# 3|Kế hoạch du lịch
+放假你打算去哪儿旅游？|Nghỉ lễ bạn định đi du lịch đâu?
+我打算去北京看看。|Mình định đi Bắc Kinh xem sao.
+你是坐飞机去还是坐火车去？|Bạn đi máy bay hay tàu hỏa?
+坐飞机，虽然贵，但是很方便。|Đi máy bay, tuy đắt nhưng tiện.
+别忘了带照相机。|Đừng quên mang máy ảnh nhé.
+放心吧，我早就准备好了。|Yên tâm, mình chuẩn bị xong lâu rồi.
+# 4|Phỏng vấn xin việc
+请你简单介绍一下自己。|Mời bạn giới thiệu ngắn gọn về bản thân.
+我去年大学毕业，专业是经济。|Tôi tốt nghiệp đại học năm ngoái, chuyên ngành kinh tế.
+你为什么想来我们公司？|Vì sao bạn muốn vào công ty chúng tôi?
+因为我对这个工作很感兴趣。|Vì tôi rất hứng thú với công việc này.
+你有什么优点和缺点？|Bạn có ưu điểm và khuyết điểm gì?
+我做事很认真，不过有时候太着急。|Tôi làm việc nghiêm túc, nhưng đôi khi hơi nóng vội.
+# 4|Xin lỗi và giải thích
+对不起，我迟到了，让你久等了。|Xin lỗi, mình đến muộn, để bạn đợi lâu.
+没关系，发生什么事了？|Không sao, có chuyện gì vậy?
+路上堵车堵得很厉害。|Đường tắc kinh khủng.
+你应该提前给我打个电话。|Đáng lẽ bạn nên gọi cho mình trước.
+我的手机没电了，实在抱歉。|Điện thoại mình hết pin, thật sự xin lỗi.
+算了，下次注意就好。|Thôi bỏ qua, lần sau chú ý là được.
+# 4|Kết bạn, nói chuyện đời sống
+你来中国多长时间了？|Bạn đến Trung Quốc bao lâu rồi?
+快半年了，已经习惯这里的生活了。|Gần nửa năm rồi, đã quen cuộc sống ở đây.
+饮食方面呢？能适应吗？|Còn ăn uống thì sao? Có hợp không?
+刚开始觉得太辣，现在越来越喜欢了。|Lúc đầu thấy cay quá, giờ thì càng ngày càng thích.
+有空儿的话，来我家尝尝我做的饺子。|Rảnh thì đến nhà mình nếm sủi cảo mình làm nhé.
+那太好了，我一定去！|Thế thì tuyệt, mình nhất định đến!
+# 4|Đổi trả hàng
+你好，我昨天买的这台电脑有问题。|Chào bạn, máy tính tôi mua hôm qua có vấn đề.
+请问是什么问题？|Xin hỏi là vấn đề gì ạ?
+用了不到一个小时就自己关了。|Dùng chưa đến một tiếng nó đã tự tắt.
+我们检查一下，如果是质量问题，可以换新的。|Chúng tôi sẽ kiểm tra, nếu lỗi chất lượng thì đổi máy mới.
+要是不想换，可以退钱吗？|Nếu không muốn đổi thì hoàn tiền được không?
+只要带着购物小票，就可以退。|Chỉ cần mang theo hóa đơn là trả được.
+# 4|Bàn về thói quen sống
+你最近看起来瘦了很多。|Dạo này trông bạn gầy đi nhiều.
+我每天早上跑步，而且很少吃甜的东西。|Sáng nào mình cũng chạy bộ, lại ít ăn đồ ngọt.
+你能坚持下来，真让人羡慕。|Bạn kiên trì được thế, thật đáng ngưỡng mộ.
+其实开始的时候我也想过放弃。|Thật ra lúc đầu mình cũng từng muốn bỏ.
+看来无论做什么，都得有耐心。|Xem ra làm gì cũng phải có kiên nhẫn.
+没错，习惯了就不觉得辛苦了。|Đúng vậy, quen rồi thì không thấy vất vả nữa.
+# 4|Bày tỏ ý kiến
+你对网上购物有什么看法？|Bạn nghĩ gì về mua sắm trên mạng?
+我认为很方便，价格也便宜。|Mình thấy rất tiện, giá cũng rẻ.
+可是有时候收到的东西跟照片不一样。|Nhưng đôi khi hàng nhận được không giống ảnh.
+确实是这样，所以买以前要看看别人的评价。|Đúng thế thật, nên trước khi mua phải xem đánh giá của người khác.
+不管怎么说，我还是喜欢去商店。|Dù sao đi nữa, mình vẫn thích đến cửa hàng.
+每个人的习惯不同嘛。|Mỗi người một thói quen mà.
