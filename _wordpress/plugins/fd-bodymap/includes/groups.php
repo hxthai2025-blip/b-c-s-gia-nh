@@ -143,6 +143,7 @@ function fdbm_aliases() {
 		'tam-soat-ung-thu-dai-trang-xet-nghiem-phan-noi-soi'  => 'nội soi đại tràng, xét nghiệm máu ẩn trong phân, tầm soát ung thư ruột',
 		'polyp-dai-trang-loai-nguy-co-sau-cat-bao-lau-noi-soi-lai' => 'polyp ruột, polyp trực tràng',
 		'sau-mo-ung-thu-dai-trang-an-uong-hau-mon-nhan-tao-theo-doi' => 'hậu môn nhân tạo, ăn gì sau mổ ruột',
+		'cham-soc-hau-mon-nhan-tao-theo-doi-bien-chung'       => 'hậu môn giả, túi hậu môn, túi phân, thay túi hậu môn nhân tạo, hồi tràng ra da, đại tràng ra da, đóng hậu môn nhân tạo, sa hậu môn nhân tạo, thoát vị hậu môn nhân tạo',
 		'ung-thu-da-day-dau-hieu-nguyen-nhan-nguy-co'         => 'ung thư bao tử, K dạ dày, u dạ dày',
 		'vi-khuan-hp-ung-thu-da-day-xet-nghiem-diet-tru'      => 'vi trùng HP, HP dạ dày, Helicobacter pylori, test thở HP, viêm loét dạ dày',
 		'viem-teo-chuyen-san-ruot-loan-san-da-day-bao-lau-noi-soi-lai' => 'viêm teo dạ dày, dị sản ruột, nghịch sản dạ dày, viêm dạ dày mạn',

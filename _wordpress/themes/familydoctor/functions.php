@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FD_VERSION', '1.2.9' );
+define( 'FD_VERSION', '1.2.10' );
 define( 'FD_VIDEO_VER', '1' ); // Tăng số này khi thay phim mới để người đã xem bản cũ được thấy bản mới.
 
 add_action( 'after_setup_theme', 'fd_setup' );

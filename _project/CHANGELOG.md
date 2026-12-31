@@ -2,6 +2,13 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 31/12/2026 – Bài Hậu môn nhân tạo: chăm sóc, theo dõi, nhận biết biến chứng, chưa cài lên web thật
+- **fd-bai-moi 1.12.0** (thay 1.11.1), nay có 33 bài: thêm một bài lẻ trong mục Tiêu hóa, `/kien-thuc-tieu-hoa/cham-soc-hau-mon-nhan-tao-theo-doi-bien-chung/`, 7 hình SVG, 50 tài liệu tham khảo. 32 bài cũ trong gói không đổi.
+  - Biến chứng và thời điểm đóng theo Bộ Y tế (QĐ 4491/2016), chăm sóc tại nhà theo hướng dẫn của Anh, New Zealand, Hoa Kỳ, Canada vì chưa tìm thấy hướng dẫn riêng của Bộ Y tế.
+  - Bài "Sau mổ ung thư đại tràng" đã đăng giữ nguyên; bài mới có liên kết sang bài đó.
+- **fd-bodymap 1.3.4** (thay 1.3.3): từ khóa tìm nhanh cho bài mới. **theme 1.2.10** (thay 1.2.9): 1 ảnh chia sẻ.
+- Phiếu nguồn và các điểm chờ bác sĩ xem: `_project/PHIEU_NGUON_HAU_MON_NHAN_TAO.md`. Bộ tệp cài vẫn ở `_wordpress/dist/kham-suc-khoe/`, gồm cả video và 6 bài khám sức khỏe.
+
 ## 23/12/2026 – Video giới thiệu mở đầu trang chủ, chưa cài lên web thật
 - **theme 1.2.9** (thay 1.2.8): video 30 giây ở đầu trang chủ, hai bản dựng riêng cho điện thoại (4:5) và màn hình rộng (16:9). Fd-bodymap và fd-bai-moi không đổi.
   - Tự phát không tiếng ở lần vào đầu tiên; đã xem từ 10 giây hoặc bấm Đóng thì những lần sau thu gọn thành nút "Xem video giới thiệu (30 giây)". Có nút Tạm dừng, Bật nhạc, Đóng. Cuộn khỏi khung thì tự dừng.

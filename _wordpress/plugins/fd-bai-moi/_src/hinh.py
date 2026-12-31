@@ -1821,6 +1821,163 @@ b += band(758, 86, ["Không tự ngưng thuốc, không tự bỏ mũi insulin."
 b += src(H, "Tổng hợp từ các hướng dẫn trong bài; quy định mỗi nơi có thể khác")
 files["dk-thuoc-sang.svg"] = svg(W, H, b, "Thuốc thường uống như mọi ngày, thuốc thường chờ lấy máu xong và thứ cần báo trước khi lấy máu")
 
+# ================= Hậu môn nhân tạo =================
+NM, NMD, DA = "#E8786F", "#C9524B", "#F6D9C3"   # niêm mạc, viền niêm mạc, da
+
+def mieng(cx, cy, r=26, c=NM, v=NMD, lo=True):
+    """Miệng hậu môn nhân tạo nhìn thẳng."""
+    s = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}" stroke="{v}" stroke-width="3"/>'
+    s += "".join(f'<path d="M{cx+dx*r*.42:.1f} {cy+dy*r*.42:.1f} L{cx+dx*r*.78:.1f} {cy+dy*r*.78:.1f}" stroke="{v}" stroke-opacity=".55" stroke-width="2.4" stroke-linecap="round"/>' for dx, dy in ((1, 0), (.5, .87), (-.5, .87), (-1, 0), (-.5, -.87), (.5, -.87)))
+    return s + (f'<ellipse cx="{cx}" cy="{cy}" rx="{r*.26:.1f}" ry="{r*.2:.1f}" fill="#7C2320"/>' if lo else "")
+
+def so(cx, cy, n, c, r=19):
+    return f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}" stroke="#fff" stroke-width="3"/>' + t(cx, cy + 7, n, 20, 800, "#fff", "middle")
+
+# ---- 100. Các loại hậu môn nhân tạo (hình đầu bài) ----
+W, H = 760, 1112
+b = head(W, "Hậu môn nhân tạo ở đâu, phân thế nào?", "Hình nhìn từ phía trước: bên phải người bệnh ở phía trái hình", 33)
+b += '<rect x="40" y="126" width="680" height="448" rx="22" fill="#fff" stroke="#D7E6F2"/>'
+b += '<path d="M190 150 C206 230 214 300 200 380 C190 440 176 500 182 552 H578 C584 500 570 440 560 380 C546 300 554 230 570 150 Z" fill="#FBEDE2"/>'
+seg2 = lambda d, c, w: (f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+                        f'<path d="{d}" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="{w}" stroke-dasharray="3 21" stroke-linejoin="round"/>')
+b += seg2("M382 486 L382 530", "#D9B7AC", 38)
+b += seg2("M486 214 C504 270 500 336 494 392 C486 442 462 436 436 430 C404 422 384 438 382 482", "#E9B7A6", 38)
+b += seg2("M276 436 C270 370 270 286 280 226 C308 196 342 220 380 224 C420 228 460 196 486 212", "#E9B7A6", 38)
+b += '<path d="M276 440 C312 452 340 420 322 396 C304 372 336 350 360 366 C384 384 352 410 372 400 C410 380 424 350 398 326 C372 304 330 312 322 336" fill="none" stroke="#DE9484" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>'
+VT = [("1", 252, 462, BLU), ("2", 404, 188, ORG), ("3", 536, 322, PUR), ("4", 508, 470, GRN)]
+for n, x, y, c in VT:
+    b += mieng(x, y, 25)
+b += so(212, 462, "1", "#1F7FB8") + so(446, 188, "2", "#B45309") + so(576, 322, "3", "#6B4BC2") + so(548, 470, "4", "#0E7C66")
+b += '<circle cx="380" cy="272" r="5" fill="#C9A48D"/>' + t(380, 262, "rốn", 15, 600, "#8A6A55", "middle")
+DS = [("1", "Hồi tràng (ruột non)", "Bụng dưới bên phải", "Phân lỏng đến sệt, ra gần như cả ngày.", "Dễ mất nước, dễ rát da: cần theo dõi kỹ nhất.", "#1F7FB8"),
+      ("2", "Đại tràng ngang", "Bụng trên", "Phân sệt đến mềm.", "Thường là kiểu quai, tạm thời; dễ bị sa nhất.", "#B45309"),
+      ("3", "Đại tràng xuống", "Bụng bên trái", "Phân mềm đến thành khuôn.", "Ít mất nước hơn hồi tràng.", "#6B4BC2"),
+      ("4", "Đại tràng sigma", "Bụng dưới bên trái", "Phân thành khuôn, gần giống trước khi mổ.", "Hay gặp táo bón và thoát vị quanh miệng.", "#0E7C66")]
+for i, (n, ten, vt, ph, gh, c) in enumerate(DS):
+    y = 594 + i * 118
+    b += f'<rect x="40" y="{y}" width="680" height="106" rx="18" fill="#fff" stroke="#D7E6F2"/><rect x="40" y="{y}" width="10" height="106" rx="5" fill="{c}"/>'
+    b += so(88, y + 53, n, c, 22) + t(126, y + 36, ten, 21, 800, INK) + t(700, y + 36, vt, 18, 700, c, "end") + t(126, y + 65, ph, 18, 600, INK) + t(126, y + 91, gh, 18, 500, MUTED)
+b += src(H, "Hình sơ họa, không theo tỉ lệ. Vị trí thật do bác sĩ phẫu thuật chọn.")
+files["hmnt-cac-loai.svg"] = svg(W, H, b, "Bốn vị trí hậu môn nhân tạo: hồi tràng, đại tràng ngang, đại tràng xuống, đại tràng sigma và đặc điểm phân của mỗi loại")
+
+# ---- 101. Đầu tận và kiểu quai ----
+W, H = 760, 700
+b = head(W, "Kiểu một miệng và kiểu quai", "Hỏi bác sĩ xem mình thuộc kiểu nào", 34)
+for x, c, ti in ((40, "#0E7C66", "Đầu tận: một miệng"), (390, "#1F7FB8", "Kiểu quai: hai miệng")):
+    b += f'<rect x="{x}" y="128" width="330" height="500" rx="22" fill="#fff" stroke="#D7E6F2"/><rect x="{x}" y="128" width="330" height="10" rx="5" fill="{c}"/>' + t(x + 165, 180, ti, 22, 800, INK, "middle")
+    b += f'<rect x="{x+18}" y="292" width="294" height="34" fill="{DA}"/><rect x="{x+18}" y="326" width="294" height="16" fill="#EDB59E"/>' + t(x + 26, 316, "da bụng", 15, 600, "#8A5A40")
+b += f'<path d="M206 440 V268" stroke="{NM}" stroke-width="46"/><path d="M206 440 V268" stroke="#fff" stroke-opacity=".3" stroke-width="46" stroke-dasharray="3 20"/><path d="M179 292 V262 a27 16 0 0 1 54 0 V292 Z" fill="{NM}" stroke="{NMD}" stroke-width="3"/><ellipse cx="206" cy="257" rx="12" ry="5.500" fill="#7C2320"/>'
+b += '<path d="M206 246 V214 m-9 10 l9 -11 l9 11" fill="none" stroke="#8B5E3C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>' + t(232, 226, "phân ra", 18, 700, "#8B5E3C")
+b += f'<path d="M522 440 V284 q0 -34 34 -34 q34 0 34 34 V440" fill="none" stroke="{NM}" stroke-width="40"/><path d="M522 440 V284 q0 -34 34 -34 q34 0 34 34 V440" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="40" stroke-dasharray="3 20"/>'
+b += f'<ellipse cx="528" cy="243" rx="13" ry="8" fill="#7C2320"/><ellipse cx="586" cy="243" rx="10" ry="6" fill="#7C2320"/><rect x="486" y="280" width="140" height="10" rx="5" fill="#5B7186"/>' + t(634, 283, "que đỡ", 16, 700, "#41566B")
+b += '<path d="M526 228 V204 m-9 10 l9 -11 l9 11" fill="none" stroke="#8B5E3C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>' + t(508, 226, "phân", 18, 700, "#8B5E3C", "end")
+b += '<path d="M588 228 V208 m-7 8 l7 -9 l7 9" fill="none" stroke="#6E8AA3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>' + t(604, 224, "chất nhầy", 18, 700, "#41566B")
+b += lines(64, 480, ["Ruột đi ra hẳn một đầu.", "Thường gặp sau mổ Hartmann,", "cắt trực tràng. Có thể tạm", "thời hoặc vĩnh viễn."], 18.5, 31, 500, INK)
+b += lines(414, 480, ["Một quai ruột kéo ra, mở mặt", "trước: một lỗ ra phân, một lỗ", "ra nhầy. Thường tạm thời, để", "bảo vệ chỗ nối bên dưới."], 18.5, 31, 500, INK)
+b += src(H, "Hình sơ họa. Que đỡ, nếu có, do nhân viên y tế rút sau mổ.")
+files["hmnt-kieu.svg"] = svg(W, H, b, "So sánh hậu môn nhân tạo đầu tận một miệng và kiểu quai hai miệng")
+
+# ---- 102. Thay túi ----
+W, H = 760, 1060
+b = head(W, "Thay túi hậu môn nhân tạo: 6 bước", "Chọn lúc ruột ít hoạt động, thường là sáng sớm trước khi ăn", 32)
+BT = [("Chuẩn bị và rửa tay", ["Túi mới, kéo, thước đo, khăn giấy mềm,", "nước ấm, túi rác. Xả hết phân trong túi cũ."]),
+      ("Gỡ túi từ trên xuống", ["Một tay ấn giữ da, một tay gỡ chậm.", "Không giật mạnh vì dễ trầy da."]),
+      ("Rửa bằng nước ấm, thấm khô", ["Không dùng cồn, ô xy già, khăn ướt có dầu.", "Rớm chút máu khi lau là bình thường."]),
+      ("Nhìn da, nhìn miệng, đo lại", ["Miệng phải hồng đỏ, ẩm. Đo lại kích thước,", "nhất là trong những tuần đầu."]),
+      ("Cắt lỗ đế rộng hơn miệng 1–2 mm", ["Rộng quá: phân chạm da gây rát.", "Chật quá: đế siết và làm trầy miệng."]),
+      ("Dán, ấn từ trong ra ngoài", ["Úp lòng bàn tay giữ vài phút cho ấm keo.", "Kẹp kín đáy túi, ghi ngày thay."])]
+MB = ["#1F7FB8", "#1F7FB8", "#0E7C66", "#0E7C66", "#B45309", "#B45309"]
+for i, (ti, de) in enumerate(BT):
+    y = 128 + i * 134
+    b += f'<rect x="40" y="{y}" width="680" height="120" rx="20" fill="#fff" stroke="#D7E6F2"/>' + so(92, y + 60, str(i + 1), MB[i], 30).replace('font-size="20"', 'font-size="28"').replace(f'y="{y+67}"', f'y="{y+70}"')
+    b += t(142, y + 42, ti, 22, 800, INK) + lines(142, y + 74, de, 18.5, 27, 500, MUTED)
+b += band(938, 78, ["Xả túi khi đầy 1/3 đến 1/2. Thay ngay khi rò, ngứa hoặc rát da.", "Không dán băng chồng lên chỗ rò."], size=18, gap=30)
+b += src(H, "Tổng hợp theo các khuyến cáo trích dẫn trong bài")
+files["hmnt-thay-tui.svg"] = svg(W, H, b, "Sáu bước thay túi hậu môn nhân tạo: chuẩn bị, gỡ túi, rửa, đo, cắt lỗ đế và dán túi mới")
+
+# ---- 103. Tám biến chứng nhìn thấy được ----
+W, H = 760, 1250
+b = head(W, "Tám biến chứng có thể nhìn thấy", "Soi gương hoặc nhờ người nhà nhìn mỗi lần thay túi", 34)
+def da_bung(x, y, d="", h=16):
+    """Dải da bụng nhìn ngang, d là phần gồ lên."""
+    p = d or f"M{x} {y} H{x+294}"
+    return f'<path d="{p} V{y+44} H{x} Z" fill="{DA}"/><path d="{p}" fill="none" stroke="#DDA68A" stroke-width="3"/>'
+def ruot(x, y0, y1, w=44, c=NM, v=NMD):
+    return (f'<path d="M{x-w/2} {y1} V{y0+10} a{w/2} 12 0 0 1 {w} 0 V{y1} Z" fill="{c}" stroke="{v}" stroke-width="3"/><ellipse cx="{x}" cy="{y0+7}" rx="{w*.24:.1f}" ry="4.500" fill="#4A1512"/>')
+def hinh_bc(k, x, y):
+    m = x + 147; d = y + 82      # d: mặt da
+    if k == "hoaitu":
+        return da_bung(x, d) + ruot(m, d - 34, d + 44, c="#4A2B4D", v="#2B1830")
+    if k == "tach":
+        return da_bung(x, d) + f'<path d="M{m-42} {d-1} L{m-22} {d+30} H{m+22} L{m+42} {d-1} Z" fill="#C93A3F"/>' + ruot(m, d - 30, d + 44)
+    if k == "rat":
+        return da_bung(x, d) + "".join(f'<ellipse cx="{m+a}" cy="{d+3}" rx="{q}" ry="6" fill="#E5484D" opacity=".85"/>' for a, q in ((-66, 16), (-40, 11), (42, 12), (72, 18))) + ruot(m, d - 30, d + 44)
+    if k == "tut":
+        return da_bung(x, d, f"M{x} {d} H{m-62} Q{m-34} {d} {m-24} {d+26} H{m+24} Q{m+34} {d} {m+62} {d} H{x+294}") + f'<path d="M{m-22} {d+44} V{d+26} a22 9 0 0 1 44 0 V{d+44} Z" fill="{NM}" stroke="{NMD}" stroke-width="3"/><ellipse cx="{m}" cy="{d+24}" rx="9" ry="4" fill="#4A1512"/>'
+    if k == "sa":
+        return da_bung(x, d) + f'<path d="M{m-22} {d+44} V{d-28} C{m-22} {d-72} {m+18} {d-78} {m+58} {d-62} L{m+72} {d-38} C{m+40} {d-46} {m+22} {d-42} {m+22} {d-14} V{d+44} Z" fill="{NM}" stroke="{NMD}" stroke-width="3" stroke-linejoin="round"/><ellipse cx="{m+65}" cy="{d-50}" rx="6" ry="11" transform="rotate(-28 {m+65} {d-50})" fill="#4A1512"/>' + "".join(f'<path d="M{m-20} {d-q} q20 9 40 0" fill="none" stroke="{NMD}" stroke-opacity=".5" stroke-width="2.400"/>' for q in (2, 16, 30))
+    if k == "thoatvi":
+        return da_bung(x, d, f"M{x} {d} H{x+34} C{x+70} {d} {x+78} {d-44} {m} {d-44} C{m+70} {d-44} {m+76} {d} {m+112} {d} H{x+294}") + f'<path d="M{m-52} {d+30} C{m-60} {d-4} {m-40} {d-26} {m-26} {d-4} C{m-20} {d+12} {m-32} {d+24} {m-30} {d+34} M{m+30} {d+34} C{m+30} {d+10} {m+36} {d-26} {m+56} {d-6} C{m+66} {d+8} {m+56} {d+22} {m+58} {d+34}" fill="none" stroke="#DE9484" stroke-width="13" stroke-linecap="round"/>' + ruot(m, d - 66, d + 44, 38)
+    if k == "hep":
+        return da_bung(x, d) + f'<path d="M{m-24} {d+44} V{d+26} C{m-24} {d+8} {m-9} {d+6} {m-9} {d-12} a9 5 0 0 1 18 0 C{m+9} {d+6} {m+24} {d+8} {m+24} {d+26} V{d+44} Z" fill="{NM}" stroke="{NMD}" stroke-width="3"/><ellipse cx="{m}" cy="{d-14}" rx="3.500" ry="2.200" fill="#4A1512"/><path d="M{m} {d-26} V{d-50} m-6 7 l6 -8 l6 8" fill="none" stroke="#8B5E3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
+    # apxe
+    return da_bung(x, d, f"M{x} {d} H{m+26} C{m+44} {d} {m+48} {d-24} {m+74} {d-24} C{m+100} {d-24} {m+104} {d} {m+122} {d} H{x+294}") + f'<ellipse cx="{m+74}" cy="{d+6}" rx="34" ry="21" fill="#E5484D" opacity=".55"/><ellipse cx="{m+74}" cy="{d+6}" rx="19" ry="12" fill="#F4D35E"/>' + ruot(m - 10, d - 30, d + 44)
+BC = [("hoaitu", "Hoại tử", ["Tím, đen, khô, lạnh.", "Hay gặp vài ngày đầu."], RED, "Cấp cứu"),
+      ("tach", "Tách mép", ["Hở giữa miệng và da,", "thường trong 1–3 tuần."], ORG, "Trong ngày"),
+      ("apxe", "Áp xe", ["Quanh miệng sưng đỏ, đau,", "sốt, từ ngày thứ 5–6."], ORG, "Trong ngày"),
+      ("rat", "Rát, loét da", ["Đỏ, rỉ nước, xót khi dán túi.", "Hay gặp nhất."], ORG, "Trong tuần"),
+      ("tut", "Tụt", ["Miệng lõm dưới mặt da,", "túi hay rò."], ORG, "Trong ngày"),
+      ("sa", "Sa ruột", ["Ruột thò dài hơn trước.", "Hay gặp ở đại tràng ngang."], ORG, "Trong ngày"),
+      ("thoatvi", "Thoát vị", ["Bụng phồng quanh miệng khi", "đứng, ho; xẹp khi nằm."], ORG, "Hẹn khám"),
+      ("hep", "Hẹp", ["Phân nhỏ như sợi, ra khó,", "hơi kêu to."], ORG, "Hẹn khám")]
+MN = {"Cấp cứu": "#B42318", "Trong ngày": "#B45309", "Trong tuần": "#1F6FA3", "Hẹn khám": "#1F6FA3"}
+for i, (k, ten, de, c, lv) in enumerate(BC):
+    x, y = 40 + (i % 2) * 350, 126 + (i // 2) * 258
+    b += f'<rect x="{x}" y="{y}" width="330" height="246" rx="20" fill="#fff" stroke="#D7E6F2"/>' + hinh_bc(k, x + 18, y + 8)
+    b += t(x + 20, y + 166, ten, 21, 800, INK) + f'<rect x="{x+330-20-124}" y="{y+145}" width="124" height="30" rx="15" fill="{MN[lv]}"/>' + t(x + 330 - 82, y + 166, lv, 16, 800, "#fff", "middle")
+    b += lines(x + 20, y + 198, de, 18, 27, 500, MUTED)
+b += band(1160, 48, ["Kèm đau bụng dữ dội, nôn, không ra phân và hơi: đi cấp cứu ngay."], "#FFECEE", DRED, 18.5)
+b += src(H, "Hình sơ họa nhìn ngang, theo QĐ 4491/QĐ-BYT và đồng thuận MISSTO–WSES 2023")
+files["hmnt-bien-chung.svg"] = svg(W, H, b, "Tám biến chứng nhìn thấy được của hậu môn nhân tạo: hoại tử, tách mép, áp xe, rát da, tụt, sa ruột, thoát vị, hẹp")
+
+# ---- 104. Lượng phân mỗi ngày của hậu môn nhân tạo hồi tràng ----
+W, H = 760, 800
+b = head(W, "Hồi tràng ra da: ra bao nhiêu là nhiều?", "Cộng lượng mỗi lần xả túi trong 24 giờ (dùng ca có vạch chia)", 32)
+b += '<rect x="40" y="126" width="680" height="330" rx="22" fill="#fff" stroke="#D7E6F2"/>'
+X = lambda v: 76 + v / 2500 * 608
+for v0, v1, c in ((0, 1000, "#D6F0E3"), (1000, 1500, "#FFE9C7"), (1500, 2500, "#FFD6D8")):
+    b += f'<rect x="{X(v0):.1f}" y="164" width="{X(v1)-X(v0):.1f}" height="212" fill="{c}"/>'
+b += t((X(0) + X(1000)) / 2, 192, "Thường gặp", 18, 800, "#0B5D46", "middle") + t((X(1000) + X(1500)) / 2, 192, "Theo dõi sát", 18, 800, "#8A4B08", "middle") + t((X(1500) + X(2500)) / 2, 192, "Quá nhiều", 18, 800, DRED, "middle")
+for y, v0, v1, c, ten in ((232, 500, 2000, "#1F7FB8", "Mới mổ, ruột chưa quen"), (308, 300, 700, "#0E7C66", "Sau vài tuần đến vài tháng")):
+    b += f'<rect x="{X(v0):.1f}" y="{y}" width="{X(v1)-X(v0):.1f}" height="22" rx="11" fill="{c}"/>' + t(X(v0), y - 8, ten, 18, 700, INK) + t((X(v0) + X(v1)) / 2, y + 42, f"{v0}–{v1:,} ml".replace(",", "."), 18, 700, c, "middle")
+for v in (0, 500, 1000, 1500, 2000, 2500):
+    b += f'<path d="M{X(v):.1f} 376 v8" stroke="#6E8AA3" stroke-width="2"/>' + t(X(v), 408, f"{v:,}".replace(",", "."), 18, 600, MUTED, "middle")
+b += t(380, 438, "ml trong 24 giờ", 18, 500, MUTED, "middle")
+b += muc(476, 188, "#B42318", "#FFECEE", "ĐI KHÁM TRONG NGÀY KHI", ["Trên 1.500 ml trong 24 giờ, hoặc phân như nước", "Xả hoặc thay túi nhiều hơn hẳn ngày thường", "Khát, chóng mặt khi đứng, tiểu ít và sậm màu"], gap=39)
+b += band(680, 62, ["Lượng ra chưa cao vẫn có thể thiếu nước: hãy nhìn cả triệu chứng."], size=18.5)
+b += src(H, "Theo Tsujinaka 2020, Harbaugh 2026, ASCN (Anh) và UOAA (Hoa Kỳ)")
+files["hmnt-luong-phan.svg"] = svg(W, H, b, "Lượng phân mỗi ngày của hậu môn nhân tạo hồi tràng: 300–700 ml khi ổn định, trên 1.500 ml là quá nhiều")
+
+# ---- 105. Uống gì khi phân ra quá nhiều ----
+W, H = 760, 800
+b = head(W, "Phân ra nhiều: uống gì cho đúng?", "Hậu môn nhân tạo hồi tràng, trong lúc thu xếp đi khám", 33)
+b += column(40, 128, 330, 400, "#0E7C66", "#E8F8F0", "NÊN", [["Oresol (ORS), pha đúng", "lượng nước ghi trên gói"], ["Uống từng ngụm nhỏ, rải đều", "trong ngày"], ["Ăn mặn hơn một chút nếu", "bác sĩ không cấm muối"], ["Cơm trắng, chuối, khoai tây", "bỏ vỏ giúp phân đặc hơn"]], 18.5, 28, 18)
+b += column(390, 128, 330, 400, "#B42318", "#FFECEE", "HẠN CHẾ", [["Uống thật nhiều nước lọc,", "trà, cà phê"], ["Nước ngọt, nước trái cây ngọt,", "kẹo không đường (sorbitol)"], ["Rượu bia"], ["Vừa ăn vừa uống nhiều nước:", "nên uống cách bữa 30 phút"]], 18.5, 28, 18)
+b += band(546, 112, ["Vì sao không chỉ uống nước lọc?", "Nước lọc kéo muối từ máu vào ruột: càng uống,", "phân càng nhiều và càng khát."], size=18.5, gap=30)
+b += band(674, 74, ["Người suy tim, bệnh thận, tăng huyết áp: hỏi bác sĩ", "trước khi thêm muối hoặc uống nhiều oresol."], "#FFF4E5", "#8A4B08", 18, 28)
+b += src(H, "Theo Harbaugh 2026, Hoeg 2026 và tổng hợp chứng cứ dinh dưỡng 2025")
+files["hmnt-uong-gi.svg"] = svg(W, H, b, "Nên uống oresol từng ngụm và hạn chế nước lọc, nước ngọt, rượu bia khi phân qua hậu môn nhân tạo ra quá nhiều")
+
+# ---- 106. Khi nào đi khám, khi nào cấp cứu ----
+W, H = 760, 1129
+b = head(W, "Khi nào chờ, khi nào đi ngay?", "Dành cho mọi loại hậu môn nhân tạo", 35)
+b += muc(126, 252, "#1F6FA3", "#E8F4FC", "HẸN KHÁM TRONG TUẦN", ["Da quanh miệng đỏ, ngứa, rát quá 2 ngày", "Túi rò nhiều lần dù đã đo và cắt lại đế", "Chỗ phồng quanh miệng, không đau, nằm thì xẹp", "Phân nhỏ dần, hơi ra kêu to"], gap=39)
+b += muc(394, 292, "#B45309", "#FFF4E5", "ĐI KHÁM TRONG NGÀY", ["Hồi tràng: trên 1.500 ml mỗi ngày, khát, tiểu ít", "Miệng tụt hẳn, sa dài hơn trước nhưng vẫn hồng", "Hở mép giữa miệng và da; mụn, vết loét rất đau", "Sốt từ 38°C; sưng đỏ, chảy mủ quanh miệng", "Đại tràng: không ra phân lâu hơn thường lệ, bụng căng"], gap=39)
+b += muc(702, 331, "#B42318", "#FFECEE", "CẤP CỨU NGAY, GỌI 115", ["Miệng tím sậm, xanh hoặc đen", "Đau bụng dữ dội, nôn, bụng chướng, túi trống", "Hồi tràng: không ra gì 4–6 giờ, đau quặn, buồn nôn", "Khối sa hoặc phồng cứng, đau, không đẩy lên được", "Chảy máu nhiều, hoặc ấn 10 phút không cầm", "Lơ mơ, ngất, lả người, gần như không có nước tiểu"], gap=39)
+b += band(1047, 36, ["Mang theo: giấy ra viện, danh sách thuốc, một bộ túi mới."], size=18)
+b += src(H, "Tổng hợp theo Bộ Y tế và các khuyến cáo trích dẫn trong bài")
+files["hmnt-khi-nao.svg"] = svg(W, H, b, "Ba mức xử trí khi có hậu môn nhân tạo: hẹn khám trong tuần, đi khám trong ngày, cấp cứu ngay")
+
 OUT.mkdir(exist_ok=True)
 for k, v in files.items():
     (OUT / k).write_text(v, encoding="utf-8")
