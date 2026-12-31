@@ -2,6 +2,13 @@
 
 Ghi theo thứ tự mới nhất ở trên. Mỗi dòng ứng với một lần đưa lên web (PR gộp vào `main`) hoặc một phiên làm việc.
 
+## 31/12/2026 – Chuyên đề Hậu môn nhân tạo: tách một bài thành 7 bài, chưa cài lên web thật
+- **fd-bai-moi 1.13.0** (thay 1.12.0, chưa từng cài), nay có 39 bài. Bài lẻ trước đó thành bài mở đầu, giữ nguyên đường dẫn; thêm 6 bài: thay túi và da; ăn uống; hồi tràng ra da (mất nước, thuốc); biến chứng; sinh hoạt và tâm lý; đóng lại. Chuyên đề mới `/chuyen-de/hau-mon-nhan-tao/`, thêm 14 hình SVG, 71 tài liệu tham khảo khác nhau. 32 bài cũ trong gói không đổi.
+  - Đọc thêm: ASCRS/SAGES 2022, NICE NG151, dự án MANUEL 2021, MISSTO 2025, bốn nghiên cứu ở Việt Nam. Bổ sung QĐ 3338/2013 vào danh mục (bản trước dùng ý này nhưng chưa liệt kê).
+  - Liên kết sang bài chưa đăng trong chuyên đề tự hiện thành chữ thường.
+  - Nút **Cập nhật bản nháp** nay gắn được bản nháp cũ vào chuyên đề (trước đó bài 1 bị nằm ngoài nếu đã nhập bản 1.12.0).
+- **fd-bodymap 1.3.5** (thay 1.3.4): từ khóa tìm nhanh cho 7 bài. **theme 1.2.11** (thay 1.2.10): 7 ảnh chia sẻ.
+
 ## 31/12/2026 – Bài Hậu môn nhân tạo: chăm sóc, theo dõi, nhận biết biến chứng, chưa cài lên web thật
 - **fd-bai-moi 1.12.0** (thay 1.11.1), nay có 33 bài: thêm một bài lẻ trong mục Tiêu hóa, `/kien-thuc-tieu-hoa/cham-soc-hau-mon-nhan-tao-theo-doi-bien-chung/`, 7 hình SVG, 50 tài liệu tham khảo. 32 bài cũ trong gói không đổi.
   - Biến chứng và thời điểm đóng theo Bộ Y tế (QĐ 4491/2016), chăm sóc tại nhà theo hướng dẫn của Anh, New Zealand, Hoa Kỳ, Canada vì chưa tìm thấy hướng dẫn riêng của Bộ Y tế.

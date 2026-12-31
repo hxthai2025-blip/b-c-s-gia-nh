@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Family Doctor – Bài viết mới
- * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng, Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn, chuyên đề Ung thư đại tràng gồm 5 bài, chuyên đề Ung thư dạ dày gồm 8 bài, chuyên đề Khám sức khỏe và tầm soát gồm 6 bài). Tự tạo chuyên mục Thận – Tiết niệu nếu chưa có. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
- * Version: 1.12.0
+ * Description: Gói bài viết mới kèm hình minh họa (Tăng huyết áp, Đái tháo đường type 2, Cúm mùa, Thoái hóa khớp gối, Viêm quanh khớp vai, Rối loạn mỡ máu, Hen phế quản, Đột quỵ, Viêm phổi cộng đồng, Đau thắt lưng – thoát vị đĩa đệm, Bệnh gút, Bệnh tuyến giáp, Bệnh thận mạn, chuyên đề Ung thư đại tràng gồm 5 bài, chuyên đề Ung thư dạ dày gồm 8 bài, chuyên đề Khám sức khỏe và tầm soát gồm 6 bài, chuyên đề Hậu môn nhân tạo gồm 7 bài). Tự tạo chuyên mục Thận – Tiết niệu nếu chưa có. Vào Công cụ → Nhập bài mới để tạo bản nháp, bác sĩ đọc lại rồi bấm Đăng.
+ * Version: 1.13.0
  * Requires PHP: 7.4
  * Author: Family Doctor
  * Text Domain: fd-bai-moi
@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FDBN_VER', '1.12.0' );
+define( 'FDBN_VER', '1.13.0' );
 
 add_action( 'admin_menu', function () {
 	add_management_page( 'Nhập bài mới', 'Nhập bài mới', 'manage_options', 'fd-bai-moi', 'fdbn_page' );
@@ -134,6 +134,12 @@ function fdbn_update_drafts( $data ) {
 				update_post_meta( $p->ID, $k, wp_slash( $v ) );
 			}
 		}
+		// Bài lẻ nay thuộc một chuyên đề: gắn vào chuyên đề nếu bản nháp chưa thuộc chuyên đề nào.
+		if ( ! empty( $a['series'] ) && taxonomy_exists( 'chuyen_de' ) && ! has_term( '', 'chuyen_de', $p->ID ) ) {
+			fdbn_ensure_series();
+			wp_set_object_terms( $p->ID, $a['series'], 'chuyen_de' );
+			update_post_meta( $p->ID, 'fdc_series_order', (int) $a['series_order'] );
+		}
 		$mod = fdbn_ts( $a['modified'] );
 		$wpdb->update( $wpdb->posts, array( 'post_modified_gmt' => $mod, 'post_modified' => get_date_from_gmt( $mod ) ), array( 'ID' => $p->ID ) );
 		clean_post_cache( $p->ID );
@@ -207,6 +213,7 @@ function fdbn_ensure_series() {
 			'Loạt bài cho người lớn và gia đình: dấu hiệu, vi khuẩn HP, viêm teo và chuyển sản ruột, tầm soát, điều trị và chăm sóc sau cắt dạ dày.',
 		),
 		'kham-suc-khoe-tam-soat' => array( 'Khám sức khỏe và tầm soát', 'Loạt bài cho người lớn và gia đình: khám gì theo độ tuổi, đọc kết quả xét nghiệm, tầm soát ung thư, tính nguy cơ tim mạch, vắc xin và cách chuẩn bị đi khám.' ),
+		'hau-mon-nhan-tao' => array( 'Hậu môn nhân tạo', 'Loạt bài cho người bệnh và gia đình: thay túi và chăm sóc da, ăn uống, phòng mất nước, nhận biết biến chứng, trở lại sinh hoạt và đóng hậu môn nhân tạo.' ),
 	);
 	foreach ( $need as $slug => $info ) {
 		$t = get_term_by( 'slug', $slug, 'chuyen_de' );
@@ -219,12 +226,12 @@ function fdbn_ensure_series() {
 }
 
 /**
- * Các bài trong ba chuyên đề (Ung thư đại tràng, Ung thư dạ dày, Khám sức khỏe và tầm soát) dẫn sang nhau.
+ * Các bài trong bốn chuyên đề (Ung thư đại tràng, Ung thư dạ dày, Khám sức khỏe và tầm soát, Hậu môn nhân tạo) dẫn sang nhau.
  * Bài đích chưa đăng thì chỉ hiện chữ, để người đọc không gặp trang lỗi khi bác sĩ đăng từng bài một.
  * Đăng xong là liên kết tự hiện. Liên kết có thể kèm vị trí trong bài, ví dụ …/ten-bai/#viem-gan.
  */
 add_filter( 'the_content', function ( $html ) {
-	if ( ! is_singular( 'post' ) || ! has_term( array( 'ung-thu-dai-trang', 'ung-thu-da-day', 'kham-suc-khoe-tam-soat' ), 'chuyen_de' ) ) {
+	if ( ! is_singular( 'post' ) || ! has_term( array( 'ung-thu-dai-trang', 'ung-thu-da-day', 'kham-suc-khoe-tam-soat', 'hau-mon-nhan-tao' ), 'chuyen_de' ) ) {
 		return $html;
 	}
 	return preg_replace_callback(

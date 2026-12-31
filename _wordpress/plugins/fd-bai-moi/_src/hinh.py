@@ -1978,6 +1978,248 @@ b += band(1047, 36, ["Mang theo: giấy ra viện, danh sách thuốc, một b�
 b += src(H, "Tổng hợp theo Bộ Y tế và các khuyến cáo trích dẫn trong bài")
 files["hmnt-khi-nao.svg"] = svg(W, H, b, "Ba mức xử trí khi có hậu môn nhân tạo: hẹn khám trong tuần, đi khám trong ngày, cấp cứu ngay")
 
+# ================= Chuyên đề Hậu môn nhân tạo: 7 bài =================
+# ---- 107. Đánh dấu vị trí trước mổ ----
+W, H = 760, 1010
+b = head(W, "Chọn vị trí trước khi mổ", "Xin được đánh dấu lúc nằm, ngồi, đứng và cúi", 35)
+b += '<rect x="40" y="126" width="680" height="430" rx="22" fill="#fff" stroke="#D7E6F2"/>'
+b += '<path d="M190 146 C206 220 214 280 200 352 C190 410 176 470 182 536 H578 C584 470 570 410 560 352 C546 280 554 220 570 146 Z" fill="#FBEDE2" stroke="#E7C4AB" stroke-width="2"/>'
+b += '<path d="M222 196 C290 150 330 160 380 206 C430 160 470 150 538 196" fill="none" stroke="#CDA98F" stroke-width="7" stroke-linecap="round"/>'   # bờ sườn
+b += '<path d="M206 470 C224 436 250 430 262 446 M554 470 C536 436 510 430 498 446" fill="none" stroke="#CDA98F" stroke-width="7" stroke-linecap="round"/>'  # xương hông
+b += '<path d="M326 206 V500 M434 206 V500" stroke="#CFE0EE" stroke-width="3" stroke-dasharray="7 8"/>'
+b += '<path d="M189 420 H571" stroke="#8CA3B8" stroke-width="10" stroke-opacity=".55"/>'
+b += '<path d="M380 366 V500 m-8 -118 h16 m-16 22 h16 m-16 22 h16 m-16 22 h16 m-16 22 h16" stroke="#C93A3F" stroke-width="3.500" fill="none"/>'
+b += '<path d="M240 330 C290 346 470 346 520 330" fill="none" stroke="#D59A7C" stroke-width="4"/><circle cx="380" cy="322" r="7" fill="#C9A48D"/>'
+for x, y in ((302, 384), (458, 384)):
+    b += f'<circle cx="{x}" cy="{y}" r="23" fill="#0E7C66" fill-opacity=".16" stroke="#0E7C66" stroke-width="4"/><path d="M{x-9} {y-9} l18 18 m0 -18 l-18 18" stroke="#0E7C66" stroke-width="4.500" stroke-linecap="round"/>'
+def nhan(x, y, s, x1, y1, c="#9F1239", a="start"):
+    return f'<path d="M{x1} {y1} L{x + (-8 if a == "start" else 8)} {y-6}" stroke="{c}" stroke-width="2"/><circle cx="{x1}" cy="{y1}" r="4" fill="{c}"/>' + t(x, y, s, 18, 700, c, a)
+b += nhan(606, 190, "bờ sườn", 536, 194) + nhan(606, 300, "rốn", 388, 320) + nhan(606, 348, "nếp gấp", 516, 333) + nhan(606, 414, "cạp quần", 562, 420) + nhan(606, 474, "xương hông", 551, 462)
+b += nhan(154, 484, "vết sẹo", 380, 478, a="end") + nhan(154, 366, "chỗ tốt", 279, 384, "#0B5D46", "end")
+b += kiem(576, 256, "#0E7C66", "CHỖ TỐT", ["Phẳng khi nằm, ngồi, đứng và cúi", "Bạn tự nhìn thấy và với tay tới được", "Nằm trên cơ thẳng bụng, đủ rộng để dán đế", "Không vướng cạp quần, dây an toàn", "Hợp với việc làm và thói quen của bạn"], 19.5, 37)
+b += band(850, 82, ["Mổ cấp cứu vẫn nên cố gắng đánh dấu.", "Hãy hỏi: “Tôi sẽ được đánh dấu vị trí chưa?”"], size=19, gap=30)
+b += src(H, "Theo tuyên bố chung của Canada (CSCRS và NSWOCC, 2022). Hình sơ họa.")
+files["hmnt-danh-dau.svg"] = svg(W, H, b, "Đánh dấu vị trí hậu môn nhân tạo trước mổ: chọn chỗ phẳng, nhìn thấy được, tránh sẹo, nếp gấp, rốn, xương và cạp quần")
+
+# ---- 108. Lỗ đế thế nào là vừa ----
+W, H = 760, 690
+b = head(W, "Lỗ đế thế nào là vừa?", "Nhìn thẳng từ trước: miệng (đỏ) nằm trong lỗ của miếng đế", 35)
+KD = [("Vừa", "#0E7C66", 41, "Hở đều 1–2 mm", ["Da được che kín,", "miệng không bị siết."]),
+      ("Rộng quá", "#B42318", 62, "Lộ nhiều da", ["Phân nằm trên da,", "gây đỏ, rát, rỉ nước."]),
+      ("Chật quá", "#B45309", 30, "Đế đè lên miệng", ["Miệng sưng, trầy;", "phân luồn dưới đế."])]
+for i, (ten, c, lo, y1, de) in enumerate(KD):
+    x = 40 + i * 232; m = x + 108
+    b += f'<rect x="{x}" y="126" width="216" height="388" rx="20" fill="#fff" stroke="#D7E6F2"/><path d="M{x+20} 126 H{x+196} a20 20 0 0 1 20 20 V178 H{x} V146 a20 20 0 0 1 20 -20 Z" fill="{c}"/>' + t(m, 161, ten, 22, 800, "#fff", "middle")
+    b += f'<rect x="{x+16}" y="196" width="184" height="184" rx="16" fill="{DA}"/>'
+    if i == 2:
+        b += mieng(m, 288, 40) + f'<path fill-rule="evenodd" d="M{m} 208 a80 80 0 1 0 .01 0 Z M{m} 258 a30 30 0 1 1 -.01 0 Z" fill="#D9C08F" fill-opacity=".82" stroke="#B4935A" stroke-width="2.500"/>'
+    else:
+        if i == 1:
+            b += "".join(f'<ellipse cx="{m+a}" cy="{288+q}" rx="{r1}" ry="{r2}" fill="#E5484D" opacity=".5"/>' for a, q, r1, r2 in ((-48, 6, 10, 18), (46, -14, 11, 17), (2, 50, 20, 9), (-20, -47, 16, 9)))
+        b += f'<path fill-rule="evenodd" d="M{m} 208 a80 80 0 1 0 .01 0 Z M{m} {288-lo} a{lo} {lo} 0 1 1 -.01 0 Z" fill="#D9C08F" stroke="#B4935A" stroke-width="2.500"/>' + mieng(m, 288, 37)
+        if i == 1:
+            b += f'<path d="M{m+4} 292 C{m+10} 320 {m-6} 328 {m+4} 344 C{m+16} 346 {m+22} 334 {m+16} 324 C{m+12} 312 {m+12} 300 {m+8} 290 Z" fill="#8B5E3C"/>'
+    b += t(m, 414, y1, 19, 800, INK, "middle") + lines(m, 448, de, 18, 28, 500, MUTED, "middle")
+b += band(532, 96, ["Đo lại mỗi tuần trong 6–8 tuần đầu vì miệng còn nhỏ dần.", "Sau đó đo lại khi tăng, sụt cân hoặc hay bị rò."], size=19, gap=31)
+b += src(H, "Theo ASCN (Anh) và UOAA (Hoa Kỳ). Khoảng hở được vẽ to hơn thật cho dễ nhìn.")
+files["hmnt-do-mieng.svg"] = svg(W, H, b, "Ba kiểu lỗ đế: rộng hơn miệng 1–2 mm là vừa, quá rộng làm phân chạm da, quá chật làm siết và trầy miệng")
+
+# ---- 109. Vị trí vết đỏ gợi ý nguyên nhân ----
+W, H = 760, 1040
+b = head(W, "Da đỏ ở đâu? Nhìn để đoán nguyên nhân", "Khung nét đứt là chỗ miếng đế đã dán", 32)
+import math as _m
+def da_do(k, x, y):
+    m, d = x + 165, y + 100
+    s = f'<rect x="{x+18}" y="{y+16}" width="294" height="168" rx="14" fill="{DA}"/>'
+    if k == "phan":
+        s += f'<path d="M{m} {d-50} C{m+34} {d-56} {m+56} {d-26} {m+48} {d+8} C{m+52} {d+40} {m+18} {d+58} {m-10} {d+50} C{m-44} {d+50} {m-56} {d+18} {m-46} {d-12} C{m-44} {d-40} {m-22} {d-50} {m} {d-50} Z" fill="#E5484D" opacity=".62"/>'
+    if k == "boc":
+        s += f'<path d="M{m-74} {d-66} L{m+74} {d-66} L{m+66} {d-48} L{m+30} {d-54} L{m-8} {d-46} L{m-44} {d-55} L{m-68} {d-46} Z M{m+74} {d-60} L{m+74} {d+34} L{m+58} {d+22} L{m+64} {d-12} L{m+56} {d-40} Z" fill="#E5484D" opacity=".62"/>'
+    if k == "diung":
+        s += f'<rect x="{m-76}" y="{d-70}" width="152" height="140" rx="22" fill="#E5484D" opacity=".42"/>' + "".join(f'<circle cx="{m+a}" cy="{d+q}" r="4" fill="#fff" stroke="#B42318" stroke-width="1.800"/>' for a, q in ((-60, -50), (-50, 40), (56, -44), (48, 46), (-62, 2), (62, 8), (-20, -56), (18, 58)))
+    if k == "nam":
+        s += f'<circle cx="{m}" cy="{d}" r="54" fill="#E5484D" opacity=".5"/>' + "".join(f'<circle cx="{m+r*_m.cos(g):.1f}" cy="{d+r*.78*_m.sin(g):.1f}" r="{q}" fill="#D6363B" opacity=".75"/>' for r, g, q in ((70, .2, 5), (78, .9, 4), (72, 1.6, 5), (84, 2.3, 4), (74, 3.0, 5), (88, 3.7, 4), (76, 4.4, 4), (86, 5.1, 5), (80, 5.8, 4), (100, .5, 3.4), (104, 2.7, 3.4), (100, 4.0, 3.4), (102, 5.5, 3.4)))
+    s += f'<rect x="{m-76}" y="{d-70}" width="152" height="140" rx="22" fill="none" stroke="#5B7186" stroke-width="2.500" stroke-dasharray="7 6"/>'
+    return s + mieng(m, d, 27)
+KR = [("phan", "Sát quanh miệng", ["Phân chạm da.", "Đo lại, cắt đúng cỡ lỗ đế."]),
+      ("boc", "Ở chỗ vừa bóc đế", ["Bóc mạnh hoặc bóc quá dày.", "Giữ da, bóc chậm."]),
+      ("diung", "Đúng hình miếng đế", ["Dị ứng keo, có mụn nước.", "Đổi loại đế, đi khám."]),
+      ("nam", "Chấm nhỏ lan ra rìa", ["Nhiễm nấm, ngứa nhiều.", "Đi khám để kê thuốc."])]
+for i, (k, ten, de) in enumerate(KR):
+    x, y = 40 + (i % 2) * 350, 126 + (i // 2) * 332
+    b += f'<rect x="{x}" y="{y}" width="330" height="318" rx="20" fill="#fff" stroke="#D7E6F2"/>' + da_do(k, x, y)
+    b += t(x + 20, y + 222, ten, 21, 800, INK) + lines(x + 20, y + 256, de, 18.5, 30, 500, MUTED)
+b += band(790, 82, ["Mỗi kiểu có thể chồng lên nhau.", "Không đỡ sau khoảng 2 ngày sửa đúng cỡ đế: đi khám trong tuần."], size=18.5, gap=30)
+b += band(886, 82, ["Loét rất đau, bờ tím, lan nhanh, hoặc có mủ, sốt:", "đi khám trong ngày."], "#FFECEE", DRED, 18.5, 30)
+b += src(H, "Hình sơ họa, theo ASCN (Anh), hướng dẫn New Zealand và đồng thuận 2025")
+files["hmnt-rat-da.svg"] = svg(W, H, b, "Bốn kiểu tổn thương da quanh hậu môn nhân tạo theo vị trí: sát miệng, chỗ bóc đế, đúng hình miếng đế, chấm lan ra ngoài")
+
+# ---- 110. Ba giai đoạn ăn uống ----
+W, H = 760, 768
+b = head(W, "Ăn uống sau mổ: ba giai đoạn", "Tăng dần theo sức mình và lời dặn của bác sĩ", 35)
+b += the_gio(126, 172, "#3A8FCB", "4–6", "tuần đầu", "Ăn mềm, ít xơ", ["Cơm mềm, cháo, bún, cá, thịt băm, trứng.", "Chia 5–6 bữa nhỏ, nhai thật kỹ, uống đủ nước.", "Tạm tránh rau sống, măng, nấm, bắp, hạt."])
+b += the_gio(314, 172, "#2270AB", "Sau đó", "tăng dần", "Thử lại từng món", ["Mỗi lần một món mới, lượng nhỏ.", "Theo dõi 2–3 ngày, ghi nhật ký ăn uống.", "Không hợp thì ngưng, vài tuần sau thử lại."])
+b += the_gio(502, 146, "#154A7C", "Lâu dài", "mỗi ngày", "Ăn gần như trước khi mổ", ["Hồi tràng: món dễ nghẹt ăn ít, nhai kỹ.", "Đại tràng: đủ rau, đủ nước để tránh táo bón."])
+b += band(664, 54, ["Đừng kiêng quá mức. Sụt cân, ăn kém kéo dài: báo bác sĩ."], size=19)
+b += src(H, "Theo UOAA (Hoa Kỳ), hướng dẫn New Zealand và tổng hợp chứng cứ dinh dưỡng 2025")
+files["hmnt-an-uong.svg"] = svg(W, H, b, "Ba giai đoạn ăn uống khi có hậu môn nhân tạo: 4–6 tuần đầu ăn mềm ít xơ, sau đó thử lại từng món, rồi ăn gần như thường")
+
+# ---- 111. Nghi nghẹt thức ăn ----
+W, H = 760, 912
+b = head(W, "Nghi nghẹt thức ăn: làm gì?", "Dành cho người có hồi tràng ra da", 35)
+b += muc(126, 252, "#0E7C66", "#EAF7F1", "ĐAU NHẸ, CHƯA NÔN: LÀM THỬ", ["Ngưng thức ăn đặc, uống từng ngụm ấm", "Miệng sưng: thay đế có lỗ rộng hơn", "Chườm ấm nhẹ, đi bộ chậm, nằm co gối", "Xoa nhẹ bụng quanh miệng"], gap=39)
+b += muc(394, 174, "#B45309", "#FFF4E5", "KHÔNG LÀM", ["Không uống thuốc nhuận tràng", "Không đưa bất cứ thứ gì vào miệng ruột"], gap=39)
+b += muc(584, 212, "#B42318", "#FFECEE", "ĐI CẤP CỨU NGAY", ["Không ra gì 4–6 giờ, đau quặn hoặc buồn nôn", "Nôn, bụng căng, đau dữ dội", "Miệng sưng to hoặc sẫm màu"], gap=39)
+b += band(812, 48, ["Khi đi cấp cứu: ngưng cả ăn và uống, không tự lái xe."], size=18.5)
+b += src(H, "Theo UOAA (Hoa Kỳ) và Ostomy Canada Society")
+files["hmnt-nghet.svg"] = svg(W, H, b, "Nghi nghẹt thức ăn ở hồi tràng ra da: việc làm được khi đau nhẹ và dấu hiệu phải đi cấp cứu")
+
+# ---- 112. Vòng xoắn mất nước ----
+W, H = 760, 850
+b = head(W, "Vì sao càng uống nước lọc càng khát?", "Vòng xoắn mất nước ở người có hồi tràng ra da", 33)
+b += '<rect x="40" y="126" width="680" height="470" rx="22" fill="#fff" stroke="#D7E6F2"/>'
+O = [(380, 190, ["Phân ra", "quá nhiều"], "#B42318"), (610, 361, ["Mất nước", "và muối"], "#B45309"), (380, 532, ["Khát nhiều"], "#B45309"), (150, 361, ["Uống thật nhiều", "nước lọc, trà"], "#1F7FB8")]
+for d in ("M490 208 Q582 230 604 300", "M604 424 Q582 494 494 518", "M270 518 Q178 494 156 424", "M156 300 Q178 230 266 208"):
+    b += f'<path d="{d}" fill="none" stroke="#8CA3B8" stroke-width="6" stroke-linecap="round" marker-end="url(#mt)"/>'
+b = '<defs><marker id="mt" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#8CA3B8"/></marker></defs>' + b
+for x, y, s, c in O:
+    b += f'<rect x="{x-102}" y="{y-42}" width="204" height="84" rx="20" fill="{c}"/>' + lines(x, y + (7 if len(s) == 1 else -7), s, 20.5, 29, 800, "#fff", "middle")
+b += lines(380, 340, ["Nước lọc có rất ít muối.", "Ruột đẩy thêm muối ra,", "nước đi theo ra túi."], 18.5, 30, 600, INK, "middle")
+b += muc(616, 174, "#0E7C66", "#EAF7F1", "CẮT VÒNG XOẮN", ["Uống oresol pha đúng, từng ngụm; bớt nước lọc, trà", "Trên 1.500 ml trong 24 giờ, tiểu ít: khám trong ngày"], gap=39)
+b += src(H, "Theo ASCN (Anh), Harbaugh 2026 và Wen 2026")
+files["hmnt-vong-xoan.svg"] = svg(W, H, b, "Vòng xoắn mất nước: phân ra nhiều gây khát, uống nhiều nước lọc kéo thêm muối ra ruột, phân càng nhiều; oresol cắt vòng xoắn này")
+
+# ---- 113. Màu của miệng ----
+W, H = 760, 780
+b = head(W, "Đọc màu của miệng", "Nhìn dưới ánh sáng trắng, mỗi lần thay túi", 36)
+MS = [("#E8786F", "#C9524B", "Hồng đến đỏ, bóng, ẩm", ["Bình thường. Giống niêm mạc trong miệng."], "Bình thường", "#0E7C66"),
+      ("#F1D3CB", "#D3A79C", "Nhợt hẳn so với hôm trước", ["Có thể thiếu máu hoặc máu nuôi kém.", "Báo bác sĩ trong ngày."], "Khám trong ngày", "#B45309"),
+      ("#7D3F6B", "#552549", "Tím, xanh hoặc đỏ sẫm dần", ["Ruột đang thiếu máu nuôi.", "Không chờ đến sáng."], "Cấp cứu", "#B42318"),
+      ("#3A2A2C", "#1D1315", "Nâu đen, khô, lạnh", ["Ruột đã hoại tử.", "Đi bệnh viện ngay."], "Cấp cứu", "#B42318")]
+for i, (c, v, ten, de, lv, cl) in enumerate(MS):
+    y = 126 + i * 136
+    b += f'<rect x="40" y="{y}" width="680" height="122" rx="20" fill="#fff" stroke="#D7E6F2"/><circle cx="112" cy="{y+61}" r="50" fill="{DA}"/>' + mieng(112, y + 61, 36, c, v)
+    b += t(186, y + 42, ten, 21, 800, INK) + lines(186, y + 73, de, 18.5, 29, 500, MUTED)
+    w = 28 + len(lv) * 10.2
+    b += f'<rect x="{700-w:.1f}" y="{y+18}" width="{w:.1f}" height="32" rx="16" fill="{cl}"/>' + t(round(700 - w / 2, 1), y + 40, lv, 16.5, 800, "#fff", "middle")
+b += band(676, 54, ["Chụp ảnh cùng một góc mỗi ngày trong tuần đầu để so sánh."], size=19)
+b += src(H, "Màu minh họa. Theo Bộ Y tế (QĐ 4491) và các hướng dẫn trích trong bài")
+files["hmnt-mau-sac.svg"] = svg(W, H, b, "Màu của miệng hậu môn nhân tạo: hồng đỏ ẩm là bình thường, nhợt cần báo bác sĩ, tím sậm và đen là cấp cứu")
+
+# ---- 114. Thoát vị và sa ruột ----
+W, H = 760, 850
+b = head(W, "Thoát vị và sa ruột khác nhau thế nào?", "Hai tình trạng dễ nhầm, có thể gặp cùng lúc", 33)
+for x, k, c, ti, de in ((40, "thoatvi", "#1F6FA3", "THOÁT VỊ", ["Ruột đẩy ra dưới da,", "bụng phồng quanh miệng.", "Rõ khi đứng, ho; nằm thì xẹp."]),
+                        (390, "sa", "#B45309", "SA RUỘT", ["Ruột lộn ra ngoài qua miệng,", "dài hơn trước như ống tay áo.", "Hay gặp ở đại tràng ngang."])):
+    b += f'<rect x="{x}" y="126" width="330" height="352" rx="20" fill="#fff" stroke="#D7E6F2"/><path d="M{x+20} 126 H{x+310} a20 20 0 0 1 20 20 V180 H{x} V146 a20 20 0 0 1 20 -20 Z" fill="{c}"/>' + t(x + 165, 162, ti, 21, 800, "#fff", "middle")
+    b += hinh_bc(k, x + 18, 212) + lines(x + 20, 382, de, 18.5, 31, 600, INK)
+b += t(56, 516, "Làm gì trước?", 21, 800, NAVY)
+b += f'<rect x="40" y="530" width="330" height="142" rx="18" fill="#E8F4FC"/>' + lines(60, 566, ["Đo lại miệng khi đứng, dùng", "đế mềm, đai nâng bụng.", "Hẹn khám trong tuần."], 18.5, 31, 600, INK)
+b += f'<rect x="390" y="530" width="330" height="142" rx="18" fill="#FFF4E5"/>' + lines(410, 566, ["Nằm ngửa, thả lỏng, đắp gạc", "lạnh ẩm vài phút.", "Mới bị lần đầu: khám trong ngày."], 18.5, 31, 600, INK)
+b += band(690, 108, ["Cả hai: đi cấp cứu ngay", "nếu khối cứng, đau, không đẩy vào được,", "ruột tím, nôn hoặc không ra phân."], "#FFECEE", DRED, 19, 30)
+b += src(H, "Hình sơ họa nhìn ngang. Theo MISSTO–WSES 2023, ASCRS 2022, ASCN")
+files["hmnt-thoat-vi.svg"] = svg(W, H, b, "Phân biệt thoát vị quanh miệng (ruột đẩy ra dưới da làm bụng phồng) và sa ruột (ruột lộn ra ngoài qua miệng)")
+
+# ---- 115. Mốc vận động ----
+W, H = 760, 930
+b = head(W, "Vận động sau mổ: từng mốc một", "Mốc chung; hãy hỏi bác sĩ mốc của riêng bạn", 35)
+b += the_gio(126, 148, "#5AA7DB", "Vài ngày", "đầu tiên", "Ngồi dậy, đi quanh giường", ["Tập cơ bụng nhẹ từ ngày 3–4", "nếu bác sĩ đồng ý."])
+b += the_gio(290, 176, "#3A8FCB", "Tuần", "1 đến 6", "Đi bộ là chính", ["Từ 5–10 phút mỗi ngày, tăng dần đến", "30–45 phút. Không mang vác nặng,", "không gập bụng."])
+b += the_gio(482, 148, "#2270AB", "Tuần", "6 đến 12", "Thêm việc vừa sức", ["Việc nhà nhẹ, đạp xe nhẹ, bơi khi vết mổ", "đã lành. Vẫn tránh gập bụng, plank."])
+b += the_gio(646, 148, "#154A7C", "Sau", "tuần 12", "Trở lại vận động đều", ["Tăng mức nặng từ từ. Nâng tạ, thể thao", "đối kháng: hỏi bác sĩ trước."])
+b += band(812, 66, ["Đau, phồng quanh miệng hoặc chảy máu khi tập: dừng và báo bác sĩ."], "#FFECEE", DRED, 18)
+b += src(H, "Theo ASCN (Anh) và hướng dẫn quốc gia New Zealand")
+files["hmnt-van-dong.svg"] = svg(W, H, b, "Mốc vận động sau mổ làm hậu môn nhân tạo: tuần đầu đi bộ ngắn, 6 tuần đi bộ 30–45 phút, sau 12 tuần vận động mạnh dần")
+
+# ---- 116. Bốn bài tập cơ bụng ----
+W, H = 760, 960
+b = head(W, "Bốn bài tập cơ bụng nhẹ", "Thở đều, không nín thở. Mỗi động tác khoảng 5 lần mỗi ngày.", 35)
+AO, QU, TOC, DM = "#3A8FCB", "#154A7C", "#3B2F2B", "#F0C6A6"
+def chi(d, c, w):
+    return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+def mui(d, c="#0E7C66"):
+    return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mx)"/>'
+def nguoi_nam(x, y, nang=0):
+    """Người nằm ngửa, gối gập; x,y là góc trái dưới của thảm."""
+    h = y - 24
+    s = f'<rect x="{x}" y="{y-6}" width="286" height="10" rx="5" fill="#CFE0EE"/>'
+    s += f'<rect x="{x+4}" y="{y-20}" width="54" height="14" rx="7" fill="#E3EDF6"/><circle cx="{x+36}" cy="{h-14}" r="19" fill="{DM}"/><path d="M{x+18} {h-12} a19 19 0 0 1 24 -20 q-14 8 -14 24 q-6 6 -10 -4 Z" fill="{TOC}"/>'
+    s += chi(f"M{x+76} {h} L{x+150} {h-nang}", AO, 36)
+    s += chi(f"M{x+160} {h-nang} L{x+206} {h-58} L{x+232} {h+6}", QU, 25) + chi(f"M{x+232} {h+8} h22", "#41566B", 15)
+    return s + chi(f"M{x+80} {h+6} L{x+132} {h+8}", DM, 13)
+b = '<defs><marker id="mx" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.600" markerHeight="3.600" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0E7C66"/></marker></defs>' + b
+BT4 = [("Hóp bụng khi nằm", ["Thở ra, hóp nhẹ rốn về", "phía lưng, giữ 3 giây."]), ("Nghiêng chậu", ["Ép thắt lưng xuống giường,", "nhấc nhẹ mông, giữ 3 giây."]),
+       ("Nghiêng gối", ["Hạ hai gối sang một bên vừa", "sức, về giữa, đổi bên."]), ("Hóp bụng khi đứng", ["Tựa lưng vào tường, hóp", "bụng, giữ 3 giây."])]
+for i, (ten, de) in enumerate(BT4):
+    x, y = 40 + (i % 2) * 350, 126 + (i // 2) * 334
+    b += f'<rect x="{x}" y="{y}" width="330" height="320" rx="20" fill="#fff" stroke="#D7E6F2"/><rect x="{x+12}" y="{y+12}" width="306" height="180" rx="14" fill="#F1F7FC"/>'
+    g = y + 178
+    if i == 0:
+        b += nguoi_nam(x + 22, g) + mui(f"M{x+136} {g-104} V{g-58}")
+    if i == 1:
+        b += nguoi_nam(x + 22, g, 16) + mui(f"M{x+176} {g-122} C{x+150} {g-120} {x+142} {g-96} {x+146} {g-72}")
+    if i == 2:   # nhìn từ trên xuống: hai gối hạ sang một bên
+        m, h = x + 165, y + 42
+        b += f'<rect x="{m-46}" y="{y+20}" width="92" height="164" rx="12" fill="#DDE9F4"/><rect x="{m-30}" y="{y+24}" width="60" height="34" rx="9" fill="#fff"/>'
+        b += chi(f"M{m-16} {h+36} L{m-62} {h+50}", DM, 11) + chi(f"M{m+16} {h+36} L{m+62} {h+50}", DM, 11)
+        b += chi(f"M{m-8} {h+82} L{m-52} {h+98} L{m-24} {h+126}", "#B9CDDF", 19)
+        b += chi(f"M{m+8} {h+88} L{m+66} {h+92} L{m+38} {h+128}", "#0D3459", 19) + chi(f"M{m-6} {h+84} L{m+54} {h+104} L{m+22} {h+130}", QU, 19)
+        b += chi(f"M{m} {h+38} L{m} {h+72}", AO, 40) + f'<circle cx="{m}" cy="{h}" r="17" fill="{DM}"/><path d="M{m-17} {h} a17 17 0 0 1 34 0 q-17 -9 -34 0 Z" fill="{TOC}"/>'
+        b += mui(f"M{m+84} {h+62} Q{m+108} {h+80} {m+98} {h+104}") + mui(f"M{m-84} {h+62} Q{m-108} {h+80} {m-98} {h+104}")
+    if i == 3:
+        m = x + 150
+        b += f'<rect x="{m-44}" y="{y+22}" width="12" height="160" rx="4" fill="#B9CDDF"/><rect x="{m-44}" y="{g}" width="150" height="6" rx="3" fill="#B9CDDF"/>'
+        b += f'<circle cx="{m-6}" cy="{y+44}" r="17" fill="{DM}"/><path d="M{m-22} {y+50} a17 17 0 0 1 28 -18 q-14 0 -18 14 q-2 10 -10 4 Z" fill="{TOC}"/>' + chi(f"M{m-8} {y+82} L{m-8} {y+112}", AO, 32) + chi(f"M{m-8} {y+128} L{m+4} {y+150} L{m+10} {y+172}", QU, 21) + chi(f"M{m+12} {y+174} h14", "#41566B", 11) + chi(f"M{m-2} {y+80} L{m+2} {y+116}", DM, 11)
+        b += mui(f"M{m+72} {y+104} H{m+26}")
+    b += t(x + 20, y + 228, ten, 21, 800, INK) + lines(x + 20, y + 262, de, 18.5, 30, 500, MUTED)
+b += band(796, 104, ["Bắt đầu từ ngày 3–4 sau mổ nếu bác sĩ đồng ý, tập đến 12 tuần.", "Không được đau. Không gập bụng, không plank.", "Mũi tên xanh chỉ hướng chuyển động."], size=18, gap=30)
+b += src(H, "Theo hướng dẫn của điều dưỡng hậu môn nhân tạo Anh (ASCN). Hình sơ họa.")
+files["hmnt-bai-tap.svg"] = svg(W, H, b, "Bốn bài tập cơ bụng nhẹ sau mổ: hóp bụng khi nằm, nâng nhẹ chậu, nghiêng gối hai bên, hóp bụng khi đứng tựa tường")
+
+# ---- 117. Đi xa ----
+W, H = 760, 850
+b = head(W, "Túi đồ khi đi xa", "Chia làm hai nơi, luôn có một bộ bên mình", 36)
+b += kiem(126, 334, "#1F7FB8", "MANG THEO NGƯỜI", ["Túi và đế: gấp đôi số dự tính", "Đế đã cắt sẵn lỗ, mẫu giấy đo miệng", "Khăn giấy, túi rác, chai nước nhỏ", "Đồ lót và quần để thay", "Oresol, thuốc đang uống", "Giấy tóm tắt bệnh, số điện thoại nơi mổ", "Thẻ bảo hiểm y tế, giấy tờ tùy thân"], 19.5, 37)
+b += kiem(476, 220, "#0E7C66", "TRƯỚC VÀ TRONG KHI ĐI", ["Xả túi trước khi lên xe, lên máy bay", "Ăn món quen, uống nước an toàn", "Ngồi gần lối đi, biết trước chỗ có nhà vệ sinh", "Dây an toàn không đè thẳng lên miệng"], 19.5, 37)
+b += band(712, 82, ["Không để túi trong cốp xe hay nơi nắng chiếu.", "Kéo cắt có thể không được mang lên máy bay."], size=18.5, gap=30)
+b += src(H, "Tổng hợp theo UOAA (Hoa Kỳ) và ASCN (Anh)")
+files["hmnt-di-xa.svg"] = svg(W, H, b, "Danh sách đồ mang theo khi đi xa: gấp đôi số túi, đế cắt sẵn lỗ, khăn và túi rác, oresol, thuốc, giấy tóm tắt bệnh")
+
+# ---- 118. Bốn chặng khi đóng ----
+W, H = 760, 850
+b = head(W, "Đóng hậu môn nhân tạo: bốn chặng", "Thường sau khoảng 3–6 tháng, tùy từng người", 34)
+for i, (c, ti, de) in enumerate([("#5AA7DB", "Kiểm tra", ["Khám hậu môn trực tràng, soi đại tràng.", "Chỗ nối đã lành? Bệnh chính đã ổn? Cơ thắt còn tốt?"]),
+                                 ("#3A8FCB", "Chuẩn bị", ["Ăn đủ đạm, bỏ thuốc lá, chăm da quanh miệng.", "Tập cơ sàn chậu, đưa bác sĩ danh sách thuốc."]),
+                                 ("#2270AB", "Mổ đóng", ["Nối hai đầu ruột, đưa trở lại vào trong bụng.", "Kiểu quai thường mổ qua chính chỗ cũ."]),
+                                 ("#154A7C", "Tập lại thói quen đi ngoài", ["Lúc đầu có thể đi nhiều lần, gấp, lắt nhắt.", "Thường đỡ dần trong 6–12 tháng, có cách điều trị."])]):
+    y = 126 + i * 142
+    b += f'<rect x="40" y="{y}" width="680" height="126" rx="20" fill="#fff" stroke="#D7E6F2"/>' + num(94, y + 63, i + 1, c, 30, 28) + t(146, y + 44, ti, 22, 800, INK) + lines(146, y + 78, de, 18.5, 29, 500, MUTED)
+b += band(700, 88, ["Quá 6 tháng mà chưa có kế hoạch? Hãy chủ động hỏi bác sĩ.", "Khoảng 16–26% loại dự kiến tạm thời không đóng lại được."], size=18.5, gap=31)
+b += src(H, "Theo Bộ Y tế (QĐ 4491), MISSTO 2025 và dự án MANUEL 2021")
+files["hmnt-dong.svg"] = svg(W, H, b, "Bốn chặng của việc đóng hậu môn nhân tạo: kiểm tra chỗ nối, chuẩn bị, mổ đóng, tập lại thói quen đi ngoài")
+
+# ---- 119. Chờ càng lâu, biến chứng càng nhiều ----
+W, H = 760, 620
+b = head(W, "Đóng muộn: biến chứng nhiều hơn", "Tỉ lệ có biến chứng sau đóng hồi tràng ra da, theo thời gian chờ", 34)
+b += '<rect x="40" y="126" width="680" height="334" rx="22" fill="#fff" stroke="#D7E6F2"/>'
+for i, (ten, v) in enumerate([("Trong 90 ngày", 8), ("3 đến 12 tháng", 20), ("1 đến 2 năm", 28), ("Trên 2 năm", 54)]):
+    y = 158 + i * 74
+    b += t(64, y + 26, ten, 19.5, 700, INK) + thanh(236, y + 2, v, "#2270AB", 390, 34) + t(696, y + 27, f"{v}%", 22, 800, INK, "end")
+b += band(478, 82, ["Người phải chờ lâu thường bệnh nặng hơn, nên đây là mối liên quan,", "chưa chắc là nguyên nhân duy nhất."], size=18, gap=29)
+b += src(H, "Turner và cộng sự, New Zealand, 2022")
+files["hmnt-cho-lau.svg"] = svg(W, H, b, "Tỉ lệ biến chứng sau đóng hồi tràng ra da theo thời gian chờ: 8% trong 90 ngày, 20% từ 3 đến 12 tháng, 28% từ 1 đến 2 năm, 54% trên 2 năm")
+
+# ---- 120. Rối loạn đi ngoài sau đóng ----
+W, H = 760, 760
+b = head(W, "Đi ngoài sau đóng: năm dấu hiệu", "Hay gặp sau mổ trực tràng thấp. Đánh dấu điều bạn đang có.", 34)
+for i, (a, d) in enumerate([("Đi nhiều lần", "Số lần trong ngày tăng hẳn so với trước mổ"), ("Đi gấp", "Vừa mót là phải chạy ngay vào nhà vệ sinh"), ("Đi lắt nhắt", "Vừa đi xong lại phải quay lại trong vòng một giờ"),
+                            ("Cảm giác chưa hết", "Đi xong vẫn thấy còn, ngồi lâu"), ("Khó phân biệt hơi và phân", "Sợ trung tiện vì có thể són phân")]):
+    y = 126 + i * 94
+    b += f'<rect x="40" y="{y}" width="680" height="82" rx="18" fill="#fff" stroke="#D7E6F2"/><rect x="64" y="{y+27}" width="28" height="28" rx="6" fill="#fff" stroke="#2270AB" stroke-width="3"/>' + t(114, y + 36, a, 21, 800, INK) + t(114, y + 64, d, 18.5, 500, MUTED)
+b += band(606, 92, ["Có dấu hiệu nào làm bạn ngại ra khỏi nhà: hãy đi khám.", "Đây là tình trạng điều trị được."], size=19, gap=31)
+b += src(H, "Theo NICE NG151 (Anh) và dự án MANUEL 2021 (châu Âu)")
+files["hmnt-di-ngoai.svg"] = svg(W, H, b, "Năm dấu hiệu của rối loạn đi ngoài sau mổ trực tràng: đi nhiều lần, gấp, lắt nhắt, cảm giác chưa hết, khó phân biệt hơi và phân")
+
 OUT.mkdir(exist_ok=True)
 for k, v in files.items():
     (OUT / k).write_text(v, encoding="utf-8")

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sinh data/articles.json cho plugin fd-bai-moi (33 bài: 3 bài ưu tiên, 2 bài cơ xương khớp, Đợt 2, Đợt 3, chuyên đề Ung thư đại tràng, chuyên đề Ung thư dạ dày, chuyên đề Khám sức khỏe và tầm soát, bài Hậu môn nhân tạo).
+"""Sinh data/articles.json cho plugin fd-bai-moi (39 bài: 3 bài ưu tiên, 2 bài cơ xương khớp, Đợt 2, Đợt 3, chuyên đề Ung thư đại tràng, chuyên đề Ung thư dạ dày, chuyên đề Khám sức khỏe và tầm soát, chuyên đề Hậu môn nhân tạo).
 
 Chạy: python3 _wordpress/plugins/fd-bai-moi/_src/bai_viet.py
 {IMG} được plugin thay bằng đường dẫn thư mục img/ của plugin khi nhập.
